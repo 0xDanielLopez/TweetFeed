@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-05T18:00:39Z",
+ "generated_at": "2026-12-05T18:15:37Z",
  "pipeline": {
   "interval_seconds": 900,
   "stale_after_seconds": 1800
@@ -17,7 +17,7 @@
   "total": 63,
   "hashtag": 33,
   "account": 30,
-  "rows_last_24h": 376,
+  "rows_last_24h": 379,
   "dead_after_seconds": {
    "account": 2592000,
    "hashtag": null
@@ -138,7 +138,7 @@
    {
     "id": "PhishStats",
     "kind": "account",
-    "newest_item_at": "2026-12-05T14:02:00Z",
+    "newest_item_at": "2026-12-05T18:04:00Z",
     "rows_last_24h": 13,
     "dead_after_seconds": 2592000
    },
@@ -222,7 +222,7 @@
    {
     "id": "TweetFeedListUrl",
     "kind": "account",
-    "newest_item_at": "2026-12-05T17:06:00Z",
+    "newest_item_at": "2026-12-05T18:13:00Z",
     "rows_last_24h": 0,
     "dead_after_seconds": 2592000
    },
@@ -384,7 +384,7 @@
     "id": "phishing",
     "kind": "hashtag",
     "newest_item_at": "2026-11-19T22:22:16Z",
-    "rows_last_24h": 44,
+    "rows_last_24h": 47,
     "dead_after_seconds": null
    },
    {
@@ -470,97 +470,97 @@
   "today.csv": {
    "kind": "tick",
    "path": "today.csv",
-   "updated_at": "2026-12-05T18:00:39Z",
+   "updated_at": "2026-12-05T18:15:37Z",
    "interval_seconds": 900,
    "stale_after_seconds": 1800,
    "window": "today",
-   "rows": 319,
+   "rows": 324,
    "first_row": "2026-12-05 00:02:22",
-   "last_row": "2026-12-05 16:49:51",
+   "last_row": "2026-12-05 18:04:31",
    "data_stale_after_seconds": 28800
   },
   "week.csv": {
    "kind": "tick",
    "path": "week.csv",
-   "updated_at": "2026-12-05T18:00:39Z",
+   "updated_at": "2026-12-05T18:15:37Z",
    "interval_seconds": 900,
    "stale_after_seconds": 1800,
    "window": "week",
-   "rows": 2407,
+   "rows": 2412,
    "first_row": "2026-11-29 00:04:01",
-   "last_row": "2026-12-05 16:49:51",
+   "last_row": "2026-12-05 18:04:31",
    "data_stale_after_seconds": 28800
   },
   "month.csv": {
    "kind": "tick",
    "path": "month.csv",
-   "updated_at": "2026-12-05T18:00:39Z",
+   "updated_at": "2026-12-05T18:15:37Z",
    "interval_seconds": 900,
    "stale_after_seconds": 1800,
    "window": "month",
-   "rows": 8867,
+   "rows": 8872,
    "first_row": "2026-11-05 01:11:40",
-   "last_row": "2026-12-05 16:49:51",
+   "last_row": "2026-12-05 18:04:31",
    "data_stale_after_seconds": 28800
   },
   "year.csv": {
    "kind": "tick",
    "path": "year.csv",
-   "updated_at": "2026-12-05T18:00:39Z",
+   "updated_at": "2026-12-05T18:15:37Z",
    "interval_seconds": 900,
    "stale_after_seconds": 1800,
    "window": "year",
-   "rows": 95937,
+   "rows": 95942,
    "first_row": "2025-12-06 00:10:57",
-   "last_row": "2026-12-05 16:49:51",
+   "last_row": "2026-12-05 18:04:31",
    "data_stale_after_seconds": 28800
   },
   "rss.xml": {
    "kind": "tick",
    "path": "rss.xml",
-   "updated_at": "2026-12-05T18:00:39Z",
+   "updated_at": "2026-12-05T18:15:37Z",
    "interval_seconds": 900,
    "stale_after_seconds": 1800
   },
   "counts.json": {
    "kind": "tick",
    "path": "counts.json",
-   "updated_at": "2026-12-05T18:00:39Z",
+   "updated_at": "2026-12-05T18:15:37Z",
    "interval_seconds": 900,
    "stale_after_seconds": 1800
   },
   "contributors.json": {
    "kind": "tick",
    "path": "contributors.json",
-   "updated_at": "2026-12-05T18:00:39Z",
+   "updated_at": "2026-12-05T18:15:37Z",
    "interval_seconds": 900,
    "stale_after_seconds": 1800
   },
   "misp": {
    "kind": "tick",
    "path": "misp/",
-   "updated_at": "2026-12-05T18:00:39Z",
+   "updated_at": "2026-12-05T18:15:37Z",
    "interval_seconds": 900,
    "stale_after_seconds": 1800
   },
   "stix": {
    "kind": "tick",
    "path": "stix/",
-   "updated_at": "2026-12-05T18:00:39Z",
+   "updated_at": "2026-12-05T18:15:37Z",
    "interval_seconds": 900,
    "stale_after_seconds": 1800
   },
   "blocklists": {
    "kind": "tick",
    "path": "blocklists/",
-   "updated_at": "2026-12-05T18:00:39Z",
+   "updated_at": "2026-12-05T18:15:37Z",
    "interval_seconds": 900,
    "stale_after_seconds": 1800
   },
   "exclusive.csv": {
    "kind": "tick",
    "path": "exclusive.csv",
-   "updated_at": "2026-12-05T18:00:39Z",
+   "updated_at": "2026-12-05T18:15:37Z",
    "interval_seconds": 900,
    "stale_after_seconds": 1800,
    "note": "30-day rows not listed by URLhaus, ThreatFox, MalwareBazaar, USOM or IPsum as of the last cross-check"
@@ -568,7 +568,7 @@
   "lookup": {
    "kind": "own-clock",
    "path": "lookup/",
-   "updated_at": "2026-12-05T18:00:32Z",
+   "updated_at": "2026-12-05T18:15:30Z",
    "interval_seconds": 900,
    "stale_after_seconds": 2700,
    "shards": 256
@@ -576,7 +576,7 @@
   "trends.json": {
    "kind": "own-clock",
    "path": "trends.json",
-   "updated_at": "2026-12-05T18:00:33Z",
+   "updated_at": "2026-12-05T18:15:31Z",
    "interval_seconds": 900,
    "stale_after_seconds": 2700
   },
