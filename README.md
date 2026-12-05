@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-05 16:45:31 (UTC)</th>
+        <th colspan=4>2026-12-05 17:00:33 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -189,7 +189,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | :--- | :---: | :---: | :---: | :---: |
 | **:link: URLs** | 127 | 1055 | 3694 | 43813 |
 | **:globe_with_meridians: Domains** | 106 | 791 | 2747 | 37242 |
-| **:triangular_flag_on_post: IPs** | 13 | 254 | 1218 | 8749 |
+| **:triangular_flag_on_post: IPs** | 15 | 256 | 1220 | 8751 |
 | **:1234: SHA256** | 71 | 258 | 988 | 4030 |
 | **:1234: MD5** | 0 | 47 | 218 | 2101 |
 
@@ -209,7 +209,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#DPRK** | 0 | 0 | 0 | 11687 |
 | **#malware** | 216 | 463 | 1557 | 5551 |
 | **#scam** | 0 | 19 | 78 | 2114 |
-| **#C2** | 0 | 24 | 178 | 2100 |
+| **#C2** | 2 | 26 | 180 | 2102 |
 | **#ClickFix** | 13 | 45 | 469 | 1654 |
 | **#APT** | 0 | 9 | 155 | 1512 |
 | **#ransomware** | 0 | 2 | 49 | 683 |
