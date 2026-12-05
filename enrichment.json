@@ -1,5 +1,5 @@
 {
-  "count": 5462,
+  "count": 5607,
   "dead_tweets": {
     "2123505733123588277": {
       "attempts": 2,
@@ -22,25 +22,11 @@
       "last_attempt": "2026-12-01T18:40:05Z"
     },
     "2129022707195052401": {
-      "attempts": 1,
-      "last_attempt": "2026-12-05T06:40:04Z"
+      "attempts": 2,
+      "last_attempt": "2026-12-05T12:40:04Z"
     }
   },
   "entries": {
-    "002112430b3cce790837b92c614efc5c": {
-      "confidence": 0.4,
-      "date": "2026-11-05 11:58:55",
-      "enriched_at": "2026-11-05T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious DMG file (iPhemeris Astrology_5.3.dmg) shared as an IOC with no further context; likely a macOS stealer lure.",
-      "threat_type": "malware",
-      "tweet_id": "2118312101055725997",
-      "type": "md5",
-      "value": "002112430b3cce790837b92c614efc5c"
-    },
     "002ce0d28ec990aadbbc89df457189de37d8adaadc9c084b78eb7be9a9820c81": {
       "confidence": 0.55,
       "date": "2026-11-19 15:58:05",
@@ -146,6 +132,23 @@
       "type": "sha256",
       "value": "01de5da755630361e626308c370340ca48eb502cad7af6273723808602709f6c"
     },
+    "01fe33e418f822690f47b1708162f84a52c9ca3b5c2b1c8dc11dce9daed5f95d": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "01fe33e418f822690f47b1708162f84a52c9ca3b5c2b1c8dc11dce9daed5f95d"
+    },
     "01hdkasiihfn.vu": {
       "confidence": 0.7,
       "date": "2026-12-03 17:24:51",
@@ -206,6 +209,23 @@
       "tweet_id": "2122041589136826789",
       "type": "md5",
       "value": "0332688e9e6f9dab4160aa1548fd86a7"
+    },
+    "03377b904128fc92628484a69adc43ba45595159c075539e62cc6437e176e761": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "03377b904128fc92628484a69adc43ba45595159c075539e62cc6437e176e761"
     },
     "03461464e27ec1ef067a3085399b2e2930b4c500f296e5b9385630ceae6b2e28": {
       "confidence": 0.7,
@@ -361,6 +381,23 @@
       "type": "sha256",
       "value": "04ec3f1c19c90a91085aaa44802b3fe0a2a93285dd87f7bae6cf8f33b5ab52d4"
     },
+    "0549e8f0863d9cf7aa700abf396a87fb29eb4dab6c7afbe9163d26e9a6f7b222": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "0549e8f0863d9cf7aa700abf396a87fb29eb4dab6c7afbe9163d26e9a6f7b222"
+    },
     "05661cacd2e107928f1dfba63d3a631cc3ff506359ae67ddc2214200b3009b4f": {
       "confidence": 0.7,
       "date": "2026-11-26 18:12:18",
@@ -467,22 +504,6 @@
       "type": "sha256",
       "value": "0697ce0efa792a47df572dd7e86239853089f6019c2f97e0fba0fcd71377ca27"
     },
-    "06ec7e87c2762746dc7157dfbad7aa68": {
-      "confidence": 0.85,
-      "date": "2026-11-05 11:57:01",
-      "enriched_at": "2026-11-05T12:40:04Z",
-      "family": "MioLab",
-      "suggested_tags": [
-        "stealer",
-        "infostealer",
-        "malware"
-      ],
-      "summary": "MioLab macOS stealer sample distributed as SVGee_2.0.0.dmg.",
-      "threat_type": "malware",
-      "tweet_id": "2118311622326276314",
-      "type": "md5",
-      "value": "06ec7e87c2762746dc7157dfbad7aa68"
-    },
     "06web.us.com": {
       "confidence": 0.8,
       "date": "2026-12-01 23:20:28",
@@ -576,6 +597,23 @@
       "type": "sha256",
       "value": "0778202b7477dfd29b5d091e5b6cd4bc95c9960e5b07b1579a8ab0a9833f9b56"
     },
+    "0836b0a63c62a28faa63858f1e61d8272a8f772754c05bc9e4418f0da70affea": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "0836b0a63c62a28faa63858f1e61d8272a8f772754c05bc9e4418f0da70affea"
+    },
     "083ea6c5e1592f9b24e7c65854dca4b82955f599f6f325b5d2d2813a92ee2e09": {
       "confidence": 0.85,
       "date": "2026-11-21 16:40:02",
@@ -649,6 +687,22 @@
       "tweet_id": "2128953565758554412",
       "type": "sha256",
       "value": "089ff8628d2b8018fc246edb42535377a9a2d9485b7a11c7464239df6f68e7f9"
+    },
+    "090d29c92bf45084a85d40b62f08a823c91b470df8d284a5ab16e04be8b5f7d6": {
+      "confidence": 0.85,
+      "date": "2026-12-04 21:39:38",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "cryptoscam",
+        "scam"
+      ],
+      "summary": "Hardware wallet phishing: cloned Trezor site leads to a live operator-driven panel harvesting wallet recovery phrases and credentials for several brands.",
+      "threat_type": "cryptoscam",
+      "tweet_id": "2128967489069404191",
+      "type": "sha256",
+      "value": "090d29c92bf45084a85d40b62f08a823c91b470df8d284a5ab16e04be8b5f7d6"
     },
     "091d6ebdde83dd9e103248f2ee1cd4a735f1780b73bd2a2fb2fd9f5c3a6499c0": {
       "confidence": 0.35,
@@ -1145,6 +1199,23 @@
       "type": "sha256",
       "value": "0e85f8776c68237fe42e85901b16a05de595cde5f4b3faa77307925dc0405d0b"
     },
+    "0e86f10e8d8b7a7abf6709ec2135dc86fc1fb353a759b1adee2792aafe305957": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "0e86f10e8d8b7a7abf6709ec2135dc86fc1fb353a759b1adee2792aafe305957"
+    },
     "0f2c40d31887418de304ca182afb4f4fecfe95937068f11fc798778c2ca95e3f": {
       "confidence": 0.55,
       "date": "2026-11-19 15:58:05",
@@ -1448,6 +1519,20 @@
       "type": "ip",
       "value": "103.114.20.48"
     },
+    "103.114.43.81": {
+      "confidence": 0.8,
+      "date": "2026-12-05 09:42:53",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Fake GTA VI-themed malware campaign using lure sites, PowerShell installer and bootstrap/upload API endpoints on multiple domains and IPs.",
+      "threat_type": "malware",
+      "tweet_id": "2129149500031705431",
+      "type": "url",
+      "value": "http://103.114.43.81"
+    },
     "103.115.57.99": {
       "confidence": 0.5,
       "date": "2026-11-30 15:51:54",
@@ -1559,6 +1644,20 @@
       "type": "url",
       "value": "http://103.12.149.69"
     },
+    "103.139.48.154": {
+      "confidence": 0.8,
+      "date": "2026-12-05 09:42:53",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Fake GTA VI-themed malware campaign using lure sites, PowerShell installer and bootstrap/upload API endpoints on multiple domains and IPs.",
+      "threat_type": "malware",
+      "tweet_id": "2129149500031705431",
+      "type": "url",
+      "value": "http://103.139.48.154"
+    },
     "103.153.182.197": {
       "confidence": 0.85,
       "date": "2026-11-10 13:03:50",
@@ -1662,21 +1761,6 @@
       "tweet_id": "2124807884303446300",
       "type": "url",
       "value": "http://103.194.106.205"
-    },
-    "103.214.71.68": {
-      "confidence": 0.75,
-      "date": "2026-11-05 08:19:05",
-      "enriched_at": "2026-11-05T12:40:04Z",
-      "family": "GALODO",
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "GALODO C2 panel at 103.214.71.68:5000/login, also reachable via an sslip.io hostname, with associated sample hash.",
-      "threat_type": "c2",
-      "tweet_id": "2118256775195717933",
-      "type": "ip",
-      "value": "103.214.71.68"
     },
     "103.215.222.13": {
       "confidence": 0.9,
@@ -2080,6 +2164,23 @@
       "type": "ip",
       "value": "103.83.87.191"
     },
+    "1038528cedb3743533bb56544346261694e6f7fa4b1d10c0c731748e04d256a9": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "1038528cedb3743533bb56544346261694e6f7fa4b1d10c0c731748e04d256a9"
+    },
     "104.153.82.91": {
       "confidence": 0.65,
       "date": "2026-11-30 13:18:56",
@@ -2398,6 +2499,22 @@
       "tweet_id": "2124878425018319062",
       "type": "url",
       "value": "http://104.233.231.144"
+    },
+    "104.234.194.106": {
+      "confidence": 0.75,
+      "date": "2026-12-04 22:17:25",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "scam",
+        "cryptoscam",
+        "android"
+      ],
+      "summary": "Fake OKX/Binance-themed app download sites using genuine OKX APKs with affiliate invite codes; brand abuse via look-alike domains on a shared IP.",
+      "threat_type": "scam",
+      "tweet_id": "2128976999095963772",
+      "type": "url",
+      "value": "http://104.234.194.106"
     },
     "104.234.50.67": {
       "confidence": 0.9,
@@ -2772,40 +2889,6 @@
       "type": "url",
       "value": "http://107.151.239.17"
     },
-    "107.161.23.11": {
-      "confidence": 0.9,
-      "date": "2026-11-05 11:59:06",
-      "enriched_at": "2026-11-05T12:40:04Z",
-      "family": "XWorm",
-      "suggested_tags": [
-        "xworm",
-        "rat",
-        "c2",
-        "malware"
-      ],
-      "summary": "XWorm malware delivered via a RAR archive hosted on amazing-rooms.com, with C2 at 155.103.71.197:1956.",
-      "threat_type": "malware",
-      "tweet_id": "2118312143888203949",
-      "type": "ip",
-      "value": "107.161.23.11"
-    },
-    "107.161.23.11:443": {
-      "confidence": 0.9,
-      "date": "2026-11-05 11:59:06",
-      "enriched_at": "2026-11-05T12:40:04Z",
-      "family": "XWorm",
-      "suggested_tags": [
-        "xworm",
-        "rat",
-        "c2",
-        "malware"
-      ],
-      "summary": "XWorm malware delivered via a RAR archive hosted on amazing-rooms.com, with C2 at 155.103.71.197:1956.",
-      "threat_type": "malware",
-      "tweet_id": "2118312143888203949",
-      "type": "url",
-      "value": "http://107.161.23.11:443"
-    },
     "107.172.3.44": {
       "confidence": 0.6,
       "date": "2026-11-20 20:36:48",
@@ -3110,6 +3193,20 @@
       "tweet_id": "2128773696416297069",
       "type": "ip",
       "value": "108.179.253.168"
+    },
+    "109.107.168.187": {
+      "confidence": 0.8,
+      "date": "2026-12-05 09:42:53",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Fake GTA VI-themed malware campaign using lure sites, PowerShell installer and bootstrap/upload API endpoints on multiple domains and IPs.",
+      "threat_type": "malware",
+      "tweet_id": "2129149500031705431",
+      "type": "url",
+      "value": "http://109.107.168.187"
     },
     "109.172.8.139": {
       "confidence": 0.85,
@@ -4078,22 +4175,6 @@
       "type": "url",
       "value": "http://125.122.98.121"
     },
-    "125425ec2534d4607ff21632000ef8f4": {
-      "confidence": 0.85,
-      "date": "2026-11-05 12:02:02",
-      "enriched_at": "2026-11-05T12:40:04Z",
-      "family": "MioLab",
-      "suggested_tags": [
-        "stealer",
-        "infostealer",
-        "malware"
-      ],
-      "summary": "MioLab macOS stealer distributed as trojanized DMG installers masquerading as legitimate Mac apps (Spy Cam, DropDMG, VPN Peek, etc.).",
-      "threat_type": "malware",
-      "tweet_id": "2118312882555281545",
-      "type": "md5",
-      "value": "125425ec2534d4607ff21632000ef8f4"
-    },
     "128188511e53252b7018c180ac8e95173ab70258f42f08f1c4e9e922c466dcaf": {
       "confidence": 0.5,
       "date": "2026-11-10 21:21:41",
@@ -4421,20 +4502,6 @@
       "type": "url",
       "value": "http://130.17.24.142:8081"
     },
-    "130.254.47.37": {
-      "confidence": 0.7,
-      "date": "2026-11-05 08:26:50",
-      "enriched_at": "2026-11-05T12:40:04Z",
-      "family": "GMailer",
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "IP 130.254.47.37 on port 8080 flagged as a GMailer cloud C2 server.",
-      "threat_type": "c2",
-      "tweet_id": "2118258727350665398",
-      "type": "ip",
-      "value": "130.254.47.37"
-    },
     "130.94.102.111": {
       "confidence": 0.4,
       "date": "2026-11-25 13:18:28",
@@ -4716,6 +4783,23 @@
       "tweet_id": "2125579874718908568",
       "type": "ip",
       "value": "134.222.209.136"
+    },
+    "1348ebb1c6164bc904a1609fbf7f8e3b9994a534fce6626be4bc0a5da5f76ef7": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "1348ebb1c6164bc904a1609fbf7f8e3b9994a534fce6626be4bc0a5da5f76ef7"
     },
     "136.0.141.71": {
       "confidence": 0.85,
@@ -6997,40 +7081,6 @@
       "type": "ip",
       "value": "154.94.225.217"
     },
-    "155.103.71.197": {
-      "confidence": 0.9,
-      "date": "2026-11-05 11:59:06",
-      "enriched_at": "2026-11-05T12:40:04Z",
-      "family": "XWorm",
-      "suggested_tags": [
-        "xworm",
-        "rat",
-        "c2",
-        "malware"
-      ],
-      "summary": "XWorm malware delivered via a RAR archive hosted on amazing-rooms.com, with C2 at 155.103.71.197:1956.",
-      "threat_type": "malware",
-      "tweet_id": "2118312143888203949",
-      "type": "ip",
-      "value": "155.103.71.197"
-    },
-    "155.103.71.197:1956": {
-      "confidence": 0.9,
-      "date": "2026-11-05 11:59:06",
-      "enriched_at": "2026-11-05T12:40:04Z",
-      "family": "XWorm",
-      "suggested_tags": [
-        "xworm",
-        "rat",
-        "c2",
-        "malware"
-      ],
-      "summary": "XWorm malware delivered via a RAR archive hosted on amazing-rooms.com, with C2 at 155.103.71.197:1956.",
-      "threat_type": "malware",
-      "tweet_id": "2118312143888203949",
-      "type": "url",
-      "value": "http://155.103.71.197:1956"
-    },
     "155.117.20.119": {
       "confidence": 0.85,
       "date": "2026-11-06 13:46:06",
@@ -7528,6 +7578,23 @@
       "type": "url",
       "value": "http://161.97.138.10:8080"
     },
+    "1619962d01987eacee908bab14458edd999ad9a3aaeae24cf46b25ae36cf24db": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "1619962d01987eacee908bab14458edd999ad9a3aaeae24cf46b25ae36cf24db"
+    },
     "162.0.239.85": {
       "confidence": 0.7,
       "date": "2026-11-10 18:27:15",
@@ -7558,20 +7625,6 @@
       "tweet_id": "2128864046011343076",
       "type": "url",
       "value": "http://162.141.78.229"
-    },
-    "162.214.159.190": {
-      "confidence": 0.8,
-      "date": "2026-11-05 11:05:08",
-      "enriched_at": "2026-11-05T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing page at 529motors.com/homepersonas/ hosted on Unified Layer infrastructure (US).",
-      "threat_type": "phishing",
-      "tweet_id": "2118298566326194392",
-      "type": "ip",
-      "value": "162.214.159.190"
     },
     "162.251.248.190": {
       "confidence": 0.4,
@@ -8669,21 +8722,6 @@
       "tweet_id": "2128464795737137357",
       "type": "url",
       "value": "http://173.195.100.26"
-    },
-    "173.211.81.11": {
-      "confidence": 0.85,
-      "date": "2026-11-05 08:01:29",
-      "enriched_at": "2026-11-05T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "scam"
-      ],
-      "summary": "USPS-themed phishing site uspsfund.online, registered 2026-11-04 and hosted at 173.211.81.11 (Latitude.sh, US).",
-      "threat_type": "phishing",
-      "tweet_id": "2118252348313137283",
-      "type": "ip",
-      "value": "173.211.81.11"
     },
     "173.249.12.36": {
       "confidence": 0.7,
@@ -10526,6 +10564,23 @@
       "type": "sha256",
       "value": "18dd64270e540a52db41bf77e357df709cbecab88e160bd66c23b63f9240ab38"
     },
+    "18de3663086b2cd4ba4dc210447b81efc25a2be12e57e887dc84b35726f5f149": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "18de3663086b2cd4ba4dc210447b81efc25a2be12e57e887dc84b35726f5f149"
+    },
     "191.217.250.102": {
       "confidence": 0.65,
       "date": "2026-11-14 11:01:51",
@@ -11505,6 +11560,23 @@
       "type": "url",
       "value": "http://196.251.122.52:56001"
     },
+    "1971c981544259013941ef7f8e3fc6d382b92c76d152103d8166d62b623da5c0": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "1971c981544259013941ef7f8e3fc6d382b92c76d152103d8166d62b623da5c0"
+    },
     "198.11.178.136": {
       "confidence": 0.6,
       "date": "2026-11-13 13:58:29",
@@ -12187,22 +12259,6 @@
       "tweet_id": "2120118213006565568",
       "type": "sha256",
       "value": "1e98ed3662f68673de57139fad1fe7d32f75007dd20d6ba007a235395f77aa0b"
-    },
-    "1eb336b5e39b2a5544b03fb0d08b457c": {
-      "confidence": 0.85,
-      "date": "2026-11-05 11:55:20",
-      "enriched_at": "2026-11-05T12:40:04Z",
-      "family": "MioLab",
-      "suggested_tags": [
-        "stealer",
-        "infostealer",
-        "malware"
-      ],
-      "summary": "MioLab macOS stealer sample distributed as ClassicWeather_9.0.dmg.",
-      "threat_type": "malware",
-      "tweet_id": "2118311195874574739",
-      "type": "md5",
-      "value": "1eb336b5e39b2a5544b03fb0d08b457c"
     },
     "1ec7067e8597c1f1737c3ee85352b708": {
       "confidence": 0.85,
@@ -13701,6 +13757,23 @@
       "type": "sha256",
       "value": "208035b5296bf51257a70f9cfd7c4a9d55b439ec2ebe66534b8989efa7ed00d8"
     },
+    "2087eeb678aacf040ad1a6221516b32a56e1dfdf87a46bafc871eb32b9995e34": {
+      "confidence": 0.85,
+      "date": "2026-12-05 10:53:31",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware",
+        "scam"
+      ],
+      "summary": "Android malware disguised as Japan's National Health Insurance, distributed via phishing site juyuankj99[.]com.",
+      "threat_type": "malware",
+      "tweet_id": "2129167277220413934",
+      "type": "sha256",
+      "value": "2087eeb678aacf040ad1a6221516b32a56e1dfdf87a46bafc871eb32b9995e34"
+    },
     "209.127.228.106": {
       "confidence": 0.8,
       "date": "2026-11-06 17:42:00",
@@ -14164,6 +14237,34 @@
       "type": "ip",
       "value": "213.186.33.3"
     },
+    "213.193.244.42": {
+      "confidence": 0.8,
+      "date": "2026-12-05 09:42:53",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Fake GTA VI-themed malware campaign using lure sites, PowerShell installer and bootstrap/upload API endpoints on multiple domains and IPs.",
+      "threat_type": "malware",
+      "tweet_id": "2129149500031705431",
+      "type": "url",
+      "value": "http://213.193.244.42"
+    },
+    "213.193.244.49": {
+      "confidence": 0.8,
+      "date": "2026-12-05 09:42:53",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Fake GTA VI-themed malware campaign using lure sites, PowerShell installer and bootstrap/upload API endpoints on multiple domains and IPs.",
+      "threat_type": "malware",
+      "tweet_id": "2129149500031705431",
+      "type": "url",
+      "value": "http://213.193.244.49"
+    },
     "216.158.94.78": {
       "confidence": 0.6,
       "date": "2026-11-17 14:42:17",
@@ -14519,6 +14620,23 @@
       "type": "md5",
       "value": "2272dde17925d6179bea6fcf4d543d20"
     },
+    "227c036b970e4d7a7897f4469374fb79635fa69573f923665950e793989e102f": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "227c036b970e4d7a7897f4469374fb79635fa69573f923665950e793989e102f"
+    },
     "22dea422c8056e58e315f926da1d131619c2638da9a550b31cb1d24242c689e4": {
       "confidence": 0.85,
       "date": "2026-11-22 22:41:06",
@@ -14533,22 +14651,6 @@
       "tweet_id": "2124634303057527050",
       "type": "sha256",
       "value": "22dea422c8056e58e315f926da1d131619c2638da9a550b31cb1d24242c689e4"
-    },
-    "22e1db2b877cc70be55246ef1661d4e5": {
-      "confidence": 0.85,
-      "date": "2026-11-05 12:02:02",
-      "enriched_at": "2026-11-05T12:40:04Z",
-      "family": "MioLab",
-      "suggested_tags": [
-        "stealer",
-        "infostealer",
-        "malware"
-      ],
-      "summary": "MioLab macOS stealer distributed as trojanized DMG installers masquerading as legitimate Mac apps (Spy Cam, DropDMG, VPN Peek, etc.).",
-      "threat_type": "malware",
-      "tweet_id": "2118312882555281545",
-      "type": "md5",
-      "value": "22e1db2b877cc70be55246ef1661d4e5"
     },
     "22ok.cn": {
       "confidence": 0.75,
@@ -15101,6 +15203,23 @@
       "type": "sha256",
       "value": "25473c800ed58f75cd2213127f7ecb119a5b9c5c97d3a3c5f01abc05f9d0e29d"
     },
+    "2547d7295f96ebbb4804890c6b2b874da7fddb6b92dac163765f7e8e7565ac72": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "2547d7295f96ebbb4804890c6b2b874da7fddb6b92dac163765f7e8e7565ac72"
+    },
     "25b951f4f66fd32038de42dd4dc7d7dd05177c82a791eecc3cd2e31633877397": {
       "confidence": 0.35,
       "date": "2026-11-19 20:13:10",
@@ -15276,6 +15395,23 @@
       "tweet_id": "2123494746173636748",
       "type": "url",
       "value": "http://27.254.164.212"
+    },
+    "272b3430e5d77cd545ad55378a7bdb7f397934d177fd4fda61d507b4a430c779": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "272b3430e5d77cd545ad55378a7bdb7f397934d177fd4fda61d507b4a430c779"
     },
     "27b3fd4a4ac2c2f62f7b175ca904c8f7": {
       "confidence": 0.8,
@@ -15625,6 +15761,23 @@
       "type": "sha256",
       "value": "2ba5b10796c189f429e441321e754b92bfa66fa371f6c20091ef401bfddab208"
     },
+    "2bda617611634342c7e53002d95dca9ad6ac78b880105a3c5eb53e07eadedb49": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "2bda617611634342c7e53002d95dca9ad6ac78b880105a3c5eb53e07eadedb49"
+    },
     "2bdd74a995a3c5545eca1d8da28697f356b987b0af582ce6a38fa70c2016b021": {
       "confidence": 0.55,
       "date": "2026-11-19 21:47:59",
@@ -15668,6 +15821,23 @@
       "tweet_id": "2122253163453661689",
       "type": "sha256",
       "value": "2c7674380229c62caa7f43c3f8a7aacece3397ea91d490f90980bd037c4af069"
+    },
+    "2c7c7e149859ded77ba42fa47cae72616aa1b003693b52e8038923da1e2f30e5": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "2c7c7e149859ded77ba42fa47cae72616aa1b003693b52e8038923da1e2f30e5"
     },
     "2c95be179f9b6a52043cbab4ba2524d66e05e0e1e762697f969474510ca79ac1": {
       "confidence": 0.7,
@@ -16108,21 +16278,6 @@
       "tweet_id": "2123403626542510347",
       "type": "sha256",
       "value": "30243a0644996d338e5b9d202e752d87a62173b2bbcc4d7cb2b3a6528101abe6"
-    },
-    "302d62816fc064d2cd19feea1a3d46c259762ccbfc64fa8be917d1165ef1dd47": {
-      "confidence": 0.75,
-      "date": "2026-11-05 08:19:05",
-      "enriched_at": "2026-11-05T12:40:04Z",
-      "family": "GALODO",
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "GALODO C2 panel at 103.214.71.68:5000/login, also reachable via an sslip.io hostname, with associated sample hash.",
-      "threat_type": "c2",
-      "tweet_id": "2118256775195717933",
-      "type": "sha256",
-      "value": "302d62816fc064d2cd19feea1a3d46c259762ccbfc64fa8be917d1165ef1dd47"
     },
     "3057b65c97dbfcef5379d4559df7d729645b4a0f16022c040afeafd3c2871dd1": {
       "confidence": 0.75,
@@ -16890,22 +17045,6 @@
       "type": "url",
       "value": "https://34.96.240.229:17777/register"
     },
-    "34535b896c9898f2d3af394dd43f4150": {
-      "confidence": 0.85,
-      "date": "2026-11-05 12:02:02",
-      "enriched_at": "2026-11-05T12:40:04Z",
-      "family": "MioLab",
-      "suggested_tags": [
-        "stealer",
-        "infostealer",
-        "malware"
-      ],
-      "summary": "MioLab macOS stealer distributed as trojanized DMG installers masquerading as legitimate Mac apps (Spy Cam, DropDMG, VPN Peek, etc.).",
-      "threat_type": "malware",
-      "tweet_id": "2118312882555281545",
-      "type": "md5",
-      "value": "34535b896c9898f2d3af394dd43f4150"
-    },
     "346f71bd5a04f8578041c441914d277da7b731f9f0c9438dbd98c966d4dd15a9": {
       "confidence": 0.75,
       "date": "2026-11-16 08:59:18",
@@ -16921,6 +17060,23 @@
       "tweet_id": "2122253163453661689",
       "type": "sha256",
       "value": "346f71bd5a04f8578041c441914d277da7b731f9f0c9438dbd98c966d4dd15a9"
+    },
+    "34703bd167bc8f327a9e2917cd915119cc6c7f94d0ef0bddfef6115bda0de1e1": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "34703bd167bc8f327a9e2917cd915119cc6c7f94d0ef0bddfef6115bda0de1e1"
     },
     "3475002a98d7c0dc73bfbfbd4c3f9dfebc8f7fa3911ddb3bead145b88269ff0f": {
       "confidence": 0.85,
@@ -17073,6 +17229,23 @@
       "type": "sha256",
       "value": "353fe1edf3d8f0699f855eda6b1cb22ce7ace94a9b913e806958eefbf1b9abc1"
     },
+    "355a6397efc9f95360ea67efc73dc697e10aa3796dfd00aa68415a3f0d0693b2": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "355a6397efc9f95360ea67efc73dc697e10aa3796dfd00aa68415a3f0d0693b2"
+    },
     "3562ef977fc42465995c9135de2a19138ecceb5388d29a3323e9f37a7c9ae2a0": {
       "confidence": 0.7,
       "date": "2026-11-26 23:43:14",
@@ -17103,22 +17276,6 @@
       "tweet_id": "2127281744558911675",
       "type": "sha256",
       "value": "356ad2226c22d2a85f6b0cdf56f1331cd7c0b5c7060b4d5599538f574988d769"
-    },
-    "356ee304d5548ddc8b0cdd4b45fdea7f": {
-      "confidence": 0.85,
-      "date": "2026-11-05 12:02:02",
-      "enriched_at": "2026-11-05T12:40:04Z",
-      "family": "MioLab",
-      "suggested_tags": [
-        "stealer",
-        "infostealer",
-        "malware"
-      ],
-      "summary": "MioLab macOS stealer distributed as trojanized DMG installers masquerading as legitimate Mac apps (Spy Cam, DropDMG, VPN Peek, etc.).",
-      "threat_type": "malware",
-      "tweet_id": "2118312882555281545",
-      "type": "md5",
-      "value": "356ee304d5548ddc8b0cdd4b45fdea7f"
     },
     "3601688.cc": {
       "confidence": 0.3,
@@ -17754,23 +17911,6 @@
       "type": "sha256",
       "value": "380df7164ce9d69ab91a4f1ebf07df097160283be767c398e93c5efa7a6724ae"
     },
-    "3890c0790485771e74b9027df730ec99fd8e03cf52afededf4fa193f506070ac": {
-      "confidence": 0.9,
-      "date": "2026-11-05 11:59:06",
-      "enriched_at": "2026-11-05T12:40:04Z",
-      "family": "XWorm",
-      "suggested_tags": [
-        "xworm",
-        "rat",
-        "c2",
-        "malware"
-      ],
-      "summary": "XWorm malware delivered via a RAR archive hosted on amazing-rooms.com, with C2 at 155.103.71.197:1956.",
-      "threat_type": "malware",
-      "tweet_id": "2118312143888203949",
-      "type": "sha256",
-      "value": "3890c0790485771e74b9027df730ec99fd8e03cf52afededf4fa193f506070ac"
-    },
     "38a26975a38f52d4f6ef7dd9f3985e0a64d146af57a324dee07f39abd1aafb2e": {
       "confidence": 0.85,
       "date": "2026-11-16 18:27:34",
@@ -17923,6 +18063,23 @@
       "type": "sha256",
       "value": "3a252766b99463844b779ff1681bf1a43f7f3b0e3571886422655b88528848e8"
     },
+    "3a8c0d3de638c0b49c20445b8fac2bbc9d1dea009655a01aaae90afb65592e50": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "3a8c0d3de638c0b49c20445b8fac2bbc9d1dea009655a01aaae90afb65592e50"
+    },
     "3ae470cabb9412bf5f0e64e1f71b458e14eb10b19070845597d5b8230b27d552": {
       "confidence": 0.7,
       "date": "2026-11-26 10:57:06",
@@ -18027,6 +18184,23 @@
       "type": "md5",
       "value": "3bb8fa3fb099d59f84ebb567cc2a73e3"
     },
+    "3c0f4e1a988b8babb96b129c1cedd2d2e8c1ae8c0515dfaa9198753105841ab7": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "3c0f4e1a988b8babb96b129c1cedd2d2e8c1ae8c0515dfaa9198753105841ab7"
+    },
     "3c42cf82353f7c4543c19991f405eb68": {
       "confidence": 0.6,
       "date": "2026-11-17 13:43:25",
@@ -18099,6 +18273,23 @@
       "tweet_id": "2124181048838046163",
       "type": "sha256",
       "value": "3d801439ab5957e41fd393d61f3ffc4bddebc66e847b4e1a436af91e23819ec9"
+    },
+    "3db2359f50fc5e2709f6d3bc69e7abf6cb2f7d9c284d293929987750d2de9851": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "3db2359f50fc5e2709f6d3bc69e7abf6cb2f7d9c284d293929987750d2de9851"
     },
     "3db94fe3fa303354cfda8061d25352b2382c335ecb72df84ab32aa0a217ae761": {
       "confidence": 0.5,
@@ -18470,6 +18661,40 @@
       "tweet_id": "2122901346009649441",
       "type": "domain",
       "value": "4217eaeef30905fb.tortade.net"
+    },
+    "427771e87cbc62f64e21e6b6dc28cdea4c24c689f21b76f546066dcc390d324c": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "427771e87cbc62f64e21e6b6dc28cdea4c24c689f21b76f546066dcc390d324c"
+    },
+    "429b7dcf2028ae3fec7b166e9088e0337dfe1092c471012724b521fea8f9b8c5": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "429b7dcf2028ae3fec7b166e9088e0337dfe1092c471012724b521fea8f9b8c5"
     },
     "42d8ff0f14d117edc01c307f4277f5661565678b068edfb75854b7fe265d6dbc": {
       "confidence": 0.85,
@@ -18903,6 +19128,20 @@
       "tweet_id": "2127976483985502653",
       "type": "ip",
       "value": "43.167.84.113"
+    },
+    "43.167.88.107": {
+      "confidence": 0.8,
+      "date": "2026-12-05 12:04:13",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "PhishStats-reported phishing site juyuankj99[.]com hosted on IP 43.167.88.107 (Tencent, AS132203).",
+      "threat_type": "phishing",
+      "tweet_id": "2129185070359441488",
+      "type": "ip",
+      "value": "43.167.88.107"
     },
     "43.172.40.251": {
       "confidence": 0.4,
@@ -20141,6 +20380,23 @@
       "tweet_id": "2118434257165001109",
       "type": "sha256",
       "value": "455dd16af1b9096a0c39b4ada0359633c6a07fa08e639a0a4e2178ebd0ac3fc2"
+    },
+    "45a15b888a33ade3824c7b064739ee98f457765f06f894127a55f2a0aa46e7d2": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "45a15b888a33ade3824c7b064739ee98f457765f06f894127a55f2a0aa46e7d2"
     },
     "45ac42900299a815ee30206d536249d3.r2.cloudflarestorage.com": {
       "confidence": 0.55,
@@ -21735,6 +21991,23 @@
       "type": "sha256",
       "value": "49d3d3fcaa10856de8f65240511077030e8c659c4145e5328fd5dd756f7c14b2"
     },
+    "4a3c14562643549f3fd4e3d622a4c9561ff92c0ec50781509ef001c4c75f626a": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "4a3c14562643549f3fd4e3d622a4c9561ff92c0ec50781509ef001c4c75f626a"
+    },
     "4aa96bbc870d85b543188ba28e372fb88d820fdb923fe7cef8078b842d008cac": {
       "confidence": 0.8,
       "date": "2026-12-03 23:28:12",
@@ -21766,6 +22039,22 @@
       "tweet_id": "2127728292627128583",
       "type": "domain",
       "value": "4ad.pw"
+    },
+    "4b229390ee42fc487f4f9b431081acbed0007c5d8d1575960ffa134268ddd8cf": {
+      "confidence": 0.85,
+      "date": "2026-12-04 21:39:38",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "cryptoscam",
+        "scam"
+      ],
+      "summary": "Hardware wallet phishing: cloned Trezor site leads to a live operator-driven panel harvesting wallet recovery phrases and credentials for several brands.",
+      "threat_type": "cryptoscam",
+      "tweet_id": "2128967489069404191",
+      "type": "sha256",
+      "value": "4b229390ee42fc487f4f9b431081acbed0007c5d8d1575960ffa134268ddd8cf"
     },
     "4b9af2f178f29f880c22c4e20b4278a01c2b7aeef912796c791f547bcbcf8dfa": {
       "confidence": 0.7,
@@ -21934,6 +22223,57 @@
       "type": "sha256",
       "value": "4ccfbf4c9f6f8513acbf959cd729bb67e105ca4b61f2657a8ad093426287187e"
     },
+    "4cffb5068950840571d20f1d6c24eb4b6b122cf8e471a961f5498eba2bd6f95c": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "4cffb5068950840571d20f1d6c24eb4b6b122cf8e471a961f5498eba2bd6f95c"
+    },
+    "4d2e880dfca581b31e5ac0b1f6c39b8369d8b2ccab0756c61b00658d24668ea2": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "4d2e880dfca581b31e5ac0b1f6c39b8369d8b2ccab0756c61b00658d24668ea2"
+    },
+    "4d4687aa80e0b8e0976ae8a5b62b4f5ab6e7f7305229f4e5e6f4266162a184f5": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "4d4687aa80e0b8e0976ae8a5b62b4f5ab6e7f7305229f4e5e6f4266162a184f5"
+    },
     "4d9327525c4ed90ee9e9699b073c6f56dd552935032a992ab998765435b92338": {
       "confidence": 0.6,
       "date": "2026-11-10 10:57:03",
@@ -22100,6 +22440,40 @@
       "type": "sha256",
       "value": "4ee4d5eecb9b608ef35d9308f1d73e07019f0b7397d4134044313578d42f4bb5"
     },
+    "4ee7117f11e11666b6477c24d3f5e8ea5b204fc130e2e8304d3dd080914144fa": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "4ee7117f11e11666b6477c24d3f5e8ea5b204fc130e2e8304d3dd080914144fa"
+    },
+    "4f4c555827610df87eb9c2d53e84b8c24997fb532e0a811618eb2ee26dd8d45f": {
+      "confidence": 0.8,
+      "date": "2026-12-05 09:39:04",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware",
+        "scam"
+      ],
+      "summary": "Android APK download chain via AWS Lambda URL redirecting to an S3-hosted MHLW-themed malicious APK in a Japanese phishing campaign.",
+      "threat_type": "phishing",
+      "tweet_id": "2129148541616750619",
+      "type": "sha256",
+      "value": "4f4c555827610df87eb9c2d53e84b8c24997fb532e0a811618eb2ee26dd8d45f"
+    },
     "4ff6084b2d0e0c5f104a6a7d709fb1891e01e5d5ca609cf64173cd9bee6698cc": {
       "confidence": 0.35,
       "date": "2026-11-20 17:10:04",
@@ -22199,6 +22573,20 @@
       "tweet_id": "2122664050295214188",
       "type": "domain",
       "value": "4yhqdcistf9bsk5.icu"
+    },
+    "5.104.72.73": {
+      "confidence": 0.8,
+      "date": "2026-12-05 09:42:53",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Fake GTA VI-themed malware campaign using lure sites, PowerShell installer and bootstrap/upload API endpoints on multiple domains and IPs.",
+      "threat_type": "malware",
+      "tweet_id": "2129149500031705431",
+      "type": "url",
+      "value": "http://5.104.72.73"
     },
     "5.104.73.229": {
       "confidence": 0.85,
@@ -22328,21 +22716,6 @@
       "tweet_id": "2119923970237403163",
       "type": "url",
       "value": "http://5.231.45.175"
-    },
-    "5.252.20.248": {
-      "confidence": 0.55,
-      "date": "2026-11-05 07:51:01",
-      "enriched_at": "2026-11-05T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "apt",
-        "malware"
-      ],
-      "summary": "IP 5.252.20.248 and a sample hash attributed to APT36 activity.",
-      "threat_type": "malware",
-      "tweet_id": "2118249715209003359",
-      "type": "ip",
-      "value": "5.252.20.248"
     },
     "5.253.28.160": {
       "confidence": 0.5,
@@ -22622,33 +22995,19 @@
       "type": "sha256",
       "value": "52335263fe5c0448c4b663c34ece8746fc14f2f84b4e5ae8699917d9f2044a49"
     },
-    "529motors.com": {
+    "526betyy.com": {
       "confidence": 0.8,
-      "date": "2026-11-05 11:05:08",
-      "enriched_at": "2026-11-05T12:40:04Z",
+      "date": "2026-12-05 10:10:04",
+      "enriched_at": "2026-12-05T12:40:04Z",
       "family": null,
       "suggested_tags": [
-        "phishing"
+        "scam"
       ],
-      "summary": "Phishing page at 529motors.com/homepersonas/ hosted on Unified Layer infrastructure (US).",
-      "threat_type": "phishing",
-      "tweet_id": "2118298566326194392",
+      "summary": "Newly registered domain impersonating defunct 8Xbet; mobile subdomain redirects Vietnamese users to an illegal gambling site.",
+      "threat_type": "scam",
+      "tweet_id": "2129156341742850054",
       "type": "domain",
-      "value": "529motors.com"
-    },
-    "529motors.com/homepersonas": {
-      "confidence": 0.8,
-      "date": "2026-11-05 11:05:08",
-      "enriched_at": "2026-11-05T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing page at 529motors.com/homepersonas/ hosted on Unified Layer infrastructure (US).",
-      "threat_type": "phishing",
-      "tweet_id": "2118298566326194392",
-      "type": "url",
-      "value": "https://529motors.com/homepersonas/"
+      "value": "526betyy.com"
     },
     "52popsoft.com": {
       "confidence": 0.7,
@@ -22679,20 +23038,22 @@
       "type": "sha256",
       "value": "5314b4ee2356a6434124d67afa4088f30b7b4e0807131e896680f6e4492cd4a6"
     },
-    "532606ab597ee4f7cd0b0c76ea90e139e601a116bfa355ec1bdbd77566d53e5b": {
-      "confidence": 0.5,
-      "date": "2026-11-05 08:56:15",
-      "enriched_at": "2026-11-05T12:40:04Z",
+    "531573813d28eb8dcf0c34c08ec6a971ed6084df85aeed4692dff044faea6c2f": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
       "family": null,
       "suggested_tags": [
-        "apt",
-        "malware"
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
       ],
-      "summary": "Sample delivered in a TAR archive themed as an ASEAN Summit meeting agenda, described as a supposed APT sample uploaded to MalwareBazaar.",
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
       "threat_type": "malware",
-      "tweet_id": "2118266129768427598",
+      "tweet_id": "2129150538088337415",
       "type": "sha256",
-      "value": "532606ab597ee4f7cd0b0c76ea90e139e601a116bfa355ec1bdbd77566d53e5b"
+      "value": "531573813d28eb8dcf0c34c08ec6a971ed6084df85aeed4692dff044faea6c2f"
     },
     "53ab617b15a861b020f544f10891da54e1fb6643d60ce2de8a0a7eb3c14afe12": {
       "confidence": 0.4,
@@ -22797,6 +23158,23 @@
       "tweet_id": "2123200554700873918",
       "type": "sha256",
       "value": "542a90a9a3dcbbaceda79ee40eed30e20553c1b97f60ac22d2260a96daba1919"
+    },
+    "546140b9405c86b719eb25a2f0ac841e051a7b16e835601a5caced975bd9842e": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "546140b9405c86b719eb25a2f0ac841e051a7b16e835601a5caced975bd9842e"
     },
     "54715f6d79797cadc8ccbcd8e8bd22d0": {
       "confidence": 0.2,
@@ -23441,6 +23819,23 @@
       "tweet_id": "2123685732443443536",
       "type": "sha256",
       "value": "5b50765f0e99b3bf5c61b001ce017f874948c08d68785636f743253c542cacd0"
+    },
+    "5b84afc377150af67cda4b4a28f58dfd25874d87ceff3d0bc10a31c03ec39578": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "5b84afc377150af67cda4b4a28f58dfd25874d87ceff3d0bc10a31c03ec39578"
     },
     "5bb41baf3b0f8491a80e913c3c328974f9de5840580e3f59dbf3521460e6453d": {
       "confidence": 0.8,
@@ -24791,6 +25186,23 @@
       "type": "domain",
       "value": "6688center.com"
     },
+    "669d4c1ca8c889b525f3fe7eefe073b5d64603c7a751f1769539f7bd433054b9": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "669d4c1ca8c889b525f3fe7eefe073b5d64603c7a751f1769539f7bd433054b9"
+    },
     "669e6059475fcfc115bc8f49b0d53a8111448491970956763af85c24b576b5e9": {
       "confidence": 0.8,
       "date": "2026-11-26 21:31:12",
@@ -25072,6 +25484,23 @@
       "type": "ip",
       "value": "69.6.249.223"
     },
+    "692e7e2d74d3739756d1953f7c46f1d13b0b313a65b831a9512d10de66e36c4e": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "692e7e2d74d3739756d1953f7c46f1d13b0b313a65b831a9512d10de66e36c4e"
+    },
     "695353a1667513d093843d75b7e3b435009e003e8c1aab33cd296b3efe1f0487": {
       "confidence": 0.6,
       "date": "2026-11-20 02:49:45",
@@ -25103,6 +25532,23 @@
       "type": "md5",
       "value": "6985f297c03520a5852734a385322d8d"
     },
+    "69aaadbc8c910501aff567446ea347164056c33722dbf7b1130674476528a3c4": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "69aaadbc8c910501aff567446ea347164056c33722dbf7b1130674476528a3c4"
+    },
     "69d2ee46cdd097ae1a4e1f2f15417add": {
       "confidence": 0.3,
       "date": "2026-12-04 07:19:21",
@@ -25133,6 +25579,23 @@
       "type": "sha256",
       "value": "69e5c7d827d55910a8f08be0fc20213d51556a4ea09c8f425d4c9652473ebc98"
     },
+    "6a2c2bf8654f4c1b1c7c0566e98b9c4759a8a4c932b7d3ef6dccb2df76c10b89": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "6a2c2bf8654f4c1b1c7c0566e98b9c4759a8a4c932b7d3ef6dccb2df76c10b89"
+    },
     "6a44e583bb70762833b0a3a540e81bd7": {
       "confidence": 0.1,
       "date": "2026-11-20 21:11:22",
@@ -25144,6 +25607,23 @@
       "tweet_id": "2123886945147269508",
       "type": "md5",
       "value": "6a44e583bb70762833b0a3a540e81bd7"
+    },
+    "6a689238af8db3b26b4327ec1a7ac82e925f44547cb8e2777af1e8bf23df1ce6": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "6a689238af8db3b26b4327ec1a7ac82e925f44547cb8e2777af1e8bf23df1ce6"
     },
     "6a8441872566565d8f81932b49ed762f0fc427579225332dda4a5ab20814325d": {
       "confidence": 0.4,
@@ -25705,6 +26185,23 @@
       "type": "sha256",
       "value": "706f6e34fb31980bee3611dcce8d652c24a2a2778a09e963c3b98801492455fa"
     },
+    "70ec4814a3eeaf9267d68e7421ef7afdcbaf2e2767fc33d660007e7f3fffb8d8": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "70ec4814a3eeaf9267d68e7421ef7afdcbaf2e2767fc33d660007e7f3fffb8d8"
+    },
     "711sahwd.eu.cc": {
       "confidence": 0.75,
       "date": "2026-11-15 02:09:41",
@@ -25882,6 +26379,23 @@
       "type": "sha256",
       "value": "72e1967eef9eba003777703e1dfe067622eec460f4db0be01b4517423540c4bd"
     },
+    "7303811a6c9370aec55bbd1694ae80b50a711d44c39bb1f51ac512c098eab650": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "7303811a6c9370aec55bbd1694ae80b50a711d44c39bb1f51ac512c098eab650"
+    },
     "734e406ddf673286706294a98556c1bd0a04b240e1403edfa2cacf832b22f620": {
       "confidence": 0.85,
       "date": "2026-11-19 18:19:39",
@@ -25974,6 +26488,20 @@
       "tweet_id": "2119533538513211808",
       "type": "sha256",
       "value": "73e9d01712aad280a03b16a0dc38728b86cac9f0e6f4a601a6af77ea8b5d974a"
+    },
+    "73hdl2.com": {
+      "confidence": 0.8,
+      "date": "2026-12-05 10:10:04",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "scam"
+      ],
+      "summary": "Newly registered domain impersonating defunct 8Xbet; mobile subdomain redirects Vietnamese users to an illegal gambling site.",
+      "threat_type": "scam",
+      "tweet_id": "2129156341742850054",
+      "type": "domain",
+      "value": "73hdl2.com"
     },
     "74.115.51.8": {
       "confidence": 0.15,
@@ -26134,6 +26662,23 @@
       "type": "sha256",
       "value": "75be2dbd8104e792ed67cb722a7bce19bb1bd53bac68d5b8d01395a7c59b4602"
     },
+    "75be6f663eb4f64f7b80dfdd30445f9f03e508ac6e07328f5a57e0aa2201e1f3": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "75be6f663eb4f64f7b80dfdd30445f9f03e508ac6e07328f5a57e0aa2201e1f3"
+    },
     "75f95037c962b4c4ccde50de6d0ac908714441c4da0296c1e89f4abb2a1468ed": {
       "confidence": 0.2,
       "date": "2026-11-08 21:17:47",
@@ -26205,6 +26750,23 @@
       "tweet_id": "2128730328009228364",
       "type": "sha256",
       "value": "766c060a0c73cbf83caf6b5437a3cbd3dee5e30edb25d0bcf0fb6dc13473fa67"
+    },
+    "766d775076442ac74ab4f095297c8604fd3313b0c6e2032b410dc07c8859ef5c": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "766d775076442ac74ab4f095297c8604fd3313b0c6e2032b410dc07c8859ef5c"
     },
     "7675b38aabebc8427171447edd484b5b": {
       "confidence": 0.8,
@@ -26529,6 +27091,23 @@
       "type": "ip",
       "value": "79.76.51.56"
     },
+    "7900ed6785df91c8b644bfda2a36114de15f58ab5b928ce880e6cf7397c093c3": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "7900ed6785df91c8b644bfda2a36114de15f58ab5b928ce880e6cf7397c093c3"
+    },
     "79094cbf6ee454511610cfe62cc75601fc01c0451ed8211aad54c0e2e6c4ab29": {
       "confidence": 0.85,
       "date": "2026-11-22 22:41:06",
@@ -26666,6 +27245,23 @@
       "type": "md5",
       "value": "7a738b3478bde58cc9ded12d627b222e"
     },
+    "7aa8383cc292dec0b0cf0df71af8441facd265ec942cca5d871ee26260a9169f": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "7aa8383cc292dec0b0cf0df71af8441facd265ec942cca5d871ee26260a9169f"
+    },
     "7ab3ec0781e179a294d8af6faa60d133": {
       "confidence": 0.2,
       "date": "2026-11-16 17:20:25",
@@ -26739,6 +27335,23 @@
       "tweet_id": "2126545577756569623",
       "type": "sha256",
       "value": "7be134b9ea32bd1014dcfc7e07b8dae7590a754a649ecca556ac364374f64279"
+    },
+    "7befdc12d5f18a181127a8394438f58a74ef7ad3d9f13701454095fa60393775": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "7befdc12d5f18a181127a8394438f58a74ef7ad3d9f13701454095fa60393775"
     },
     "7c4794f577485d33a6bdfac39525319417150929018663698a43bb3dd80146bb": {
       "confidence": 0.55,
@@ -26917,6 +27530,23 @@
       "tweet_id": "2125958031426875766",
       "type": "sha256",
       "value": "7d9a8067740da1ac1381c7199060d4709befd7035b03e2c0dfd8e0a8710f52fa"
+    },
+    "7ded54bb80b35beced2280fae73bcbc7fde3d39b1a40ab169cc6943f67818b4c": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "7ded54bb80b35beced2280fae73bcbc7fde3d39b1a40ab169cc6943f67818b4c"
     },
     "7e1949f5231b8901b42b05d92adaa518": {
       "confidence": 0.5,
@@ -28021,6 +28651,22 @@
       "tweet_id": "2124257961472381042",
       "type": "sha256",
       "value": "810739de52d83995aa408c670068395c8b51f302bfd556cf564040fd19fb75fd"
+    },
+    "819fa533a8576d86e08aad668a081fe526c9b9253a06b46e27d2ad9abe910952": {
+      "confidence": 0.75,
+      "date": "2026-12-04 22:17:25",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "scam",
+        "cryptoscam",
+        "android"
+      ],
+      "summary": "Fake OKX/Binance-themed app download sites using genuine OKX APKs with affiliate invite codes; brand abuse via look-alike domains on a shared IP.",
+      "threat_type": "scam",
+      "tweet_id": "2128976999095963772",
+      "type": "sha256",
+      "value": "819fa533a8576d86e08aad668a081fe526c9b9253a06b46e27d2ad9abe910952"
     },
     "81a0aa400193e5bdfda7aeed753a6a8b4a65cd63dd2d23941deab60ea811e36d": {
       "confidence": 0.3,
@@ -29701,6 +30347,23 @@
       "type": "md5",
       "value": "8f8f055dc2c3e573f31719ff31f7ddc8"
     },
+    "8fab7f738b2491d62b882044e2a1746fc8cdcd9b94cc8231c1bd7b77451efe9b": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "8fab7f738b2491d62b882044e2a1746fc8cdcd9b94cc8231c1bd7b77451efe9b"
+    },
     "8fb93ba4948095b8a126e68d930cacc4759552078bb8b7cc7b62b600fc1a67a6": {
       "confidence": 0.8,
       "date": "2026-11-15 18:36:31",
@@ -30051,20 +30714,6 @@
       "type": "ip",
       "value": "91.92.34.122"
     },
-    "91.92.40.137": {
-      "confidence": 0.7,
-      "date": "2026-11-05 08:11:27",
-      "enriched_at": "2026-11-05T12:40:04Z",
-      "family": "Kush",
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "Kush stress-tool C2 panel hosted at 91.92.40.137, reachable via an sslip.io hostname.",
-      "threat_type": "c2",
-      "tweet_id": "2118254855815110777",
-      "type": "ip",
-      "value": "91.92.40.137"
-    },
     "91.92.40.140": {
       "confidence": 0.2,
       "date": "2026-11-12 00:57:34",
@@ -30210,35 +30859,39 @@
       "type": "sha256",
       "value": "92ae988fa6fe4c6e0f91f8331168ad91e2d86bc34a8eb5d214094d01003fc8fa"
     },
-    "93.152.220.219": {
-      "confidence": 0.6,
-      "date": "2026-11-05 11:14:42",
-      "enriched_at": "2026-11-12T00:40:04Z",
+    "92bfd8195505ea537f14b5d727a71d3bb669e32f1fc4f324174584378ccbfe82": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
       "family": null,
       "suggested_tags": [
-        "c2",
-        "malware"
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
       ],
-      "summary": "C2 infrastructure on two IP addresses (port 443) and two domains, associated with a malware sample hash.",
-      "threat_type": "c2",
-      "tweet_id": "2118300972925763870",
-      "type": "ip",
-      "value": "93.152.220.219"
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "92bfd8195505ea537f14b5d727a71d3bb669e32f1fc4f324174584378ccbfe82"
     },
-    "93.152.220.219:443": {
-      "confidence": 0.6,
-      "date": "2026-11-05 11:14:42",
-      "enriched_at": "2026-11-12T00:40:04Z",
+    "92efd6332267515e7cc0ae74b3a128839ecffea856a2ca3df48be049a93cdaed": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
       "family": null,
       "suggested_tags": [
-        "c2",
-        "malware"
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
       ],
-      "summary": "C2 infrastructure on two IP addresses (port 443) and two domains, associated with a malware sample hash.",
-      "threat_type": "c2",
-      "tweet_id": "2118300972925763870",
-      "type": "url",
-      "value": "http://93.152.220.219:443"
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "92efd6332267515e7cc0ae74b3a128839ecffea856a2ca3df48be049a93cdaed"
     },
     "93.152.223.79": {
       "confidence": 0.35,
@@ -30254,6 +30907,20 @@
       "tweet_id": "2120620364321505515",
       "type": "ip",
       "value": "93.152.223.79"
+    },
+    "93.190.247.190": {
+      "confidence": 0.8,
+      "date": "2026-12-05 09:42:53",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Fake GTA VI-themed malware campaign using lure sites, PowerShell installer and bootstrap/upload API endpoints on multiple domains and IPs.",
+      "threat_type": "malware",
+      "tweet_id": "2129149500031705431",
+      "type": "url",
+      "value": "http://93.190.247.190"
     },
     "93.94.52.4": {
       "confidence": 0.8,
@@ -30317,21 +30984,6 @@
       "tweet_id": "2125363061561127253",
       "type": "sha256",
       "value": "93577116973a79c23b8ae1e0de4eef3539cf63966ca12bc03b5413a3a43ce350"
-    },
-    "935837357aa1f44ac3bb2418de21bf04b9c3a27cf39ecab142679eca205c2125": {
-      "confidence": 0.9,
-      "date": "2026-11-05 11:59:05",
-      "enriched_at": "2026-11-05T12:40:04Z",
-      "family": "GuLoader",
-      "suggested_tags": [
-        "guloader",
-        "malware"
-      ],
-      "summary": "Japanese-language malspam with an attached archive containing a JS file (Inventory_list.xz) that delivers GuLoader.",
-      "threat_type": "malware",
-      "tweet_id": "2118312141816315917",
-      "type": "sha256",
-      "value": "935837357aa1f44ac3bb2418de21bf04b9c3a27cf39ecab142679eca205c2125"
     },
     "935ea9f9f05a086362bec818be1b8a98d635fb864f8baf9820c2c5597e0fa03c": {
       "confidence": 0.7,
@@ -30541,6 +31193,23 @@
       "tweet_id": "2124848780197458295",
       "type": "sha256",
       "value": "94aaf7ddaf9aa9a33f0b3caaff47cd9f566d408427b2e549c659d6b8ddc74971"
+    },
+    "94def44ceac19e86d348ea4900fb9c9d7219440cbef278cd131437172821b0f3": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "94def44ceac19e86d348ea4900fb9c9d7219440cbef278cd131437172821b0f3"
     },
     "95.133.167.162": {
       "confidence": 0.7,
@@ -30760,36 +31429,6 @@
       "tweet_id": "2123609715448168622",
       "type": "md5",
       "value": "95d6ec3e93e40c79807669981f887d8d"
-    },
-    "96.62.218.59": {
-      "confidence": 0.6,
-      "date": "2026-11-05 11:14:42",
-      "enriched_at": "2026-11-25T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "C2 infrastructure listing two domains and two IPs on port 443 with an associated sample hash.",
-      "threat_type": "c2",
-      "tweet_id": "2118300972925763870",
-      "type": "ip",
-      "value": "96.62.218.59"
-    },
-    "96.62.218.59:443": {
-      "confidence": 0.6,
-      "date": "2026-11-05 11:14:42",
-      "enriched_at": "2026-11-12T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "C2 infrastructure on two IP addresses (port 443) and two domains, associated with a malware sample hash.",
-      "threat_type": "c2",
-      "tweet_id": "2118300972925763870",
-      "type": "url",
-      "value": "http://96.62.218.59:443"
     },
     "96.auroracovia.com": {
       "confidence": 0.4,
@@ -31110,6 +31749,40 @@
       "tweet_id": "2122253163453661689",
       "type": "sha256",
       "value": "9a3dc730420a8585d38129fb11fdecebb67b3cf3c06d488c132fae3c46164f88"
+    },
+    "9a4cf7d0ec075d2512c214126fceff6cbad3d4173235885627d7c4c632cdbf5c": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "9a4cf7d0ec075d2512c214126fceff6cbad3d4173235885627d7c4c632cdbf5c"
+    },
+    "9ab61b55915b02355652e10dd0445702d2f44105cdef5e78bed99ec1b79177bc": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "9ab61b55915b02355652e10dd0445702d2f44105cdef5e78bed99ec1b79177bc"
     },
     "9afa81324d8a35ce233c66a904ea8058": {
       "confidence": 0.6,
@@ -31793,6 +32466,23 @@
       "type": "sha256",
       "value": "a25ed990cacaf654debe228047370dadc6862093f0b9131f15325699ac10849f"
     },
+    "a2c251cfa57af4ed0da334cf1a6db9ee1b03aa64fe2c73a0add752d6b7449657": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "a2c251cfa57af4ed0da334cf1a6db9ee1b03aa64fe2c73a0add752d6b7449657"
+    },
     "a2d.pw": {
       "confidence": 0.6,
       "date": "2026-12-01 11:35:30",
@@ -31808,6 +32498,23 @@
       "tweet_id": "2127728292627128583",
       "type": "domain",
       "value": "a2d.pw"
+    },
+    "a371f5a4bbf84c08c30567e2211f4e10fe09127a1f65892545e6df2159e22aa2": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "a371f5a4bbf84c08c30567e2211f4e10fe09127a1f65892545e6df2159e22aa2"
     },
     "a3aac0357cf3344839615fa268f6b18f40b2d0c6ecb18ca3c40f49784d6cc00f": {
       "confidence": 0.6,
@@ -31854,22 +32561,6 @@
       "tweet_id": "2122041644115480921",
       "type": "md5",
       "value": "a3ee8569777f81a2cbce304d3ebe499e"
-    },
-    "a44d8dcd0fae7ab75e03e7bba2477925": {
-      "confidence": 0.85,
-      "date": "2026-11-05 12:02:02",
-      "enriched_at": "2026-11-05T12:40:04Z",
-      "family": "MioLab",
-      "suggested_tags": [
-        "stealer",
-        "infostealer",
-        "malware"
-      ],
-      "summary": "MioLab macOS stealer distributed as trojanized DMG installers masquerading as legitimate Mac apps (Spy Cam, DropDMG, VPN Peek, etc.).",
-      "threat_type": "malware",
-      "tweet_id": "2118312882555281545",
-      "type": "md5",
-      "value": "a44d8dcd0fae7ab75e03e7bba2477925"
     },
     "a473ba884eab3b951300358535cb44067299612b1d075a2de7aa3af19b01e544": {
       "confidence": 0.85,
@@ -32431,6 +33122,23 @@
       "type": "sha256",
       "value": "ab82314758c26b54895f3749b90b676c568e5d816846c7f02cec19c74b7e4992"
     },
+    "ab8638fa94275c34bc4314afdc375415be67a2c169fed8f98f7c7f82ee3e52b7": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "ab8638fa94275c34bc4314afdc375415be67a2c169fed8f98f7c7f82ee3e52b7"
+    },
     "abacc47c42adddc6e72ccad4e0a5138e1226fcdb22a567b65b723e489d92ea7c": {
       "confidence": 0.5,
       "date": "2026-11-28 11:10:38",
@@ -32836,6 +33544,23 @@
       "type": "domain",
       "value": "actylis.mountmykey.com"
     },
+    "ada998b2f6d6c5d6d6be7c79adc458d83e776561e250e5108758bfaa8c22fd2b": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "ada998b2f6d6c5d6d6be7c79adc458d83e776561e250e5108758bfaa8c22fd2b"
+    },
     "adb-viewersv.com": {
       "confidence": 0.7,
       "date": "2026-11-11 12:27:00",
@@ -33118,6 +33843,23 @@
       "tweet_id": "2126278176229777503",
       "type": "md5",
       "value": "ae44745919f4ef516581ebfaa97a0b4a"
+    },
+    "ae4f6237001c2390c0452bc738e9a376a64dac2bd68f9e2cc8af4ffe469170b6": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "ae4f6237001c2390c0452bc738e9a376a64dac2bd68f9e2cc8af4ffe469170b6"
     },
     "aed03d17b03fa1337de442eb17d1740db5bac1ca530b9615b520724180933d46": {
       "confidence": 0.85,
@@ -34220,40 +34962,6 @@
       "type": "domain",
       "value": "alvogen.mountmykey.com"
     },
-    "amazing-rooms.com": {
-      "confidence": 0.9,
-      "date": "2026-11-05 11:59:06",
-      "enriched_at": "2026-11-05T12:40:04Z",
-      "family": "XWorm",
-      "suggested_tags": [
-        "xworm",
-        "rat",
-        "c2",
-        "malware"
-      ],
-      "summary": "XWorm malware delivered via a RAR archive hosted on amazing-rooms.com, with C2 at 155.103.71.197:1956.",
-      "threat_type": "malware",
-      "tweet_id": "2118312143888203949",
-      "type": "domain",
-      "value": "amazing-rooms.com"
-    },
-    "amazing-rooms.com/kendingsmrker.rar": {
-      "confidence": 0.9,
-      "date": "2026-11-05 11:59:06",
-      "enriched_at": "2026-11-05T12:40:04Z",
-      "family": "XWorm",
-      "suggested_tags": [
-        "xworm",
-        "rat",
-        "c2",
-        "malware"
-      ],
-      "summary": "XWorm malware delivered via a RAR archive hosted on amazing-rooms.com, with C2 at 155.103.71.197:1956.",
-      "threat_type": "malware",
-      "tweet_id": "2118312143888203949",
-      "type": "url",
-      "value": "https://amazing-rooms.com/Kendingsmrker.rar"
-    },
     "amazon.cgiagent.com": {
       "confidence": 0.85,
       "date": "2026-11-06 08:01:20",
@@ -34827,6 +35535,40 @@
       "type": "domain",
       "value": "anthropic.rsvpconnect-events.com"
     },
+    "antiaginbsgbank.com": {
+      "confidence": 0.85,
+      "date": "2026-12-05 12:02:23",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware",
+        "scam"
+      ],
+      "summary": "Japanese phishing emails impersonating Digital Agency/My Number Card direct victims through redirect chain to a malicious Android APK download.",
+      "threat_type": "phishing",
+      "tweet_id": "2129184609292435898",
+      "type": "domain",
+      "value": "antiaginbsgbank.com"
+    },
+    "antiaginbsgbank.com/sp": {
+      "confidence": 0.85,
+      "date": "2026-12-05 12:02:23",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware",
+        "scam"
+      ],
+      "summary": "Japanese phishing emails impersonating Digital Agency/My Number Card direct victims through redirect chain to a malicious Android APK download.",
+      "threat_type": "phishing",
+      "tweet_id": "2129184609292435898",
+      "type": "url",
+      "value": "https://antiaginbsgbank.com/sp/"
+    },
     "antonymoratohrvatska.info": {
       "confidence": 0.85,
       "date": "2026-11-21 04:00:06",
@@ -35253,6 +35995,57 @@
       "type": "domain",
       "value": "api.mountmykey.com"
     },
+    "api.rorun.org": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "api.rorun.org"
+    },
+    "api.rorun.org/v1/c2": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "url",
+      "value": "http://api.rorun.org/v1/c2"
+    },
+    "api.rorun.org/v1/session": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "url",
+      "value": "https://api.rorun.org/v1/session"
+    },
     "api.shzhtxcz.com": {
       "confidence": 0.9,
       "date": "2026-11-24 13:07:02",
@@ -35496,6 +36289,22 @@
       "tweet_id": "2124322942783717418",
       "type": "url",
       "value": "https://app-kleinanzeigen.de/login.php?state=HV9IXKbkynFZxuZY0vPEhXLkcPkxeaJ4RIjPwGOduT"
+    },
+    "app-okx.net.cn": {
+      "confidence": 0.75,
+      "date": "2026-12-04 22:17:25",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "scam",
+        "cryptoscam",
+        "android"
+      ],
+      "summary": "Fake OKX/Binance-themed app download sites using genuine OKX APKs with affiliate invite codes; brand abuse via look-alike domains on a shared IP.",
+      "threat_type": "scam",
+      "tweet_id": "2128976999095963772",
+      "type": "domain",
+      "value": "app-okx.net.cn"
     },
     "app-web-diwali.shop": {
       "confidence": 0.75,
@@ -38206,6 +39015,20 @@
       "type": "domain",
       "value": "asembia.mountmykey.com"
     },
+    "asgamehub.com": {
+      "confidence": 0.8,
+      "date": "2026-12-05 09:42:53",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Fake GTA VI-themed malware campaign using lure sites, PowerShell installer and bootstrap/upload API endpoints on multiple domains and IPs.",
+      "threat_type": "malware",
+      "tweet_id": "2129149500031705431",
+      "type": "domain",
+      "value": "asgamehub.com"
+    },
     "ashwick.cc": {
       "confidence": 0.85,
       "date": "2026-12-01 23:20:25",
@@ -38239,22 +39062,6 @@
       "tweet_id": "2121570892920533375",
       "type": "domain",
       "value": "asiannetmark.org"
-    },
-    "asiioasdjasiojasodijasa.eastus.cloudapp.azure.com": {
-      "confidence": 0.85,
-      "date": "2026-11-05 10:29:59",
-      "enriched_at": "2026-11-13T00:40:04Z",
-      "family": "Cobalt Strike",
-      "suggested_tags": [
-        "cobaltstrike",
-        "c2",
-        "malware"
-      ],
-      "summary": "Signed loader impersonating CrowdStrike, using a Cobalt Strike C2 hosted on an Azure cloudapp domain with a code-signing certificate issued to an individual.",
-      "threat_type": "c2",
-      "tweet_id": "2118289717225750795",
-      "type": "domain",
-      "value": "asiioasdjasiojasodijasa.eastus.cloudapp.azure.com"
     },
     "asiscontact.ru": {
       "confidence": 0.75,
@@ -38868,6 +39675,23 @@
       "type": "sha256",
       "value": "b1871fbbcb58fb660e574096bd9c3886cf9254178d99a96e1b0047e717ce12eb"
     },
+    "b1fa837841c9c83e51bf7dd582d72de11f7987ee31c16e6d7a6dc645db007ca8": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "b1fa837841c9c83e51bf7dd582d72de11f7987ee31c16e6d7a6dc645db007ca8"
+    },
     "b254a50b540490852157e8f1f8f455c87820f083f3c00ebcd9841e3e242f61b8": {
       "confidence": 0.65,
       "date": "2026-11-11 21:30:09",
@@ -38930,6 +39754,23 @@
       "type": "sha256",
       "value": "b2b99371fadf4a30c119261b39ff26651c76d96026899526abf0409237713578"
     },
+    "b2e1fbe8143c938489eca750e1e2c01e1193710bf13b83386fc1e97767791caf": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "b2e1fbe8143c938489eca750e1e2c01e1193710bf13b83386fc1e97767791caf"
+    },
     "b2e255a8054625c702abf025752dd37d": {
       "confidence": 0.7,
       "date": "2026-11-10 08:53:44",
@@ -38988,6 +39829,23 @@
       "tweet_id": "2124634303057527050",
       "type": "sha256",
       "value": "b3b75f6802b189de6fdac7d6c786944b95c2f9cf44c74a1f351fd40ac33fd5a2"
+    },
+    "b3b8593b493d0b11d7fd721ad2fc69dfd247aa40e2d0788d69e22422c1815893": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "b3b8593b493d0b11d7fd721ad2fc69dfd247aa40e2d0788d69e22422c1815893"
     },
     "b45ba4a1d9a25116b94e95ef48d63fffda7d77bd358d17d74c7575ce39986b84": {
       "confidence": 0.85,
@@ -39065,6 +39923,23 @@
       "tweet_id": "2127911622857654401",
       "type": "sha256",
       "value": "b4c20f0c2bdc6cdae60b4a71b2179920bff0d2cd29c306115b2cba1144ad374b"
+    },
+    "b50855310692a46a23a71cd82f99adf9003609b8e855f427825bee56478c3aca": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "b50855310692a46a23a71cd82f99adf9003609b8e855f427825bee56478c3aca"
     },
     "b566524554a28feb30f6af652b75e19d7b0c34d1fc1af5aba0278d9ff95aaae3": {
       "confidence": 0.8,
@@ -40111,38 +40986,6 @@
       "type": "sha256",
       "value": "bf31cc174881a28dfdefadcdd5e62309db0fe157839460d5db7d11f59fed3022"
     },
-    "bf8fc3ecd564ef8bb015f304519cf625": {
-      "confidence": 0.85,
-      "date": "2026-11-05 12:02:02",
-      "enriched_at": "2026-11-05T12:40:04Z",
-      "family": "MioLab",
-      "suggested_tags": [
-        "stealer",
-        "infostealer",
-        "malware"
-      ],
-      "summary": "MioLab macOS stealer distributed as trojanized DMG installers masquerading as legitimate Mac apps (Spy Cam, DropDMG, VPN Peek, etc.).",
-      "threat_type": "malware",
-      "tweet_id": "2118312882555281545",
-      "type": "md5",
-      "value": "bf8fc3ecd564ef8bb015f304519cf625"
-    },
-    "bf939084d319bf84e6979ce2e95aea7c": {
-      "confidence": 0.85,
-      "date": "2026-11-05 12:02:02",
-      "enriched_at": "2026-11-05T12:40:04Z",
-      "family": "MioLab",
-      "suggested_tags": [
-        "stealer",
-        "infostealer",
-        "malware"
-      ],
-      "summary": "MioLab macOS stealer distributed as trojanized DMG installers masquerading as legitimate Mac apps (Spy Cam, DropDMG, VPN Peek, etc.).",
-      "threat_type": "malware",
-      "tweet_id": "2118312882555281545",
-      "type": "md5",
-      "value": "bf939084d319bf84e6979ce2e95aea7c"
-    },
     "bf9edde10f676f68c9aaba87f943dcb7525a3c2a60f7fa5b702e01cb3ffb8f59": {
       "confidence": 0.7,
       "date": "2026-11-11 13:15:22",
@@ -40802,6 +41645,23 @@
       "tweet_id": "2125042971183644841",
       "type": "domain",
       "value": "bloonspace.com"
+    },
+    "bloxshade.vip": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "bloxshade.vip"
     },
     "blueprism.mountmykey.com": {
       "confidence": 0.7,
@@ -42770,6 +43630,22 @@
       "type": "url",
       "value": "https://cbcgsil.asia/EpdOFRrq/"
     },
+    "cc-okx.net.cn": {
+      "confidence": 0.75,
+      "date": "2026-12-04 22:17:25",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "scam",
+        "cryptoscam",
+        "android"
+      ],
+      "summary": "Fake OKX/Binance-themed app download sites using genuine OKX APKs with affiliate invite codes; brand abuse via look-alike domains on a shared IP.",
+      "threat_type": "scam",
+      "tweet_id": "2128976999095963772",
+      "type": "domain",
+      "value": "cc-okx.net.cn"
+    },
     "cc-okx.sh.cn": {
       "confidence": 0.75,
       "date": "2026-12-04 17:00:00",
@@ -44341,6 +45217,34 @@
       "type": "domain",
       "value": "cloudmeetly.org"
     },
+    "cloudvault-app.com": {
+      "confidence": 0.8,
+      "date": "2026-12-05 09:42:53",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Fake GTA VI-themed malware campaign using lure sites, PowerShell installer and bootstrap/upload API endpoints on multiple domains and IPs.",
+      "threat_type": "malware",
+      "tweet_id": "2129149500031705431",
+      "type": "domain",
+      "value": "cloudvault-app.com"
+    },
+    "cloudvault-app.com/api/upload": {
+      "confidence": 0.8,
+      "date": "2026-12-05 09:42:53",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Fake GTA VI-themed malware campaign using lure sites, PowerShell installer and bootstrap/upload API endpoints on multiple domains and IPs.",
+      "threat_type": "malware",
+      "tweet_id": "2129149500031705431",
+      "type": "url",
+      "value": "https://cloudvault-app.com/api/upload"
+    },
     "clubatlantico-jp.com": {
       "confidence": 0.8,
       "date": "2026-11-16 06:39:18",
@@ -45191,21 +46095,6 @@
       "type": "domain",
       "value": "creativeplanning.mountmykey.com"
     },
-    "crepiehumru.lol": {
-      "confidence": 0.6,
-      "date": "2026-11-05 11:14:42",
-      "enriched_at": "2026-11-05T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "C2 infrastructure shared: domains kenpousland.cfd and crepiehumru.lol plus associated IPs on port 443, with a related sample hash.",
-      "threat_type": "c2",
-      "tweet_id": "2118300972925763870",
-      "type": "domain",
-      "value": "crepiehumru.lol"
-    },
     "crimebay.im": {
       "confidence": 0.35,
       "date": "2026-11-22 13:13:32",
@@ -45435,6 +46324,20 @@
       "tweet_id": "2118342747690340629",
       "type": "domain",
       "value": "cx-rat-v2-dpyshdh12b1m.edgeone.dev"
+    },
+    "cyberleakgta6.net": {
+      "confidence": 0.8,
+      "date": "2026-12-05 09:42:53",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Fake GTA VI-themed malware campaign using lure sites, PowerShell installer and bootstrap/upload API endpoints on multiple domains and IPs.",
+      "threat_type": "malware",
+      "tweet_id": "2129149500031705431",
+      "type": "domain",
+      "value": "cyberleakgta6.net"
     },
     "cybersunshine-jp.com": {
       "confidence": 0.7,
@@ -45734,22 +46637,6 @@
       "type": "md5",
       "value": "d253c7899377b9583ef806a17f559c3c"
     },
-    "d284a2c78b1717620b9c7f99d9512aba": {
-      "confidence": 0.85,
-      "date": "2026-11-05 12:02:02",
-      "enriched_at": "2026-11-05T12:40:04Z",
-      "family": "MioLab",
-      "suggested_tags": [
-        "stealer",
-        "infostealer",
-        "malware"
-      ],
-      "summary": "MioLab macOS stealer distributed as trojanized DMG installers masquerading as legitimate Mac apps (Spy Cam, DropDMG, VPN Peek, etc.).",
-      "threat_type": "malware",
-      "tweet_id": "2118312882555281545",
-      "type": "md5",
-      "value": "d284a2c78b1717620b9c7f99d9512aba"
-    },
     "d2d570b973851eac6a23633059fc48119c28ef312228722d3cc79cf5af40fe8a": {
       "confidence": 0.75,
       "date": "2026-11-16 08:59:18",
@@ -45881,6 +46768,23 @@
       "tweet_id": "2123615666960044416",
       "type": "md5",
       "value": "d455b3b0529d73929fb2f2ecd43b4f75"
+    },
+    "d4f81aa2afbacf3e3d086297936ae13ed427c9c9604d4d1e38ab93edc1698c1c": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "d4f81aa2afbacf3e3d086297936ae13ed427c9c9604d4d1e38ab93edc1698c1c"
     },
     "d4f891f349710d0b36218a6c7dd3f72d1dc554c6207c81a142cc1c2bca155ba1": {
       "confidence": 0.3,
@@ -46063,6 +46967,23 @@
       "type": "sha256",
       "value": "d80ed38f848deb090cebec250721b9d2c6731b87982cae5fdfc1ef2f030e2d23"
     },
+    "d8292c8baa491692e23fb20fba7a0ce4bc884f6b193cc8c35f41e01e864574b9": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "d8292c8baa491692e23fb20fba7a0ce4bc884f6b193cc8c35f41e01e864574b9"
+    },
     "d870675afdddfc62ba2f01750c67fc6348341f2d2be26ee57551a67c87385e76": {
       "confidence": 0.9,
       "date": "2026-11-27 16:04:35",
@@ -46091,6 +47012,23 @@
       "tweet_id": "2126016209170878825",
       "type": "sha256",
       "value": "d8a7dd1961d47068f87ef9c7d5021aec4febce1408bdf83023e5b47efece9ad6"
+    },
+    "d918f5437ff97fb5cd51d90bd851c11b7df7c5f87616ecacbed288af873ef403": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "d918f5437ff97fb5cd51d90bd851c11b7df7c5f87616ecacbed288af873ef403"
     },
     "d91cf57a744517e10f09e569ccea291cfd43d97b6950440f8ccc04bb0c232a83": {
       "confidence": 0.7,
@@ -47058,6 +47996,22 @@
       "type": "domain",
       "value": "detan2go.web.app"
     },
+    "deutz-diagnose.de": {
+      "confidence": 0.8,
+      "date": "2026-12-05 09:38:11",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer"
+      ],
+      "summary": "Multiple VBS malware versions collect credentials from Windows endpoints and upload them to deutz-diagnose[.]de.",
+      "threat_type": "malware",
+      "tweet_id": "2129148318664290605",
+      "type": "domain",
+      "value": "deutz-diagnose.de"
+    },
     "dev.sbphototours.com": {
       "confidence": 0.8,
       "date": "2026-11-16 02:56:54",
@@ -47118,22 +48072,6 @@
       "tweet_id": "2127327904740590077",
       "type": "domain",
       "value": "dfa.tg56789.com"
-    },
-    "dfa875ce0f779a6252c263ef8e96a7e1c25bafd9ecaa20df49342ec5ab5a073e": {
-      "confidence": 0.8,
-      "date": "2026-11-05 12:19:58",
-      "enriched_at": "2026-11-05T18:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "phishing",
-        "malware"
-      ],
-      "summary": "Android malware disguised as an Amazon app, distributed via a phishing site at mydishisbom[.]com.",
-      "threat_type": "malware",
-      "tweet_id": "2118317396503175671",
-      "type": "sha256",
-      "value": "dfa875ce0f779a6252c263ef8e96a7e1c25bafd9ecaa20df49342ec5ab5a073e"
     },
     "dfc65926f00fb876145e76e8b1151255": {
       "confidence": 0.8,
@@ -48620,6 +49558,20 @@
       "type": "domain",
       "value": "doraholdings-jp.com"
     },
+    "dordola.com": {
+      "confidence": 0.8,
+      "date": "2026-12-05 09:42:53",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Fake GTA VI-themed malware campaign using lure sites, PowerShell installer and bootstrap/upload API endpoints on multiple domains and IPs.",
+      "threat_type": "malware",
+      "tweet_id": "2129149500031705431",
+      "type": "domain",
+      "value": "dordola.com"
+    },
     "doucuments.sbs": {
       "confidence": 0.85,
       "date": "2026-12-03 14:02:00",
@@ -49108,6 +50060,40 @@
       "type": "domain",
       "value": "dxsw.cc"
     },
+    "dychhm.com": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:37:37",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware",
+        "scam"
+      ],
+      "summary": "Japanese phishing emails posing as National Health Insurance lead through redirect chain to a malicious Android APK download.",
+      "threat_type": "phishing",
+      "tweet_id": "2129148177546932609",
+      "type": "domain",
+      "value": "dychhm.com"
+    },
+    "dychhm.com/coklacjvmk.jpn.com": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:37:37",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware",
+        "scam"
+      ],
+      "summary": "Japanese phishing emails posing as National Health Insurance lead through redirect chain to a malicious Android APK download.",
+      "threat_type": "phishing",
+      "tweet_id": "2129148177546932609",
+      "type": "url",
+      "value": "https://dychhm.com/coKLacJvmK.jpn.com"
+    },
     "dynavax.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -49456,6 +50442,23 @@
       "type": "sha256",
       "value": "e509be3c9befe158b710542bf3409ddff9866b0a74f3d321c39750f9017087a5"
     },
+    "e516915d946710af07ed9d387260fc48e6e3f0b721b44f761fac63b20d5738e1": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "e516915d946710af07ed9d387260fc48e6e3f0b721b44f761fac63b20d5738e1"
+    },
     "e57c82e103653a566c81c20d5114827ed5c5a5e9ac533b4c09bda1783997a286": {
       "confidence": 0.85,
       "date": "2026-12-01 22:51:28",
@@ -49488,6 +50491,23 @@
       "tweet_id": "2123897291161362844",
       "type": "sha256",
       "value": "e5c6ac2005d569f5f94bbc4cc30b7607dd564fe4945e9ffae0fe37ab3761b0bd"
+    },
+    "e5d4d0664e9517ffe138ebe7b725ad515c72fa00f56a9cde952ac39e54f31803": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "e5d4d0664e9517ffe138ebe7b725ad515c72fa00f56a9cde952ac39e54f31803"
     },
     "e60134d5e7774c5d7e35f2de0f81bf5ad07d8b1bd93e32112be12a12291293ec": {
       "confidence": 0.7,
@@ -49685,22 +50705,6 @@
       "tweet_id": "2118430117546647597",
       "type": "sha256",
       "value": "e83e492bb70fff0564d5366cd88583289ab538498313f4e4e87a7635bb5e51c8"
-    },
-    "e87715b1c5f276cffcfac895f7569b12": {
-      "confidence": 0.85,
-      "date": "2026-11-05 12:02:02",
-      "enriched_at": "2026-11-05T12:40:04Z",
-      "family": "MioLab",
-      "suggested_tags": [
-        "stealer",
-        "infostealer",
-        "malware"
-      ],
-      "summary": "MioLab macOS stealer distributed as trojanized DMG installers masquerading as legitimate Mac apps (Spy Cam, DropDMG, VPN Peek, etc.).",
-      "threat_type": "malware",
-      "tweet_id": "2118312882555281545",
-      "type": "md5",
-      "value": "e87715b1c5f276cffcfac895f7569b12"
     },
     "e8778e45d1dee2b6b76a7b42a8c2593c8e776b6738ac0e2d5ee0d7f9f75d5922": {
       "confidence": 0.8,
@@ -50051,21 +51055,6 @@
       "tweet_id": "2121016107083719071",
       "type": "sha256",
       "value": "ecaa3ca51c1e9ec0f81a167909999af9f808515e3c35587955e61c228939aeb0"
-    },
-    "ecd10815b84885333dd99b56c0e5c58c653373ede83b243947d1c4a8c64dcb12": {
-      "confidence": 0.55,
-      "date": "2026-11-05 07:51:01",
-      "enriched_at": "2026-11-05T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "apt",
-        "malware"
-      ],
-      "summary": "IP 5.252.20.248 and a sample hash attributed to APT36 activity.",
-      "threat_type": "malware",
-      "tweet_id": "2118249715209003359",
-      "type": "sha256",
-      "value": "ecd10815b84885333dd99b56c0e5c58c653373ede83b243947d1c4a8c64dcb12"
     },
     "echa.qpon": {
       "confidence": 0.9,
@@ -51079,6 +52068,20 @@
       "type": "domain",
       "value": "elitemods.shop"
     },
+    "elitewealthdaily.com": {
+      "confidence": 0.7,
+      "date": "2026-11-07 03:04:04",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing alert: Ethos/ClearChoice-themed offers link to unrelated domain elitewealthdaily[.]com.",
+      "threat_type": "phishing",
+      "tweet_id": "2118902274634432969",
+      "type": "domain",
+      "value": "elitewealthdaily.com"
+    },
     "elloryai.com": {
       "confidence": 0.3,
       "date": "2026-11-30 21:41:28",
@@ -51242,6 +52245,40 @@
       "tweet_id": "2128403055179956707",
       "type": "domain",
       "value": "enhancetherapies.mountmykey.com"
+    },
+    "enrolmall.com": {
+      "confidence": 0.85,
+      "date": "2026-12-05 12:02:23",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware",
+        "scam"
+      ],
+      "summary": "Japanese phishing emails impersonating Digital Agency/My Number Card direct victims through redirect chain to a malicious Android APK download.",
+      "threat_type": "phishing",
+      "tweet_id": "2129184609292435898",
+      "type": "domain",
+      "value": "enrolmall.com"
+    },
+    "enrolmall.com/code/vhiu/activate": {
+      "confidence": 0.85,
+      "date": "2026-12-05 12:02:23",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware",
+        "scam"
+      ],
+      "summary": "Japanese phishing emails impersonating Digital Agency/My Number Card direct victims through redirect chain to a malicious Android APK download.",
+      "threat_type": "phishing",
+      "tweet_id": "2129184609292435898",
+      "type": "url",
+      "value": "https://enrolmall.com/code/vhiu/activate"
     },
     "enterprisedigitalcampaign-managemen.vercel.app": {
       "confidence": 0.8,
@@ -51859,6 +52896,23 @@
       "type": "md5",
       "value": "f255d6750f7010118f77fb0d709af73d"
     },
+    "f2569fc9e618c88f9733af4e7615e822410d62f89e82a3457afca7be6fc88086": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "sha256",
+      "value": "f2569fc9e618c88f9733af4e7615e822410d62f89e82a3457afca7be6fc88086"
+    },
     "f25f43a4fcbc63dfa0d95bf1dc1d0783eb7904d5ba39cb7b8c03005484530844": {
       "confidence": 0.75,
       "date": "2026-11-16 08:59:18",
@@ -52207,6 +53261,23 @@
       "tweet_id": "2120635414088208490",
       "type": "sha256",
       "value": "f769b1e7f9b3bff809147f05fa6f1d08032fa9a4a64f0ed2c8ead97d1d72d2b8"
+    },
+    "f7fa9de62c22134171c2b69982afb01b989cb1f115720996e9940a7f9d938213": {
+      "confidence": 0.85,
+      "date": "2026-12-05 12:04:57",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware",
+        "scam"
+      ],
+      "summary": "Japanese My Number Card phishing lures victims to download a malicious Android APK from an AWS Lambda URL; fake notices about electronic certificate renewal.",
+      "threat_type": "phishing",
+      "tweet_id": "2129185254602879254",
+      "type": "sha256",
+      "value": "f7fa9de62c22134171c2b69982afb01b989cb1f115720996e9940a7f9d938213"
     },
     "f817a4763ad5469fc436db68ca0fccf337d39fdc30b77341b3600f7f4123fc87": {
       "confidence": 0.85,
@@ -52745,21 +53816,6 @@
       "tweet_id": "2127349970713927680",
       "type": "domain",
       "value": "fatalpoint.didns.ru"
-    },
-    "fbdcf1c1ef19a5bef2c9ca43b3685aa5dacd78b7b071a90ced67ead83b736fa7": {
-      "confidence": 0.6,
-      "date": "2026-11-05 11:14:42",
-      "enriched_at": "2026-11-05T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "C2 infrastructure shared: domains kenpousland.cfd and crepiehumru.lol plus associated IPs on port 443, with a related sample hash.",
-      "threat_type": "c2",
-      "tweet_id": "2118300972925763870",
-      "type": "sha256",
-      "value": "fbdcf1c1ef19a5bef2c9ca43b3685aa5dacd78b7b071a90ced67ead83b736fa7"
     },
     "fbf12f553629165001f117dda1f93957ee1b47946821242b109b7ceab6a1010c": {
       "confidence": 0.55,
@@ -54283,6 +55339,40 @@
       "type": "domain",
       "value": "gamblingcrew-jp.com"
     },
+    "gamecopier.cc": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "gamecopier.cc"
+    },
+    "gamesec.live": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "gamesec.live"
+    },
     "gamsterb.ink": {
       "confidence": 0.8,
       "date": "2026-11-17 07:04:49",
@@ -54691,6 +55781,23 @@
       "tweet_id": "2125214609678463053",
       "type": "domain",
       "value": "gh.drgdj.top"
+    },
+    "github.com/boardcrawler/robloxteammate-loader/archive/refs/heads/main.zip": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "url",
+      "value": "https://github.com/BoardCrawler/robloxteammate-loader/archive/refs/heads/main.zip"
     },
     "github.com/i25968627-ui/crispy-spoon": {
       "confidence": 0.8,
@@ -55532,6 +56639,20 @@
       "type": "domain",
       "value": "gta6cloud.nexus"
     },
+    "gta6cloudplay.com": {
+      "confidence": 0.8,
+      "date": "2026-12-05 09:42:53",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Fake GTA VI-themed malware campaign using lure sites, PowerShell installer and bootstrap/upload API endpoints on multiple domains and IPs.",
+      "threat_type": "malware",
+      "tweet_id": "2129149500031705431",
+      "type": "domain",
+      "value": "gta6cloudplay.com"
+    },
     "gta6giveaway.fun": {
       "confidence": 0.8,
       "date": "2026-11-23 18:35:41",
@@ -55737,6 +56858,40 @@
       "type": "url",
       "value": "https://gwebportal.duckdns.org/g-pages/signin.html"
     },
+    "gwfl8lu4p9jhw.s3.ap-northeast-1.amazonaws.com": {
+      "confidence": 0.8,
+      "date": "2026-12-05 09:39:04",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware",
+        "scam"
+      ],
+      "summary": "Android APK download chain via AWS Lambda URL redirecting to an S3-hosted MHLW-themed malicious APK in a Japanese phishing campaign.",
+      "threat_type": "phishing",
+      "tweet_id": "2129148541616750619",
+      "type": "domain",
+      "value": "gwfl8lu4p9jhw.s3.ap-northeast-1.amazonaws.com"
+    },
+    "gwfl8lu4p9jhw.s3.ap-northeast-1.amazonaws.com/mhlw.apk": {
+      "confidence": 0.8,
+      "date": "2026-12-05 09:39:04",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware",
+        "scam"
+      ],
+      "summary": "Android APK download chain via AWS Lambda URL redirecting to an S3-hosted MHLW-themed malicious APK in a Japanese phishing campaign.",
+      "threat_type": "phishing",
+      "tweet_id": "2129148541616750619",
+      "type": "url",
+      "value": "https://gwfl8lu4p9jhw.s3.ap-northeast-1.amazonaws.com/MHLW.apk"
+    },
     "gylanthorvex.org": {
       "confidence": 0.85,
       "date": "2026-11-30 09:52:16",
@@ -55902,6 +57057,20 @@
       "tweet_id": "2118450511234150864",
       "type": "domain",
       "value": "happydiwali.tech"
+    },
+    "harborstonegroup.shop": {
+      "confidence": 0.7,
+      "date": "2026-11-07 00:04:14",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing alert: Nuvia and cloud lures use the domain harborstonegroup[.]shop.",
+      "threat_type": "phishing",
+      "tweet_id": "2118857018819883124",
+      "type": "domain",
+      "value": "harborstonegroup.shop"
     },
     "hardener33.opik.net": {
       "confidence": 0.4,
@@ -56632,6 +57801,34 @@
       "tweet_id": "2127809878920220954",
       "type": "domain",
       "value": "hor.kaitorinihon.jp"
+    },
+    "horizonlauncher.net": {
+      "confidence": 0.8,
+      "date": "2026-12-05 09:42:53",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Fake GTA VI-themed malware campaign using lure sites, PowerShell installer and bootstrap/upload API endpoints on multiple domains and IPs.",
+      "threat_type": "malware",
+      "tweet_id": "2129149500031705431",
+      "type": "domain",
+      "value": "horizonlauncher.net"
+    },
+    "horizonlauncher.net/install.ps1": {
+      "confidence": 0.8,
+      "date": "2026-12-05 09:42:53",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Fake GTA VI-themed malware campaign using lure sites, PowerShell installer and bootstrap/upload API endpoints on multiple domains and IPs.",
+      "threat_type": "malware",
+      "tweet_id": "2129149500031705431",
+      "type": "url",
+      "value": "https://horizonlauncher.net/install.ps1"
     },
     "horizonly.cfd": {
       "confidence": 0.9,
@@ -58753,6 +59950,22 @@
       "type": "domain",
       "value": "jollyphonics-jp.com"
     },
+    "jondymuesuc.com": {
+      "confidence": 0.75,
+      "date": "2026-12-04 22:17:25",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "scam",
+        "cryptoscam",
+        "android"
+      ],
+      "summary": "Fake OKX/Binance-themed app download sites using genuine OKX APKs with affiliate invite codes; brand abuse via look-alike domains on a shared IP.",
+      "threat_type": "scam",
+      "tweet_id": "2128976999095963772",
+      "type": "domain",
+      "value": "jondymuesuc.com"
+    },
     "jonesroadbeayut.shop": {
       "confidence": 0.7,
       "date": "2026-11-18 10:18:38",
@@ -59050,6 +60263,40 @@
       "type": "domain",
       "value": "justsendtext.xyz"
     },
+    "juyuankj99.com": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:37:37",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware",
+        "scam"
+      ],
+      "summary": "Japanese phishing emails posing as National Health Insurance lead through redirect chain to a malicious Android APK download.",
+      "threat_type": "phishing",
+      "tweet_id": "2129148177546932609",
+      "type": "domain",
+      "value": "juyuankj99.com"
+    },
+    "juyuankj99.com/p1.html": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:37:37",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware",
+        "scam"
+      ],
+      "summary": "Japanese phishing emails posing as National Health Insurance lead through redirect chain to a malicious Android APK download.",
+      "threat_type": "phishing",
+      "tweet_id": "2129148177546932609",
+      "type": "url",
+      "value": "https://juyuankj99.com/P1.html"
+    },
     "jvamost.club": {
       "confidence": 0.3,
       "date": "2026-11-16 15:01:43",
@@ -59276,21 +60523,6 @@
       "tweet_id": "2128464798652219398",
       "type": "domain",
       "value": "kendaaeurope.com"
-    },
-    "kenpousland.cfd": {
-      "confidence": 0.6,
-      "date": "2026-11-05 11:14:42",
-      "enriched_at": "2026-11-05T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "C2 infrastructure shared: domains kenpousland.cfd and crepiehumru.lol plus associated IPs on port 443, with a related sample hash.",
-      "threat_type": "c2",
-      "tweet_id": "2118300972925763870",
-      "type": "domain",
-      "value": "kenpousland.cfd"
     },
     "kepler.com-walletconnect.workers.dev": {
       "confidence": 0.8,
@@ -61471,6 +62703,20 @@
       "type": "domain",
       "value": "m.114kolaybet.com"
     },
+    "m.526betyy.com": {
+      "confidence": 0.8,
+      "date": "2026-12-05 10:10:04",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "scam"
+      ],
+      "summary": "Newly registered domain impersonating defunct 8Xbet; mobile subdomain redirects Vietnamese users to an illegal gambling site.",
+      "threat_type": "scam",
+      "tweet_id": "2129156341742850054",
+      "type": "domain",
+      "value": "m.526betyy.com"
+    },
     "m.makrobet548.com": {
       "confidence": 0.8,
       "date": "2026-11-23 08:21:36",
@@ -62922,6 +64168,38 @@
       "type": "domain",
       "value": "mitwjnxqvkf.net"
     },
+    "mitxcqvwnhj.com": {
+      "confidence": 0.75,
+      "date": "2026-12-04 22:17:25",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "scam",
+        "cryptoscam",
+        "android"
+      ],
+      "summary": "Fake OKX/Binance-themed app download sites using genuine OKX APKs with affiliate invite codes; brand abuse via look-alike domains on a shared IP.",
+      "threat_type": "scam",
+      "tweet_id": "2128976999095963772",
+      "type": "domain",
+      "value": "mitxcqvwnhj.com"
+    },
+    "mitxcqvwnhj.com/join": {
+      "confidence": 0.75,
+      "date": "2026-12-04 22:17:25",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "scam",
+        "cryptoscam",
+        "android"
+      ],
+      "summary": "Fake OKX/Binance-themed app download sites using genuine OKX APKs with affiliate invite codes; brand abuse via look-alike domains on a shared IP.",
+      "threat_type": "scam",
+      "tweet_id": "2128976999095963772",
+      "type": "url",
+      "value": "http://mitxcqvwnhj.com/join/"
+    },
     "mivorantul.com": {
       "confidence": 0.93,
       "date": "2026-11-14 21:06:33",
@@ -63000,6 +64278,20 @@
       "tweet_id": "2120820210064146566",
       "type": "domain",
       "value": "mofa-gov-np.donwloaad-file.org"
+    },
+    "moggydaytrainer.com": {
+      "confidence": 0.8,
+      "date": "2026-12-05 09:42:53",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Fake GTA VI-themed malware campaign using lure sites, PowerShell installer and bootstrap/upload API endpoints on multiple domains and IPs.",
+      "threat_type": "malware",
+      "tweet_id": "2129149500031705431",
+      "type": "domain",
+      "value": "moggydaytrainer.com"
     },
     "moments-notice.com": {
       "confidence": 0.93,
@@ -63346,34 +64638,6 @@
       "type": "domain",
       "value": "ms.twnic.top"
     },
-    "mscupdate.blob.core.windows.net": {
-      "confidence": 0.5,
-      "date": "2026-11-05 12:33:25",
-      "enriched_at": "2026-11-05T18:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Suspicious edge.zip on Azure blob storage containing edge.msc with no VT detections, posing as legitimate Microsoft content.",
-      "threat_type": "malware",
-      "tweet_id": "2118320782137041230",
-      "type": "domain",
-      "value": "mscupdate.blob.core.windows.net"
-    },
-    "mscupdate.blob.core.windows.net/downloads/edge.zip": {
-      "confidence": 0.5,
-      "date": "2026-11-05 12:33:25",
-      "enriched_at": "2026-11-05T18:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Suspicious edge.zip on Azure blob storage containing edge.msc with no VT detections, posing as legitimate Microsoft content.",
-      "threat_type": "malware",
-      "tweet_id": "2118320782137041230",
-      "type": "url",
-      "value": "https://mscupdate.blob.core.windows.net/downloads/edge.zip"
-    },
     "msi.swadeshcomputer.com": {
       "confidence": 0.95,
       "date": "2026-12-01 16:59:42",
@@ -63568,6 +64832,74 @@
       "type": "domain",
       "value": "muchautomation-jp.com"
     },
+    "multiaccsroblox.icu": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "multiaccsroblox.icu"
+    },
+    "multiblox.pages.dev": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "multiblox.pages.dev"
+    },
+    "multifrost.cfd": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "multifrost.cfd"
+    },
+    "multihub.at": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "multihub.at"
+    },
     "multimedia-penetration-gba-perry.trycloudflare.com": {
       "confidence": 0.6,
       "date": "2026-11-24 22:32:40",
@@ -63595,6 +64927,244 @@
       "tweet_id": "2125356955665629442",
       "type": "url",
       "value": "https://multimedia-penetration-gba-perry.trycloudflare.com/d/76029ad983ad/Install_Adobe_PDF_setup.msi"
+    },
+    "multiplay.at": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "multiplay.at"
+    },
+    "multirbx.at": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "multirbx.at"
+    },
+    "multirbx.foo": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "multirbx.foo"
+    },
+    "multirbx.pro": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "multirbx.pro"
+    },
+    "multirbxaccs.icu": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "multirbxaccs.icu"
+    },
+    "multiroblox.app": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "multiroblox.app"
+    },
+    "multiroblox.at": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "multiroblox.at"
+    },
+    "multiroblox.cc": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "multiroblox.cc"
+    },
+    "multiroblox.cc/multiroblox.zip": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "url",
+      "value": "https://multiroblox.cc/multiroblox.zip"
+    },
+    "multiroblox.cc/runtime": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "url",
+      "value": "https://multiroblox.cc/runtime"
+    },
+    "multiroblox.net": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "multiroblox.net"
+    },
+    "multiroblox.xyz": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "multiroblox.xyz"
+    },
+    "multirobls.net": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "multirobls.net"
+    },
+    "multitools.to": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "multitools.to"
     },
     "my-settings-google.com": {
       "confidence": 0.95,
@@ -63735,22 +65305,6 @@
       "tweet_id": "2126318048491831576",
       "type": "domain",
       "value": "mycupid.cyou"
-    },
-    "mydishisbom.com": {
-      "confidence": 0.8,
-      "date": "2026-11-05 12:19:58",
-      "enriched_at": "2026-11-05T18:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "phishing",
-        "malware"
-      ],
-      "summary": "Android malware disguised as an Amazon app, distributed via a phishing site at mydishisbom[.]com.",
-      "threat_type": "malware",
-      "tweet_id": "2118317396503175671",
-      "type": "domain",
-      "value": "mydishisbom.com"
     },
     "mydiwali.online": {
       "confidence": 0.75,
@@ -64196,6 +65750,40 @@
       "tweet_id": "2128403055179956707",
       "type": "domain",
       "value": "netradyne.mountmykey.com"
+    },
+    "new.corelabs.at": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "new.corelabs.at"
+    },
+    "new.corelabs.vg": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "new.corelabs.vg"
     },
     "newblackage.com": {
       "confidence": 0.8,
@@ -64659,6 +66247,20 @@
       "type": "domain",
       "value": "nimbuskeep.com"
     },
+    "nimbuskeep.com/api/bootstrap": {
+      "confidence": 0.8,
+      "date": "2026-12-05 09:42:53",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Fake GTA VI-themed malware campaign using lure sites, PowerShell installer and bootstrap/upload API endpoints on multiple domains and IPs.",
+      "threat_type": "malware",
+      "tweet_id": "2129149500031705431",
+      "type": "url",
+      "value": "https://nimbuskeep.com/api/bootstrap"
+    },
     "nintendo-legal.com": {
       "confidence": 0.75,
       "date": "2026-11-24 20:41:28",
@@ -64672,6 +66274,40 @@
       "tweet_id": "2125328974570205298",
       "type": "domain",
       "value": "nintendo-legal.com"
+    },
+    "njau4mnf7nk23u2pxp56pjibdu0lpvcl.lambda-url.ap-northeast-1.on.aws": {
+      "confidence": 0.8,
+      "date": "2026-12-05 09:39:04",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware",
+        "scam"
+      ],
+      "summary": "Android APK download chain via AWS Lambda URL redirecting to an S3-hosted MHLW-themed malicious APK in a Japanese phishing campaign.",
+      "threat_type": "phishing",
+      "tweet_id": "2129148541616750619",
+      "type": "domain",
+      "value": "njau4mnf7nk23u2pxp56pjibdu0lpvcl.lambda-url.ap-northeast-1.on.aws"
+    },
+    "njau4mnf7nk23u2pxp56pjibdu0lpvcl.lambda-url.ap-northeast-1.on.aws/mhlw": {
+      "confidence": 0.8,
+      "date": "2026-12-05 09:39:04",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware",
+        "scam"
+      ],
+      "summary": "Android APK download chain via AWS Lambda URL redirecting to an S3-hosted MHLW-themed malicious APK in a Japanese phishing campaign.",
+      "threat_type": "phishing",
+      "tweet_id": "2129148541616750619",
+      "type": "url",
+      "value": "https://njau4mnf7nk23u2pxp56pjibdu0lpvcl.lambda-url.ap-northeast-1.on.aws/MHLW"
     },
     "njbestwin.com": {
       "confidence": 0.7,
@@ -64701,6 +66337,23 @@
       "tweet_id": "2124570849860526331",
       "type": "domain",
       "value": "nnmo57xxqhah6i2tydttlvjg7azar6ifek3odif2j5672mvhfq7ojnid.onion"
+    },
+    "nobrob.xyz": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "nobrob.xyz"
     },
     "node.elloryai.com": {
       "confidence": 0.5,
@@ -65572,6 +67225,23 @@
       "tweet_id": "2128403055179956707",
       "type": "domain",
       "value": "omnicell.mountmykey.com"
+    },
+    "omnirbx.cc": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "omnirbx.cc"
     },
     "onepagerviewu.com": {
       "confidence": 0.7,
@@ -66752,6 +68422,20 @@
       "type": "domain",
       "value": "paypalverification.icu"
     },
+    "pctrainerhub.com": {
+      "confidence": 0.8,
+      "date": "2026-12-05 09:42:53",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Fake GTA VI-themed malware campaign using lure sites, PowerShell installer and bootstrap/upload API endpoints on multiple domains and IPs.",
+      "threat_type": "malware",
+      "tweet_id": "2129149500031705431",
+      "type": "domain",
+      "value": "pctrainerhub.com"
+    },
     "pdfclick.icu": {
       "confidence": 0.6,
       "date": "2026-11-24 10:35:43",
@@ -66891,6 +68575,21 @@
       "tweet_id": "2122344367528493434",
       "type": "domain",
       "value": "personalinjurylawyerchicago.org"
+    },
+    "personaquests.com": {
+      "confidence": 0.8,
+      "date": "2026-12-05 11:24:08",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Expired domain repurposed as a personality quiz site delivering LNK-based backdoor malware that uses ClickUp for C2.",
+      "threat_type": "malware",
+      "tweet_id": "2129174983767109825",
+      "type": "domain",
+      "value": "personaquests.com"
     },
     "petdentistry-jp.com": {
       "confidence": 0.8,
@@ -67240,20 +68939,6 @@
       "tweet_id": "2121974312844337642",
       "type": "url",
       "value": "https://pixeldrain.com/api/file/TjWyKL3i"
-    },
-    "pixelra2qbx7zhvb6mxdzxlo6rxm2mtouhbabqmdzyd4fesicvbz7bqd.onion": {
-      "confidence": 0.85,
-      "date": "2026-11-05 07:04:03",
-      "enriched_at": "2026-11-05T12:40:04Z",
-      "family": "pixelleaks",
-      "suggested_tags": [
-        "ransomware"
-      ],
-      "summary": "Leak site (onion) of a newly observed ransomware group named 'pixelleaks'.",
-      "threat_type": "ransomware",
-      "tweet_id": "2118237895635206199",
-      "type": "domain",
-      "value": "pixelra2qbx7zhvb6mxdzxlo6rxm2mtouhbabqmdzyd4fesicvbz7bqd.onion"
     },
     "planethomelending.mountmykey.com": {
       "confidence": 0.7,
@@ -69497,6 +71182,499 @@
       "type": "domain",
       "value": "rbsg9jsad.com"
     },
+    "rbx.ac": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "rbx.ac"
+    },
+    "rbxcode.info": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "rbxcode.info"
+    },
+    "rbxdark.cc": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "rbxdark.cc"
+    },
+    "rbxdash.net": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "rbxdash.net"
+    },
+    "rbxexntesions.com": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "rbxexntesions.com"
+    },
+    "rbxextension.com": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "rbxextension.com"
+    },
+    "rbxflux.icu": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "rbxflux.icu"
+    },
+    "rbxgame.biz": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "rbxgame.biz"
+    },
+    "rbxhub.pro": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "rbxhub.pro"
+    },
+    "rbxmod.st": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "rbxmod.st"
+    },
+    "rbxmulti.app": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "rbxmulti.app"
+    },
+    "rbxmulti.at": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "rbxmulti.at"
+    },
+    "rbxmulti.fun": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "rbxmulti.fun"
+    },
+    "rbxmulti.guru": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "rbxmulti.guru"
+    },
+    "rbxmulti.guru/ws": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "url",
+      "value": "http://rbxmulti.guru/ws"
+    },
+    "rbxmulti.me": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "rbxmulti.me"
+    },
+    "rbxmultiple.pro": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "rbxmultiple.pro"
+    },
+    "rbxmultiple.to": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "rbxmultiple.to"
+    },
+    "rbxnexus.com": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "rbxnexus.com"
+    },
+    "rbxnexus.net": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "rbxnexus.net"
+    },
+    "rbxnity.com": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "rbxnity.com"
+    },
+    "rbxnova.com": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "rbxnova.com"
+    },
+    "rbxrash.cc": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "rbxrash.cc"
+    },
+    "rbxroblox.net": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "rbxroblox.net"
+    },
+    "rbxshader.com": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "rbxshader.com"
+    },
+    "rbxss.cc": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "rbxss.cc"
+    },
+    "rbxswitch.com": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "rbxswitch.com"
+    },
+    "rbxtools.st": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "rbxtools.st"
+    },
+    "rbxtwice.xyz": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "rbxtwice.xyz"
+    },
     "re-id-v3.com": {
       "confidence": 0.6,
       "date": "2026-11-20 09:55:05",
@@ -70156,6 +72334,91 @@
       "type": "domain",
       "value": "robiox.com.gr"
     },
+    "roblocl.pro": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "roblocl.pro"
+    },
+    "roblots.xyz": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "roblots.xyz"
+    },
+    "roblox-kit.com": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "roblox-kit.com"
+    },
+    "robloxmulti.com": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "robloxmulti.com"
+    },
+    "robloxmulti.pro": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "robloxmulti.pro"
+    },
     "robloxrobloxrobloxrobloxrobloxrobloxrobloxrobloxrobloxrobloxrob.website": {
       "confidence": 0.4,
       "date": "2026-11-16 07:12:54",
@@ -70169,6 +72432,40 @@
       "tweet_id": "2122226388648575377",
       "type": "domain",
       "value": "robloxrobloxrobloxrobloxrobloxrobloxrobloxrobloxrobloxrobloxrob.website"
+    },
+    "robloxteammate.com": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "robloxteammate.com"
+    },
+    "rodeep.io": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "rodeep.io"
     },
     "rojiko.com": {
       "confidence": 0.85,
@@ -70185,6 +72482,57 @@
       "tweet_id": "2123520689915445369",
       "type": "domain",
       "value": "rojiko.com"
+    },
+    "romulti.app": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "romulti.app"
+    },
+    "romulti.at": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "romulti.at"
+    },
+    "romulti.to": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "romulti.to"
     },
     "room-in.online": {
       "confidence": 0.8,
@@ -70217,6 +72565,23 @@
       "tweet_id": "2122609833945768315",
       "type": "domain",
       "value": "roro2016.linkpc.net"
+    },
+    "roshade.app": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "roshade.app"
     },
     "royal-wood-3c0d.julianosilvasantospiresrosa.workers.dev": {
       "confidence": 0.45,
@@ -71643,6 +74008,22 @@
       "tweet_id": "2128464798652219398",
       "type": "domain",
       "value": "sesadisepectaculos.com"
+    },
+    "setappdlw.bdcqqm.cn": {
+      "confidence": 0.75,
+      "date": "2026-12-04 22:17:25",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "scam",
+        "cryptoscam",
+        "android"
+      ],
+      "summary": "Fake OKX/Binance-themed app download sites using genuine OKX APKs with affiliate invite codes; brand abuse via look-alike domains on a shared IP.",
+      "threat_type": "scam",
+      "tweet_id": "2128976999095963772",
+      "type": "domain",
+      "value": "setappdlw.bdcqqm.cn"
     },
     "settingsmap.online": {
       "confidence": 0.75,
@@ -76288,21 +78669,6 @@
       "type": "domain",
       "value": "usps-vmts.azurewebsites.net"
     },
-    "uspsfund.online": {
-      "confidence": 0.85,
-      "date": "2026-11-05 08:01:29",
-      "enriched_at": "2026-11-05T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "scam"
-      ],
-      "summary": "USPS-themed phishing site uspsfund.online, registered 2026-11-04 and hosted at 173.211.81.11 (Latitude.sh, US).",
-      "threat_type": "phishing",
-      "tweet_id": "2118252348313137283",
-      "type": "domain",
-      "value": "uspsfund.online"
-    },
     "usweb04.us": {
       "confidence": 0.8,
       "date": "2026-12-01 23:20:28",
@@ -77671,6 +80037,22 @@
       "type": "domain",
       "value": "web-keplr.com"
     },
+    "web-okx.com": {
+      "confidence": 0.75,
+      "date": "2026-12-04 22:17:25",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "scam",
+        "cryptoscam",
+        "android"
+      ],
+      "summary": "Fake OKX/Binance-themed app download sites using genuine OKX APKs with affiliate invite codes; brand abuse via look-alike domains on a shared IP.",
+      "threat_type": "scam",
+      "tweet_id": "2128976999095963772",
+      "type": "domain",
+      "value": "web-okx.com"
+    },
     "web-production-ea392.up.railway.app": {
       "confidence": 0.7,
       "date": "2026-11-11 11:22:17",
@@ -77916,6 +80298,22 @@
       "tweet_id": "2122956320538042487",
       "type": "domain",
       "value": "weedstealer.xyz"
+    },
+    "weex-okx.com.cn": {
+      "confidence": 0.75,
+      "date": "2026-12-04 22:17:25",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "scam",
+        "cryptoscam",
+        "android"
+      ],
+      "summary": "Fake OKX/Binance-themed app download sites using genuine OKX APKs with affiliate invite codes; brand abuse via look-alike domains on a shared IP.",
+      "threat_type": "scam",
+      "tweet_id": "2128976999095963772",
+      "type": "domain",
+      "value": "weex-okx.com.cn"
     },
     "weissachinterview.com": {
       "confidence": 0.8,
@@ -80401,6 +82799,23 @@
       "type": "domain",
       "value": "zeframllc.com"
     },
+    "zenith.guide": {
+      "confidence": 0.85,
+      "date": "2026-12-05 09:47:00",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "YouTube campaign promoting malicious sideloaded Roblox-themed browser extensions that steal authentication data; C2 over WebSocket.",
+      "threat_type": "malware",
+      "tweet_id": "2129150538088337415",
+      "type": "domain",
+      "value": "zenith.guide"
+    },
     "zgrongbo.com": {
       "confidence": 0.85,
       "date": "2026-11-22 22:41:06",
@@ -80446,6 +82861,22 @@
       "type": "domain",
       "value": "zhv8.com"
     },
+    "zhz-binance.com.cn": {
+      "confidence": 0.75,
+      "date": "2026-12-04 22:17:25",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "scam",
+        "cryptoscam",
+        "android"
+      ],
+      "summary": "Fake OKX/Binance-themed app download sites using genuine OKX APKs with affiliate invite codes; brand abuse via look-alike domains on a shared IP.",
+      "threat_type": "scam",
+      "tweet_id": "2128976999095963772",
+      "type": "domain",
+      "value": "zhz-binance.com.cn"
+    },
     "zillow.com/homeloans": {
       "confidence": 0.4,
       "date": "2026-11-17 02:03:38",
@@ -80473,6 +82904,20 @@
       "tweet_id": "2124502482206568726",
       "type": "domain",
       "value": "zm420.vip"
+    },
+    "zmodrelay.com": {
+      "confidence": 0.8,
+      "date": "2026-12-05 09:42:53",
+      "enriched_at": "2026-12-05T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Fake GTA VI-themed malware campaign using lure sites, PowerShell installer and bootstrap/upload API endpoints on multiple domains and IPs.",
+      "threat_type": "malware",
+      "tweet_id": "2129149500031705431",
+      "type": "domain",
+      "value": "zmodrelay.com"
     },
     "zobtep.com": {
       "confidence": 0.85,
@@ -80814,6 +83259,6 @@
       "value": "\u8acb\u6c42\u66f8\u660e\u7d30\u66f8.pdf.zip"
     }
   },
-  "generated_at": "2026-12-05T06:40:04Z",
+  "generated_at": "2026-12-05T12:40:04Z",
   "window_days": 30
 }
