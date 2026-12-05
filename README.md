@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-05 13:46:43 (UTC)</th>
+        <th colspan=4>2026-12-05 14:19:08 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,9 +187,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 119 | 1047 | 3686 | 43805 |
+| **:link: URLs** | 120 | 1048 | 3687 | 43806 |
 | **:globe_with_meridians: Domains** | 102 | 787 | 2743 | 37238 |
-| **:triangular_flag_on_post: IPs** | 11 | 252 | 1216 | 8747 |
+| **:triangular_flag_on_post: IPs** | 13 | 254 | 1218 | 8749 |
 | **:1234: SHA256** | 70 | 257 | 987 | 4029 |
 | **:1234: MD5** | 0 | 47 | 218 | 2101 |
 
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 26 | 759 | 2898 | 30707 |
+| **#phishing** | 28 | 761 | 2900 | 30709 |
 | **#Kimsuky** | 0 | 0 | 101 | 13404 |
 | **#DPRK** | 0 | 0 | 0 | 11687 |
 | **#malware** | 203 | 450 | 1544 | 5538 |
@@ -231,14 +231,14 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | :--- | :---: | :---: |
 | **#1** | [LandscapeThreat](https://x.com/LandscapeThreat) | 246 |
 | **#2** | [harugasumi](https://x.com/harugasumi) | 21 |
-| **#3** | [skocherhan](https://x.com/skocherhan) | 10 |
-| **#4** | [PhishStats](https://x.com/PhishStats) | 8 |
+| **#3** | [PhishStats](https://x.com/PhishStats) | 10 |
+| **#4** | [skocherhan](https://x.com/skocherhan) | 10 |
 | **#5** | [masaomi346](https://x.com/masaomi346) | 7 |
 | **#6** | [fbgwls245](https://x.com/fbgwls245) | 4 |
 | **#7** | [SquiblydooBlog](https://x.com/SquiblydooBlog) | 2 |
 | **#8** | [userlolxxl](https://x.com/userlolxxl) | 2 |
 | **#9** | [phishunt_io](https://x.com/phishunt_io) | 2 |
-| **#10** | [-](https://x.com/-) | 0 |
+| **#10** | [akaclandestine](https://x.com/akaclandestine) | 1 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
