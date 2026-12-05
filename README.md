@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-05 15:00:34 (UTC)</th>
+        <th colspan=4>2026-12-05 15:15:31 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 120 | 1048 | 3687 | 43806 |
-| **:globe_with_meridians: Domains** | 102 | 787 | 2743 | 37238 |
-| **:triangular_flag_on_post: IPs** | 12 | 253 | 1217 | 8748 |
-| **:1234: SHA256** | 70 | 257 | 987 | 4029 |
+| **:link: URLs** | 127 | 1055 | 3694 | 43813 |
+| **:globe_with_meridians: Domains** | 106 | 791 | 2747 | 37242 |
+| **:triangular_flag_on_post: IPs** | 13 | 254 | 1218 | 8749 |
+| **:1234: SHA256** | 71 | 258 | 988 | 4030 |
 | **:1234: MD5** | 0 | 47 | 218 | 2101 |
 
 </div>
@@ -207,10 +207,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#phishing** | 27 | 760 | 2899 | 30708 |
 | **#Kimsuky** | 0 | 0 | 101 | 13404 |
 | **#DPRK** | 0 | 0 | 0 | 11687 |
-| **#malware** | 203 | 450 | 1544 | 5538 |
+| **#malware** | 216 | 463 | 1557 | 5551 |
 | **#scam** | 0 | 19 | 78 | 2114 |
 | **#C2** | 0 | 24 | 178 | 2100 |
-| **#ClickFix** | 0 | 32 | 456 | 1641 |
+| **#ClickFix** | 13 | 45 | 469 | 1654 |
 | **#APT** | 0 | 9 | 155 | 1512 |
 | **#ransomware** | 0 | 2 | 49 | 683 |
 | **#opendir** | 0 | 6 | 18 | 673 |
@@ -231,14 +231,14 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | :--- | :---: | :---: |
 | **#1** | [LandscapeThreat](https://x.com/LandscapeThreat) | 246 |
 | **#2** | [harugasumi](https://x.com/harugasumi) | 21 |
-| **#3** | [skocherhan](https://x.com/skocherhan) | 10 |
-| **#4** | [PhishStats](https://x.com/PhishStats) | 9 |
-| **#5** | [masaomi346](https://x.com/masaomi346) | 7 |
-| **#6** | [fbgwls245](https://x.com/fbgwls245) | 4 |
-| **#7** | [SquiblydooBlog](https://x.com/SquiblydooBlog) | 2 |
-| **#8** | [userlolxxl](https://x.com/userlolxxl) | 2 |
-| **#9** | [phishunt_io](https://x.com/phishunt_io) | 2 |
-| **#10** | [akaclandestine](https://x.com/akaclandestine) | 1 |
+| **#3** | [Malwarehunterr](https://x.com/Malwarehunterr) | 13 |
+| **#4** | [skocherhan](https://x.com/skocherhan) | 10 |
+| **#5** | [PhishStats](https://x.com/PhishStats) | 9 |
+| **#6** | [masaomi346](https://x.com/masaomi346) | 7 |
+| **#7** | [fbgwls245](https://x.com/fbgwls245) | 4 |
+| **#8** | [SquiblydooBlog](https://x.com/SquiblydooBlog) | 2 |
+| **#9** | [userlolxxl](https://x.com/userlolxxl) | 2 |
+| **#10** | [phishunt_io](https://x.com/phishunt_io) | 2 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
