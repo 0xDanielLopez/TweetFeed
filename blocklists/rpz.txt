@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2404
-; Updated: 2026-12-05T01:15:34Z
+; Entries: 2405
+; Updated: 2026-12-05T01:30:35Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1796433334 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1796434235 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -4404,6 +4404,8 @@ ubbrobccheck20.cc CNAME .
 *.ubbrobccheck20.cc CNAME .
 ubuntulivepatch.com CNAME .
 *.ubuntulivepatch.com CNAME .
+ucnze366kjlfj36slyyx5kef3i0fokfe.lambda-url.ap-northeast-1.on.aws CNAME .
+*.ucnze366kjlfj36slyyx5kef3i0fokfe.lambda-url.ap-northeast-1.on.aws CNAME .
 ultimategrillhub.com CNAME .
 *.ultimategrillhub.com CNAME .
 ultra-proxied.ultra-cl-test.robcospa.com CNAME .
