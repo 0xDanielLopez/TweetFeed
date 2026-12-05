@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-05 09:45:36 (UTC)</th>
+        <th colspan=4>2026-12-05 10:00:38 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 12 | 959 | 3599 | 43718 |
-| **:globe_with_meridians: Domains** | 12 | 718 | 2675 | 37170 |
-| **:triangular_flag_on_post: IPs** | 1 | 264 | 1228 | 8759 |
-| **:1234: SHA256** | 2 | 188 | 918 | 3960 |
+| **:link: URLs** | 110 | 1057 | 3697 | 43816 |
+| **:globe_with_meridians: Domains** | 94 | 800 | 2757 | 37252 |
+| **:triangular_flag_on_post: IPs** | 10 | 273 | 1237 | 8768 |
+| **:1234: SHA256** | 68 | 254 | 984 | 4026 |
 | **:1234: MD5** | 0 | 47 | 218 | 2101 |
 
 </div>
@@ -204,10 +204,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 15 | 751 | 2890 | 30699 |
+| **#phishing** | 20 | 756 | 2895 | 30704 |
 | **#Kimsuky** | 0 | 0 | 101 | 13404 |
 | **#DPRK** | 0 | 0 | 0 | 11687 |
-| **#malware** | 3 | 250 | 1344 | 5338 |
+| **#malware** | 201 | 448 | 1542 | 5536 |
 | **#scam** | 0 | 19 | 78 | 2114 |
 | **#C2** | 0 | 24 | 178 | 2100 |
 | **#ClickFix** | 0 | 34 | 458 | 1643 |
@@ -229,12 +229,12 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [PhishStats](https://x.com/PhishStats) | 7 |
-| **#2** | [harugasumi](https://x.com/harugasumi) | 7 |
-| **#3** | [masaomi346](https://x.com/masaomi346) | 5 |
-| **#4** | [skocherhan](https://x.com/skocherhan) | 4 |
-| **#5** | [fbgwls245](https://x.com/fbgwls245) | 4 |
-| **#6** | [-](https://x.com/-) | 0 |
+| **#1** | [LandscapeThreat](https://x.com/LandscapeThreat) | 246 |
+| **#2** | [harugasumi](https://x.com/harugasumi) | 16 |
+| **#3** | [PhishStats](https://x.com/PhishStats) | 7 |
+| **#4** | [masaomi346](https://x.com/masaomi346) | 5 |
+| **#5** | [skocherhan](https://x.com/skocherhan) | 4 |
+| **#6** | [fbgwls245](https://x.com/fbgwls245) | 4 |
 | **#7** | [-](https://x.com/-) | 0 |
 | **#8** | [-](https://x.com/-) | 0 |
 | **#9** | [-](https://x.com/-) | 0 |

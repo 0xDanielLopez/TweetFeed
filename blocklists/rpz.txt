@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2419
-; Updated: 2026-12-05T07:00:36Z
+; Entries: 2497
+; Updated: 2026-12-05T10:00:37Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1796454036 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1796464837 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -564,6 +564,8 @@ api.magicrypt.org CNAME .
 *.api.magicrypt.org CNAME .
 api.mountmykey.com CNAME .
 *.api.mountmykey.com CNAME .
+api.rorun.org CNAME .
+*.api.rorun.org CNAME .
 api.shzhtxcz.com CNAME .
 *.api.shzhtxcz.com CNAME .
 api.v1techdomainsec.sbs CNAME .
@@ -946,6 +948,8 @@ artex.gunzi.me CNAME .
 *.artex.gunzi.me CNAME .
 asembia.mountmykey.com CNAME .
 *.asembia.mountmykey.com CNAME .
+asgamehub.com CNAME .
+*.asgamehub.com CNAME .
 ashwick.cc CNAME .
 *.ashwick.cc CNAME .
 asiannetmark.org CNAME .
@@ -1122,6 +1126,8 @@ blackfalconcorex.com CNAME .
 *.blackfalconcorex.com CNAME .
 bloonspace.com CNAME .
 *.bloonspace.com CNAME .
+bloxshade.vip CNAME .
+*.bloxshade.vip CNAME .
 blueprism.mountmykey.com CNAME .
 *.blueprism.mountmykey.com CNAME .
 bluerocksfinance.live CNAME .
@@ -1376,6 +1382,8 @@ cloudflare2protection.com CNAME .
 *.cloudflare2protection.com CNAME .
 cloudmeetly.org CNAME .
 *.cloudmeetly.org CNAME .
+cloudvault-app.com CNAME .
+*.cloudvault-app.com CNAME .
 clubatlantico-jp.com CNAME .
 *.clubatlantico-jp.com CNAME .
 clusterbeacon.cc CNAME .
@@ -1502,6 +1510,8 @@ customer-paypal-services.com CNAME .
 *.customer-paypal-services.com CNAME .
 cx-rat-v2-dpyshdh12b1m.edgeone.dev CNAME .
 *.cx-rat-v2-dpyshdh12b1m.edgeone.dev CNAME .
+cyberleakgta6.net CNAME .
+*.cyberleakgta6.net CNAME .
 cybersunshine-jp.com CNAME .
 *.cybersunshine-jp.com CNAME .
 cyclenetixsecure.com CNAME .
@@ -1586,6 +1596,8 @@ detan2go.firebaseapp.com CNAME .
 *.detan2go.firebaseapp.com CNAME .
 detan2go.web.app CNAME .
 *.detan2go.web.app CNAME .
+deutz-diagnose.de CNAME .
+*.deutz-diagnose.de CNAME .
 dev.sbphototours.com CNAME .
 *.dev.sbphototours.com CNAME .
 developdatum.com CNAME .
@@ -1762,6 +1774,8 @@ doocsf.nyc3.digitaloceanspaces.com CNAME .
 *.doocsf.nyc3.digitaloceanspaces.com CNAME .
 doraholdings-jp.com CNAME .
 *.doraholdings-jp.com CNAME .
+dordola.com CNAME .
+*.dordola.com CNAME .
 doucuments.sbs CNAME .
 *.doucuments.sbs CNAME .
 download-6zk.pages.dev CNAME .
@@ -1814,6 +1828,8 @@ dwindledistribution.com CNAME .
 *.dwindledistribution.com CNAME .
 dxsw.cc CNAME .
 *.dxsw.cc CNAME .
+dychhm.com CNAME .
+*.dychhm.com CNAME .
 dynavax.mountmykey.com CNAME .
 *.dynavax.mountmykey.com CNAME .
 e1vfaomn3.onlinewebshop.net CNAME .
@@ -2114,6 +2130,10 @@ g8f9d.com CNAME .
 *.g8f9d.com CNAME .
 gamblingcrew-jp.com CNAME .
 *.gamblingcrew-jp.com CNAME .
+gamecopier.cc CNAME .
+*.gamecopier.cc CNAME .
+gamesec.live CNAME .
+*.gamesec.live CNAME .
 gamsterb.ink CNAME .
 *.gamsterb.ink CNAME .
 gayhrd.top CNAME .
@@ -2236,6 +2256,8 @@ gta6cloud.cc CNAME .
 *.gta6cloud.cc CNAME .
 gta6cloud.nexus CNAME .
 *.gta6cloud.nexus CNAME .
+gta6cloudplay.com CNAME .
+*.gta6cloudplay.com CNAME .
 gta6giveaway.fun CNAME .
 *.gta6giveaway.fun CNAME .
 gta6sol.xyz CNAME .
@@ -2258,6 +2280,8 @@ gunhub.life CNAME .
 *.gunhub.life CNAME .
 gwebportal.duckdns.org CNAME .
 *.gwebportal.duckdns.org CNAME .
+gwfl8lu4p9jhw.s3.ap-northeast-1.amazonaws.com CNAME .
+*.gwfl8lu4p9jhw.s3.ap-northeast-1.amazonaws.com CNAME .
 gylanthorvex.org CNAME .
 *.gylanthorvex.org CNAME .
 h6eosgn6e2lcqwczsp4ktgww3uhmaqyylk75exsnhityjn6pcbd57sqd.onion CNAME .
@@ -2356,6 +2380,8 @@ honestcaradvice.com CNAME .
 *.honestcaradvice.com CNAME .
 hor.kaitorinihon.jp CNAME .
 *.hor.kaitorinihon.jp CNAME .
+horizonlauncher.net CNAME .
+*.horizonlauncher.net CNAME .
 horizonly.cfd CNAME .
 *.horizonly.cfd CNAME .
 host-4001.com CNAME .
@@ -2604,6 +2630,8 @@ jun8821.ink CNAME .
 *.jun8821.ink CNAME .
 justsendtext.xyz CNAME .
 *.justsendtext.xyz CNAME .
+juyuankj99.com CNAME .
+*.juyuankj99.com CNAME .
 jvamost.club CNAME .
 *.jvamost.club CNAME .
 jvamost.health CNAME .
@@ -3042,6 +3070,8 @@ modernwatches-jp.com CNAME .
 *.modernwatches-jp.com CNAME .
 mofa-gov-np.donwloaad-file.org CNAME .
 *.mofa-gov-np.donwloaad-file.org CNAME .
+moggydaytrainer.com CNAME .
+*.moggydaytrainer.com CNAME .
 moments-notice.com CNAME .
 *.moments-notice.com CNAME .
 momentumfx.trade CNAME .
@@ -3106,8 +3136,40 @@ mubuai.net CNAME .
 *.mubuai.net CNAME .
 muchautomation-jp.com CNAME .
 *.muchautomation-jp.com CNAME .
+multiaccsroblox.icu CNAME .
+*.multiaccsroblox.icu CNAME .
+multiblox.pages.dev CNAME .
+*.multiblox.pages.dev CNAME .
+multifrost.cfd CNAME .
+*.multifrost.cfd CNAME .
+multihub.at CNAME .
+*.multihub.at CNAME .
 multimedia-penetration-gba-perry.trycloudflare.com CNAME .
 *.multimedia-penetration-gba-perry.trycloudflare.com CNAME .
+multiplay.at CNAME .
+*.multiplay.at CNAME .
+multirbx.at CNAME .
+*.multirbx.at CNAME .
+multirbx.foo CNAME .
+*.multirbx.foo CNAME .
+multirbx.pro CNAME .
+*.multirbx.pro CNAME .
+multirbxaccs.icu CNAME .
+*.multirbxaccs.icu CNAME .
+multiroblox.app CNAME .
+*.multiroblox.app CNAME .
+multiroblox.at CNAME .
+*.multiroblox.at CNAME .
+multiroblox.cc CNAME .
+*.multiroblox.cc CNAME .
+multiroblox.net CNAME .
+*.multiroblox.net CNAME .
+multiroblox.xyz CNAME .
+*.multiroblox.xyz CNAME .
+multirobls.net CNAME .
+*.multirobls.net CNAME .
+multitools.to CNAME .
+*.multitools.to CNAME .
 my-settings-google.com CNAME .
 *.my-settings-google.com CNAME .
 my.1-password.us.com CNAME .
@@ -3172,6 +3234,10 @@ netflix-abonnement.com CNAME .
 *.netflix-abonnement.com CNAME .
 netradyne.mountmykey.com CNAME .
 *.netradyne.mountmykey.com CNAME .
+new.corelabs.at CNAME .
+*.new.corelabs.at CNAME .
+new.corelabs.vg CNAME .
+*.new.corelabs.vg CNAME .
 newblackage.com CNAME .
 *.newblackage.com CNAME .
 newbooker.com CNAME .
@@ -3222,10 +3288,14 @@ nimbuskeep.com CNAME .
 *.nimbuskeep.com CNAME .
 nintendo-legal.com CNAME .
 *.nintendo-legal.com CNAME .
+njau4mnf7nk23u2pxp56pjibdu0lpvcl.lambda-url.ap-northeast-1.on.aws CNAME .
+*.njau4mnf7nk23u2pxp56pjibdu0lpvcl.lambda-url.ap-northeast-1.on.aws CNAME .
 njbestwin.com CNAME .
 *.njbestwin.com CNAME .
 nnmo57xxqhah6i2tydttlvjg7azar6ifek3odif2j5672mvhfq7ojnid.onion CNAME .
 *.nnmo57xxqhah6i2tydttlvjg7azar6ifek3odif2j5672mvhfq7ojnid.onion CNAME .
+nobrob.xyz CNAME .
+*.nobrob.xyz CNAME .
 node.elloryai.com CNAME .
 *.node.elloryai.com CNAME .
 nodvian.us CNAME .
@@ -3314,6 +3384,8 @@ ollama-ko.com CNAME .
 *.ollama-ko.com CNAME .
 omnicell.mountmykey.com CNAME .
 *.omnicell.mountmykey.com CNAME .
+omnirbx.cc CNAME .
+*.omnirbx.cc CNAME .
 onedrive.new-projctdocz.cfd CNAME .
 *.onedrive.new-projctdocz.cfd CNAME .
 onepagerviewu.com CNAME .
@@ -3432,6 +3504,8 @@ paypalsmm.shop CNAME .
 *.paypalsmm.shop CNAME .
 paypalverification.icu CNAME .
 *.paypalverification.icu CNAME .
+pctrainerhub.com CNAME .
+*.pctrainerhub.com CNAME .
 pdfclick.icu CNAME .
 *.pdfclick.icu CNAME .
 peakdevelopment-jp.com CNAME .
@@ -3720,6 +3794,62 @@ razberryjuichadndn-jp.com CNAME .
 *.razberryjuichadndn-jp.com CNAME .
 rbsg9jsad.com CNAME .
 *.rbsg9jsad.com CNAME .
+rbx.ac CNAME .
+*.rbx.ac CNAME .
+rbxcode.info CNAME .
+*.rbxcode.info CNAME .
+rbxdark.cc CNAME .
+*.rbxdark.cc CNAME .
+rbxdash.net CNAME .
+*.rbxdash.net CNAME .
+rbxexntesions.com CNAME .
+*.rbxexntesions.com CNAME .
+rbxextension.com CNAME .
+*.rbxextension.com CNAME .
+rbxflux.icu CNAME .
+*.rbxflux.icu CNAME .
+rbxgame.biz CNAME .
+*.rbxgame.biz CNAME .
+rbxhub.pro CNAME .
+*.rbxhub.pro CNAME .
+rbxmod.st CNAME .
+*.rbxmod.st CNAME .
+rbxmulti.app CNAME .
+*.rbxmulti.app CNAME .
+rbxmulti.at CNAME .
+*.rbxmulti.at CNAME .
+rbxmulti.fun CNAME .
+*.rbxmulti.fun CNAME .
+rbxmulti.guru CNAME .
+*.rbxmulti.guru CNAME .
+rbxmulti.me CNAME .
+*.rbxmulti.me CNAME .
+rbxmultiple.pro CNAME .
+*.rbxmultiple.pro CNAME .
+rbxmultiple.to CNAME .
+*.rbxmultiple.to CNAME .
+rbxnexus.com CNAME .
+*.rbxnexus.com CNAME .
+rbxnexus.net CNAME .
+*.rbxnexus.net CNAME .
+rbxnity.com CNAME .
+*.rbxnity.com CNAME .
+rbxnova.com CNAME .
+*.rbxnova.com CNAME .
+rbxrash.cc CNAME .
+*.rbxrash.cc CNAME .
+rbxroblox.net CNAME .
+*.rbxroblox.net CNAME .
+rbxshader.com CNAME .
+*.rbxshader.com CNAME .
+rbxss.cc CNAME .
+*.rbxss.cc CNAME .
+rbxswitch.com CNAME .
+*.rbxswitch.com CNAME .
+rbxtools.st CNAME .
+*.rbxtools.st CNAME .
+rbxtwice.xyz CNAME .
+*.rbxtwice.xyz CNAME .
 re-id-v3.com CNAME .
 *.re-id-v3.com CNAME .
 readcalm.net CNAME .
@@ -3798,14 +3928,36 @@ robin.osaqwe.asia CNAME .
 *.robin.osaqwe.asia CNAME .
 robiox.com.gr CNAME .
 *.robiox.com.gr CNAME .
+roblocl.pro CNAME .
+*.roblocl.pro CNAME .
+roblots.xyz CNAME .
+*.roblots.xyz CNAME .
+roblox-kit.com CNAME .
+*.roblox-kit.com CNAME .
+robloxmulti.com CNAME .
+*.robloxmulti.com CNAME .
+robloxmulti.pro CNAME .
+*.robloxmulti.pro CNAME .
 robloxrobloxrobloxrobloxrobloxrobloxrobloxrobloxrobloxrobloxrob.website CNAME .
 *.robloxrobloxrobloxrobloxrobloxrobloxrobloxrobloxrobloxrobloxrob.website CNAME .
+robloxteammate.com CNAME .
+*.robloxteammate.com CNAME .
+rodeep.io CNAME .
+*.rodeep.io CNAME .
 rojiko.com CNAME .
 *.rojiko.com CNAME .
+romulti.app CNAME .
+*.romulti.app CNAME .
+romulti.at CNAME .
+*.romulti.at CNAME .
+romulti.to CNAME .
+*.romulti.to CNAME .
 room-in.online CNAME .
 *.room-in.online CNAME .
 roro2016.linkpc.net CNAME .
 *.roro2016.linkpc.net CNAME .
+roshade.app CNAME .
+*.roshade.app CNAME .
 royal-wood-3c0d.julianosilvasantospiresrosa.workers.dev CNAME .
 *.royal-wood-3c0d.julianosilvasantospiresrosa.workers.dev CNAME .
 rpc.mevblocker.io CNAME .
@@ -4814,6 +4966,8 @@ zbxgana.com CNAME .
 *.zbxgana.com CNAME .
 zeframllc.com CNAME .
 *.zeframllc.com CNAME .
+zenith.guide CNAME .
+*.zenith.guide CNAME .
 zgrongbo.com CNAME .
 *.zgrongbo.com CNAME .
 zhengjianhuacs.win CNAME .
@@ -4824,6 +4978,8 @@ zhz-binance.com.cn CNAME .
 *.zhz-binance.com.cn CNAME .
 zm420.vip CNAME .
 *.zm420.vip CNAME .
+zmodrelay.com CNAME .
+*.zmodrelay.com CNAME .
 zobtep.com CNAME .
 *.zobtep.com CNAME .
 zoom-schedule-meeting.click CNAME .
