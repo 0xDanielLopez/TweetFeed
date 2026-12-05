@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2411
-; Updated: 2026-12-05T04:30:34Z
+; Entries: 2419
+; Updated: 2026-12-05T07:00:36Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1796445034 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1796454036 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -582,6 +582,8 @@ app-api.embervault.cc CNAME .
 *.app-api.embervault.cc CNAME .
 app-kleinanzeigen.de CNAME .
 *.app-kleinanzeigen.de CNAME .
+app-okx.net.cn CNAME .
+*.app-okx.net.cn CNAME .
 app-web-diwali.shop CNAME .
 *.app-web-diwali.shop CNAME .
 app.aes-pdf.com CNAME .
@@ -1252,6 +1254,8 @@ cb-woiuuasd.com CNAME .
 *.cb-woiuuasd.com CNAME .
 cbcgsil.asia CNAME .
 *.cbcgsil.asia CNAME .
+cc-okx.net.cn CNAME .
+*.cc-okx.net.cn CNAME .
 cc-okx.sh.cn CNAME .
 *.cc-okx.sh.cn CNAME .
 cctv-update.top CNAME .
@@ -2574,6 +2578,8 @@ joinzoommeeting.online CNAME .
 *.joinzoommeeting.online CNAME .
 jollyphonics-jp.com CNAME .
 *.jollyphonics-jp.com CNAME .
+jondymuesuc.com CNAME .
+*.jondymuesuc.com CNAME .
 jonesroadbeayut.shop CNAME .
 *.jonesroadbeayut.shop CNAME .
 jonwrtjdynw.com CNAME .
@@ -3024,6 +3030,8 @@ mitchell.mountmykey.com CNAME .
 *.mitchell.mountmykey.com CNAME .
 mitwjnxqvkf.net CNAME .
 *.mitwjnxqvkf.net CNAME .
+mitxcqvwnhj.com CNAME .
+*.mitxcqvwnhj.com CNAME .
 mivorantul.com CNAME .
 *.mivorantul.com CNAME .
 mnyhde.sbs CNAME .
@@ -3952,6 +3960,8 @@ server.vietnam852.com CNAME .
 *.server.vietnam852.com CNAME .
 sesadisepectaculos.com CNAME .
 *.sesadisepectaculos.com CNAME .
+setappdlw.bdcqqm.cn CNAME .
+*.setappdlw.bdcqqm.cn CNAME .
 settingsmap.online CNAME .
 *.settingsmap.online CNAME .
 setupkeyms.live CNAME .
@@ -4600,6 +4610,8 @@ web-exodea-io.pineapple.page CNAME .
 *.web-exodea-io.pineapple.page CNAME .
 web-keplr.com CNAME .
 *.web-keplr.com CNAME .
+web-okx.com CNAME .
+*.web-okx.com CNAME .
 web-production-ea392.up.railway.app CNAME .
 *.web-production-ea392.up.railway.app CNAME .
 web04.us.com CNAME .
@@ -4628,6 +4640,8 @@ webshell.lol CNAME .
 *.webshell.lol CNAME .
 weedstealer.xyz CNAME .
 *.weedstealer.xyz CNAME .
+weex-okx.com.cn CNAME .
+*.weex-okx.com.cn CNAME .
 weissachinterview.com CNAME .
 *.weissachinterview.com CNAME .
 wekash.net CNAME .
@@ -4806,6 +4820,8 @@ zhengjianhuacs.win CNAME .
 *.zhengjianhuacs.win CNAME .
 zhv8.com CNAME .
 *.zhv8.com CNAME .
+zhz-binance.com.cn CNAME .
+*.zhz-binance.com.cn CNAME .
 zm420.vip CNAME .
 *.zm420.vip CNAME .
 zobtep.com CNAME .
