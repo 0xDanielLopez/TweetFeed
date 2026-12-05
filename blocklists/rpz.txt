@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2504
-; Updated: 2026-12-05T13:15:33Z
+; Entries: 2503
+; Updated: 2026-12-05T13:45:33Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1796476533 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1796478333 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -3974,8 +3974,6 @@ roshade.app CNAME .
 *.roshade.app CNAME .
 royal-wood-3c0d.julianosilvasantospiresrosa.workers.dev CNAME .
 *.royal-wood-3c0d.julianosilvasantospiresrosa.workers.dev CNAME .
-rpc.mevblocker.io CNAME .
-*.rpc.mevblocker.io CNAME .
 rs65zqkvi62fla3od5ajifrite0gmkgs.lambda-url.ap-northeast-3.on.aws CNAME .
 *.rs65zqkvi62fla3od5ajifrite0gmkgs.lambda-url.ap-northeast-3.on.aws CNAME .
 rsg63gpp.s3.us-east-2.amazonaws.com CNAME .

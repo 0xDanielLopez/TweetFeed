@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-05T13:30:42Z",
+ "generated_at": "2026-12-05T13:46:06Z",
  "pipeline": {
   "interval_seconds": 900,
   "stale_after_seconds": 1800
@@ -17,7 +17,7 @@
   "total": 63,
   "hashtag": 33,
   "account": 30,
-  "rows_last_24h": 535,
+  "rows_last_24h": 534,
   "dead_after_seconds": {
    "account": 2592000,
    "hashtag": null
@@ -470,7 +470,7 @@
   "today.csv": {
    "kind": "tick",
    "path": "today.csv",
-   "updated_at": "2026-12-05T13:30:42Z",
+   "updated_at": "2026-12-05T13:46:06Z",
    "interval_seconds": 900,
    "stale_after_seconds": 1800,
    "window": "today",
@@ -482,11 +482,11 @@
   "week.csv": {
    "kind": "tick",
    "path": "week.csv",
-   "updated_at": "2026-12-05T13:30:42Z",
+   "updated_at": "2026-12-05T13:46:06Z",
    "interval_seconds": 900,
    "stale_after_seconds": 1800,
    "window": "week",
-   "rows": 2454,
+   "rows": 2453,
    "first_row": "2026-11-29 00:04:01",
    "last_row": "2026-12-05 13:02:08",
    "data_stale_after_seconds": 28800
@@ -494,11 +494,11 @@
   "month.csv": {
    "kind": "tick",
    "path": "month.csv",
-   "updated_at": "2026-12-05T13:30:42Z",
+   "updated_at": "2026-12-05T13:46:06Z",
    "interval_seconds": 900,
    "stale_after_seconds": 1800,
    "window": "month",
-   "rows": 8916,
+   "rows": 8915,
    "first_row": "2026-11-05 01:11:40",
    "last_row": "2026-12-05 13:02:08",
    "data_stale_after_seconds": 28800
@@ -506,11 +506,11 @@
   "year.csv": {
    "kind": "tick",
    "path": "year.csv",
-   "updated_at": "2026-12-05T13:30:42Z",
+   "updated_at": "2026-12-05T13:46:06Z",
    "interval_seconds": 900,
    "stale_after_seconds": 1800,
    "window": "year",
-   "rows": 95986,
+   "rows": 95985,
    "first_row": "2025-12-06 00:10:57",
    "last_row": "2026-12-05 13:02:08",
    "data_stale_after_seconds": 28800
@@ -518,49 +518,49 @@
   "rss.xml": {
    "kind": "tick",
    "path": "rss.xml",
-   "updated_at": "2026-12-05T13:30:42Z",
+   "updated_at": "2026-12-05T13:46:06Z",
    "interval_seconds": 900,
    "stale_after_seconds": 1800
   },
   "counts.json": {
    "kind": "tick",
    "path": "counts.json",
-   "updated_at": "2026-12-05T13:30:42Z",
+   "updated_at": "2026-12-05T13:46:06Z",
    "interval_seconds": 900,
    "stale_after_seconds": 1800
   },
   "contributors.json": {
    "kind": "tick",
    "path": "contributors.json",
-   "updated_at": "2026-12-05T13:30:42Z",
+   "updated_at": "2026-12-05T13:46:06Z",
    "interval_seconds": 900,
    "stale_after_seconds": 1800
   },
   "misp": {
    "kind": "tick",
    "path": "misp/",
-   "updated_at": "2026-12-05T13:30:42Z",
+   "updated_at": "2026-12-05T13:46:06Z",
    "interval_seconds": 900,
    "stale_after_seconds": 1800
   },
   "stix": {
    "kind": "tick",
    "path": "stix/",
-   "updated_at": "2026-12-05T13:30:42Z",
+   "updated_at": "2026-12-05T13:46:06Z",
    "interval_seconds": 900,
    "stale_after_seconds": 1800
   },
   "blocklists": {
    "kind": "tick",
    "path": "blocklists/",
-   "updated_at": "2026-12-05T13:30:42Z",
+   "updated_at": "2026-12-05T13:46:06Z",
    "interval_seconds": 900,
    "stale_after_seconds": 1800
   },
   "exclusive.csv": {
    "kind": "tick",
    "path": "exclusive.csv",
-   "updated_at": "2026-12-05T13:30:42Z",
+   "updated_at": "2026-12-05T13:46:06Z",
    "interval_seconds": 900,
    "stale_after_seconds": 1800,
    "note": "30-day rows not listed by URLhaus, ThreatFox, MalwareBazaar, USOM or IPsum as of the last cross-check"
@@ -568,7 +568,7 @@
   "lookup": {
    "kind": "own-clock",
    "path": "lookup/",
-   "updated_at": "2026-12-05T13:30:34Z",
+   "updated_at": "2026-12-05T13:45:33Z",
    "interval_seconds": 900,
    "stale_after_seconds": 2700,
    "shards": 256
@@ -576,14 +576,14 @@
   "trends.json": {
    "kind": "own-clock",
    "path": "trends.json",
-   "updated_at": "2026-12-05T13:30:36Z",
+   "updated_at": "2026-12-05T13:45:34Z",
    "interval_seconds": 900,
    "stale_after_seconds": 2700
   },
   "archive": {
    "kind": "change-driven",
    "path": "archive/",
-   "updated_at": "2026-12-05T00:01:27Z",
+   "updated_at": "2026-12-05T13:46:04Z",
    "interval_seconds": 900,
    "stale_after_seconds": null,
    "note": "generated_at moves only when the archive corpus changes (at most daily); pipeline freshness is the signal"
@@ -598,7 +598,7 @@
   "ipmeta.json": {
    "kind": "own-clock",
    "path": "ipmeta.json",
-   "updated_at": "2026-12-05T07:35:05Z",
+   "updated_at": "2026-12-05T13:35:08Z",
    "interval_seconds": 21600,
    "stale_after_seconds": 27000
   },
