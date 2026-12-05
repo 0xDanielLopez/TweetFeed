@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-05 01:00:37 (UTC)</th>
+        <th colspan=4>2026-12-05 01:15:34 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,8 +187,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 2 | 940 | 3580 | 43699 |
-| **:globe_with_meridians: Domains** | 2 | 700 | 2657 | 37152 |
+| **:link: URLs** | 4 | 942 | 3582 | 43701 |
+| **:globe_with_meridians: Domains** | 4 | 702 | 2659 | 37154 |
 | **:triangular_flag_on_post: IPs** | 0 | 262 | 1226 | 8757 |
 | **:1234: SHA256** | 1 | 186 | 916 | 3958 |
 | **:1234: MD5** | 0 | 47 | 218 | 2101 |
@@ -229,9 +229,9 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [masaomi346](https://x.com/masaomi346) | 3 |
-| **#2** | [PhishStats](https://x.com/PhishStats) | 2 |
-| **#3** | [-](https://x.com/-) | 0 |
+| **#1** | [harugasumi](https://x.com/harugasumi) | 4 |
+| **#2** | [masaomi346](https://x.com/masaomi346) | 3 |
+| **#3** | [PhishStats](https://x.com/PhishStats) | 2 |
 | **#4** | [-](https://x.com/-) | 0 |
 | **#5** | [-](https://x.com/-) | 0 |
 | **#6** | [-](https://x.com/-) | 0 |
