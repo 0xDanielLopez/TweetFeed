@@ -1,6 +1,10 @@
 {
-  "count": 5452,
+  "count": 5451,
   "dead_tweets": {
+    "2123505733123588277": {
+      "attempts": 1,
+      "last_attempt": "2026-12-05T00:40:03Z"
+    },
     "2125172475893817721": {
       "attempts": 2,
       "last_attempt": "2026-12-02T06:40:05Z"
@@ -627,6 +631,20 @@
       "tweet_id": "2118712287141797926",
       "type": "sha256",
       "value": "088d77b1d97eac2cf02bbec6be3116959463814de74478417811936d09ba1940"
+    },
+    "089ff8628d2b8018fc246edb42535377a9a2d9485b7a11c7464239df6f68e7f9": {
+      "confidence": 0.55,
+      "date": "2026-12-04 20:44:18",
+      "enriched_at": "2026-12-05T00:40:03Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "VHDX disk image 'Invitation.vhdx' seen from China containing a malicious LNK shortcut posing as an embassy lunch invitation.",
+      "threat_type": "malware",
+      "tweet_id": "2128953565758554412",
+      "type": "sha256",
+      "value": "089ff8628d2b8018fc246edb42535377a9a2d9485b7a11c7464239df6f68e7f9"
     },
     "091d6ebdde83dd9e103248f2ee1cd4a735f1780b73bd2a2fb2fd9f5c3a6499c0": {
       "confidence": 0.35,
@@ -8130,6 +8148,24 @@
       "type": "ip",
       "value": "170.168.61.117"
     },
+    "170.205.28.162": {
+      "confidence": 0.85,
+      "date": "2026-12-04 20:02:13",
+      "enriched_at": "2026-12-05T00:40:03Z",
+      "family": "Trigram",
+      "suggested_tags": [
+        "clickfix",
+        "kimsuky",
+        "dprk",
+        "apt",
+        "malware"
+      ],
+      "summary": "Updated Trigram DPRK ClickFix kit linked to Kimsuky: fake Web3 recruiting sites trick developers into pasting clipboard-swapped curl commands; two new servers found.",
+      "threat_type": "malware",
+      "tweet_id": "2128942972628861156",
+      "type": "url",
+      "value": "http://170.205.28.162"
+    },
     "170.205.28.251": {
       "confidence": 0.55,
       "date": "2026-11-08 19:12:22",
@@ -14017,34 +14053,6 @@
       "type": "url",
       "value": "http://212.118.41.197"
     },
-    "212.80.205.63": {
-      "confidence": 0.55,
-      "date": "2026-11-04 21:24:06",
-      "enriched_at": "2026-11-05T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Bank-themed ZIP (Rabo-Bank_TXN) hosted on Dropbox, with a secondary payload Kx.ocx fetched from 212.80.205.63:8782; seen from Germany.",
-      "threat_type": "malware",
-      "tweet_id": "2118091943913693474",
-      "type": "ip",
-      "value": "212.80.205.63"
-    },
-    "212.80.205.63:8782/kx.ocx": {
-      "confidence": 0.55,
-      "date": "2026-11-04 21:24:06",
-      "enriched_at": "2026-11-05T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Bank-themed ZIP (Rabo-Bank_TXN) hosted on Dropbox, with a secondary payload Kx.ocx fetched from 212.80.205.63:8782; seen from Germany.",
-      "threat_type": "malware",
-      "tweet_id": "2118091943913693474",
-      "type": "url",
-      "value": "http://212.80.205.63:8782/Kx.ocx"
-    },
     "212.80.25.62": {
       "confidence": 0.6,
       "date": "2026-12-01 01:17:20",
@@ -14234,6 +14242,22 @@
       "tweet_id": "2118710360152711333",
       "type": "sha256",
       "value": "216fb7587c27745b4325b0ba14b20f0fdc45ff485de9030018364710d96fedc2"
+    },
+    "217.15.164.147": {
+      "confidence": 0.75,
+      "date": "2026-12-04 20:33:17",
+      "enriched_at": "2026-12-05T00:40:03Z",
+      "family": "CJDoor",
+      "suggested_tags": [
+        "malware",
+        "trojan",
+        "apt"
+      ],
+      "summary": "JPCERT/CC reported CJDoor, a Linux backdoor for 64-bit MIPS devices linked to UAT-7810 and LapDogs ORB, using a cjdns overlay network instead of conventional C2.",
+      "threat_type": "malware",
+      "tweet_id": "2128950791020957862",
+      "type": "ip",
+      "value": "217.15.164.147"
     },
     "217.151.99.216": {
       "confidence": 0.85,
@@ -14548,6 +14572,24 @@
       "tweet_id": "2128818975261983081",
       "type": "ip",
       "value": "23.1.3.2"
+    },
+    "23.137.104.210": {
+      "confidence": 0.85,
+      "date": "2026-12-04 20:02:13",
+      "enriched_at": "2026-12-05T00:40:03Z",
+      "family": "Trigram",
+      "suggested_tags": [
+        "clickfix",
+        "kimsuky",
+        "dprk",
+        "apt",
+        "malware"
+      ],
+      "summary": "Updated Trigram DPRK ClickFix kit linked to Kimsuky: fake Web3 recruiting sites trick developers into pasting clipboard-swapped curl commands; two new servers found.",
+      "threat_type": "malware",
+      "tweet_id": "2128942972628861156",
+      "type": "url",
+      "value": "http://23.137.104.210"
     },
     "23.227.38.71": {
       "confidence": 0.93,
@@ -15462,34 +15504,6 @@
       "tweet_id": "2122041644115480921",
       "type": "md5",
       "value": "2a1e75ae91d37161870ccadb27916f95"
-    },
-    "2a773196601437c7721f8ba78527d028658d19cdd4cec40bdd68993640b5e2ba": {
-      "confidence": 0.4,
-      "date": "2026-11-04 22:33:48",
-      "enriched_at": "2026-11-05T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious ZIP sample titled as a meeting minutes document ('2\ucc28 \uc774\uc7a5\ubbf8\ud305 \ud68c\uc758\ub0b4\uc6a9') seen from South Korea, submitted to MalwareBazaar.",
-      "threat_type": "malware",
-      "tweet_id": "2118109487013765221",
-      "type": "sha256",
-      "value": "2a773196601437c7721f8ba78527d028658d19cdd4cec40bdd68993640b5e2ba"
-    },
-    "2a7afb187157a4052e5b9797d1d1c7ee807b2edeffef076a08b20b12e3dcf317": {
-      "confidence": 0.6,
-      "date": "2026-11-04 20:20:36",
-      "enriched_at": "2026-11-05T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "ZIP with batch launcher, LuaJIT runtime and obfuscated Lua script; persistence via scheduled tasks impersonating CCleaner and Office ClickToRun.",
-      "threat_type": "malware",
-      "tweet_id": "2118075962327969875",
-      "type": "sha256",
-      "value": "2a7afb187157a4052e5b9797d1d1c7ee807b2edeffef076a08b20b12e3dcf317"
     },
     "2a901929de2a469751cad2d00b07ddd24e5b57f87141f553027712205a53a7e3": {
       "confidence": 0.45,
@@ -16637,20 +16651,6 @@
       "type": "sha256",
       "value": "3193298f95a62987b99628e34dd14c2b234cdb6e558fc6cb1abb1c184908eec6"
     },
-    "3224697e7b2ef43ceb1dc1a1d494cd646136662c1baeb6186d8d336a36ce86f4": {
-      "confidence": 0.45,
-      "date": "2026-11-04 19:24:03",
-      "enriched_at": "2026-11-05T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious ZIP posing as a charitable assistance recipient questionnaire, linked to somee.com source domain and docsmanagement.endl.site domain.",
-      "threat_type": "malware",
-      "tweet_id": "2118061732492894462",
-      "type": "sha256",
-      "value": "3224697e7b2ef43ceb1dc1a1d494cd646136662c1baeb6186d8d336a36ce86f4"
-    },
     "324911d9f045eaca8fc5ee292e75416e9f9af91f2833245600926ef0bea8edc6": {
       "confidence": 0.85,
       "date": "2026-12-04 11:38:46",
@@ -17566,20 +17566,6 @@
       "type": "url",
       "value": "http://38.22.89.117"
     },
-    "38.244.132.48": {
-      "confidence": 0.5,
-      "date": "2026-11-04 23:11:58",
-      "enriched_at": "2026-11-05T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "HTML script redirects victims via a search-ms style URL to an SMB share on 38.244.132.48 (iran_scenarios) using an Iran Crisis lure; part 2 of a thread.",
-      "threat_type": "malware",
-      "tweet_id": "2118119092171530437",
-      "type": "ip",
-      "value": "38.244.132.48"
-    },
     "38.39.30.151": {
       "confidence": 0.5,
       "date": "2026-11-30 15:51:54",
@@ -17858,6 +17844,20 @@
       "tweet_id": "2120997852339961914",
       "type": "sha256",
       "value": "398734fdf3782026cdc15b49cf70363064f0a129ebbf0e757e6405216f8a4fdf"
+    },
+    "399ae62af2b32aad831bf96775835856103c4115cbdbb9f21f1e655b4b5761e7": {
+      "confidence": 0.3,
+      "date": "2026-12-04 19:15:18",
+      "enriched_at": "2026-12-05T00:40:03Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "MalwareBazaar sample shared as one of several related samples; no family or context provided.",
+      "threat_type": "malware",
+      "tweet_id": "2128931166660988992",
+      "type": "sha256",
+      "value": "399ae62af2b32aad831bf96775835856103c4115cbdbb9f21f1e655b4b5761e7"
     },
     "399cc61557f427e3e2712b5a2207dd4aadba90914f56563edc6dec61248cb15b": {
       "confidence": 0.6,
@@ -19348,6 +19348,21 @@
       "tweet_id": "2120168282036883732",
       "type": "url",
       "value": "http://45.148.244.75"
+    },
+    "45.149.153.5": {
+      "confidence": 0.65,
+      "date": "2026-12-04 18:26:09",
+      "enriched_at": "2026-12-05T00:40:03Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "malware"
+      ],
+      "summary": "Obfuscated JavaScript 'Or\u00e7amento.pdf.js' seen from Brazil, communicating with a DuckDNS C2 domain and IP.",
+      "threat_type": "c2",
+      "tweet_id": "2128918796228309493",
+      "type": "url",
+      "value": "http://45.149.153.5"
     },
     "45.150.10.89": {
       "confidence": 0.85,
@@ -22339,6 +22354,20 @@
       "type": "ip",
       "value": "5.253.28.160"
     },
+    "5.253.86.163": {
+      "confidence": 0.3,
+      "date": "2026-12-04 19:04:45",
+      "enriched_at": "2026-12-05T00:40:03Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "IP address listed on URLhaus flagged for review; no context on the malware or activity involved.",
+      "threat_type": "malware",
+      "tweet_id": "2128928512547676421",
+      "type": "ip",
+      "value": "5.253.86.163"
+    },
     "5.39.253.206": {
       "confidence": 0.75,
       "date": "2026-12-04 17:02:33",
@@ -22887,6 +22916,21 @@
       "tweet_id": "2122253163453661689",
       "type": "sha256",
       "value": "557cf95c92e71251ff02ae876b25d0e80e67ad61b08b3f18543edaf9cb52c3f3"
+    },
+    "55c94013769e3eb809ff76bdb35482c1971d1e3442dd6d81865da8cca13c8b46": {
+      "confidence": 0.7,
+      "date": "2026-11-12 15:26:00",
+      "enriched_at": "2026-12-05T00:40:03Z",
+      "family": "SideCopy",
+      "suggested_tags": [
+        "apt",
+        "malware"
+      ],
+      "summary": "SideCopy APT infrastructure and sample hash reported, associated with cyber espionage activity.",
+      "threat_type": "malware",
+      "tweet_id": "2120900927733256399",
+      "type": "sha256",
+      "value": "55c94013769e3eb809ff76bdb35482c1971d1e3442dd6d81865da8cca13c8b46"
     },
     "55e7909c346b43870512988da1c3a911": {
       "confidence": 0.4,
@@ -25400,20 +25444,6 @@
       "tweet_id": "2121895776230019383",
       "type": "sha256",
       "value": "6f4ccc1718eddb12fab554f0c19e908f0486fd734bb02c706534ad92860d5df2"
-    },
-    "6f5519e8ec9d99082f1175e3446453bb534b4248dbc3e387f79ac5dd1b40497b": {
-      "confidence": 0.55,
-      "date": "2026-11-04 21:24:06",
-      "enriched_at": "2026-11-05T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Bank-themed ZIP (Rabo-Bank_TXN) hosted on Dropbox, with a secondary payload Kx.ocx fetched from 212.80.205.63:8782; seen from Germany.",
-      "threat_type": "malware",
-      "tweet_id": "2118091943913693474",
-      "type": "sha256",
-      "value": "6f5519e8ec9d99082f1175e3446453bb534b4248dbc3e387f79ac5dd1b40497b"
     },
     "6f58f42bcfd03cc945ab9ecc2584acc5d60a88596a02812c5b198884705dd4bc": {
       "confidence": 0.5,
@@ -27974,20 +28004,6 @@
       "type": "sha256",
       "value": "810739de52d83995aa408c670068395c8b51f302bfd556cf564040fd19fb75fd"
     },
-    "8192e5a5149d984f6dbe31ef41b5a4ff480828004aa016f0bc2408908bf79889": {
-      "confidence": 0.4,
-      "date": "2026-11-04 20:33:24",
-      "enriched_at": "2026-11-05T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious ZIP with ASEAN Summit bilateral meeting delegate-list lure, submitted to MalwareBazaar; likely targeted espionage-style lure.",
-      "threat_type": "malware",
-      "tweet_id": "2118079184887230826",
-      "type": "sha256",
-      "value": "8192e5a5149d984f6dbe31ef41b5a4ff480828004aa016f0bc2408908bf79889"
-    },
     "81a0aa400193e5bdfda7aeed753a6a8b4a65cd63dd2d23941deab60ea811e36d": {
       "confidence": 0.3,
       "date": "2026-11-08 09:23:02",
@@ -29290,6 +29306,22 @@
       "tweet_id": "2128790471891698022",
       "type": "md5",
       "value": "8b60a2ba5b6a3a4a4d7b45a998a8d8fb"
+    },
+    "8b6fbd95f229398bffcd49b23d95326dfc6c3a42ed18a667f7a64ba88e8eefa8": {
+      "confidence": 0.8,
+      "date": "2026-12-04 23:22:45",
+      "enriched_at": "2026-12-05T00:40:03Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "malware",
+        "phishing"
+      ],
+      "summary": "Android malware disguised as the Japanese My Number Portal app, distributed via a phishing site; sample hash reported on VirusTotal.",
+      "threat_type": "malware",
+      "tweet_id": "2128993440453345706",
+      "type": "sha256",
+      "value": "8b6fbd95f229398bffcd49b23d95326dfc6c3a42ed18a667f7a64ba88e8eefa8"
     },
     "8b90a534c103141c76bb9a35bd23b89393b17660801d1316569ed7b98e2c1900": {
       "confidence": 0.85,
@@ -33943,6 +33975,20 @@
       "type": "domain",
       "value": "allegrolokalnie.id-vjfh8fh2f.rest"
     },
+    "allegrolokalnie.jesienne-okazj385389.cfd": {
+      "confidence": 0.9,
+      "date": "2026-12-04 20:03:16",
+      "enriched_at": "2026-12-05T00:40:03Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site impersonating Allegro Lokalnie (Polish marketplace) behind Cloudflare, reported by PhishStats.",
+      "threat_type": "phishing",
+      "tweet_id": "2128943236966170777",
+      "type": "domain",
+      "value": "allegrolokalnie.jesienne-okazj385389.cfd"
+    },
     "allegrolokalnie.oferta-4902.sbs": {
       "confidence": 0.85,
       "date": "2026-11-30 04:56:19",
@@ -33956,6 +34002,20 @@
       "tweet_id": "2127265443417395673",
       "type": "domain",
       "value": "allegrolokalnie.oferta-4902.sbs"
+    },
+    "allegrolokalnie.oferty.lat": {
+      "confidence": 0.9,
+      "date": "2026-12-05 00:02:22",
+      "enriched_at": "2026-12-05T00:40:03Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site impersonating Allegro Lokalnie (Polish marketplace) hosted behind Cloudflare, reported by PhishStats.",
+      "threat_type": "phishing",
+      "tweet_id": "2129003410334867550",
+      "type": "domain",
+      "value": "allegrolokalnie.oferty.lat"
     },
     "allegrolokalnie.oplackoszyk.sbs": {
       "confidence": 0.85,
@@ -40003,6 +40063,20 @@
       "type": "sha256",
       "value": "bf2c44a1e21614c84bc0624201e27d763bf9487bec306c5feaed7f654bf4add6"
     },
+    "bf31cc174881a28dfdefadcdd5e62309db0fe157839460d5db7d11f59fed3022": {
+      "confidence": 0.5,
+      "date": "2026-12-04 18:50:10",
+      "enriched_at": "2026-12-05T00:40:03Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Sample hash shared with a Monero wallet address, suggesting a cryptominer; recommendation is to monitor the wallet and block transactions.",
+      "threat_type": "malware",
+      "tweet_id": "2128924842304893220",
+      "type": "sha256",
+      "value": "bf31cc174881a28dfdefadcdd5e62309db0fe157839460d5db7d11f59fed3022"
+    },
     "bf8fc3ecd564ef8bb015f304519cf625": {
       "confidence": 0.85,
       "date": "2026-11-05 12:02:02",
@@ -41482,20 +41556,6 @@
       "type": "sha256",
       "value": "c1398d51bfdd20e375cbc6f7931d8c996a174157b04286725b06486df2a3965b"
     },
-    "c2.staticbdfe.com": {
-      "confidence": 0.55,
-      "date": "2026-11-04 21:30:44",
-      "enriched_at": "2026-11-05T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "Suspicious web panel titled 'Control Panel' / 'Command Center' / 'Secure Access' on a c2-named subdomain, possibly a command-and-control interface.",
-      "threat_type": "c2",
-      "tweet_id": "2118093613850558629",
-      "type": "domain",
-      "value": "c2.staticbdfe.com"
-    },
     "c2614f12739a63b612267f058cb3bc3e": {
       "confidence": 0.5,
       "date": "2026-11-15 18:58:48",
@@ -41510,22 +41570,6 @@
       "tweet_id": "2122041644115480921",
       "type": "md5",
       "value": "c2614f12739a63b612267f058cb3bc3e"
-    },
-    "c2d9e64344232464fa1255b23e45c5d85b3578c2ba0d148b1436fa00a7accc76": {
-      "confidence": 0.93,
-      "date": "2026-11-04 20:29:41",
-      "enriched_at": "2026-11-05T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "cryptoscam",
-        "phishing",
-        "scam"
-      ],
-      "summary": "Fake Trust Wallet site trastwallet.cam tricks users into connecting wallets; JS supports Trust Wallet, Phantom and OKX, scans balances and prepares transfers.",
-      "threat_type": "cryptoscam",
-      "tweet_id": "2118078249809162597",
-      "type": "sha256",
-      "value": "c2d9e64344232464fa1255b23e45c5d85b3578c2ba0d148b1436fa00a7accc76"
     },
     "c35ffe5adba05dfb17a7b969e47d175f66f7550140cc839abb53b34bd40416af": {
       "confidence": 0.6,
@@ -45140,22 +45184,6 @@
       "type": "domain",
       "value": "crimebay.im"
     },
-    "cruisemacauu-jp.com": {
-      "confidence": 0.8,
-      "date": "2026-11-04 22:38:40",
-      "enriched_at": "2026-11-05T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "android",
-        "malware"
-      ],
-      "summary": "Japanese phishing site cruisemacauu-jp.com impersonating Amazon distributes an Android malware sample.",
-      "threat_type": "phishing",
-      "tweet_id": "2118110711897567316",
-      "type": "domain",
-      "value": "cruisemacauu-jp.com"
-    },
     "crypto-blog.cfd": {
       "confidence": 0.9,
       "date": "2026-11-16 18:27:33",
@@ -45477,20 +45505,6 @@
       "type": "sha256",
       "value": "d0599edfb98dbc82dab92eb6322f53ef39e14aefe5abdb3d1b2ffdf0cf1b9ec5"
     },
-    "d08569427291a4ec1842a5d04833365fe537f82ebe603d496444693fa25fd365": {
-      "confidence": 0.65,
-      "date": "2026-11-04 19:19:15",
-      "enriched_at": "2026-11-05T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious LNK (RFP invitation lure) seen from Lebanon fetching a PowerShell payload, ScreenConnect installer and decoy HTA from im-quirky.com.",
-      "threat_type": "malware",
-      "tweet_id": "2118060524944384161",
-      "type": "sha256",
-      "value": "d08569427291a4ec1842a5d04833365fe537f82ebe603d496444693fa25fd365"
-    },
     "d0ecc8020e9c7e56270ff4c926b926e0a045ebe5bac7007dbff04b1ec9fd5800": {
       "confidence": 0.7,
       "date": "2026-11-26 18:12:18",
@@ -45718,18 +45732,6 @@
       "type": "sha256",
       "value": "d2d570b973851eac6a23633059fc48119c28ef312228722d3cc79cf5af40fe8a"
     },
-    "d35e469fb54c1b66f57785ae755fedea": {
-      "confidence": 0.1,
-      "date": "2026-11-04 21:47:24",
-      "enriched_at": "2026-11-05T00:40:03Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Bare MD5 hash posted with no context; threat type and family cannot be determined.",
-      "threat_type": "other",
-      "tweet_id": "2118097810054656507",
-      "type": "md5",
-      "value": "d35e469fb54c1b66f57785ae755fedea"
-    },
     "d35htktbyt7nxc.cloudfront.net": {
       "confidence": 0.8,
       "date": "2026-11-19 16:04:00",
@@ -45773,6 +45775,20 @@
       "tweet_id": "2128633578691149910",
       "type": "sha256",
       "value": "d3b7e58958bd19e5e874e677906ecc0b97c8df95b93fd1ea3e42c3b045fa5a4c"
+    },
+    "d3bb9c66599f7ddb41b2ef8e1d3aaa6dacaf00faacdb33360a193e1126266877": {
+      "confidence": 0.4,
+      "date": "2026-12-04 22:25:50",
+      "enriched_at": "2026-12-05T00:40:03Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Zip archive 'ProjectOverviewPack' submitted to MalwareBazaar; no family or further context provided.",
+      "threat_type": "malware",
+      "tweet_id": "2128979117332938947",
+      "type": "sha256",
+      "value": "d3bb9c66599f7ddb41b2ef8e1d3aaa6dacaf00faacdb33360a193e1126266877"
     },
     "d3e49dceb89a25f5da4ff0c42e996857": {
       "confidence": 0.8,
@@ -46464,6 +46480,20 @@
       "type": "url",
       "value": "https://dbcsb.com.my/s/"
     },
+    "dbe61f46bef0a4c5db5276f5822fa68e235e37bb6ed2ccc530eb0c4e9705c153": {
+      "confidence": 0.4,
+      "date": "2026-12-04 18:18:20",
+      "enriched_at": "2026-12-05T00:40:03Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Executable 'WindowsSystemService.exe' seen from Turkey on MalwareBazaar; no family identified.",
+      "threat_type": "malware",
+      "tweet_id": "2128916832186941760",
+      "type": "sha256",
+      "value": "dbe61f46bef0a4c5db5276f5822fa68e235e37bb6ed2ccc530eb0c4e9705c153"
+    },
     "dc490a82d9c8ead261733e668e30a81d8a60c04025305214f7062c0a1744efbf": {
       "confidence": 0.8,
       "date": "2026-12-04 11:45:07",
@@ -46492,22 +46522,6 @@
       "tweet_id": "2123389057967292648",
       "type": "sha256",
       "value": "dc5cbf67bd0444799954b9d65d03883680378b13e3fdccb466bc24f90bddd709"
-    },
-    "dc7295a605c3486350682d7bbb4dc391d5c30c047f02748bb2d914ecd8879749": {
-      "confidence": 0.8,
-      "date": "2026-11-04 22:38:40",
-      "enriched_at": "2026-11-05T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "android",
-        "malware"
-      ],
-      "summary": "Japanese phishing site cruisemacauu-jp.com impersonating Amazon distributes an Android malware sample.",
-      "threat_type": "phishing",
-      "tweet_id": "2118110711897567316",
-      "type": "sha256",
-      "value": "dc7295a605c3486350682d7bbb4dc391d5c30c047f02748bb2d914ecd8879749"
     },
     "dcbe4b02467481cf21dac779020d2bd46ec76303f71ba657f8674dd04ad52743": {
       "confidence": 0.75,
@@ -48349,34 +48363,6 @@
       "type": "domain",
       "value": "docurevealerantics.es"
     },
-    "docusign.alt3-doc3ea7-v2.sbs": {
-      "confidence": 0.9,
-      "date": "2026-11-04 19:40:59",
-      "enriched_at": "2026-11-05T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing email with password-protected PDF impersonating Google Drive; Microsoft OAuth link redirects to a DocuSign-themed domain on .sbs.",
-      "threat_type": "phishing",
-      "tweet_id": "2118065995097296981",
-      "type": "domain",
-      "value": "docusign.alt3-doc3ea7-v2.sbs"
-    },
-    "docusign.alt3-doc3ea7-v2.sbs/word/verify.workspace.php": {
-      "confidence": 0.9,
-      "date": "2026-11-04 19:40:59",
-      "enriched_at": "2026-11-05T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing email with password-protected PDF impersonating Google Drive; Microsoft OAuth link redirects to a DocuSign-themed domain on .sbs.",
-      "threat_type": "phishing",
-      "tweet_id": "2118065995097296981",
-      "type": "url",
-      "value": "http://docusign.alt3-doc3ea7-v2.sbs/word/verify.workspace.php"
-    },
     "docusign.nets2u.com": {
       "confidence": 0.9,
       "date": "2026-11-15 09:51:53",
@@ -49119,6 +49105,20 @@
       "tweet_id": "2127362660157247965",
       "type": "sha256",
       "value": "e0bbd001d74cc3e2e24737eb461f3bfd4ebd324a96ec39ff633475457f5cfaa1"
+    },
+    "e0fa5d6d5d7c7e6d0f47fafce80683a880a5d5ce329e1c772c2ae474a460f1f9": {
+      "confidence": 0.5,
+      "date": "2026-12-04 22:29:22",
+      "enriched_at": "2026-12-05T00:40:03Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious zip 'foto_paket' seen from Germany on MalwareBazaar, with a payload URL hosted on a pinggy tunneling domain.",
+      "threat_type": "malware",
+      "tweet_id": "2128980007162630527",
+      "type": "sha256",
+      "value": "e0fa5d6d5d7c7e6d0f47fafce80683a880a5d5ce329e1c772c2ae474a460f1f9"
     },
     "e16dd747d80343519a83d205191c9cb7d7169fb21453bb566981c91efd1d78ed": {
       "confidence": 0.4,
@@ -51614,6 +51614,20 @@
       "type": "sha256",
       "value": "f01a48c8331ab1b0f6be762e172d5469887190e526b87a90defff0c4d14f0365"
     },
+    "f05d33fd35e0192670b93f1748888b9c9f3538704aa75ada0949bfc132989873": {
+      "confidence": 0.5,
+      "date": "2026-12-04 20:39:33",
+      "enriched_at": "2026-12-05T00:40:03Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious LNK file disguised as a PDF ('FunnelBox API Integration') seen from the Netherlands on MalwareBazaar.",
+      "threat_type": "malware",
+      "tweet_id": "2128952367571734658",
+      "type": "sha256",
+      "value": "f05d33fd35e0192670b93f1748888b9c9f3538704aa75ada0949bfc132989873"
+    },
     "f06a3ae04fe8ee64bcdfd9d1a547800ccf69c9352fb754a3c271767d61831338": {
       "confidence": 0.7,
       "date": "2026-11-29 23:40:04",
@@ -52070,6 +52084,21 @@
       "type": "sha256",
       "value": "f668ba1e6f3bcb60f98e70609e2ee3d98623ef0b4c605b6a1c0e400826502010"
     },
+    "f69bb226a05e0703efa127d868487f1d1b712b9a8080717edbaf07b0473d5621": {
+      "confidence": 0.65,
+      "date": "2026-12-04 18:26:09",
+      "enriched_at": "2026-12-05T00:40:03Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "malware"
+      ],
+      "summary": "Obfuscated JavaScript 'Or\u00e7amento.pdf.js' seen from Brazil, communicating with a DuckDNS C2 domain and IP.",
+      "threat_type": "c2",
+      "tweet_id": "2128918796228309493",
+      "type": "sha256",
+      "value": "f69bb226a05e0703efa127d868487f1d1b712b9a8080717edbaf07b0473d5621"
+    },
     "f6ed37559bca28eff3379e4a87c36383e0b0913c058bf124a8b20d5ea975706d": {
       "confidence": 0.85,
       "date": "2026-11-27 11:33:16",
@@ -52157,34 +52186,6 @@
       "tweet_id": "2126279335862579296",
       "type": "sha256",
       "value": "f8626eb562d42fa42300198b92f4e42d173341c8ed7ab10c7af2ddc76a1e7174"
-    },
-    "f8766d1b3ae4db136b39e505992790b9954cfb758dcc33026962d470b1f70748": {
-      "confidence": 0.9,
-      "date": "2026-11-04 19:40:59",
-      "enriched_at": "2026-11-05T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing email with password-protected PDF impersonating Google Drive; Microsoft OAuth link redirects to a DocuSign-themed domain on .sbs.",
-      "threat_type": "phishing",
-      "tweet_id": "2118065995097296981",
-      "type": "sha256",
-      "value": "f8766d1b3ae4db136b39e505992790b9954cfb758dcc33026962d470b1f70748"
-    },
-    "f8adbea62ff58587267d39b04fbcd784df1886e9d8c1b212348a9d95d133f6c2": {
-      "confidence": 0.4,
-      "date": "2026-11-04 22:07:26",
-      "enriched_at": "2026-11-05T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious ZIP sample with Japanese lure about US-China summit and Trump administration North Korea policy, seen from Japan on MalwareBazaar.",
-      "threat_type": "malware",
-      "tweet_id": "2118102849905217995",
-      "type": "sha256",
-      "value": "f8adbea62ff58587267d39b04fbcd784df1886e9d8c1b212348a9d95d133f6c2"
     },
     "f8b49891d15a578e4de28fecf99d0d78db6b2c3da81cd51c931b8d128e60c187": {
       "confidence": 0.9,
@@ -57283,62 +57284,6 @@
       "type": "url",
       "value": "https://illtryanythingforayear.com/auth-web-client/f234ecdc9d171863"
     },
-    "im-quirky.com": {
-      "confidence": 0.65,
-      "date": "2026-11-04 19:19:15",
-      "enriched_at": "2026-11-05T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious LNK (RFP invitation lure) seen from Lebanon fetching a PowerShell payload, ScreenConnect installer and decoy HTA from im-quirky.com.",
-      "threat_type": "malware",
-      "tweet_id": "2118060524944384161",
-      "type": "domain",
-      "value": "im-quirky.com"
-    },
-    "im-quirky.com/csr/decoy_rfp.hta": {
-      "confidence": 0.65,
-      "date": "2026-11-04 19:19:15",
-      "enriched_at": "2026-11-05T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious LNK (RFP invitation lure) seen from Lebanon fetching a PowerShell payload, ScreenConnect installer and decoy HTA from im-quirky.com.",
-      "threat_type": "malware",
-      "tweet_id": "2118060524944384161",
-      "type": "url",
-      "value": "https://im-quirky.com/csr/decoy_rfp.hta"
-    },
-    "im-quirky.com/csr/payload.ps1": {
-      "confidence": 0.65,
-      "date": "2026-11-04 19:19:15",
-      "enriched_at": "2026-11-05T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious LNK (RFP invitation lure) seen from Lebanon fetching a PowerShell payload, ScreenConnect installer and decoy HTA from im-quirky.com.",
-      "threat_type": "malware",
-      "tweet_id": "2118060524944384161",
-      "type": "url",
-      "value": "https://im-quirky.com/csr/payload.ps1"
-    },
-    "im-quirky.com/csr/screenconnect-3025147.clientsetup.exe": {
-      "confidence": 0.65,
-      "date": "2026-11-04 19:19:15",
-      "enriched_at": "2026-11-05T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious LNK (RFP invitation lure) seen from Lebanon fetching a PowerShell payload, ScreenConnect installer and decoy HTA from im-quirky.com.",
-      "threat_type": "malware",
-      "tweet_id": "2118060524944384161",
-      "type": "url",
-      "value": "https://im-quirky.com/csr/ScreenConnect-3025147.ClientSetup.exe"
-    },
     "imanage.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -58525,6 +58470,34 @@
       "type": "domain",
       "value": "jiyyax.com"
     },
+    "jjcux-2a02-4780-c-85c7--1.run.pinggy-free.link": {
+      "confidence": 0.5,
+      "date": "2026-12-04 22:29:22",
+      "enriched_at": "2026-12-05T00:40:03Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious zip 'foto_paket' seen from Germany on MalwareBazaar, with a payload URL hosted on a pinggy tunneling domain.",
+      "threat_type": "malware",
+      "tweet_id": "2128980007162630527",
+      "type": "domain",
+      "value": "jjcux-2a02-4780-c-85c7--1.run.pinggy-free.link"
+    },
+    "jjcux-2a02-4780-c-85c7--1.run.pinggy-free.link/boot": {
+      "confidence": 0.5,
+      "date": "2026-12-04 22:29:22",
+      "enriched_at": "2026-12-05T00:40:03Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious zip 'foto_paket' seen from Germany on MalwareBazaar, with a payload URL hosted on a pinggy tunneling domain.",
+      "threat_type": "malware",
+      "tweet_id": "2128980007162630527",
+      "type": "url",
+      "value": "https://jjcux-2a02-4780-c-85c7--1.run.pinggy-free.link/boot"
+    },
     "jlrsyii.vu": {
       "confidence": 0.3,
       "date": "2026-12-03 21:54:37",
@@ -59431,6 +59404,21 @@
       "tweet_id": "2119738908653285839",
       "type": "domain",
       "value": "khtapes.com"
+    },
+    "kipo123.duckdns.org": {
+      "confidence": 0.65,
+      "date": "2026-12-04 18:26:09",
+      "enriched_at": "2026-12-05T00:40:03Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "malware"
+      ],
+      "summary": "Obfuscated JavaScript 'Or\u00e7amento.pdf.js' seen from Brazil, communicating with a DuckDNS C2 domain and IP.",
+      "threat_type": "c2",
+      "tweet_id": "2128918796228309493",
+      "type": "domain",
+      "value": "kipo123.duckdns.org"
     },
     "kitaslogistics.com": {
       "confidence": 0.8,
@@ -62990,6 +62978,20 @@
       "type": "domain",
       "value": "mooner.icu"
     },
+    "mooneygroup.it": {
+      "confidence": 0.7,
+      "date": "2026-12-04 19:41:48",
+      "enriched_at": "2026-12-05T00:40:03Z",
+      "family": null,
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "Ransom group 'h4x0r LAaB' claims Italian e-money and payments firm Mooney S.P.A. on its leak site.",
+      "threat_type": "ransomware",
+      "tweet_id": "2128937835541447149",
+      "type": "domain",
+      "value": "mooneygroup.it"
+    },
     "moooooooooooops.cv": {
       "confidence": 0.75,
       "date": "2026-11-24 09:25:54",
@@ -64115,6 +64117,22 @@
       "tweet_id": "2121491564161581148",
       "type": "domain",
       "value": "newbooker.com"
+    },
+    "newbuesirnesskit.com": {
+      "confidence": 0.8,
+      "date": "2026-12-04 23:22:45",
+      "enriched_at": "2026-12-05T00:40:03Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "malware",
+        "phishing"
+      ],
+      "summary": "Android malware disguised as the Japanese My Number Portal app, distributed via a phishing site; sample hash reported on VirusTotal.",
+      "threat_type": "malware",
+      "tweet_id": "2128993440453345706",
+      "type": "domain",
+      "value": "newbuesirnesskit.com"
     },
     "newbusinesskit-jp.com": {
       "confidence": 0.7,
@@ -72612,20 +72630,6 @@
       "type": "domain",
       "value": "snekblockdev.com"
     },
-    "sni13.docsmanagement.endl.site": {
-      "confidence": 0.45,
-      "date": "2026-11-04 19:24:03",
-      "enriched_at": "2026-11-05T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious ZIP posing as a charitable assistance recipient questionnaire, linked to somee.com source domain and docsmanagement.endl.site domain.",
-      "threat_type": "malware",
-      "tweet_id": "2118061732492894462",
-      "type": "domain",
-      "value": "sni13.docsmanagement.endl.site"
-    },
     "snowflint.com": {
       "confidence": 0.6,
       "date": "2026-11-11 14:02:43",
@@ -73073,20 +73077,6 @@
       "type": "domain",
       "value": "staar.mountmykey.com"
     },
-    "stalevi-shershni.somee.com": {
-      "confidence": 0.45,
-      "date": "2026-11-04 19:24:03",
-      "enriched_at": "2026-11-05T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious ZIP posing as a charitable assistance recipient questionnaire, linked to somee.com source domain and docsmanagement.endl.site domain.",
-      "threat_type": "malware",
-      "tweet_id": "2118061732492894462",
-      "type": "domain",
-      "value": "stalevi-shershni.somee.com"
-    },
     "staples.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -73259,6 +73249,21 @@
       "tweet_id": "2123925817713418430",
       "type": "domain",
       "value": "storageprofiler.com"
+    },
+    "store2.shop": {
+      "confidence": 0.7,
+      "date": "2026-11-12 15:26:00",
+      "enriched_at": "2026-12-05T00:40:03Z",
+      "family": "SideCopy",
+      "suggested_tags": [
+        "apt",
+        "malware"
+      ],
+      "summary": "SideCopy APT infrastructure and sample hash reported, associated with cyber espionage activity.",
+      "threat_type": "malware",
+      "tweet_id": "2120900927733256399",
+      "type": "domain",
+      "value": "store2.shop"
     },
     "strand-output-firefox-laptop.trycloudflare.com": {
       "confidence": 0.3,
@@ -75382,54 +75387,6 @@
       "type": "domain",
       "value": "traefik.robcospa.com"
     },
-    "trastwallet.cam": {
-      "confidence": 0.93,
-      "date": "2026-11-04 20:29:41",
-      "enriched_at": "2026-11-05T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "cryptoscam",
-        "phishing",
-        "scam"
-      ],
-      "summary": "Fake Trust Wallet site trastwallet.cam tricks users into connecting wallets; JS supports Trust Wallet, Phantom and OKX, scans balances and prepares transfers.",
-      "threat_type": "cryptoscam",
-      "tweet_id": "2118078249809162597",
-      "type": "domain",
-      "value": "trastwallet.cam"
-    },
-    "trastwallet.cam/api/wallet/scan": {
-      "confidence": 0.93,
-      "date": "2026-11-04 20:29:41",
-      "enriched_at": "2026-11-05T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "cryptoscam",
-        "phishing",
-        "scam"
-      ],
-      "summary": "Fake Trust Wallet site trastwallet.cam tricks users into connecting wallets; JS supports Trust Wallet, Phantom and OKX, scans balances and prepares transfers.",
-      "threat_type": "cryptoscam",
-      "tweet_id": "2118078249809162597",
-      "type": "url",
-      "value": "http://trastwallet.cam/api/wallet/scan"
-    },
-    "trastwallet.cam/wallet-integration.js": {
-      "confidence": 0.93,
-      "date": "2026-11-04 20:29:41",
-      "enriched_at": "2026-11-05T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "cryptoscam",
-        "phishing",
-        "scam"
-      ],
-      "summary": "Fake Trust Wallet site trastwallet.cam tricks users into connecting wallets; JS supports Trust Wallet, Phantom and OKX, scans balances and prepares transfers.",
-      "threat_type": "cryptoscam",
-      "tweet_id": "2118078249809162597",
-      "type": "url",
-      "value": "http://trastwallet.cam/wallet-integration.js"
-    },
     "treace.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -76883,6 +76840,70 @@
       "tweet_id": "2122798544985690609",
       "type": "domain",
       "value": "viresto.us"
+    },
+    "virtual-transfer.net": {
+      "confidence": 0.7,
+      "date": "2026-12-04 20:22:05",
+      "enriched_at": "2026-12-05T00:40:03Z",
+      "family": null,
+      "suggested_tags": [
+        "scam",
+        "phishing",
+        "opendir"
+      ],
+      "summary": "Two suspected fake payment gateway sites with identical content and exposed open directories; financial fraud not confirmed.",
+      "threat_type": "scam",
+      "tweet_id": "2128947975674274279",
+      "type": "domain",
+      "value": "virtual-transfer.net"
+    },
+    "virtual-transfer.net/pages": {
+      "confidence": 0.7,
+      "date": "2026-12-04 20:22:05",
+      "enriched_at": "2026-12-05T00:40:03Z",
+      "family": null,
+      "suggested_tags": [
+        "scam",
+        "phishing",
+        "opendir"
+      ],
+      "summary": "Two suspected fake payment gateway sites with identical content and exposed open directories; financial fraud not confirmed.",
+      "threat_type": "scam",
+      "tweet_id": "2128947975674274279",
+      "type": "url",
+      "value": "https://virtual-transfer.net/pages/"
+    },
+    "virtual-transfer.online": {
+      "confidence": 0.7,
+      "date": "2026-12-04 20:22:05",
+      "enriched_at": "2026-12-05T00:40:03Z",
+      "family": null,
+      "suggested_tags": [
+        "scam",
+        "phishing",
+        "opendir"
+      ],
+      "summary": "Two suspected fake payment gateway sites with identical content and exposed open directories; financial fraud not confirmed.",
+      "threat_type": "scam",
+      "tweet_id": "2128947975674274279",
+      "type": "domain",
+      "value": "virtual-transfer.online"
+    },
+    "virtual-transfer.online/pages": {
+      "confidence": 0.7,
+      "date": "2026-12-04 20:22:05",
+      "enriched_at": "2026-12-05T00:40:03Z",
+      "family": null,
+      "suggested_tags": [
+        "scam",
+        "phishing",
+        "opendir"
+      ],
+      "summary": "Two suspected fake payment gateway sites with identical content and exposed open directories; financial fraud not confirmed.",
+      "threat_type": "scam",
+      "tweet_id": "2128947975674274279",
+      "type": "url",
+      "value": "https://virtual-transfer.online/pages/"
     },
     "virtualfitagent-jp.com": {
       "confidence": 0.8,
@@ -78559,20 +78580,6 @@
       "tweet_id": "2124607857920491921",
       "type": "url",
       "value": "https://www.dropbox.com/s/zhp1b06imehwylq/Synaptics.rar?dl=1"
-    },
-    "www.dropbox.com/scl/fi/1744i84tld8w95cphyxop/rabo-bank_txn-seb13.zip?rlkey=21nzaofbihw84yl5gj4gex2bt&dl=1": {
-      "confidence": 0.55,
-      "date": "2026-11-04 21:24:06",
-      "enriched_at": "2026-11-05T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Bank-themed ZIP (Rabo-Bank_TXN) hosted on Dropbox, with a secondary payload Kx.ocx fetched from 212.80.205.63:8782; seen from Germany.",
-      "threat_type": "malware",
-      "tweet_id": "2118091943913693474",
-      "type": "url",
-      "value": "https://www.dropbox.com/scl/fi/1744i84tld8w95cphyxop/Rabo-Bank_TXN-SEB13.zip?rlkey=21nzaofbihw84yl5gj4gex2bt&dl=1"
     },
     "www.dropbox.com/scl/fi/1rbfzumgbzhv3ffnxiesh/a_1796053256_7870.exe?rlkey=u3r2y7d93f6clxvtun3u4bn50&dl=1": {
       "confidence": 0.5,
@@ -80634,6 +80641,6 @@
       "value": "\u8acb\u6c42\u66f8\u660e\u7d30\u66f8.pdf.zip"
     }
   },
-  "generated_at": "2026-12-04T18:40:05Z",
+  "generated_at": "2026-12-05T00:40:03Z",
   "window_days": 30
 }
