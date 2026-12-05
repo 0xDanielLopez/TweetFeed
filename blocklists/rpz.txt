@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2497
-; Updated: 2026-12-05T10:00:37Z
+; Entries: 2500
+; Updated: 2026-12-05T10:30:38Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1796464837 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1796466638 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -184,6 +184,8 @@ $TTL 300
 *.4today-diwalisales.info CNAME .
 4yhqdcistf9bsk5.icu CNAME .
 *.4yhqdcistf9bsk5.icu CNAME .
+526betyy.com CNAME .
+*.526betyy.com CNAME .
 529motors.com CNAME .
 *.529motors.com CNAME .
 52popsoft.com CNAME .
@@ -228,6 +230,8 @@ $TTL 300
 *.6today-diwalisales.icu CNAME .
 711sahwd.eu.cc CNAME .
 *.711sahwd.eu.cc CNAME .
+73hdl2.com CNAME .
+*.73hdl2.com CNAME .
 78882.my CNAME .
 *.78882.my CNAME .
 7fcafe.wwvip88.site CNAME .
@@ -2898,6 +2902,8 @@ m-facebookk.com.vn CNAME .
 *.m-facebookk.com.vn CNAME .
 m.114kolaybet.com CNAME .
 *.m.114kolaybet.com CNAME .
+m.526betyy.com CNAME .
+*.m.526betyy.com CNAME .
 m.betpark411.com CNAME .
 *.m.betpark411.com CNAME .
 m.makrobet548.com CNAME .
