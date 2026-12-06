@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2358
-; Updated: 2026-12-06T00:00:38Z
+; Entries: 2359
+; Updated: 2026-12-06T01:15:30Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1796515238 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1796519730 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -1810,6 +1810,8 @@ esora.top CNAME .
 *.esora.top CNAME .
 esyaccess.sectornm.net CNAME .
 *.esyaccess.sectornm.net CNAME .
+etruscaia.it CNAME .
+*.etruscaia.it CNAME .
 eucrds8h.s3.us-east-1.amazonaws.com CNAME .
 *.eucrds8h.s3.us-east-1.amazonaws.com CNAME .
 exalta.mountmykey.com CNAME .
