@@ -1,5 +1,5 @@
 {
-  "count": 5431,
+  "count": 5241,
   "dead_tweets": {
     "2123505733123588277": {
       "attempts": 2,
@@ -4175,21 +4175,6 @@
       "type": "ip",
       "value": "129.121.162.36"
     },
-    "129.225.118.236": {
-      "confidence": 0.7,
-      "date": "2026-11-06 10:18:08",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": "ShadowRAT",
-      "suggested_tags": [
-        "c2",
-        "rat"
-      ],
-      "summary": "IP address reported as a ShadowRAT command-and-control panel.",
-      "threat_type": "c2",
-      "tweet_id": "2118649124497285494",
-      "type": "ip",
-      "value": "129.225.118.236"
-    },
     "129.226.56.74": {
       "confidence": 0.4,
       "date": "2026-11-25 13:18:28",
@@ -5648,22 +5633,6 @@
       "tweet_id": "2123091529044549711",
       "type": "ip",
       "value": "146.70.201.51"
-    },
-    "14639b4cfc0ec9ca0426381af361ec4a3260fd941aeed936af0a382fefa7699f": {
-      "confidence": 0.7,
-      "date": "2026-11-06 08:04:14",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Android malware disguised as a 'lustvoll TV' app, distributed via a phishing site.",
-      "threat_type": "malware",
-      "tweet_id": "2118615428851458416",
-      "type": "sha256",
-      "value": "14639b4cfc0ec9ca0426381af361ec4a3260fd941aeed936af0a382fefa7699f"
     },
     "146c1203728cd9e72495330bf63185c567e425dbf3b523d075f6bac380822380": {
       "confidence": 0.8,
@@ -8083,21 +8052,6 @@
       "tweet_id": "2127531705556967550",
       "type": "sha256",
       "value": "16e11cb29554f59a87dbab25e00d2ce629ec054aa2c8dd7cf6c7344a1e484c8f"
-    },
-    "170.168.61.117": {
-      "confidence": 0.7,
-      "date": "2026-11-06 10:01:57",
-      "enriched_at": "2026-11-08T19:22:39Z",
-      "family": "Bazuka",
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "IP 170.168.61.117 on port 8082 reported as a Bazuka malware C2 panel.",
-      "threat_type": "c2",
-      "tweet_id": "2118645051526193438",
-      "type": "ip",
-      "value": "170.168.61.117"
     },
     "170.205.28.162": {
       "confidence": 0.85,
@@ -11389,32 +11343,6 @@
       "type": "url",
       "value": "http://199.115.194.39"
     },
-    "199.19.77.18": {
-      "confidence": 0.5,
-      "date": "2026-11-06 07:38:51",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Microsoft observed successful service principal sign-ins across tenants since Oct 28, 2026, mainly from two IP addresses in the 199.19.77.x range.",
-      "threat_type": "other",
-      "tweet_id": "2118609038128611810",
-      "type": "url",
-      "value": "http://199.19.77.18"
-    },
-    "199.19.77.84": {
-      "confidence": 0.45,
-      "date": "2026-11-06 07:38:51",
-      "enriched_at": "2026-12-04T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "apt"
-      ],
-      "summary": "Microsoft observed successful service principal sign-ins across tenants from a suspicious IP since Oct 28, 2026, with a hunting query provided.",
-      "threat_type": "other",
-      "tweet_id": "2118609038128611810",
-      "type": "url",
-      "value": "http://199.19.77.84"
-    },
     "199.19.95.66": {
       "confidence": 0.8,
       "date": "2026-11-07 15:49:12",
@@ -11828,20 +11756,6 @@
       "tweet_id": "2122253163453661689",
       "type": "sha256",
       "value": "1d85a1545239386a8957308372b109f4907d11e33d6901bff5c0c0c0faf9a788"
-    },
-    "1da2d3c8caa8ed7d7260494e2314c8671a9e6a689d87dd6338966baa6286eb66": {
-      "confidence": 0.4,
-      "date": "2026-11-06 10:11:22",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Executable 'System_Service.exe' seen from Turkey and reported on MalwareBazaar; family not stated.",
-      "threat_type": "malware",
-      "tweet_id": "2118647419965427767",
-      "type": "sha256",
-      "value": "1da2d3c8caa8ed7d7260494e2314c8671a9e6a689d87dd6338966baa6286eb66"
     },
     "1dcb674d4e76d7cd39aedf1dee01c7f67a93d0f3589085762e106fcf92128b38": {
       "confidence": 0.55,
@@ -12692,34 +12606,6 @@
       "tweet_id": "2127887737080402150",
       "type": "url",
       "value": "http://202.61.85.173:8945"
-    },
-    "202.61.85.39": {
-      "confidence": 0.7,
-      "date": "2026-11-06 10:39:54",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "opendir"
-      ],
-      "summary": "Open directory exposing a 'Cute File Explorer' web interface on an IP address and port 8934.",
-      "threat_type": "other",
-      "tweet_id": "2118654603587649574",
-      "type": "ip",
-      "value": "202.61.85.39"
-    },
-    "202.61.85.39:8934": {
-      "confidence": 0.7,
-      "date": "2026-11-06 10:39:54",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "opendir"
-      ],
-      "summary": "Open directory exposing a 'Cute File Explorer' web interface on an IP address and port 8934.",
-      "threat_type": "other",
-      "tweet_id": "2118654603587649574",
-      "type": "url",
-      "value": "http://202.61.85.39:8934"
     },
     "202.79.164.6": {
       "confidence": 0.5,
@@ -14071,20 +13957,6 @@
       "tweet_id": "2123263549753655391",
       "type": "sha256",
       "value": "2214ebe320c7064b0fe6198db428b8033b9fd9f97743770ab01132a3daacd253"
-    },
-    "221b82ea2ab76f5155a2537bc0c635599663229152c0a21c44d1e5313bd23f7b": {
-      "confidence": 0.5,
-      "date": "2026-11-06 11:46:59",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious HTA file 'lista-clientes4025.hta' reported on MalwareBazaar; sample reportedly undetected on VirusTotal at time of posting.",
-      "threat_type": "malware",
-      "tweet_id": "2118671483144667525",
-      "type": "sha256",
-      "value": "221b82ea2ab76f5155a2537bc0c635599663229152c0a21c44d1e5313bd23f7b"
     },
     "222.112.82.148": {
       "confidence": 0.5,
@@ -15685,20 +15557,6 @@
       "type": "ip",
       "value": "3.26.94.147"
     },
-    "3.39.131.123": {
-      "confidence": 0.7,
-      "date": "2026-11-06 10:15:12",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": "Hackmin",
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "IP address and domain reported as a Hackmin C2 panel.",
-      "threat_type": "c2",
-      "tweet_id": "2118648387725906371",
-      "type": "ip",
-      "value": "3.39.131.123"
-    },
     "3.74.48.121": {
       "confidence": 0.85,
       "date": "2026-11-09 22:43:55",
@@ -16714,22 +16572,6 @@
       "tweet_id": "2126016209170878825",
       "type": "sha256",
       "value": "353209e5fcd0a3a7a48ddd095d416219f37a04520d96a203fdfe85257088dbac"
-    },
-    "353fe1edf3d8f0699f855eda6b1cb22ce7ace94a9b913e806958eefbf1b9abc1": {
-      "confidence": 0.75,
-      "date": "2026-11-06 08:29:48",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": "Odyssey Stealer",
-      "suggested_tags": [
-        "stealer",
-        "infostealer",
-        "c2"
-      ],
-      "summary": "Odyssey macOS stealer samples with C2 and in-the-wild activity at an IP address.",
-      "threat_type": "malware",
-      "tweet_id": "2118621862615818548",
-      "type": "sha256",
-      "value": "353fe1edf3d8f0699f855eda6b1cb22ce7ace94a9b913e806958eefbf1b9abc1"
     },
     "355a6397efc9f95360ea67efc73dc697e10aa3796dfd00aa68415a3f0d0693b2": {
       "confidence": 0.85,
@@ -18977,36 +18819,6 @@
       "type": "url",
       "value": "http://45.135.194.107"
     },
-    "45.137.198.160": {
-      "confidence": 0.6,
-      "date": "2026-11-06 10:14:39",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Executable 'kuzeyaracsigorta.exe' seen from Turkey on MalwareBazaar, communicating with a C2 at an IP address on port 1881.",
-      "threat_type": "malware",
-      "tweet_id": "2118648248889958770",
-      "type": "ip",
-      "value": "45.137.198.160"
-    },
-    "45.137.198.160:1881": {
-      "confidence": 0.6,
-      "date": "2026-11-06 10:14:39",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Executable 'kuzeyaracsigorta.exe' seen from Turkey on MalwareBazaar, communicating with a C2 at an IP address on port 1881.",
-      "threat_type": "malware",
-      "tweet_id": "2118648248889958770",
-      "type": "url",
-      "value": "http://45.137.198.160:1881"
-    },
     "45.14.225.240": {
       "confidence": 0.85,
       "date": "2026-11-30 14:38:53",
@@ -19094,20 +18906,6 @@
       "tweet_id": "2124567562596000187",
       "type": "url",
       "value": "http://45.150.10.89"
-    },
-    "45.151.74.183": {
-      "confidence": 0.6,
-      "date": "2026-11-06 10:08:27",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "IP address and port 8081 reported as a command-and-control panel.",
-      "threat_type": "c2",
-      "tweet_id": "2118646689401835683",
-      "type": "ip",
-      "value": "45.151.74.183"
     },
     "45.153.34.169": {
       "confidence": 0.8,
@@ -21802,20 +21600,6 @@
       "tweet_id": "2121570892920533375",
       "type": "md5",
       "value": "4dd303a1b61fe75e8edd2a3d85cb8af6"
-    },
-    "4e494f2120b292de0a074f968cff42c1eb459064d322f2add63adca92cea17af": {
-      "confidence": 0.5,
-      "date": "2026-11-06 09:13:34",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious CMD script 'CKTRUCKINGLLC.cmd' on MalwareBazaar associated with the domain beta-into.space.",
-      "threat_type": "malware",
-      "tweet_id": "2118632874240888867",
-      "type": "sha256",
-      "value": "4e494f2120b292de0a074f968cff42c1eb459064d322f2add63adca92cea17af"
     },
     "4e8251ee669c8e99d01284cb9e71385f": {
       "confidence": 0.5,
@@ -25632,20 +25416,6 @@
       "type": "ip",
       "value": "72.29.178.86"
     },
-    "72.47.208.142": {
-      "confidence": 0.85,
-      "date": "2026-11-06 08:01:20",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Amazon-impersonating phishing site hosted on a GoDaddy-registered IP in the United States.",
-      "threat_type": "phishing",
-      "tweet_id": "2118614698107039985",
-      "type": "ip",
-      "value": "72.47.208.142"
-    },
     "72.57.131.24": {
       "confidence": 0.4,
       "date": "2026-11-25 13:18:28",
@@ -26165,6 +25935,22 @@
       "type": "ip",
       "value": "77.65.212.167"
     },
+    "77.91.100.56": {
+      "confidence": 0.6,
+      "date": "2026-12-06 07:31:34",
+      "enriched_at": "2026-12-06T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "stealer",
+        "c2",
+        "infostealer"
+      ],
+      "summary": "Stealer C2 panel reported at IP 77.91.100.56, associated with domain valorantoverlay.pro; tweet tagged Qatar.",
+      "threat_type": "c2",
+      "tweet_id": "2129478841337061554",
+      "type": "ip",
+      "value": "77.91.100.56"
+    },
     "7705a9dc869e70ef5b9790b26c03558e79add5327de0b52e44308196fc312e24": {
       "confidence": 0.8,
       "date": "2026-11-24 19:52:31",
@@ -26223,20 +26009,6 @@
       "tweet_id": "2123085680519852194",
       "type": "sha256",
       "value": "774adcef9cebc4b12c2c10d0a05ed3d4f59f739db38700e4a763085b8146137e"
-    },
-    "774f4828b8c589a78a624bb70354ed40888802c6dfc98510e15e8513b468caf5": {
-      "confidence": 0.45,
-      "date": "2026-11-06 10:31:12",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Executable 'hackopilot.exe' seen from Ukraine, branded as a 'Pentest AI Agent - Autonomous Red Team Framework'; reported on MalwareBazaar.",
-      "threat_type": "malware",
-      "tweet_id": "2118652410906214586",
-      "type": "sha256",
-      "value": "774f4828b8c589a78a624bb70354ed40888802c6dfc98510e15e8513b468caf5"
     },
     "77cf93a664941199adc06f39316cb83a9b53652bed162a85fa5014dc8dbd4add": {
       "confidence": 0.55,
@@ -26483,21 +26255,6 @@
       "tweet_id": "2122253163453661689",
       "type": "sha256",
       "value": "79667b9fab75fb02b3a2ff59bb1fad5bc1b4feb3cd7942c143ce4a15d6d04856"
-    },
-    "79739a3d1e29136d8697f20ef6396a4a4f790659874cdb43c9cf995a31b3f660": {
-      "confidence": 0.6,
-      "date": "2026-11-06 10:14:39",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Executable 'kuzeyaracsigorta.exe' seen from Turkey on MalwareBazaar, communicating with a C2 at an IP address on port 1881.",
-      "threat_type": "malware",
-      "tweet_id": "2118648248889958770",
-      "type": "sha256",
-      "value": "79739a3d1e29136d8697f20ef6396a4a4f790659874cdb43c9cf995a31b3f660"
     },
     "79a18a83309cc534d2884b7e1cfcd17f64bc6d4dcd3a6652842d6d703ee9a455": {
       "confidence": 0.75,
@@ -28614,22 +28371,6 @@
       "tweet_id": "2123548207653208174",
       "type": "ip",
       "value": "85.155.14.42"
-    },
-    "85.193.68.244": {
-      "confidence": 0.75,
-      "date": "2026-11-06 08:29:48",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": "Odyssey Stealer",
-      "suggested_tags": [
-        "stealer",
-        "infostealer",
-        "c2"
-      ],
-      "summary": "Odyssey macOS stealer samples with C2 and in-the-wild activity at an IP address.",
-      "threat_type": "malware",
-      "tweet_id": "2118621862615818548",
-      "type": "url",
-      "value": "http://85.193.68.244"
     },
     "85.193.68.245": {
       "confidence": 0.6,
@@ -30891,20 +30632,6 @@
       "type": "md5",
       "value": "98e71664f8321e4c064b8b688e08a83d"
     },
-    "99.91.221.237": {
-      "confidence": 0.6,
-      "date": "2026-11-06 10:01:06",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "IP address and port 3000 reported as a command-and-control panel.",
-      "threat_type": "c2",
-      "tweet_id": "2118644836438036611",
-      "type": "ip",
-      "value": "99.91.221.237"
-    },
     "9911a3452701797899b1ea65a6f1c85ad34f7f672abc3f0e43f87dae9e74ce82": {
       "confidence": 0.7,
       "date": "2026-11-19 22:54:54",
@@ -32783,51 +32510,6 @@
       "type": "domain",
       "value": "adblockeraio.pro"
     },
-    "add-mfa.com": {
-      "confidence": 0.85,
-      "date": "2026-11-06 09:44:01",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "eSentire report on vishing combined with AiTM phishing for account compromise and extortion, using passkey/MFA-themed lookalike domains.",
-      "threat_type": "phishing",
-      "tweet_id": "2118640538286985396",
-      "type": "domain",
-      "value": "add-mfa.com"
-    },
-    "addoktapasskey.com": {
-      "confidence": 0.85,
-      "date": "2026-11-06 09:44:01",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "eSentire report on vishing combined with AiTM phishing for account compromise and extortion, using passkey/MFA-themed lookalike domains.",
-      "threat_type": "phishing",
-      "tweet_id": "2118640538286985396",
-      "type": "domain",
-      "value": "addoktapasskey.com"
-    },
-    "addyourpasskey.com": {
-      "confidence": 0.85,
-      "date": "2026-11-06 09:44:01",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "eSentire report on vishing combined with AiTM phishing for account compromise and extortion, using passkey/MFA-themed lookalike domains.",
-      "threat_type": "phishing",
-      "tweet_id": "2118640538286985396",
-      "type": "domain",
-      "value": "addyourpasskey.com"
-    },
     "adeccohr-jobs.com": {
       "confidence": 0.8,
       "date": "2026-12-02 14:01:47",
@@ -34098,20 +33780,6 @@
       "type": "domain",
       "value": "alvogen.mountmykey.com"
     },
-    "amazon.cgiagent.com": {
-      "confidence": 0.85,
-      "date": "2026-11-06 08:01:20",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Amazon-impersonating phishing site hosted on a GoDaddy-registered IP in the United States.",
-      "threat_type": "phishing",
-      "tweet_id": "2118614698107039985",
-      "type": "domain",
-      "value": "amazon.cgiagent.com"
-    },
     "ambercouncil.xyz": {
       "confidence": 0.3,
       "date": "2026-11-08 13:59:03",
@@ -35109,38 +34777,6 @@
       "type": "domain",
       "value": "api.globalgamingplatform.com"
     },
-    "api.kyamich.dev": {
-      "confidence": 0.85,
-      "date": "2026-11-06 11:56:14",
-      "enriched_at": "2026-11-06T18:40:04Z",
-      "family": "Ambrella RAT",
-      "suggested_tags": [
-        "rat",
-        "malware",
-        "c2"
-      ],
-      "summary": "AMBRELLA RAT posing as Microsoft Edge Update, with remote shell, screen/webcam streaming, Telegram tdata theft and Run-key persistence; C2 api.kyamich.dev:80.",
-      "threat_type": "malware",
-      "tweet_id": "2118673813302845946",
-      "type": "domain",
-      "value": "api.kyamich.dev"
-    },
-    "api.kyamich.dev:80": {
-      "confidence": 0.85,
-      "date": "2026-11-06 11:56:14",
-      "enriched_at": "2026-11-06T18:40:04Z",
-      "family": "Ambrella RAT",
-      "suggested_tags": [
-        "rat",
-        "malware",
-        "c2"
-      ],
-      "summary": "AMBRELLA RAT posing as Microsoft Edge Update, with remote shell, screen/webcam streaming, Telegram tdata theft and Run-key persistence; C2 api.kyamich.dev:80.",
-      "threat_type": "malware",
-      "tweet_id": "2118673813302845946",
-      "type": "url",
-      "value": "http://api.kyamich.dev:80"
-    },
     "api.magicrypt.org": {
       "confidence": 0.85,
       "date": "2026-12-01 23:20:25",
@@ -35753,972 +35389,6 @@
       "type": "domain",
       "value": "appget29.tools"
     },
-    "apple-ab.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-ab.top"
-    },
-    "apple-ac.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-ac.top"
-    },
-    "apple-ad.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-ad.top"
-    },
-    "apple-af.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-af.top"
-    },
-    "apple-ag.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-ag.top"
-    },
-    "apple-ah.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-ah.top"
-    },
-    "apple-aj.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-aj.top"
-    },
-    "apple-ak.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-ak.top"
-    },
-    "apple-al.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-al.top"
-    },
-    "apple-an.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-an.top"
-    },
-    "apple-av.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-av.top"
-    },
-    "apple-ax.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-ax.top"
-    },
-    "apple-az.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-az.top"
-    },
-    "apple-bk.com": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-bk.com"
-    },
-    "apple-br.site": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-br.site"
-    },
-    "apple-de.com": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-de.com"
-    },
-    "apple-dk.cfd": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-dk.cfd"
-    },
-    "apple-dk.com": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-dk.com"
-    },
-    "apple-dk.xyz": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-dk.xyz"
-    },
-    "apple-dm.xyz": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-dm.xyz"
-    },
-    "apple-gd.xyz": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-gd.xyz"
-    },
-    "apple-hz.com": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-hz.com"
-    },
-    "apple-id.autos": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-id.autos"
-    },
-    "apple-id.beer": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-id.beer"
-    },
-    "apple-id.bid": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-id.bid"
-    },
-    "apple-id.casa": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-id.casa"
-    },
-    "apple-id.date": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-id.date"
-    },
-    "apple-id.hair": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-id.hair"
-    },
-    "apple-id.luxe": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-id.luxe"
-    },
-    "apple-id.mobi": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-id.mobi"
-    },
-    "apple-id.skin": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-id.skin"
-    },
-    "apple-id.work": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-id.work"
-    },
-    "apple-id.yoga": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-id.yoga"
-    },
-    "apple-ip.ink": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-ip.ink"
-    },
-    "apple-jh.com": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-jh.com"
-    },
-    "apple-jp.cyou": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-jp.cyou"
-    },
-    "apple-kf.com": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-kf.com"
-    },
-    "apple-km.com": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-km.com"
-    },
-    "apple-kz.life": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-kz.life"
-    },
-    "apple-ld.us": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-ld.us"
-    },
-    "apple-mn.com": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-mn.com"
-    },
-    "apple-ra.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-ra.top"
-    },
-    "apple-rb.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-rb.top"
-    },
-    "apple-rc.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-rc.top"
-    },
-    "apple-rd.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-rd.top"
-    },
-    "apple-rf.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-rf.top"
-    },
-    "apple-rg.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-rg.top"
-    },
-    "apple-rh.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-rh.top"
-    },
-    "apple-ri.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-ri.top"
-    },
-    "apple-rj.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-rj.top"
-    },
-    "apple-rk.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-rk.top"
-    },
-    "apple-rl.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-rl.top"
-    },
-    "apple-rm.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-rm.top"
-    },
-    "apple-rn.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-rn.top"
-    },
-    "apple-ro.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-ro.top"
-    },
-    "apple-rp.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-rp.top"
-    },
-    "apple-rs.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-rs.top"
-    },
-    "apple-ru.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-ru.top"
-    },
-    "apple-rv.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-rv.top"
-    },
-    "apple-rx.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-rx.top"
-    },
-    "apple-rz.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-rz.top"
-    },
-    "apple-se.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-se.top"
-    },
-    "apple-si.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-si.top"
-    },
-    "apple-sq.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-sq.top"
-    },
-    "apple-sr.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-sr.top"
-    },
-    "apple-st.beer": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-st.beer"
-    },
-    "apple-st.com": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-st.com"
-    },
-    "apple-st.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-st.top"
-    },
-    "apple-su.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-su.top"
-    },
     "apple-support.today": {
       "confidence": 0.75,
       "date": "2026-11-11 17:50:40",
@@ -36761,1084 +35431,6 @@
       "tweet_id": "2126949455974801539",
       "type": "url",
       "value": "http://apple-supportt.click/isignesp.php"
-    },
-    "apple-sw.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-sw.top"
-    },
-    "apple-sy.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-sy.top"
-    },
-    "apple-sz.cyou": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-sz.cyou"
-    },
-    "apple-ta.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-ta.top"
-    },
-    "apple-tb.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-tb.top"
-    },
-    "apple-tc.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-tc.top"
-    },
-    "apple-td.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-td.top"
-    },
-    "apple-te.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-te.top"
-    },
-    "apple-tf.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-tf.top"
-    },
-    "apple-tg.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-tg.top"
-    },
-    "apple-th.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-th.top"
-    },
-    "apple-ti.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-ti.top"
-    },
-    "apple-tj.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-tj.top"
-    },
-    "apple-tk.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-tk.top"
-    },
-    "apple-tk.win": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-tk.win"
-    },
-    "apple-tl.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-tl.top"
-    },
-    "apple-tm.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-tm.top"
-    },
-    "apple-tn.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-tn.top"
-    },
-    "apple-to.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-to.top"
-    },
-    "apple-tp.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-tp.top"
-    },
-    "apple-tq.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-tq.top"
-    },
-    "apple-tr.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-tr.top"
-    },
-    "apple-tu.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-tu.top"
-    },
-    "apple-tv.com": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-tv.com"
-    },
-    "apple-tw.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-tw.top"
-    },
-    "apple-tx.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-tx.top"
-    },
-    "apple-tz.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-tz.top"
-    },
-    "apple-us.store": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-us.store"
-    },
-    "apple-xa.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-xa.top"
-    },
-    "apple-xc.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-xc.top"
-    },
-    "apple-xd.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-xd.top"
-    },
-    "apple-xe.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-xe.top"
-    },
-    "apple-xf.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-xf.top"
-    },
-    "apple-xg.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-xg.top"
-    },
-    "apple-xh.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-xh.top"
-    },
-    "apple-xi.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-xi.top"
-    },
-    "apple-xj.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-xj.top"
-    },
-    "apple-xk.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-xk.top"
-    },
-    "apple-xl.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-xl.top"
-    },
-    "apple-xo.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-xo.top"
-    },
-    "apple-xp.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-xp.top"
-    },
-    "apple-xq.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-xq.top"
-    },
-    "apple-xr.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-xr.top"
-    },
-    "apple-xs.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-xs.top"
-    },
-    "apple-xt.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-xt.top"
-    },
-    "apple-xu.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-xu.top"
-    },
-    "apple-xw.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-xw.top"
-    },
-    "apple-xx.tl": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-xx.tl"
-    },
-    "apple-ye.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-ye.top"
-    },
-    "apple-yi.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-yi.top"
-    },
-    "apple-yo.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-yo.top"
-    },
-    "apple-yq.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-yq.top"
-    },
-    "apple-yr.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-yr.top"
-    },
-    "apple-yt.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-yt.top"
-    },
-    "apple-yu.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-yu.top"
-    },
-    "apple-yw.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-yw.top"
-    },
-    "apple-zb.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-zb.top"
-    },
-    "apple-zc.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-zc.top"
-    },
-    "apple-zd.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-zd.top"
-    },
-    "apple-ze.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-ze.top"
-    },
-    "apple-zf.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-zf.top"
-    },
-    "apple-zg.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-zg.top"
-    },
-    "apple-zh.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-zh.top"
-    },
-    "apple-zi.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-zi.top"
-    },
-    "apple-zj.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-zj.top"
-    },
-    "apple-zk.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-zk.top"
-    },
-    "apple-zm.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-zm.top"
-    },
-    "apple-zn.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-zn.top"
-    },
-    "apple-zo.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-zo.top"
-    },
-    "apple-zp.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-zp.top"
-    },
-    "apple-zq.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-zq.top"
-    },
-    "apple-zr.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-zr.top"
-    },
-    "apple-zt.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-zt.top"
-    },
-    "apple-zu.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-zu.top"
-    },
-    "apple-zv.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-zv.top"
-    },
-    "apple-zx.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-zx.top"
-    },
-    "apple-zy.top": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:57:52",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Roughly 145 apple-xx domains across multiple TLDs, suspected Apple brand impersonation infrastructure; malicious activity not yet confirmed.",
-      "threat_type": "phishing",
-      "tweet_id": "2118613824651878639",
-      "type": "domain",
-      "value": "apple-zy.top"
     },
     "apple.eu10hub.com": {
       "confidence": 0.7,
@@ -39961,20 +37553,6 @@
       "type": "domain",
       "value": "bestinsurancevault.com"
     },
-    "beta-into.space": {
-      "confidence": 0.5,
-      "date": "2026-11-06 09:13:34",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious CMD script 'CKTRUCKINGLLC.cmd' on MalwareBazaar associated with the domain beta-into.space.",
-      "threat_type": "malware",
-      "tweet_id": "2118632874240888867",
-      "type": "domain",
-      "value": "beta-into.space"
-    },
     "betlima262.com": {
       "confidence": 0.8,
       "date": "2026-11-18 12:56:20",
@@ -41779,22 +39357,6 @@
       "tweet_id": "2122789499545735566",
       "type": "sha256",
       "value": "ca2aded1a7dac224c3043680e42b1b506dbc306cf539b3737c5acf03db3edf53"
-    },
-    "ca3e2e824c48017fc81b0a5614e1453e": {
-      "confidence": 0.7,
-      "date": "2026-11-06 07:24:13",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": "OW RAT",
-      "suggested_tags": [
-        "rat",
-        "malware",
-        "c2"
-      ],
-      "summary": "OW RAT sample with its control panel hosted on a Cloudflare Workers domain.",
-      "threat_type": "malware",
-      "tweet_id": "2118605355949117947",
-      "type": "md5",
-      "value": "ca3e2e824c48017fc81b0a5614e1453e"
     },
     "ca512d73d5b91f415342e8dfd98aaacb8125cbd448ef95e784af64ab45705ff6": {
       "confidence": 0.55,
@@ -44411,21 +41973,6 @@
       "type": "domain",
       "value": "configios.supportassistances.com"
     },
-    "configuremysso.com": {
-      "confidence": 0.85,
-      "date": "2026-11-06 09:44:01",
-      "enriched_at": "2026-11-26T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "Vishing and AiTM phishing campaign using passkey/MFA-themed domains for account compromise and extortion, including configuremysso[.]com.",
-      "threat_type": "phishing",
-      "tweet_id": "2118640538286985396",
-      "type": "domain",
-      "value": "configuremysso.com"
-    },
     "connectsup2.click": {
       "confidence": 0.75,
       "date": "2026-11-22 14:08:58",
@@ -44881,21 +42428,6 @@
       "tweet_id": "2127327904740590077",
       "type": "domain",
       "value": "cp.ketts.online"
-    },
-    "createpasskey.com": {
-      "confidence": 0.85,
-      "date": "2026-11-06 09:44:01",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "eSentire report on vishing combined with AiTM phishing for account compromise and extortion, using passkey/MFA-themed lookalike domains.",
-      "threat_type": "phishing",
-      "tweet_id": "2118640538286985396",
-      "type": "domain",
-      "value": "createpasskey.com"
     },
     "creatio.mountmykey.com": {
       "confidence": 0.7,
@@ -51817,22 +49349,6 @@
       "type": "url",
       "value": "https://factura-mkb.myz.info/1/Factura100293004294.zip"
     },
-    "farbetv.eu.cc": {
-      "confidence": 0.7,
-      "date": "2026-11-06 08:04:14",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Android malware disguised as a 'lustvoll TV' app, distributed via a phishing site.",
-      "threat_type": "malware",
-      "tweet_id": "2118615428851458416",
-      "type": "domain",
-      "value": "farbetv.eu.cc"
-    },
     "fatalpoint.didns.ru": {
       "confidence": 0.55,
       "date": "2026-11-30 10:32:11",
@@ -51861,22 +49377,6 @@
       "tweet_id": "2126039463792943485",
       "type": "sha256",
       "value": "fbf12f553629165001f117dda1f93957ee1b47946821242b109b7ceab6a1010c"
-    },
-    "fc12e1cebcb8c4e154a3cf2ab38e6056cac4eb9d93eb2044bbfeffb714596b27": {
-      "confidence": 0.75,
-      "date": "2026-11-06 08:29:48",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": "Odyssey Stealer",
-      "suggested_tags": [
-        "stealer",
-        "infostealer",
-        "c2"
-      ],
-      "summary": "Odyssey macOS stealer samples with C2 and in-the-wild activity at an IP address.",
-      "threat_type": "malware",
-      "tweet_id": "2118621862615818548",
-      "type": "sha256",
-      "value": "fc12e1cebcb8c4e154a3cf2ab38e6056cac4eb9d93eb2044bbfeffb714596b27"
     },
     "fc2993e6ad8cd9f82d56d7107018e0a77c90f66d4ba208b15f9fed5cd4609910": {
       "confidence": 0.85,
@@ -52373,20 +49873,6 @@
       "tweet_id": "2126708242445127894",
       "type": "url",
       "value": "https://find-cloudb-us.help/isignesp.php"
-    },
-    "firestore.googleapis.com/v1/projects/search1y/databases/(default)/documents": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:11:29",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Google-lookalike search site logging queries, clicks and highlighted text to Firebase and selling paid access to the data; no password theft or malware found.",
-      "threat_type": "other",
-      "tweet_id": "2118602151572508937",
-      "type": "url",
-      "value": "http://firestore.googleapis.com/v1/projects/search1y/databases/(default)/documents/"
     },
     "fiveminutes.click": {
       "confidence": 0.75,
@@ -58455,21 +55941,6 @@
       "type": "domain",
       "value": "kestraaaa7bgmb5cqqq3tyf2oywjagwz7ibcixfefsmsmbdzuy7nfuyd.onion"
     },
-    "keysyncos.com": {
-      "confidence": 0.85,
-      "date": "2026-11-06 09:44:01",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "eSentire report on vishing combined with AiTM phishing for account compromise and extortion, using passkey/MFA-themed lookalike domains.",
-      "threat_type": "phishing",
-      "tweet_id": "2118640538286985396",
-      "type": "domain",
-      "value": "keysyncos.com"
-    },
     "kfszu.com": {
       "confidence": 0.65,
       "date": "2026-11-20 02:49:44",
@@ -61347,21 +58818,6 @@
       "type": "domain",
       "value": "metaslate.org"
     },
-    "mfa-passkey.com": {
-      "confidence": 0.85,
-      "date": "2026-11-06 09:44:01",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "eSentire report on vishing combined with AiTM phishing for account compromise and extortion, using passkey/MFA-themed lookalike domains.",
-      "threat_type": "phishing",
-      "tweet_id": "2118640538286985396",
-      "type": "domain",
-      "value": "mfa-passkey.com"
-    },
     "mfgcschedule.com": {
       "confidence": 0.3,
       "date": "2026-12-03 07:21:48",
@@ -63071,21 +60527,6 @@
       "tweet_id": "2123337803928846669",
       "type": "domain",
       "value": "mysso-setup.com"
-    },
-    "myssosetup.com": {
-      "confidence": 0.85,
-      "date": "2026-11-06 09:44:01",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "eSentire report on vishing combined with AiTM phishing for account compromise and extortion, using passkey/MFA-themed lookalike domains.",
-      "threat_type": "phishing",
-      "tweet_id": "2118640538286985396",
-      "type": "domain",
-      "value": "myssosetup.com"
     },
     "naconda.top": {
       "confidence": 0.75,
@@ -65394,22 +62835,6 @@
       "type": "domain",
       "value": "oviameet.com"
     },
-    "ow-rat-panel.1ow.workers.dev": {
-      "confidence": 0.7,
-      "date": "2026-11-06 07:24:13",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": "OW RAT",
-      "suggested_tags": [
-        "rat",
-        "malware",
-        "c2"
-      ],
-      "summary": "OW RAT sample with its control panel hosted on a Cloudflare Workers domain.",
-      "threat_type": "malware",
-      "tweet_id": "2118605355949117947",
-      "type": "domain",
-      "value": "ow-rat-panel.1ow.workers.dev"
-    },
     "owainbox-review.info": {
       "confidence": 0.92,
       "date": "2026-12-02 14:46:55",
@@ -65782,21 +63207,6 @@
       "tweet_id": "2124961048944062922",
       "type": "domain",
       "value": "partnerlogic.net"
-    },
-    "passkeycreate.com": {
-      "confidence": 0.85,
-      "date": "2026-11-06 09:44:01",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "eSentire report on vishing combined with AiTM phishing for account compromise and extortion, using passkey/MFA-themed lookalike domains.",
-      "threat_type": "phishing",
-      "tweet_id": "2118640538286985396",
-      "type": "domain",
-      "value": "passkeycreate.com"
     },
     "passkeyhelpdesk.com": {
       "confidence": 0.7,
@@ -71306,62 +68716,6 @@
       "type": "url",
       "value": "http://se0yfttvo0.whisperingmeadow.sbs/l/wKltsQeFC5w"
     },
-    "seafood-controllers-prev-publish.trycloudflare.com": {
-      "confidence": 0.4,
-      "date": "2026-11-06 10:49:32",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Trycloudflare-hosted URL serving static/app.js with obfuscated junk code, linked to a similar related trycloudflare host; likely malicious script delivery.",
-      "threat_type": "malware",
-      "tweet_id": "2118657025051914534",
-      "type": "domain",
-      "value": "seafood-controllers-prev-publish.trycloudflare.com"
-    },
-    "seafood-controllers-prev-publish.trycloudflare.com/static/app.js": {
-      "confidence": 0.4,
-      "date": "2026-11-06 10:49:32",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Trycloudflare-hosted URL serving static/app.js with obfuscated junk code, linked to a similar related trycloudflare host; likely malicious script delivery.",
-      "threat_type": "malware",
-      "tweet_id": "2118657025051914534",
-      "type": "url",
-      "value": "https://seafood-controllers-prev-publish.trycloudflare.com/static/app.js"
-    },
-    "search1y.firebaseapp.com": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:11:29",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Google-lookalike search site logging queries, clicks and highlighted text to Firebase and selling paid access to the data; no password theft or malware found.",
-      "threat_type": "other",
-      "tweet_id": "2118602151572508937",
-      "type": "domain",
-      "value": "search1y.firebaseapp.com"
-    },
-    "searchly-five.vercel.app": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:11:29",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Google-lookalike search site logging queries, clicks and highlighted text to Firebase and selling paid access to the data; no password theft or malware found.",
-      "threat_type": "other",
-      "tweet_id": "2118602151572508937",
-      "type": "domain",
-      "value": "searchly-five.vercel.app"
-    },
     "searedrecipes.com": {
       "confidence": 0.85,
       "date": "2026-11-19 20:56:00",
@@ -71435,21 +68789,6 @@
       "tweet_id": "2127864555145490515",
       "type": "domain",
       "value": "secure-link.club"
-    },
-    "secure-passkey.com": {
-      "confidence": 0.85,
-      "date": "2026-11-06 09:44:01",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "eSentire report on vishing combined with AiTM phishing for account compromise and extortion, using passkey/MFA-themed lookalike domains.",
-      "threat_type": "phishing",
-      "tweet_id": "2118640538286985396",
-      "type": "domain",
-      "value": "secure-passkey.com"
     },
     "secure-xserver-14204-paymentlink.horschamp.info": {
       "confidence": 0.85,
@@ -73385,34 +70724,6 @@
       "tweet_id": "2120900927733256399",
       "type": "domain",
       "value": "store2.shop"
-    },
-    "strand-output-firefox-laptop.trycloudflare.com": {
-      "confidence": 0.3,
-      "date": "2026-11-06 10:49:32",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious JavaScript file hosted on a trycloudflare.com tunnel domain, with the actor's junk code visible.",
-      "threat_type": "other",
-      "tweet_id": "2115088776175218973",
-      "type": "domain",
-      "value": "strand-output-firefox-laptop.trycloudflare.com"
-    },
-    "strand-output-firefox-laptop.trycloudflare.com/static/app.js": {
-      "confidence": 0.3,
-      "date": "2026-11-06 10:49:32",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious JavaScript file hosted on a trycloudflare.com tunnel domain, with the actor's junk code visible.",
-      "threat_type": "other",
-      "tweet_id": "2115088776175218973",
-      "type": "url",
-      "value": "https://strand-output-firefox-laptop.trycloudflare.com/static/app.js"
     },
     "streamyard.me": {
       "confidence": 0.75,
@@ -79593,19 +76904,21 @@
       "type": "domain",
       "value": "xn--ghqs99cosdf29b.com"
     },
-    "xn--goog-yva5t.com": {
-      "confidence": 0.6,
-      "date": "2026-11-06 07:11:29",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
+    "xncdvoghw.wuaze.com": {
+      "confidence": 0.8,
+      "date": "2026-11-23 23:28:52",
+      "enriched_at": "2026-12-06T12:40:04Z",
+      "family": "Kimsuky",
       "suggested_tags": [
+        "kimsuky",
+        "apt",
         "phishing"
       ],
-      "summary": "Google-lookalike search site logging queries, clicks and highlighted text to Firebase and selling paid access to the data; no password theft or malware found.",
-      "threat_type": "other",
-      "tweet_id": "2118602151572508937",
+      "summary": "Kimsuky-attributed infrastructure including free-hosting subdomains and fake tax refund (hometax) lure domains; linked GitHub accounts noted.",
+      "threat_type": "phishing",
+      "tweet_id": "2125008713929134442",
       "type": "domain",
-      "value": "xn--goog-yva5t.com"
+      "value": "xncdvoghw.wuaze.com"
     },
     "xsvervd.sbs": {
       "confidence": 0.6,
@@ -80731,6 +78044,6 @@
       "value": "\u8acb\u6c42\u66f8\u660e\u7d30\u66f8.pdf.zip"
     }
   },
-  "generated_at": "2026-12-06T06:40:04Z",
+  "generated_at": "2026-12-06T12:40:04Z",
   "window_days": 30
 }
