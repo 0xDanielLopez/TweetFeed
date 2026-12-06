@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2373
-; Updated: 2026-12-06T13:30:29Z
+; Entries: 2375
+; Updated: 2026-12-06T16:15:28Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1796563829 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1796573728 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -2518,6 +2518,8 @@ kroll.mountmykey.com CNAME .
 *.kroll.mountmykey.com CNAME .
 ksxcbz.com CNAME .
 *.ksxcbz.com CNAME .
+kuvvaitsecure.com CNAME .
+*.kuvvaitsecure.com CNAME .
 kuwfdyhzoq.quthum.com CNAME .
 *.kuwfdyhzoq.quthum.com CNAME .
 l7bcsnwc7nzr3uo.icu CNAME .
@@ -3824,6 +3826,8 @@ saylyapp.org CNAME .
 *.saylyapp.org CNAME .
 sc-crypt.xyz CNAME .
 *.sc-crypt.xyz CNAME .
+scanmalware.com CNAME .
+*.scanmalware.com CNAME .
 schubert-kamphausen.de CNAME .
 *.schubert-kamphausen.de CNAME .
 scorevolunteer24.screenconnect.com CNAME .

@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-06 16:00:32 (UTC)</th>
+        <th colspan=4>2026-12-06 16:15:29 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,9 +187,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 28 | 1081 | 3584 | 43842 |
-| **:globe_with_meridians: Domains** | 24 | 808 | 2640 | 37260 |
-| **:triangular_flag_on_post: IPs** | 3 | 261 | 1193 | 8754 |
+| **:link: URLs** | 31 | 1084 | 3587 | 43845 |
+| **:globe_with_meridians: Domains** | 26 | 810 | 2642 | 37262 |
+| **:triangular_flag_on_post: IPs** | 4 | 262 | 1194 | 8755 |
 | **:1234: SHA256** | 4 | 266 | 979 | 4047 |
 | **:1234: MD5** | 0 | 47 | 203 | 2099 |
 
@@ -229,7 +229,7 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [skocherhan](https://x.com/skocherhan) | 18 |
+| **#1** | [skocherhan](https://x.com/skocherhan) | 24 |
 | **#2** | [TIE__SUN](https://x.com/TIE__SUN) | 15 |
 | **#3** | [harugasumi](https://x.com/harugasumi) | 11 |
 | **#4** | [JAMESWT_WT](https://x.com/JAMESWT_WT) | 6 |
