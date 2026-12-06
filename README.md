@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-06 13:45:30 (UTC)</th>
+        <th colspan=4>2026-12-06 14:00:33 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -190,7 +190,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **:link: URLs** | 20 | 1073 | 3576 | 43834 |
 | **:globe_with_meridians: Domains** | 18 | 802 | 2634 | 37254 |
 | **:triangular_flag_on_post: IPs** | 2 | 260 | 1192 | 8753 |
-| **:1234: SHA256** | 2 | 264 | 977 | 4045 |
+| **:1234: SHA256** | 4 | 266 | 979 | 4047 |
 | **:1234: MD5** | 0 | 47 | 203 | 2099 |
 
 </div>
@@ -211,7 +211,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#scam** | 0 | 19 | 78 | 2110 |
 | **#C2** | 1 | 27 | 170 | 2103 |
 | **#ClickFix** | 0 | 45 | 469 | 1654 |
-| **#APT** | 0 | 9 | 151 | 1512 |
+| **#APT** | 1 | 10 | 152 | 1513 |
 | **#ransomware** | 0 | 1 | 45 | 681 |
 | **#opendir** | 0 | 6 | 18 | 673 |
 <!-- TAG_TABLE_END -->
@@ -234,8 +234,8 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#3** | [JAMESWT_WT](https://x.com/JAMESWT_WT) | 6 |
 | **#4** | [PhishStats](https://x.com/PhishStats) | 3 |
 | **#5** | [masaomi346](https://x.com/masaomi346) | 3 |
-| **#6** | [Fact_Finder03](https://x.com/Fact_Finder03) | 1 |
-| **#7** | [-](https://x.com/-) | 0 |
+| **#6** | [byrne_emmy12099](https://x.com/byrne_emmy12099) | 2 |
+| **#7** | [Fact_Finder03](https://x.com/Fact_Finder03) | 1 |
 | **#8** | [-](https://x.com/-) | 0 |
 | **#9** | [-](https://x.com/-) | 0 |
 | **#10** | [-](https://x.com/-) | 0 |
