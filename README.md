@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-06 07:30:28 (UTC)</th>
+        <th colspan=4>2026-12-06 07:45:28 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -189,7 +189,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | :--- | :---: | :---: | :---: | :---: |
 | **:link: URLs** | 11 | 1064 | 3567 | 43825 |
 | **:globe_with_meridians: Domains** | 9 | 793 | 2625 | 37245 |
-| **:triangular_flag_on_post: IPs** | 1 | 259 | 1191 | 8752 |
+| **:triangular_flag_on_post: IPs** | 2 | 260 | 1192 | 8753 |
 | **:1234: SHA256** | 2 | 264 | 977 | 4045 |
 | **:1234: MD5** | 0 | 47 | 203 | 2099 |
 
@@ -209,7 +209,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#DPRK** | 0 | 0 | 0 | 11687 |
 | **#malware** | 3 | 457 | 1541 | 5552 |
 | **#scam** | 0 | 19 | 78 | 2110 |
-| **#C2** | 0 | 26 | 169 | 2102 |
+| **#C2** | 1 | 27 | 170 | 2103 |
 | **#ClickFix** | 0 | 45 | 469 | 1654 |
 | **#APT** | 0 | 9 | 151 | 1512 |
 | **#ransomware** | 0 | 1 | 45 | 681 |
@@ -233,7 +233,7 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#2** | [JAMESWT_WT](https://x.com/JAMESWT_WT) | 6 |
 | **#3** | [PhishStats](https://x.com/PhishStats) | 3 |
 | **#4** | [masaomi346](https://x.com/masaomi346) | 3 |
-| **#5** | [-](https://x.com/-) | 0 |
+| **#5** | [Fact_Finder03](https://x.com/Fact_Finder03) | 1 |
 | **#6** | [-](https://x.com/-) | 0 |
 | **#7** | [-](https://x.com/-) | 0 |
 | **#8** | [-](https://x.com/-) | 0 |
