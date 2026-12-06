@@ -1,5 +1,5 @@
 {
-  "count": 5524,
+  "count": 5424,
   "dead_tweets": {
     "2123505733123588277": {
       "attempts": 2,
@@ -1092,6 +1092,22 @@
       "type": "sha256",
       "value": "0d82d27c1d60b8855d933ef7b247804d2926c26e61f3c1edc8b89a9bf86a57a1"
     },
+    "0e0b77f79fe5d06f11de2959559379e94d62512e073c267b481a58d19d265240": {
+      "confidence": 0.7,
+      "date": "2026-11-08 15:24:00",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": "SideCopy",
+      "suggested_tags": [
+        "apt",
+        "c2",
+        "malware"
+      ],
+      "summary": "SideCopy APT C2 infrastructure indicators including dns.educationportals.biz and a file hash.",
+      "threat_type": "c2",
+      "tweet_id": "2119450872896012346",
+      "type": "sha256",
+      "value": "0e0b77f79fe5d06f11de2959559379e94d62512e073c267b481a58d19d265240"
+    },
     "0e15d2dc579bc659fa44d711c0a4fdb4cec8b0db577fee595a3133c508ac10d2": {
       "confidence": 0.75,
       "date": "2026-11-16 08:59:18",
@@ -2060,6 +2076,36 @@
       "type": "url",
       "value": "https://103.43.11.104"
     },
+    "103.47.145.226": {
+      "confidence": 0.55,
+      "date": "2026-12-05 20:26:07",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "opendir",
+        "malware"
+      ],
+      "summary": "Open directory at 103.47.145.226 /bins/ likely hosting malware binaries.",
+      "threat_type": "malware",
+      "tweet_id": "2129311378267590954",
+      "type": "ip",
+      "value": "103.47.145.226"
+    },
+    "103.47.145.226/bins": {
+      "confidence": 0.55,
+      "date": "2026-12-05 20:26:07",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "opendir",
+        "malware"
+      ],
+      "summary": "Open directory at 103.47.145.226 /bins/ likely hosting malware binaries.",
+      "threat_type": "malware",
+      "tweet_id": "2129311378267590954",
+      "type": "url",
+      "value": "http://103.47.145.226/bins/"
+    },
     "103.67.162.131": {
       "confidence": 0.9,
       "date": "2026-11-24 15:08:36",
@@ -2759,20 +2805,6 @@
       "tweet_id": "2124878425018319062",
       "type": "url",
       "value": "http://104.255.153.217"
-    },
-    "104.36.83.136": {
-      "confidence": 0.25,
-      "date": "2026-11-05 20:05:44",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "IP address 104.36.83.136 shared as an indicator with no further context, linked to a related malware sample.",
-      "threat_type": "other",
-      "tweet_id": "2118434610485108823",
-      "type": "url",
-      "value": "http://104.36.83.136"
     },
     "104.37.184.195": {
       "confidence": 0.7,
@@ -3563,36 +3595,6 @@
       "type": "sha256",
       "value": "10a39f74479358733c65ec9781dbaa54c8912dc9bd5a4ae47353ca3dfec5058e"
     },
-    "10today-diwalisales.icu": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "10today-diwalisales.icu"
-    },
-    "10today-diwalisales.info": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "10today-diwalisales.info"
-    },
     "110.173.134.16": {
       "confidence": 0.9,
       "date": "2026-11-10 13:01:28",
@@ -4229,36 +4231,6 @@
       "type": "sha256",
       "value": "12fe62717843afe2db77c31085f1c6984ec9aa76c8a517e0c91c02e00ae6fa33"
     },
-    "12today-diwalisales.icu": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "12today-diwalisales.icu"
-    },
-    "12today-diwalisales.info": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "12today-diwalisales.info"
-    },
     "13.140.43.225": {
       "confidence": 0.3,
       "date": "2026-11-18 14:39:46",
@@ -4757,6 +4729,21 @@
       "tweet_id": "2129150538088337415",
       "type": "sha256",
       "value": "1348ebb1c6164bc904a1609fbf7f8e3b9994a534fce6626be4bc0a5da5f76ef7"
+    },
+    "136.0.141.71": {
+      "confidence": 0.85,
+      "date": "2026-11-13 08:16:38",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": "CWPdoor",
+      "suggested_tags": [
+        "trojan",
+        "malware"
+      ],
+      "summary": "CWPdoor: Linux stager replaces Control Web Panel cwpsrv daemon with a trojanized passive ELF backdoor; payload hosted at 136.0.141.71.",
+      "threat_type": "malware",
+      "tweet_id": "2121155262774157819",
+      "type": "url",
+      "value": "http://136.0.141.71"
     },
     "136.0.57.111": {
       "confidence": 0.8,
@@ -7413,6 +7400,21 @@
       "type": "sha256",
       "value": "15c2de1e3cdaa835b0fe9165355e6ab6a0c4f99386a025e1ed19ec2bd7bf6527"
     },
+    "15cb8b3b7ea79e8c08cff144b8aca6a3be387e267c177de439e85c8b67af2f8b": {
+      "confidence": 0.6,
+      "date": "2026-12-05 21:05:50",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "malware"
+      ],
+      "summary": "Batch script 'UPDATED_SALARY_202627.bat' with TCP C2 at zequasa.kozow.com:4782.",
+      "threat_type": "c2",
+      "tweet_id": "2129321372098674786",
+      "type": "sha256",
+      "value": "15cb8b3b7ea79e8c08cff144b8aca6a3be387e267c177de439e85c8b67af2f8b"
+    },
     "15d6587e67c3fadc6d430078f29312fb153346df1d5bf8b6f44b001341891de8": {
       "confidence": 0.6,
       "date": "2026-11-30 13:18:57",
@@ -7878,18 +7880,6 @@
       "tweet_id": "2122015550251421920",
       "type": "url",
       "value": "http://167.148.195.53:7777"
-    },
-    "167.148.201.149": {
-      "confidence": 0.6,
-      "date": "2026-11-05 19:00:43",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Password-spraying campaign against Microsoft Entra ID from IP 167.148.201.149 by cluster UNK_RopcRain, targeting 1,310 users in 306 tenants.",
-      "threat_type": "other",
-      "tweet_id": "2118418247376580860",
-      "type": "ip",
-      "value": "167.148.201.149"
     },
     "167.148.201.163": {
       "confidence": 0.75,
@@ -9517,18 +9507,6 @@
       "type": "url",
       "value": "http://185.138.88.151"
     },
-    "185.138.88.3": {
-      "confidence": 0.2,
-      "date": "2026-11-05 20:22:10",
-      "enriched_at": "2026-11-06T06:40:06Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Bare IP address 185.138.88.3 shared without context; threat type and family cannot be determined from the tweet.",
-      "threat_type": "other",
-      "tweet_id": "2118438748513763834",
-      "type": "url",
-      "value": "http://185.138.88.3"
-    },
     "185.139.215.221": {
       "confidence": 0.6,
       "date": "2026-11-13 16:00:31",
@@ -9817,20 +9795,6 @@
       "type": "ip",
       "value": "185.247.118.172"
     },
-    "185.254.198.90": {
-      "confidence": 0.45,
-      "date": "2026-11-05 19:56:57",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "Server infrastructure linked by mkcert default metadata in public TLS certificates; list of IPs and domains, overlapping with a vendor report.",
-      "threat_type": "c2",
-      "tweet_id": "2118432402015948849",
-      "type": "ip",
-      "value": "185.254.198.90"
-    },
     "185.27.134.113": {
       "confidence": 0.85,
       "date": "2026-11-15 12:19:41",
@@ -9922,20 +9886,6 @@
       "tweet_id": "2120644899519467935",
       "type": "url",
       "value": "http://185.34.144.140:8888"
-    },
-    "185.66.91.112": {
-      "confidence": 0.45,
-      "date": "2026-11-05 19:56:57",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "Server infrastructure linked by mkcert default metadata in public TLS certificates; list of IPs and domains, overlapping with a vendor report.",
-      "threat_type": "c2",
-      "tweet_id": "2118432402015948849",
-      "type": "ip",
-      "value": "185.66.91.112"
     },
     "185.7.214.53": {
       "confidence": 0.4,
@@ -10463,6 +10413,62 @@
       "tweet_id": "2128095400460472552",
       "type": "ip",
       "value": "192.109.200.199"
+    },
+    "192.162.199.161": {
+      "confidence": 0.6,
+      "date": "2026-12-05 21:25:44",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "PowerShell deploy.ps1 downloader from 192.162.199.161:8080 fetching agent.jar and payload.dat as next stages.",
+      "threat_type": "malware",
+      "tweet_id": "2129326380487688671",
+      "type": "ip",
+      "value": "192.162.199.161"
+    },
+    "192.162.199.161:8080/dl/agent.jar": {
+      "confidence": 0.6,
+      "date": "2026-12-05 21:25:44",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "PowerShell deploy.ps1 downloader from 192.162.199.161:8080 fetching agent.jar and payload.dat as next stages.",
+      "threat_type": "malware",
+      "tweet_id": "2129326380487688671",
+      "type": "url",
+      "value": "http://192.162.199.161:8080/dl/agent.jar"
+    },
+    "192.162.199.161:8080/dl/deploy.ps1": {
+      "confidence": 0.6,
+      "date": "2026-12-05 21:25:44",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "PowerShell deploy.ps1 downloader from 192.162.199.161:8080 fetching agent.jar and payload.dat as next stages.",
+      "threat_type": "malware",
+      "tweet_id": "2129326380487688671",
+      "type": "url",
+      "value": "http://192.162.199.161:8080/dl/deploy.ps1"
+    },
+    "192.162.199.161:8080/dl/payload.dat": {
+      "confidence": 0.6,
+      "date": "2026-12-05 21:25:44",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "PowerShell deploy.ps1 downloader from 192.162.199.161:8080 fetching agent.jar and payload.dat as next stages.",
+      "threat_type": "malware",
+      "tweet_id": "2129326380487688671",
+      "type": "url",
+      "value": "http://192.162.199.161:8080/dl/payload.dat"
     },
     "192.162.199.249": {
       "confidence": 0.4,
@@ -11174,20 +11180,6 @@
       "type": "ip",
       "value": "195.242.118.87"
     },
-    "195.66.213.5": {
-      "confidence": 0.45,
-      "date": "2026-11-05 19:56:57",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "Server infrastructure linked by mkcert default metadata in public TLS certificates; list of IPs and domains, overlapping with a vendor report.",
-      "threat_type": "c2",
-      "tweet_id": "2118432402015948849",
-      "type": "ip",
-      "value": "195.66.213.5"
-    },
     "195.86.16.44": {
       "confidence": 0.93,
       "date": "2026-11-11 13:37:05",
@@ -11201,81 +11193,6 @@
       "tweet_id": "2120511131454427609",
       "type": "ip",
       "value": "195.86.16.44"
-    },
-    "196.251.107.48": {
-      "confidence": 0.5,
-      "date": "2026-11-05 18:58:28",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "opendir"
-      ],
-      "summary": "Executable 'IntelDisplayHost.exe' seen from Lithuania, with IP 196.251.107.48 hosting several additional payload executables.",
-      "threat_type": "malware",
-      "tweet_id": "2118417684425830411",
-      "type": "ip",
-      "value": "196.251.107.48"
-    },
-    "196.251.107.48/m2/2uylkuiwineziq3r.exe": {
-      "confidence": 0.5,
-      "date": "2026-11-05 18:58:28",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "opendir"
-      ],
-      "summary": "Executable 'IntelDisplayHost.exe' seen from Lithuania, with IP 196.251.107.48 hosting several additional payload executables.",
-      "threat_type": "malware",
-      "tweet_id": "2118417684425830411",
-      "type": "url",
-      "value": "http://196.251.107.48/m2/2UYLkUiwineziq3R.exe"
-    },
-    "196.251.107.48/m2/eaqekviiww3gl4q4.exe": {
-      "confidence": 0.5,
-      "date": "2026-11-05 18:58:28",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "opendir"
-      ],
-      "summary": "Executable 'IntelDisplayHost.exe' seen from Lithuania, with IP 196.251.107.48 hosting several additional payload executables.",
-      "threat_type": "malware",
-      "tweet_id": "2118417684425830411",
-      "type": "url",
-      "value": "http://196.251.107.48/m2/eAqEkviIwW3Gl4q4.exe"
-    },
-    "196.251.107.48/m2/la7ithewjwktqnlo.exe": {
-      "confidence": 0.5,
-      "date": "2026-11-05 18:58:28",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "opendir"
-      ],
-      "summary": "Executable 'IntelDisplayHost.exe' seen from Lithuania, with IP 196.251.107.48 hosting several additional payload executables.",
-      "threat_type": "malware",
-      "tweet_id": "2118417684425830411",
-      "type": "url",
-      "value": "http://196.251.107.48/m2/la7ITHEwjwKtqnlo.exe"
-    },
-    "196.251.107.48/m2/v8nxlns27beajktg.exe": {
-      "confidence": 0.5,
-      "date": "2026-11-05 18:58:28",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "opendir"
-      ],
-      "summary": "Executable 'IntelDisplayHost.exe' seen from Lithuania, with IP 196.251.107.48 hosting several additional payload executables.",
-      "threat_type": "malware",
-      "tweet_id": "2118417684425830411",
-      "type": "url",
-      "value": "http://196.251.107.48/m2/V8nXLnS27bEAjKTG.exe"
     },
     "196.251.121.110": {
       "confidence": 0.6,
@@ -11430,6 +11347,20 @@
       "tweet_id": "2125350488296087965",
       "type": "ip",
       "value": "198.44.180.173"
+    },
+    "198.44.20.111": {
+      "confidence": 0.85,
+      "date": "2026-12-05 22:01:23",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site on verify.yalesymposia.com hosted at Hostwinds in the US.",
+      "threat_type": "phishing",
+      "tweet_id": "2129335350304952517",
+      "type": "ip",
+      "value": "198.44.20.111"
     },
     "198.84.119.122": {
       "confidence": 0.15,
@@ -11601,6 +11532,20 @@
       "tweet_id": "2120801037984600524",
       "type": "md5",
       "value": "19e4b21665ccdd0286877992cf909bb2"
+    },
+    "1a25dea62bf65fa114dafa548023a9fbbf06961e72b7015a3b03b75f0bdde413": {
+      "confidence": 0.55,
+      "date": "2026-12-05 21:21:57",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "TaxReturn.exe malware sample downloaded from rfdty.j3.ink, seen from Germany.",
+      "threat_type": "malware",
+      "tweet_id": "2129325426208104929",
+      "type": "sha256",
+      "value": "1a25dea62bf65fa114dafa548023a9fbbf06961e72b7015a3b03b75f0bdde413"
     },
     "1a42f539f5c522ebf01371c025da2c71": {
       "confidence": 0.4,
@@ -12346,51 +12291,6 @@
       "tweet_id": "2121100005905953226",
       "type": "url",
       "value": "https://1nvcjkz.asia/srantvpp/"
-    },
-    "1stdiwali-bigsavingsale.shop": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "1stdiwali-bigsavingsale.shop"
-    },
-    "1today-diwalisales.icu": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "1today-diwalisales.icu"
-    },
-    "1today-diwalisales.info": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "1today-diwalisales.info"
     },
     "1winance.exchange": {
       "confidence": 0.85,
@@ -13863,48 +13763,6 @@
       "type": "url",
       "value": "http://212.118.41.197"
     },
-    "213.111.146.132": {
-      "confidence": 0.45,
-      "date": "2026-11-05 19:56:57",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "Server infrastructure linked by mkcert default metadata in public TLS certificates; list of IPs and domains, overlapping with a vendor report.",
-      "threat_type": "c2",
-      "tweet_id": "2118432402015948849",
-      "type": "ip",
-      "value": "213.111.146.132"
-    },
-    "213.111.148.202": {
-      "confidence": 0.45,
-      "date": "2026-11-05 19:56:57",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "Server infrastructure linked by mkcert default metadata in public TLS certificates; list of IPs and domains, overlapping with a vendor report.",
-      "threat_type": "c2",
-      "tweet_id": "2118432402015948849",
-      "type": "ip",
-      "value": "213.111.148.202"
-    },
-    "213.111.148.242": {
-      "confidence": 0.45,
-      "date": "2026-11-05 19:56:57",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "Server infrastructure linked by mkcert default metadata in public TLS certificates; list of IPs and domains, overlapping with a vendor report.",
-      "threat_type": "c2",
-      "tweet_id": "2118432402015948849",
-      "type": "ip",
-      "value": "213.111.148.242"
-    },
     "213.139.206.223": {
       "confidence": 0.4,
       "date": "2026-11-27 21:28:37",
@@ -14494,20 +14352,6 @@
       "type": "url",
       "value": "http://23.94.145.224/login"
     },
-    "23.94.145.243": {
-      "confidence": 0.5,
-      "date": "2026-11-05 20:04:20",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "PowerShell script 'P603.ps1' seen from Pakistan, contacting toddloftindds.com/nfront.php and IP 23.94.145.243.",
-      "threat_type": "malware",
-      "tweet_id": "2118434257165001109",
-      "type": "ip",
-      "value": "23.94.145.243"
-    },
     "23.94.252.153": {
       "confidence": 0.85,
       "date": "2026-11-22 22:41:06",
@@ -14670,6 +14514,21 @@
       "type": "md5",
       "value": "23b76012b1e522352e99d15e7cf20d9c"
     },
+    "23d7db7559a279555d42fdd508d4be23cef58468597df1f697b6be01bc75c9f5": {
+      "confidence": 0.6,
+      "date": "2026-12-05 21:09:41",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "malware"
+      ],
+      "summary": "TaxReturn zip malware sample with source URL and TCP C2 at 27.50.54.171:5000.",
+      "threat_type": "c2",
+      "tweet_id": "2129322342388269435",
+      "type": "sha256",
+      "value": "23d7db7559a279555d42fdd508d4be23cef58468597df1f697b6be01bc75c9f5"
+    },
     "23eddd55c19fa6ac62fa2dc40e2e6e86ec44b9328c74ad1af6b4141a52fcc06c": {
       "confidence": 0.4,
       "date": "2026-11-19 09:48:27",
@@ -14804,20 +14663,6 @@
       "tweet_id": "2126627170374107542",
       "type": "url",
       "value": "https://251126.ngrok.app/MicrosoftWindowsMosHost.exe"
-    },
-    "2521ef6304b5d9f5d8e14f24841a5e732f4eab52f27836d93702d9e59be6b988": {
-      "confidence": 0.35,
-      "date": "2026-11-05 19:34:43",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Unidentified executable seen from Iraq on MalwareBazaar that communicates with the Telegram API.",
-      "threat_type": "malware",
-      "tweet_id": "2118426806063681830",
-      "type": "sha256",
-      "value": "2521ef6304b5d9f5d8e14f24841a5e732f4eab52f27836d93702d9e59be6b988"
     },
     "253f56d6b4008ffaedee6ee1b889b4dd82403ba8ab8ea559ca6d72d95a045a6b": {
       "confidence": 0.45,
@@ -15054,6 +14899,36 @@
       "tweet_id": "2123494746173636748",
       "type": "url",
       "value": "http://27.254.164.212"
+    },
+    "27.50.54.171": {
+      "confidence": 0.6,
+      "date": "2026-12-05 21:09:41",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "malware"
+      ],
+      "summary": "TaxReturn zip malware sample with source URL and TCP C2 at 27.50.54.171:5000.",
+      "threat_type": "c2",
+      "tweet_id": "2129322342388269435",
+      "type": "url",
+      "value": "https://27.50.54.171"
+    },
+    "27.50.54.171:5000": {
+      "confidence": 0.6,
+      "date": "2026-12-05 21:09:41",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "malware"
+      ],
+      "summary": "TaxReturn zip malware sample with source URL and TCP C2 at 27.50.54.171:5000.",
+      "threat_type": "c2",
+      "tweet_id": "2129322342388269435",
+      "type": "url",
+      "value": "http://27.50.54.171:5000"
     },
     "272b3430e5d77cd545ad55378a7bdb7f397934d177fd4fda61d507b4a430c779": {
       "confidence": 0.85,
@@ -15766,66 +15641,6 @@
       "type": "url",
       "value": "https://2rlsykgo.s3.us-east-1.amazonaws.com/index.html"
     },
-    "2stdiwali-bigsavingsale.info": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "2stdiwali-bigsavingsale.info"
-    },
-    "2stdiwali-bigsavingsale.shop": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "2stdiwali-bigsavingsale.shop"
-    },
-    "2today-diwalisales.icu": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "2today-diwalisales.icu"
-    },
-    "2today-diwalisales.info": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "2today-diwalisales.info"
-    },
     "2x1.xyz": {
       "confidence": 0.6,
       "date": "2026-12-01 11:35:30",
@@ -16378,6 +16193,34 @@
       "tweet_id": "2121256456704192963",
       "type": "ip",
       "value": "31.59.184.185"
+    },
+    "31.59.220.100": {
+      "confidence": 0.6,
+      "date": "2026-12-05 18:35:04",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "opendir"
+      ],
+      "summary": "Open directory at 31.59.220.100 /ez/.",
+      "threat_type": "other",
+      "tweet_id": "2129283428579197174",
+      "type": "ip",
+      "value": "31.59.220.100"
+    },
+    "31.59.220.100/ez": {
+      "confidence": 0.6,
+      "date": "2026-12-05 18:35:04",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "opendir"
+      ],
+      "summary": "Open directory at 31.59.220.100 /ez/.",
+      "threat_type": "other",
+      "tweet_id": "2129283428579197174",
+      "type": "url",
+      "value": "http://31.59.220.100/ez/"
     },
     "31.76.100.86": {
       "confidence": 0.7,
@@ -17994,6 +17837,20 @@
       "type": "sha256",
       "value": "3dd799189b1017910cb6842e57339c7fa8838c14655a7aeef779829066959988"
     },
+    "3df6da7be521f5c9a7c296cdda640f26c471c7d2cb2c19200eb22f7c5245f3a2": {
+      "confidence": 0.55,
+      "date": "2026-12-05 21:14:53",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Tax-themed zip malware distributed from apexrpzz.com and dressesmania.com, seen from Spain.",
+      "threat_type": "malware",
+      "tweet_id": "2129323647701553587",
+      "type": "sha256",
+      "value": "3df6da7be521f5c9a7c296cdda640f26c471c7d2cb2c19200eb22f7c5245f3a2"
+    },
     "3e97711261d535641639d7fb12fd90ffbc2eb8e0e4b1b834012fa374a80c8306": {
       "confidence": 0.75,
       "date": "2026-11-16 08:59:18",
@@ -18115,36 +17972,6 @@
       "tweet_id": "2124205350417272965",
       "type": "domain",
       "value": "3segundos.com.br"
-    },
-    "3today-diwalisales.icu": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "3today-diwalisales.icu"
-    },
-    "3today-diwalisales.info": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "3today-diwalisales.info"
     },
     "3z4.xyz": {
       "confidence": 0.6,
@@ -18946,47 +18773,35 @@
       "type": "url",
       "value": "http://45.10.243.79"
     },
-    "45.11.59.140": {
-      "confidence": 0.45,
-      "date": "2026-11-05 19:56:57",
-      "enriched_at": "2026-11-06T00:40:04Z",
+    "45.11.59.150": {
+      "confidence": 0.7,
+      "date": "2026-12-05 22:28:39",
+      "enriched_at": "2026-12-06T00:40:04Z",
       "family": null,
       "suggested_tags": [
-        "c2"
+        "wsgidav",
+        "opendir"
       ],
-      "summary": "Server infrastructure linked by mkcert default metadata in public TLS certificates; list of IPs and domains, overlapping with a vendor report.",
-      "threat_type": "c2",
-      "tweet_id": "2118432402015948849",
+      "summary": "Open directory served by WsgiDAV on 45.11.59.150:8080 exposing a Documents folder.",
+      "threat_type": "other",
+      "tweet_id": "2129342212991590638",
       "type": "ip",
-      "value": "45.11.59.140"
+      "value": "45.11.59.150"
     },
-    "45.11.59.184": {
-      "confidence": 0.45,
-      "date": "2026-11-05 19:56:57",
-      "enriched_at": "2026-11-06T00:40:04Z",
+    "45.11.59.150:8080/documents": {
+      "confidence": 0.7,
+      "date": "2026-12-05 22:28:39",
+      "enriched_at": "2026-12-06T00:40:04Z",
       "family": null,
       "suggested_tags": [
-        "c2"
+        "wsgidav",
+        "opendir"
       ],
-      "summary": "Server infrastructure linked by mkcert default metadata in public TLS certificates; list of IPs and domains, overlapping with a vendor report.",
-      "threat_type": "c2",
-      "tweet_id": "2118432402015948849",
-      "type": "ip",
-      "value": "45.11.59.184"
-    },
-    "45.11.59.99": {
-      "confidence": 0.45,
-      "date": "2026-11-05 19:56:57",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "Server infrastructure linked by mkcert default metadata in public TLS certificates; list of IPs and domains, overlapping with a vendor report.",
-      "threat_type": "c2",
-      "tweet_id": "2118432402015948849",
-      "type": "ip",
-      "value": "45.11.59.99"
+      "summary": "Open directory served by WsgiDAV on 45.11.59.150:8080 exposing a Documents folder.",
+      "threat_type": "other",
+      "tweet_id": "2129342212991590638",
+      "type": "url",
+      "value": "http://45.11.59.150:8080/Documents/"
     },
     "45.115.225.73": {
       "confidence": 0.8,
@@ -20014,20 +19829,6 @@
       "type": "sha256",
       "value": "45213acadd52daa622985bc9ac8bdbacf37163a061cec8399dc4ce1f5fda53cc"
     },
-    "455dd16af1b9096a0c39b4ada0359633c6a07fa08e639a0a4e2178ebd0ac3fc2": {
-      "confidence": 0.5,
-      "date": "2026-11-05 20:04:20",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "PowerShell script 'P603.ps1' seen from Pakistan, contacting toddloftindds.com/nfront.php and IP 23.94.145.243.",
-      "threat_type": "malware",
-      "tweet_id": "2118434257165001109",
-      "type": "sha256",
-      "value": "455dd16af1b9096a0c39b4ada0359633c6a07fa08e639a0a4e2178ebd0ac3fc2"
-    },
     "45a15b888a33ade3824c7b064739ee98f457765f06f894127a55f2a0aa46e7d2": {
       "confidence": 0.85,
       "date": "2026-12-05 09:47:00",
@@ -20242,21 +20043,6 @@
       "type": "sha256",
       "value": "465203658d68d0f2c4aeafd39bd4d0397add533a2d981cbe73c3e05d9c9bdc42"
     },
-    "46752a9b3d4ad33bde3817085cefd5e77011499efcd25dec22110233171530e6": {
-      "confidence": 0.5,
-      "date": "2026-11-05 18:58:28",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "opendir"
-      ],
-      "summary": "Executable 'IntelDisplayHost.exe' seen from Lithuania, with IP 196.251.107.48 hosting several additional payload executables.",
-      "threat_type": "malware",
-      "tweet_id": "2118417684425830411",
-      "type": "sha256",
-      "value": "46752a9b3d4ad33bde3817085cefd5e77011499efcd25dec22110233171530e6"
-    },
     "46a162b41cfa4337d197466067c3ee5a024e232200a3f87d35542a9b625edd59": {
       "confidence": 0.5,
       "date": "2026-11-26 10:16:13",
@@ -20385,6 +20171,23 @@
       "tweet_id": "2121241291514159580",
       "type": "ip",
       "value": "47.237.191.103"
+    },
+    "47.238.95.11": {
+      "confidence": 0.75,
+      "date": "2026-12-05 22:17:51",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "rat",
+        "c2",
+        "phishing"
+      ],
+      "summary": "Android RAT panel (SQLRCE) with password phishing, keylogging, APK builder and remote ADB access JS.",
+      "threat_type": "c2",
+      "tweet_id": "2129339493484548325",
+      "type": "url",
+      "value": "https://47.238.95.11"
     },
     "47.245.170.119": {
       "confidence": 0.6,
@@ -21417,22 +21220,6 @@
       "type": "sha256",
       "value": "4732eb4f8a43ed64b3ab2bcc57159e880d89053d8b7c93eb653f480ac7583a8a"
     },
-    "47466e256b277072371218884dc105ec945d4c2b4fcb7681404e80fae67790c6": {
-      "confidence": 0.9,
-      "date": "2026-11-05 19:59:03",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "cryptoscam",
-        "scam",
-        "phishing"
-      ],
-      "summary": "Cluster of fake Binance-like 'BINACHE' trading sites collecting Thai KYC data and crypto deposits, backed by Supabase; likely crypto fraud and ID theft.",
-      "threat_type": "cryptoscam",
-      "tweet_id": "2118432929076724082",
-      "type": "sha256",
-      "value": "47466e256b277072371218884dc105ec945d4c2b4fcb7681404e80fae67790c6"
-    },
     "4748571d98c6af34f4967a3886f73b4421239a1203f048140d3bfdaf8aa78937": {
       "confidence": 0.8,
       "date": "2026-11-13 12:47:33",
@@ -21686,6 +21473,20 @@
       "tweet_id": "2127728292627128583",
       "type": "domain",
       "value": "4ad.pw"
+    },
+    "4b09dd4490c8e2b04facd7eb594afa4a81b4926531c9062dfec68eaf5a5be84b": {
+      "confidence": 0.6,
+      "date": "2026-12-05 21:25:44",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "PowerShell deploy.ps1 downloader from 192.162.199.161:8080 fetching agent.jar and payload.dat as next stages.",
+      "threat_type": "malware",
+      "tweet_id": "2129326380487688671",
+      "type": "sha256",
+      "value": "4b09dd4490c8e2b04facd7eb594afa4a81b4926531c9062dfec68eaf5a5be84b"
     },
     "4b229390ee42fc487f4f9b431081acbed0007c5d8d1575960ffa134268ddd8cf": {
       "confidence": 0.85,
@@ -22179,36 +21980,6 @@
       "type": "domain",
       "value": "4rfgcfy780ok.sportsonotheweb.net"
     },
-    "4today-diwalisales.icu": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "4today-diwalisales.icu"
-    },
-    "4today-diwalisales.info": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "4today-diwalisales.info"
-    },
     "4yhqdcistf9bsk5.icu": {
       "confidence": 0.2,
       "date": "2026-11-17 12:12:01",
@@ -22282,6 +22053,18 @@
       "tweet_id": "2122695843673432377",
       "type": "url",
       "value": "http://5.104.73.229/s2.txt"
+    },
+    "5.175.140.29": {
+      "confidence": 0.3,
+      "date": "2026-12-05 20:05:35",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Suspicious panel titled 'WeedHack' at 5.175.140.29 claiming private TLS-required access.",
+      "threat_type": "other",
+      "tweet_id": "2129306208054218863",
+      "type": "url",
+      "value": "http://5.175.140.29"
     },
     "5.181.181.168": {
       "confidence": 0.4,
@@ -22435,20 +22218,6 @@
       "tweet_id": "2118843947858747417",
       "type": "ip",
       "value": "50.114.179.94"
-    },
-    "5051b4b91de8fbebb31884cf3be01fb381ce6e9704fa0272e8a6b1b50b78caf7": {
-      "confidence": 0.35,
-      "date": "2026-11-05 20:12:03",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Executable sample 'bld_8kcyIeU3dxr4BWRrMHm2Q3GY.exe' seen from Israel on MalwareBazaar, related to IP 104.36.83.136.",
-      "threat_type": "malware",
-      "tweet_id": "2118435969359552879",
-      "type": "sha256",
-      "value": "5051b4b91de8fbebb31884cf3be01fb381ce6e9704fa0272e8a6b1b50b78caf7"
     },
     "50607e110490edf797760463f5b827cf806582b70a89bf4e2c812e575bd80a8c": {
       "confidence": 0.7,
@@ -23710,36 +23479,6 @@
       "type": "domain",
       "value": "5oyn3l3purtznarb3qnmzw37nemg73knotmwuxsitxvuykcga3q5hkad.onion"
     },
-    "5today-diwalisales.icu": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "5today-diwalisales.icu"
-    },
-    "5today-diwalisales.info": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "5today-diwalisales.info"
-    },
     "602f0368ef360ef7dd2575fb1e66369c": {
       "confidence": 0.3,
       "date": "2026-12-03 07:21:48",
@@ -24544,6 +24283,20 @@
       "tweet_id": "2124225595357999112",
       "type": "url",
       "value": "http://64.94.84.173:8000/cfgsync.exe"
+    },
+    "6437fc6a8255b8070955a6a805046dbf0a635bbb148836c6a025088ffd9779ac": {
+      "confidence": 0.35,
+      "date": "2026-12-05 22:30:12",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious docx file named netsuite_job_description.docx seen from Uruguay on MalwareBazaar.",
+      "threat_type": "malware",
+      "tweet_id": "2129342602633937166",
+      "type": "sha256",
+      "value": "6437fc6a8255b8070955a6a805046dbf0a635bbb148836c6a025088ffd9779ac"
     },
     "645c24927c1ad42aa8c43ddc15d981b8589d4e02c92b9822bf456fa76f6f2c0d": {
       "confidence": 0.5,
@@ -25516,21 +25269,6 @@
       "type": "sha256",
       "value": "6edd21472292c81b1e28356d3341582dee07c617992c9972d497438537681d63"
     },
-    "6ee17554545ebe2c31f1462e2758e1e16b0b5aacef1274ff6c57345b79eab1e2": {
-      "confidence": 0.5,
-      "date": "2026-11-05 19:58:18",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "phishing"
-      ],
-      "summary": "PDF 'BP_PS_kapcsolata.pdf' seen from Hungary linking to a deducationist.com PHP URL, likely a malicious download or phishing lure.",
-      "threat_type": "malware",
-      "tweet_id": "2118432741155013063",
-      "type": "sha256",
-      "value": "6ee17554545ebe2c31f1462e2758e1e16b0b5aacef1274ff6c57345b79eab1e2"
-    },
     "6f1827539a5a2471eb2c57a07e271c08a525f0b24e8f0dfc29a6b145607119fe": {
       "confidence": 0.5,
       "date": "2026-11-17 20:40:43",
@@ -25758,21 +25496,6 @@
       "type": "domain",
       "value": "6nc220721.co"
     },
-    "6today-diwalisales.icu": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "6today-diwalisales.icu"
-    },
     "70.34.211.171": {
       "confidence": 0.5,
       "date": "2026-11-26 11:43:53",
@@ -25962,22 +25685,20 @@
       "type": "sha256",
       "value": "7270721d21e7510f669f3bebe9c989d095be9d82ad453501873448546afd3302"
     },
-    "72966b30bbd87e42c683d2ac7a42bb62021fc14389d508551432ffd70d62f33a": {
-      "confidence": 0.9,
-      "date": "2026-11-05 22:11:21",
-      "enriched_at": "2026-11-06T06:40:06Z",
-      "family": "Agent Tesla",
+    "7277b3932b6975a59e1df5cb4c386942cc14e328527b52f9f00cdb1161e981ec": {
+      "confidence": 0.85,
+      "date": "2026-12-05 15:13:18",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
       "suggested_tags": [
-        "agenttesla",
-        "infostealer",
-        "malware",
-        "phishing"
+        "phishing",
+        "stealer"
       ],
-      "summary": "Agent Tesla infostealer campaign with a OneDrive-themed phishing URL on a compromised domain, plus additional domains and five sample SHA256 hashes.",
-      "threat_type": "malware",
-      "tweet_id": "2118466222043844998",
+      "summary": "PayPal login clone with script that exfiltrates credentials to a Cloudflare Workers collector; shared collector for multiple brands.",
+      "threat_type": "phishing",
+      "tweet_id": "2129232654885163481",
       "type": "sha256",
-      "value": "72966b30bbd87e42c683d2ac7a42bb62021fc14389d508551432ffd70d62f33a"
+      "value": "7277b3932b6975a59e1df5cb4c386942cc14e328527b52f9f00cdb1161e981ec"
     },
     "72c1a18bae6a90e533e940ce55315cf7422d0eb2f3531550e24202ec9f41eb93": {
       "confidence": 0.7,
@@ -26560,20 +26281,6 @@
       "type": "sha256",
       "value": "77f9762cdf9d26c0a1fc9c7a5353091093ff9d21ce46a9609004791094626372"
     },
-    "78.141.211.155": {
-      "confidence": 0.45,
-      "date": "2026-11-05 19:56:57",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "Server infrastructure linked by mkcert default metadata in public TLS certificates; list of IPs and domains, overlapping with a vendor report.",
-      "threat_type": "c2",
-      "tweet_id": "2118432402015948849",
-      "type": "ip",
-      "value": "78.141.211.155"
-    },
     "780fa4d52e121810b8a350fe52ba14495ea830ff71cf24d3a08f8027c3403d7e": {
       "confidence": 0.8,
       "date": "2026-11-10 06:37:43",
@@ -26635,6 +26342,21 @@
       "tweet_id": "2120400685598683202",
       "type": "url",
       "value": "http://78882.my/x44u"
+    },
+    "78907d30aea1130358dfd2b69b8efcbddb1aa2af2c1adc4006e1ab344c6e0b1b": {
+      "confidence": 0.4,
+      "date": "2026-12-05 22:44:17",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "apt",
+        "malware"
+      ],
+      "summary": "Malicious 'Instructions & Advisory' zip sample seen from Pakistan, linked to a pythonanywhere.com domain; possibly related to APT actors.",
+      "threat_type": "malware",
+      "tweet_id": "2129345925151658081",
+      "type": "sha256",
+      "value": "78907d30aea1130358dfd2b69b8efcbddb1aa2af2c1adc4006e1ab344c6e0b1b"
     },
     "78b61346111e80eef8f06bd674b52cec5ced17a43b46b317865a83c8ee579a44": {
       "confidence": 0.85,
@@ -28052,36 +27774,6 @@
       "type": "url",
       "value": "http://8.217.39.181"
     },
-    "8.219.4.230": {
-      "confidence": 0.7,
-      "date": "2026-11-05 21:00:57",
-      "enriched_at": "2026-11-06T06:40:06Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "rat"
-      ],
-      "summary": "C2 server at 8.219.4.230:5001 used by an unnamed RAT, identified via a pcap analyzed with an LLM and a Triage sandbox report.",
-      "threat_type": "c2",
-      "tweet_id": "2118448508449779871",
-      "type": "ip",
-      "value": "8.219.4.230"
-    },
-    "8.219.4.230:5001": {
-      "confidence": 0.7,
-      "date": "2026-11-05 21:00:57",
-      "enriched_at": "2026-11-06T06:40:06Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "rat"
-      ],
-      "summary": "C2 server at 8.219.4.230:5001 used by an unnamed RAT, identified via a pcap analyzed with an LLM and a Triage sandbox report.",
-      "threat_type": "c2",
-      "tweet_id": "2118448508449779871",
-      "type": "url",
-      "value": "http://8.219.4.230:5001"
-    },
     "8.219.65.226": {
       "confidence": 0.6,
       "date": "2026-11-13 13:58:29",
@@ -28916,34 +28608,6 @@
       "tweet_id": "2128617067834483193",
       "type": "ip",
       "value": "85.137.252.120"
-    },
-    "85.137.56.161": {
-      "confidence": 0.45,
-      "date": "2026-11-05 19:56:57",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "Server infrastructure linked by mkcert default metadata in public TLS certificates; list of IPs and domains, overlapping with a vendor report.",
-      "threat_type": "c2",
-      "tweet_id": "2118432402015948849",
-      "type": "ip",
-      "value": "85.137.56.161"
-    },
-    "85.137.56.245": {
-      "confidence": 0.45,
-      "date": "2026-11-05 19:56:57",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "Server infrastructure linked by mkcert default metadata in public TLS certificates; list of IPs and domains, overlapping with a vendor report.",
-      "threat_type": "c2",
-      "tweet_id": "2118432402015948849",
-      "type": "ip",
-      "value": "85.137.56.245"
     },
     "85.155.14.42": {
       "confidence": 0.9,
@@ -30395,20 +30059,6 @@
       "type": "ip",
       "value": "92.223.84.254"
     },
-    "92.242.187.214": {
-      "confidence": 0.45,
-      "date": "2026-11-05 19:56:57",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "Server infrastructure linked by mkcert default metadata in public TLS certificates; list of IPs and domains, overlapping with a vendor report.",
-      "threat_type": "c2",
-      "tweet_id": "2118432402015948849",
-      "type": "ip",
-      "value": "92.242.187.214"
-    },
     "92.255.111.71": {
       "confidence": 0.88,
       "date": "2026-11-13 04:50:03",
@@ -30926,6 +30576,20 @@
       "type": "sha256",
       "value": "9500e41175cbe66a3e95bd863e0e855cf15f51ab9a44024fa082697ec992db0f"
     },
+    "953fcd1096cca277412ccd3cdfd8a13e60c921240b28239e86e4cbe7f5d0f7c9": {
+      "confidence": 0.4,
+      "date": "2026-12-05 22:36:52",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Russian-language lure zip about New Year bonus distribution, associated with domain top.service-host.icu.",
+      "threat_type": "malware",
+      "tweet_id": "2129344279105753365",
+      "type": "sha256",
+      "value": "953fcd1096cca277412ccd3cdfd8a13e60c921240b28239e86e4cbe7f5d0f7c9"
+    },
     "9553ac7415296384f0c2a0effe42f963f95e1d858bd11a23d5359b0dfa6c2dae": {
       "confidence": 0.4,
       "date": "2026-11-26 22:25:58",
@@ -31179,6 +30843,20 @@
       "tweet_id": "2125042971183644841",
       "type": "md5",
       "value": "97669d76529bc5efd4fa6506de13fb71"
+    },
+    "97ecd35e4517d63a75c675e0669888e17f20dbf9f90ed21316bf398a5aec496c": {
+      "confidence": 0.4,
+      "date": "2026-12-05 22:23:17",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Russian-language lure zip about a position appointment document, seen from Russia on MalwareBazaar.",
+      "threat_type": "malware",
+      "tweet_id": "2129340864325689596",
+      "type": "sha256",
+      "value": "97ecd35e4517d63a75c675e0669888e17f20dbf9f90ed21316bf398a5aec496c"
     },
     "98.86.118.115": {
       "confidence": 0.6,
@@ -31722,36 +31400,6 @@
       "tweet_id": "2128897118563909990",
       "type": "domain",
       "value": "9okx.cn"
-    },
-    "9today-diwalisales.icu": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "9today-diwalisales.icu"
-    },
-    "9today-diwalisales.info": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "9today-diwalisales.info"
     },
     "_20261123.zip": {
       "confidence": 0.8,
@@ -33236,18 +32884,6 @@
       "tweet_id": "2128127491986399290",
       "type": "domain",
       "value": "adidas-group.careers"
-    },
-    "admin.model-point.click": {
-      "confidence": 0.2,
-      "date": "2026-11-05 19:33:39",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "List of subdomains shared in reply to an abuse.ch post, with no explicit context; likely malicious infrastructure.",
-      "threat_type": "other",
-      "tweet_id": "2118426536152031544",
-      "type": "domain",
-      "value": "admin.model-point.click"
     },
     "adminlovesnoffy.online": {
       "confidence": 0.5,
@@ -35129,6 +34765,21 @@
       "type": "domain",
       "value": "anymeethub.com"
     },
+    "anythinggdm.com": {
+      "confidence": 0.65,
+      "date": "2026-12-05 21:37:48",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "malware"
+      ],
+      "summary": "Unknown malware family: two identical payloads signed with different certificates, using anythinggdm.com as C2 (Deno backdoor).",
+      "threat_type": "c2",
+      "tweet_id": "2129329414307496037",
+      "type": "domain",
+      "value": "anythinggdm.com"
+    },
     "aouhewo.cfd": {
       "confidence": 0.8,
       "date": "2026-12-03 14:52:09",
@@ -35158,6 +34809,34 @@
       "tweet_id": "2124634303057527050",
       "type": "domain",
       "value": "apapg.com"
+    },
+    "apexrpzz.com": {
+      "confidence": 0.55,
+      "date": "2026-12-05 21:14:53",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Tax-themed zip malware distributed from apexrpzz.com and dressesmania.com, seen from Spain.",
+      "threat_type": "malware",
+      "tweet_id": "2129323647701553587",
+      "type": "domain",
+      "value": "apexrpzz.com"
+    },
+    "apexrpzz.com/tax_05_d35148110.zip": {
+      "confidence": 0.55,
+      "date": "2026-12-05 21:14:53",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Tax-themed zip malware distributed from apexrpzz.com and dressesmania.com, seen from Spain.",
+      "threat_type": "malware",
+      "tweet_id": "2129323647701553587",
+      "type": "url",
+      "value": "https://apexrpzz.com/Tax_05_D35148110.zip"
     },
     "api-63nkaf68d.berimazinjagentleman.sbs": {
       "confidence": 0.92,
@@ -35802,21 +35481,6 @@
       "tweet_id": "2128976999095963772",
       "type": "domain",
       "value": "app-okx.net.cn"
-    },
-    "app-web-diwali.shop": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "app-web-diwali.shop"
     },
     "app.alcartawereldatlas.com": {
       "confidence": 0.85,
@@ -40085,21 +39749,6 @@
       "type": "sha256",
       "value": "bdbbe28cde3dee061536e524bc2a14316015db0c958cad83023790d32a4f8d99"
     },
-    "be08eab0f301bd06281f819f97805371810c9b1947ddc5bc91f3ffbf0da7c72b": {
-      "confidence": 0.4,
-      "date": "2026-11-05 19:50:41",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "stealer"
-      ],
-      "summary": "Executable 'collector.exe' seen from Belarus, communicating with the Telegram API, likely a stealer or exfiltration tool.",
-      "threat_type": "malware",
-      "tweet_id": "2118430824018178245",
-      "type": "sha256",
-      "value": "be08eab0f301bd06281f819f97805371810c9b1947ddc5bc91f3ffbf0da7c72b"
-    },
     "be7fd06fa01387c658133773ef7176ad4acf5461ed28ccc6adb6b302b93facaa": {
       "confidence": 0.6,
       "date": "2026-11-22 20:56:01",
@@ -40127,23 +39776,6 @@
       "tweet_id": "2123808759298265271",
       "type": "sha256",
       "value": "bebbbd1b173847700348d87dd17010af8feb4f1e58b7bfd7a7fcbc35c9c1d7ef"
-    },
-    "bedd2297739632da8ee470367295fe976e55be74d628dcaee7fa98121ee530f1": {
-      "confidence": 0.9,
-      "date": "2026-11-05 22:11:21",
-      "enriched_at": "2026-11-06T06:40:06Z",
-      "family": "Agent Tesla",
-      "suggested_tags": [
-        "agenttesla",
-        "infostealer",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Agent Tesla infostealer campaign with a OneDrive-themed phishing URL on a compromised domain, plus additional domains and five sample SHA256 hashes.",
-      "threat_type": "malware",
-      "tweet_id": "2118466222043844998",
-      "type": "sha256",
-      "value": "bedd2297739632da8ee470367295fe976e55be74d628dcaee7fa98121ee530f1"
     },
     "beeline.mountmykey.com": {
       "confidence": 0.7,
@@ -40293,21 +39925,6 @@
       "type": "url",
       "value": "https://beservicesit.mx/ftx/"
     },
-    "best-diwali-offers.shop": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "best-diwali-offers.shop"
-    },
     "best-pc-softs.top": {
       "confidence": 0.9,
       "date": "2026-11-26 16:20:37",
@@ -40325,21 +39942,6 @@
       "tweet_id": "2125988101885493638",
       "type": "domain",
       "value": "best-pc-softs.top"
-    },
-    "bestdiwalioffers.shop": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "bestdiwalioffers.shop"
     },
     "bestinsurancevault.com": {
       "confidence": 0.8,
@@ -40502,66 +40104,6 @@
       "type": "domain",
       "value": "bhimupiapp.in"
     },
-    "big-diwalisales.icu": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "big-diwalisales.icu"
-    },
-    "big-diwalisales.info": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "big-diwalisales.info"
-    },
-    "bigdiwali-offers.shop": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "bigdiwali-offers.shop"
-    },
-    "bigfilpkart-diwali-offers.shop": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "bigfilpkart-diwali-offers.shop"
-    },
     "biglobe.myartsonline.com": {
       "confidence": 0.8,
       "date": "2026-11-19 11:24:09",
@@ -40592,21 +40134,6 @@
       "tweet_id": "2125877368615207097",
       "type": "url",
       "value": "http://biglobe.myartsonline.com/setting.php"
-    },
-    "bigsavingg-diwali.space": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "bigsavingg-diwali.space"
     },
     "biklonasmain.net": {
       "confidence": 0.8,
@@ -40709,70 +40236,6 @@
       "type": "domain",
       "value": "billtrust.mountmykey.com"
     },
-    "binache.app": {
-      "confidence": 0.9,
-      "date": "2026-11-05 19:59:03",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "cryptoscam",
-        "scam",
-        "phishing"
-      ],
-      "summary": "Cluster of fake Binance-like 'BINACHE' trading sites collecting Thai KYC data and crypto deposits, backed by Supabase; likely crypto fraud and ID theft.",
-      "threat_type": "cryptoscam",
-      "tweet_id": "2118432929076724082",
-      "type": "domain",
-      "value": "binache.app"
-    },
-    "binache.click": {
-      "confidence": 0.9,
-      "date": "2026-11-05 19:59:03",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "cryptoscam",
-        "scam",
-        "phishing"
-      ],
-      "summary": "Cluster of fake Binance-like 'BINACHE' trading sites collecting Thai KYC data and crypto deposits, backed by Supabase; likely crypto fraud and ID theft.",
-      "threat_type": "cryptoscam",
-      "tweet_id": "2118432929076724082",
-      "type": "domain",
-      "value": "binache.click"
-    },
-    "binachemax.lol": {
-      "confidence": 0.9,
-      "date": "2026-11-05 19:59:03",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "cryptoscam",
-        "scam",
-        "phishing"
-      ],
-      "summary": "Cluster of fake Binance-like 'BINACHE' trading sites collecting Thai KYC data and crypto deposits, backed by Supabase; likely crypto fraud and ID theft.",
-      "threat_type": "cryptoscam",
-      "tweet_id": "2118432929076724082",
-      "type": "domain",
-      "value": "binachemax.lol"
-    },
-    "binachemax.manus.space": {
-      "confidence": 0.9,
-      "date": "2026-11-05 19:59:03",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "cryptoscam",
-        "scam",
-        "phishing"
-      ],
-      "summary": "Cluster of fake Binance-like 'BINACHE' trading sites collecting Thai KYC data and crypto deposits, backed by Supabase; likely crypto fraud and ID theft.",
-      "threat_type": "cryptoscam",
-      "tweet_id": "2118432929076724082",
-      "type": "domain",
-      "value": "binachemax.manus.space"
-    },
     "binance-verif.com": {
       "confidence": 0.9,
       "date": "2026-11-15 13:01:28",
@@ -40849,22 +40312,6 @@
       "tweet_id": "2128859986289729902",
       "type": "url",
       "value": "https://binancezhongwenguanwangdd.org.cn/udjs.js"
-    },
-    "binancn.live": {
-      "confidence": 0.9,
-      "date": "2026-11-05 19:59:03",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "cryptoscam",
-        "scam",
-        "phishing"
-      ],
-      "summary": "Cluster of fake Binance-like 'BINACHE' trading sites collecting Thai KYC data and crypto deposits, backed by Supabase; likely crypto fraud and ID theft.",
-      "threat_type": "cryptoscam",
-      "tweet_id": "2118432929076724082",
-      "type": "domain",
-      "value": "binancn.live"
     },
     "bio-techne.mountmykey.com": {
       "confidence": 0.7,
@@ -41469,6 +40916,20 @@
       "type": "domain",
       "value": "bridge-api-production-ykwzd2.laravel.cloud"
     },
+    "bridgertonvalley.com": {
+      "confidence": 0.4,
+      "date": "2026-12-05 22:41:06",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious 'Screenshots' zip sample seen from Czech Republic, associated with domain bridgertonvalley.com.",
+      "threat_type": "malware",
+      "tweet_id": "2129345346111508848",
+      "type": "domain",
+      "value": "bridgertonvalley.com"
+    },
     "brightpress.site": {
       "confidence": 0.2,
       "date": "2026-11-21 12:35:14",
@@ -41802,22 +41263,6 @@
       "type": "sha256",
       "value": "c02822545654341c888cce46cb0cb15b300dc7eac246e44ab24154c1ea446c75"
     },
-    "c0b49fa5eaad0225484efd4aa7df0598b79e6c726631654e95ebe6b60db27408": {
-      "confidence": 0.7,
-      "date": "2026-11-05 22:56:38",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Android malware masquerading as a Japanese pension agency app, distributed via insuranceforteenagedrivers.com, with an associated APK hash.",
-      "threat_type": "malware",
-      "tweet_id": "2118477617703887105",
-      "type": "sha256",
-      "value": "c0b49fa5eaad0225484efd4aa7df0598b79e6c726631654e95ebe6b60db27408"
-    },
     "c0bba4427fa2fe247d105a517b73b95a2a96d162f65a1b04440ec96d2dc78742": {
       "confidence": 0.5,
       "date": "2026-12-03 21:50:37",
@@ -41993,23 +41438,6 @@
       "tweet_id": "2122041557947691119",
       "type": "sha256",
       "value": "c42f9bbee6ab8310704c82376772ab227b05c239e422bd07894ea050d29a68ab"
-    },
-    "c438b9a3bb67e2c10eff0d01513422dc17dce7c5508303a680e46f3dcec886ef": {
-      "confidence": 0.9,
-      "date": "2026-11-05 22:11:21",
-      "enriched_at": "2026-11-06T06:40:06Z",
-      "family": "Agent Tesla",
-      "suggested_tags": [
-        "agenttesla",
-        "infostealer",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Agent Tesla infostealer campaign with a OneDrive-themed phishing URL on a compromised domain, plus additional domains and five sample SHA256 hashes.",
-      "threat_type": "malware",
-      "tweet_id": "2118466222043844998",
-      "type": "sha256",
-      "value": "c438b9a3bb67e2c10eff0d01513422dc17dce7c5508303a680e46f3dcec886ef"
     },
     "c443a6c9406abb13406be5618cc7831eaabf2f319beb66fe7de2a296a65f48f5": {
       "confidence": 0.6,
@@ -42697,23 +42125,6 @@
       "tweet_id": "2128403055179956707",
       "type": "domain",
       "value": "carislifesciences.mountmykey.com"
-    },
-    "carloxmextos.org": {
-      "confidence": 0.9,
-      "date": "2026-11-05 22:11:21",
-      "enriched_at": "2026-11-06T06:40:06Z",
-      "family": "Agent Tesla",
-      "suggested_tags": [
-        "agenttesla",
-        "infostealer",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Agent Tesla infostealer campaign with a OneDrive-themed phishing URL on a compromised domain, plus additional domains and five sample SHA256 hashes.",
-      "threat_type": "malware",
-      "tweet_id": "2118466222043844998",
-      "type": "domain",
-      "value": "carloxmextos.org"
     },
     "casinowinningendless.info": {
       "confidence": 0.8,
@@ -43421,23 +42832,6 @@
       "tweet_id": "2128403055179956707",
       "type": "domain",
       "value": "cdphp.mountmykey.com"
-    },
-    "ce832350c165522db03db040ca07917976d1a91f97e7016ea36dcc6b53e0eb13": {
-      "confidence": 0.9,
-      "date": "2026-11-05 22:11:21",
-      "enriched_at": "2026-11-06T06:40:06Z",
-      "family": "Agent Tesla",
-      "suggested_tags": [
-        "agenttesla",
-        "infostealer",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Agent Tesla infostealer campaign with a OneDrive-themed phishing URL on a compromised domain, plus additional domains and five sample SHA256 hashes.",
-      "threat_type": "malware",
-      "tweet_id": "2118466222043844998",
-      "type": "sha256",
-      "value": "ce832350c165522db03db040ca07917976d1a91f97e7016ea36dcc6b53e0eb13"
     },
     "cecbed8441b34d022f6dd5e7f49f76642a3413c170ca934c0bc5589ca1eaf93f": {
       "confidence": 0.75,
@@ -47099,21 +46493,6 @@
       "type": "domain",
       "value": "deadmansdrawz-jp.com"
     },
-    "dealdiwali.shop": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "dealdiwali.shop"
-    },
     "deamas.eu.cc": {
       "confidence": 0.7,
       "date": "2026-11-18 04:54:23",
@@ -47236,36 +46615,6 @@
       "tweet_id": "2123896038096253079",
       "type": "domain",
       "value": "dedication-presenting.tun.ply.gg"
-    },
-    "deducationist.com": {
-      "confidence": 0.5,
-      "date": "2026-11-05 19:58:18",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "phishing"
-      ],
-      "summary": "PDF 'BP_PS_kapcsolata.pdf' seen from Hungary linking to a deducationist.com PHP URL, likely a malicious download or phishing lure.",
-      "threat_type": "malware",
-      "tweet_id": "2118432741155013063",
-      "type": "domain",
-      "value": "deducationist.com"
-    },
-    "deducationist.com/rejets_6bc7c1/zibethdisowntexter.php?sabo=vsbejyf63fwhrvbhk4u8wy7gerh": {
-      "confidence": 0.5,
-      "date": "2026-11-05 19:58:18",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "phishing"
-      ],
-      "summary": "PDF 'BP_PS_kapcsolata.pdf' seen from Hungary linking to a deducationist.com PHP URL, likely a malicious download or phishing lure.",
-      "threat_type": "malware",
-      "tweet_id": "2118432741155013063",
-      "type": "url",
-      "value": "https://deducationist.com/rejets_6bc7c1/zibethdisowntexter.php?Sabo=vsbejyf63fwhrvbhk4u8wy7gerh"
     },
     "defendercdn.com": {
       "confidence": 0.5,
@@ -47489,21 +46838,6 @@
       "type": "domain",
       "value": "dfv.pages.dev"
     },
-    "dhamaka-diwali-offer.shop": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "dhamaka-diwali-offer.shop"
-    },
     "dhcp.pansy.pw": {
       "confidence": 0.8,
       "date": "2026-11-30 09:04:30",
@@ -47696,21 +47030,6 @@
       "type": "domain",
       "value": "discmedicine.mountmykey.com"
     },
-    "discodiwali.fun": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "discodiwali.fun"
-    },
     "discord.com/api/webhooks/1565506809853247488/43crcndt8azd62akyebmxjsk7-mnujlgo11o2iuc-a1rhuwod61acyrdt9gq1rln2cxj": {
       "confidence": 0.65,
       "date": "2026-11-20 21:48:42",
@@ -47771,216 +47090,6 @@
       "type": "domain",
       "value": "dist-cdn.net"
     },
-    "diwali-best-offers.shop": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "diwali-best-offers.shop"
-    },
-    "diwali-big-offer.shop": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "diwali-big-offer.shop"
-    },
-    "diwali-big-offers.shop": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "diwali-big-offers.shop"
-    },
-    "diwali-fksale.xyz": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "diwali-fksale.xyz"
-    },
-    "diwali-gift.site": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "diwali-gift.site"
-    },
-    "diwali-offerss.shop": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "diwali-offerss.shop"
-    },
-    "diwali-seasonsale.icu": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "diwali-seasonsale.icu"
-    },
-    "diwali-seasonsale.info": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "diwali-seasonsale.info"
-    },
-    "diwali-supermegasale.icu": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "diwali-supermegasale.icu"
-    },
-    "diwali-supermegasale.info": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "diwali-supermegasale.info"
-    },
-    "diwali-wish.family": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "diwali-wish.family"
-    },
-    "diwali.homes": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "diwali.homes"
-    },
-    "diwali.lol": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "diwali.lol"
-    },
-    "diwali.pics": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "diwali.pics"
-    },
     "diwali20.shop": {
       "confidence": 0.85,
       "date": "2026-11-09 16:46:05",
@@ -47995,231 +47104,6 @@
       "tweet_id": "2119833919315124270",
       "type": "domain",
       "value": "diwali20.shop"
-    },
-    "diwali2026.website": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "diwali2026.website"
-    },
-    "diwali99.bar": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "diwali99.bar"
-    },
-    "diwalibest-offers.shop": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "diwalibest-offers.shop"
-    },
-    "diwalibumparsale.info": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "diwalibumparsale.info"
-    },
-    "diwalibumparsale.store": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "diwalibumparsale.store"
-    },
-    "diwalicasback.click": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "diwalicasback.click"
-    },
-    "diwalidazzle.in": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "diwalidazzle.in"
-    },
-    "diwalidecor.in": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "diwalidecor.in"
-    },
-    "diwalidhamaka.xyz": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "diwalidhamaka.xyz"
-    },
-    "diwalidhamakaoffer.shop": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "diwalidhamakaoffer.shop"
-    },
-    "diwaliglow.tech": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "diwaliglow.tech"
-    },
-    "diwalijackpot.store": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "diwalijackpot.store"
-    },
-    "diwalijackpott.shop": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "diwalijackpott.shop"
-    },
-    "diwalimela.org": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "diwalimela.org"
-    },
-    "diwaling.store": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "diwaling.store"
     },
     "diwaliofer.com": {
       "confidence": 0.85,
@@ -48237,36 +47121,6 @@
       "type": "domain",
       "value": "diwaliofer.com"
     },
-    "diwalioff.shop": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "diwalioff.shop"
-    },
-    "diwalioffers.shop": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "diwalioffers.shop"
-    },
     "diwalioffers2026.shop": {
       "confidence": 0.85,
       "date": "2026-11-09 15:06:35",
@@ -48282,186 +47136,6 @@
       "tweet_id": "2119808880150724797",
       "type": "domain",
       "value": "diwalioffers2026.shop"
-    },
-    "diwalirchrg.info": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "diwalirchrg.info"
-    },
-    "diwalirchrg.shop": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "diwalirchrg.shop"
-    },
-    "diwalirecharge.online": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "diwalirecharge.online"
-    },
-    "diwalisale.shop": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "diwalisale.shop"
-    },
-    "diwalisale2026a-flippkart.space": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "diwalisale2026a-flippkart.space"
-    },
-    "diwalisalefliepkart2026.space": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "diwalisalefliepkart2026.space"
-    },
-    "diwalisaleslive.shop": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "diwalisaleslive.shop"
-    },
-    "diwalisuperoffersofthemagasale.shop": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "diwalisuperoffersofthemagasale.shop"
-    },
-    "diwalisweets.shop": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "diwalisweets.shop"
-    },
-    "diwaliwishes.online": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "diwaliwishes.online"
-    },
-    "diwaliwishes.xyz": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "diwaliwishes.xyz"
-    },
-    "diwaliwishes4u.online": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "diwaliwishes4u.online"
     },
     "dkgwpqxvfnr.com": {
       "confidence": 0.75,
@@ -49130,6 +47804,34 @@
       "tweet_id": "2125574107752222739",
       "type": "url",
       "value": "https://dreadohblesmagfagqup24vw7catlvmqhhce5itz7wxr4vffgemjzaad.onion/post/a7a2dd3b8b7f9a8fde0f"
+    },
+    "dressesmania.com": {
+      "confidence": 0.55,
+      "date": "2026-12-05 21:14:53",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Tax-themed zip malware distributed from apexrpzz.com and dressesmania.com, seen from Spain.",
+      "threat_type": "malware",
+      "tweet_id": "2129323647701553587",
+      "type": "domain",
+      "value": "dressesmania.com"
+    },
+    "dressesmania.com/tax_05_d35148110.zip": {
+      "confidence": 0.55,
+      "date": "2026-12-05 21:14:53",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Tax-themed zip malware distributed from apexrpzz.com and dressesmania.com, seen from Spain.",
+      "threat_type": "malware",
+      "tweet_id": "2129323647701553587",
+      "type": "url",
+      "value": "https://dressesmania.com/Tax_05_D35148110.zip"
     },
     "driftfuturedev.surf": {
       "confidence": 0.6,
@@ -49974,6 +48676,20 @@
       "type": "sha256",
       "value": "e73d11909ec1525fde2232f7645860941eb8bc50ec78845ab8a95597aec81986"
     },
+    "e73e6cbdcef893edfeb6ed10b51f0e56e8e3f606707a899f9fa1e34b82a14563": {
+      "confidence": 0.4,
+      "date": "2026-12-05 22:41:06",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious 'Screenshots' zip sample seen from Czech Republic, associated with domain bridgertonvalley.com.",
+      "threat_type": "malware",
+      "tweet_id": "2129345346111508848",
+      "type": "sha256",
+      "value": "e73e6cbdcef893edfeb6ed10b51f0e56e8e3f606707a899f9fa1e34b82a14563"
+    },
     "e7d5e0232799ccbd59890c05d1e2fe0a09308990fbc58380cc1efd87ad611493": {
       "confidence": 0.7,
       "date": "2026-11-26 18:12:18",
@@ -50004,21 +48720,6 @@
       "type": "sha256",
       "value": "e80cb8d58ba0f4eba0f4642f22d967bda21bdc590e307dc8eeb155e2bc36a138"
     },
-    "e83e492bb70fff0564d5366cd88583289ab538498313f4e4e87a7635bb5e51c8": {
-      "confidence": 0.4,
-      "date": "2026-11-05 19:47:53",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "stealer"
-      ],
-      "summary": "Executable masquerading as 'svchost.exe' seen from Palestine, using the Telegram API for communication.",
-      "threat_type": "malware",
-      "tweet_id": "2118430117546647597",
-      "type": "sha256",
-      "value": "e83e492bb70fff0564d5366cd88583289ab538498313f4e4e87a7635bb5e51c8"
-    },
     "e8778e45d1dee2b6b76a7b42a8c2593c8e776b6738ac0e2d5ee0d7f9f75d5922": {
       "confidence": 0.8,
       "date": "2026-11-12 05:04:13",
@@ -50034,6 +48735,20 @@
       "tweet_id": "2120744451358564679",
       "type": "sha256",
       "value": "e8778e45d1dee2b6b76a7b42a8c2593c8e776b6738ac0e2d5ee0d7f9f75d5922"
+    },
+    "e89d4f63b3440dd5c58256a7cce5135d4b1ade67bbfa9ce47c4d98be9482a788": {
+      "confidence": 0.6,
+      "date": "2026-12-05 21:28:35",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Ukrainian-language LNK lure impersonating a SBU notice seen from Ukraine, retrieving content from paste.c-net.org URLs.",
+      "threat_type": "malware",
+      "tweet_id": "2129327096870875491",
+      "type": "sha256",
+      "value": "e89d4f63b3440dd5c58256a7cce5135d4b1ade67bbfa9ce47c4d98be9482a788"
     },
     "e89fb5e59b4304e1fb2bccba7d24353ef83ea22b7b699c68a33828ae4420f735": {
       "confidence": 0.85,
@@ -50173,21 +48888,6 @@
       "tweet_id": "2122217930972873117",
       "type": "domain",
       "value": "easternheritage-jp.com"
-    },
-    "easydiwali.shop": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "easydiwali.shop"
     },
     "eaucool.com": {
       "confidence": 0.6,
@@ -51686,6 +50386,34 @@
       "type": "domain",
       "value": "epicvip.top"
     },
+    "eprime-clients-privileges.com": {
+      "confidence": 0.85,
+      "date": "2026-12-05 20:02:45",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing page at eprime-clients-privileges.com/white.php behind Cloudflare.",
+      "threat_type": "phishing",
+      "tweet_id": "2129305496226259453",
+      "type": "domain",
+      "value": "eprime-clients-privileges.com"
+    },
+    "eprime-clients-privileges.com/white.php": {
+      "confidence": 0.85,
+      "date": "2026-12-05 20:02:45",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing page at eprime-clients-privileges.com/white.php behind Cloudflare.",
+      "threat_type": "phishing",
+      "tweet_id": "2129305496226259453",
+      "type": "url",
+      "value": "https://eprime-clients-privileges.com/white.php"
+    },
     "eprime-remboursements.com": {
       "confidence": 0.85,
       "date": "2026-11-30 18:01:49",
@@ -51923,6 +50651,20 @@
       "tweet_id": "2122344367528493434",
       "type": "domain",
       "value": "expertset.vu"
+    },
+    "exrmm.com": {
+      "confidence": 0.55,
+      "date": "2026-12-05 18:40:56",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "ExAgent RMM installer disguised as a PDF viewer MSI, abused for remote access via exrmm.com.",
+      "threat_type": "malware",
+      "tweet_id": "2129284906773868628",
+      "type": "domain",
+      "value": "exrmm.com"
     },
     "f005.backblazeb2.com/file/0000055/signintoxfinity.html": {
       "confidence": 0.9,
@@ -52532,6 +51274,20 @@
       "type": "sha256",
       "value": "f769b1e7f9b3bff809147f05fa6f1d08032fa9a4a64f0ed2c8ead97d1d72d2b8"
     },
+    "f7d46c07ea06e9b2def9a048c58d8f2608842d055f69515755e7fb5e5d9fdeab": {
+      "confidence": 0.6,
+      "date": "2026-12-05 21:37:51",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Ukrainian-language LNK lure impersonating a SBU notice, fetching payload from paste.c-net.org; possibly targets Zhytomyr entities.",
+      "threat_type": "malware",
+      "tweet_id": "1971531984876011672",
+      "type": "sha256",
+      "value": "f7d46c07ea06e9b2def9a048c58d8f2608842d055f69515755e7fb5e5d9fdeab"
+    },
     "f7fa9de62c22134171c2b69982afb01b989cb1f115720996e9940a7f9d938213": {
       "confidence": 0.85,
       "date": "2026-12-05 12:04:57",
@@ -52590,23 +51346,6 @@
       "type": "sha256",
       "value": "f8766d1b3ae4db136b39e505992790b9954cfb758dcc33026962d470b1f70748"
     },
-    "f8b49891d15a578e4de28fecf99d0d78db6b2c3da81cd51c931b8d128e60c187": {
-      "confidence": 0.9,
-      "date": "2026-11-05 22:11:21",
-      "enriched_at": "2026-11-06T06:40:06Z",
-      "family": "Agent Tesla",
-      "suggested_tags": [
-        "agenttesla",
-        "infostealer",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Agent Tesla infostealer campaign with a OneDrive-themed phishing URL on a compromised domain, plus additional domains and five sample SHA256 hashes.",
-      "threat_type": "malware",
-      "tweet_id": "2118466222043844998",
-      "type": "sha256",
-      "value": "f8b49891d15a578e4de28fecf99d0d78db6b2c3da81cd51c931b8d128e60c187"
-    },
     "f8ddbd33352eb801d62e50efdd28c555c716a540db0600afa8c3bd4c6488638d": {
       "confidence": 0.6,
       "date": "2026-11-28 10:40:02",
@@ -52636,21 +51375,6 @@
       "tweet_id": "2125011846382190972",
       "type": "sha256",
       "value": "f8e68cfecbdcae1c8aa78e4107259810c0cc253da4060fecf79e7dd89f576aec"
-    },
-    "f908daa02ae95827255b043c79f89234ab75dde72b845b3a20000613bf40e277": {
-      "confidence": 0.4,
-      "date": "2026-11-05 20:07:39",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "stealer"
-      ],
-      "summary": "Executable 'WindowsSecurityHealth.exe' seen from Uzbekistan, using the Telegram API, likely for exfiltration or C2.",
-      "threat_type": "malware",
-      "tweet_id": "2118435095027892702",
-      "type": "sha256",
-      "value": "f908daa02ae95827255b043c79f89234ab75dde72b845b3a20000613bf40e277"
     },
     "f9260b6f0bca776f70b7a1dd544b1cc29e80c40f8c04a679b25e3cdfbd47f630": {
       "confidence": 0.85,
@@ -53483,21 +52207,6 @@
       "type": "domain",
       "value": "fhxwkbs.com"
     },
-    "fiklghytart-diwali-sale.space": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "fiklghytart-diwali-sale.space"
-    },
     "file-docu-sedgwick-4a36554.sedgwick-storage-file-cloud-efp0345.workers.dev": {
       "confidence": 0.9,
       "date": "2026-11-26 08:34:32",
@@ -53570,36 +52279,6 @@
       "tweet_id": "2127893989349072974",
       "type": "url",
       "value": "https://files.catbox.moe/zzfqc1.msi"
-    },
-    "filpkart-diwali-offers.shop": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "filpkart-diwali-offers.shop"
-    },
-    "filpkartdiwali-offers.shop": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "filpkartdiwali-offers.shop"
     },
     "filter-check.sonic-c2-front.workers.dev": {
       "confidence": 0.85,
@@ -54932,22 +53611,6 @@
       "type": "url",
       "value": "https://gfgwjbn.com/contact/siqq"
     },
-    "ggdxorxunolcknocbnfc.supabase.co": {
-      "confidence": 0.9,
-      "date": "2026-11-05 19:59:03",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "cryptoscam",
-        "scam",
-        "phishing"
-      ],
-      "summary": "Cluster of fake Binance-like 'BINACHE' trading sites collecting Thai KYC data and crypto deposits, backed by Supabase; likely crypto fraud and ID theft.",
-      "threat_type": "cryptoscam",
-      "tweet_id": "2118432929076724082",
-      "type": "domain",
-      "value": "ggdxorxunolcknocbnfc.supabase.co"
-    },
     "gglchrome.com.cn": {
       "confidence": 0.85,
       "date": "2026-12-03 14:54:44",
@@ -55790,6 +54453,22 @@
       "type": "domain",
       "value": "grove-satin.com"
     },
+    "growfuturedev.surf": {
+      "confidence": 0.6,
+      "date": "2026-12-05 16:28:26",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "clickfix",
+        "fakecaptcha",
+        "malvertising"
+      ],
+      "summary": "ClickFix lure campaign using parked look-alike domains and a fingerprint gate; rotating domains, now .surf such as growfuturedev.surf.",
+      "threat_type": "malware",
+      "tweet_id": "2129251561167610357",
+      "type": "domain",
+      "value": "growfuturedev.surf"
+    },
     "gskill.cfd": {
       "confidence": 0.9,
       "date": "2026-12-05 01:46:08",
@@ -56256,36 +54935,6 @@
       "type": "url",
       "value": "https://happycamperevents.com/Qya4Y68l/"
     },
-    "happydiwali-offers.shop": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "happydiwali-offers.shop"
-    },
-    "happydiwali.tech": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "happydiwali.tech"
-    },
     "harborstonegroup.shop": {
       "confidence": 0.7,
       "date": "2026-11-07 00:04:14",
@@ -56420,18 +55069,6 @@
       "tweet_id": "2128480217484407240",
       "type": "url",
       "value": "http://he1d58ol.onlinewebshop.net/setting.php"
-    },
-    "health3.flex-haven.click": {
-      "confidence": 0.2,
-      "date": "2026-11-05 19:33:39",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "List of subdomains shared in reply to an abuse.ch post, with no explicit context; likely malicious infrastructure.",
-      "threat_type": "other",
-      "tweet_id": "2118426536152031544",
-      "type": "domain",
-      "value": "health3.flex-haven.click"
     },
     "healthlys.com": {
       "confidence": 0.6,
@@ -57133,18 +55770,6 @@
       "tweet_id": "2127905693919265262",
       "type": "domain",
       "value": "host11us.com"
-    },
-    "host6.southspark.lat": {
-      "confidence": 0.2,
-      "date": "2026-11-05 19:33:39",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "List of subdomains shared in reply to an abuse.ch post, with no explicit context; likely malicious infrastructure.",
-      "threat_type": "other",
-      "tweet_id": "2118426536152031544",
-      "type": "domain",
-      "value": "host6.southspark.lat"
     },
     "hotchat.today": {
       "confidence": 0.5,
@@ -57959,18 +56584,6 @@
       "type": "domain",
       "value": "incptbug3ziqym4rhgsj7h7hbpzt3v4ympcf42gsdb5haqq237fziaad.onion"
     },
-    "index.brew-reef.lat": {
-      "confidence": 0.2,
-      "date": "2026-11-05 19:33:39",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "List of subdomains shared in reply to an abuse.ch post, with no explicit context; likely malicious infrastructure.",
-      "threat_type": "other",
-      "tweet_id": "2118426536152031544",
-      "type": "domain",
-      "value": "index.brew-reef.lat"
-    },
     "indivior.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -58253,22 +56866,6 @@
       "tweet_id": "2128773696416297069",
       "type": "url",
       "value": "https://institutoinfantil.com.br/wp-admin/acrbtinstall.html"
-    },
-    "insuranceforteenagedrivers.com": {
-      "confidence": 0.7,
-      "date": "2026-11-05 22:56:38",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Android malware masquerading as a Japanese pension agency app, distributed via insuranceforteenagedrivers.com, with an associated APK hash.",
-      "threat_type": "malware",
-      "tweet_id": "2118477617703887105",
-      "type": "domain",
-      "value": "insuranceforteenagedrivers.com"
     },
     "integer.mountmykey.com": {
       "confidence": 0.7,
@@ -58673,21 +57270,6 @@
       "tweet_id": "2128099023793877023",
       "type": "domain",
       "value": "issues.fshipment.com"
-    },
-    "itau-com.vercel.app": {
-      "confidence": 0.7,
-      "date": "2026-11-05 23:01:46",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "scam"
-      ],
-      "summary": "Vercel-hosted site itau-com.vercel.app flagged as a confirmed scam by a web scanner, likely impersonating Itau bank.",
-      "threat_type": "phishing",
-      "tweet_id": "2118478911143075880",
-      "type": "domain",
-      "value": "itau-com.vercel.app"
     },
     "itau-unibanco.sbs": {
       "confidence": 0.9,
@@ -59634,21 +58216,6 @@
       "tweet_id": "2127905693919265262",
       "type": "domain",
       "value": "kakao-chat.org"
-    },
-    "kbardiwali.fun": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "kbardiwali.fun"
     },
     "kbcard.lovestoblog.com": {
       "confidence": 0.7,
@@ -61177,21 +59744,6 @@
       "type": "domain",
       "value": "lifestylevaluepoint.info"
     },
-    "lightdiwali.online": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "lightdiwali.online"
-    },
     "liiknedln.com": {
       "confidence": 0.2,
       "date": "2026-11-09 10:28:33",
@@ -61464,21 +60016,6 @@
       "type": "domain",
       "value": "loaderyodclick.com"
     },
-    "loanfairfield.com": {
-      "confidence": 0.85,
-      "date": "2026-11-05 23:59:42",
-      "enriched_at": "2026-12-04T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "scam"
-      ],
-      "summary": "Phishing lure using card and Fisher guide offers hosted on loanfairfield.com, flagged by public threat intelligence providers.",
-      "threat_type": "phishing",
-      "tweet_id": "2118493491424907691",
-      "type": "domain",
-      "value": "loanfairfield.com"
-    },
     "location.pansy.pw": {
       "confidence": 0.8,
       "date": "2026-11-30 09:04:30",
@@ -61494,6 +60031,20 @@
       "tweet_id": "2127327904740590077",
       "type": "domain",
       "value": "location.pansy.pw"
+    },
+    "lockmsp.com": {
+      "confidence": 0.55,
+      "date": "2026-12-05 18:41:06",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "LockMSP RMM agent installer abused for remote access, using lockmsp.com.",
+      "threat_type": "malware",
+      "tweet_id": "2129284949861978140",
+      "type": "domain",
+      "value": "lockmsp.com"
     },
     "login-msftportal.com": {
       "confidence": 0.85,
@@ -61554,6 +60105,21 @@
       "tweet_id": "2125608642594345383",
       "type": "url",
       "value": "https://login.microsoftonline.com/common/oauth2/v2.0/authorize?state=c2NvY2hyYW5AbWNmc3lzdGVtcy5jb20=&scope=openid&prompt=none&client_id=615d6f05-74a6-4338-aec9-4e2f7c49fccc&uri="
+    },
+    "lolololololpopop.com": {
+      "confidence": 0.5,
+      "date": "2026-12-05 20:42:03",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "opendir",
+        "malware"
+      ],
+      "summary": "Domain lolololololpopop.com linked to open directory at 103.47.145.226 hosting bins.",
+      "threat_type": "malware",
+      "tweet_id": "2129315385388216714",
+      "type": "domain",
+      "value": "lolololololpopop.com"
     },
     "lomonosovlo.ru": {
       "confidence": 0.6,
@@ -61952,21 +60518,6 @@
       "tweet_id": "2128032175211581485",
       "type": "domain",
       "value": "magazzino.robcospa.com"
-    },
-    "mahafestdiwalii5000.shop": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "mahafestdiwalii5000.shop"
     },
     "mai.shayami.store": {
       "confidence": 0.6,
@@ -62519,21 +61070,6 @@
       "tweet_id": "2123393504097296722",
       "type": "domain",
       "value": "meetlivegoogle.icu"
-    },
-    "mega-bigdiwalisales.icu": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "mega-bigdiwalisales.icu"
     },
     "melhores-descontos.com": {
       "confidence": 0.8,
@@ -63190,6 +61726,21 @@
       "type": "domain",
       "value": "mikimoto.asia"
     },
+    "milecon.eu.pythonanywhere.com": {
+      "confidence": 0.35,
+      "date": "2026-12-05 22:32:30",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "apt",
+        "malware"
+      ],
+      "summary": "pythonanywhere.com subdomain milecon.eu possibly related to APT actors, tied to a malicious zip sample.",
+      "threat_type": "malware",
+      "tweet_id": "2129343179799281665",
+      "type": "domain",
+      "value": "milecon.eu.pythonanywhere.com"
+    },
     "minecraftmerch-jp.com": {
       "confidence": 0.7,
       "date": "2026-11-20 12:07:09",
@@ -63568,21 +62119,6 @@
       "tweet_id": "2122226137741046161",
       "type": "url",
       "value": "https://mossora.cfd/drgsdfbdr/"
-    },
-    "mossypinediwali.online": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "mossypinediwali.online"
     },
     "mostbet508.fun": {
       "confidence": 0.8,
@@ -64391,21 +62927,6 @@
       "tweet_id": "2126318048491831576",
       "type": "domain",
       "value": "mycupid.cyou"
-    },
-    "mydiwali.online": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "mydiwali.online"
     },
     "myfoodsxsxsxcvcxs.cc": {
       "confidence": 0.5,
@@ -66152,36 +64673,6 @@
       "type": "domain",
       "value": "odysseyre.mountmykey.com"
     },
-    "offer-diwali-sale2026.space": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "offer-diwali-sale2026.space"
-    },
-    "offers-fkarrts-diwali.space": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "offers-fkarrts-diwali.space"
-    },
     "office-panel.com": {
       "confidence": 0.85,
       "date": "2026-11-10 13:03:50",
@@ -67250,6 +65741,48 @@
       "tweet_id": "2128403055179956707",
       "type": "domain",
       "value": "passkeyportal.com"
+    },
+    "paste.c-net.org": {
+      "confidence": 0.6,
+      "date": "2026-12-05 21:28:35",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Ukrainian-language LNK lure impersonating a SBU notice seen from Ukraine, retrieving content from paste.c-net.org URLs.",
+      "threat_type": "malware",
+      "tweet_id": "2129327096870875491",
+      "type": "domain",
+      "value": "paste.c-net.org"
+    },
+    "paste.c-net.org/leatherblending": {
+      "confidence": 0.6,
+      "date": "2026-12-05 21:28:35",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Ukrainian-language LNK lure impersonating a SBU notice seen from Ukraine, retrieving content from paste.c-net.org URLs.",
+      "threat_type": "malware",
+      "tweet_id": "2129327096870875491",
+      "type": "url",
+      "value": "https://paste.c-net.org/LeatherBlending"
+    },
+    "paste.c-net.org/pasadenadeepest": {
+      "confidence": 0.6,
+      "date": "2026-12-05 21:28:35",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Ukrainian-language LNK lure impersonating a SBU notice seen from Ukraine, retrieving content from paste.c-net.org URLs.",
+      "threat_type": "malware",
+      "tweet_id": "2129327096870875491",
+      "type": "url",
+      "value": "https://paste.c-net.org/PasadenaDeepest"
     },
     "paste.rs/9pyma": {
       "confidence": 0.6,
@@ -71260,6 +69793,34 @@
       "type": "domain",
       "value": "revvity.mountmykey.com"
     },
+    "rfdty.j3.ink": {
+      "confidence": 0.55,
+      "date": "2026-12-05 21:21:57",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "TaxReturn.exe malware sample downloaded from rfdty.j3.ink, seen from Germany.",
+      "threat_type": "malware",
+      "tweet_id": "2129325426208104929",
+      "type": "domain",
+      "value": "rfdty.j3.ink"
+    },
+    "rfdty.j3.ink/taxreturn.exe": {
+      "confidence": 0.55,
+      "date": "2026-12-05 21:21:57",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "TaxReturn.exe malware sample downloaded from rfdty.j3.ink, seen from Germany.",
+      "threat_type": "malware",
+      "tweet_id": "2129325426208104929",
+      "type": "url",
+      "value": "https://rfdty.j3.ink/TaxReturn.exe"
+    },
     "riensy.com": {
       "confidence": 0.85,
       "date": "2026-11-19 20:56:00",
@@ -74415,40 +72976,6 @@
       "type": "domain",
       "value": "speed-rankeer-east.com"
     },
-    "splace.co.za": {
-      "confidence": 0.9,
-      "date": "2026-11-05 22:11:21",
-      "enriched_at": "2026-11-06T06:40:06Z",
-      "family": "Agent Tesla",
-      "suggested_tags": [
-        "agenttesla",
-        "infostealer",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Agent Tesla infostealer campaign with a OneDrive-themed phishing URL on a compromised domain, plus additional domains and five sample SHA256 hashes.",
-      "threat_type": "malware",
-      "tweet_id": "2118466222043844998",
-      "type": "domain",
-      "value": "splace.co.za"
-    },
-    "splace.co.za/0987643345678908765421234567890987654320987654321223456787654/onedrive": {
-      "confidence": 0.9,
-      "date": "2026-11-05 22:11:21",
-      "enriched_at": "2026-11-06T06:40:06Z",
-      "family": "Agent Tesla",
-      "suggested_tags": [
-        "agenttesla",
-        "infostealer",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Agent Tesla infostealer campaign with a OneDrive-themed phishing URL on a compromised domain, plus additional domains and five sample SHA256 hashes.",
-      "threat_type": "malware",
-      "tweet_id": "2118466222043844998",
-      "type": "url",
-      "value": "https://splace.co.za/0987643345678908765421234567890987654320987654321223456787654/onedrive/"
-    },
     "sprightlynotes.com": {
       "confidence": 0.6,
       "date": "2026-12-04 12:44:37",
@@ -76656,79 +75183,6 @@
       "type": "domain",
       "value": "tlschssl22read.cc"
     },
-    "today-biggesst-diwalisale.icu": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "today-biggesst-diwalisale.icu"
-    },
-    "today-biggesst-diwalisale.info": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "today-biggesst-diwalisale.info"
-    },
-    "today-diwalisales.icu": {
-      "confidence": 0.75,
-      "date": "2026-11-05 21:08:55",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "Large set of Diwali-themed domains impersonating e-commerce and UPI payment services, likely used for fake shopping and payment scams in India.",
-      "threat_type": "scam",
-      "tweet_id": "2118450511234150864",
-      "type": "domain",
-      "value": "today-diwalisales.icu"
-    },
-    "toddloftindds.com": {
-      "confidence": 0.5,
-      "date": "2026-11-05 20:04:20",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "PowerShell script 'P603.ps1' seen from Pakistan, contacting toddloftindds.com/nfront.php and IP 23.94.145.243.",
-      "threat_type": "malware",
-      "tweet_id": "2118434257165001109",
-      "type": "domain",
-      "value": "toddloftindds.com"
-    },
-    "toddloftindds.com/nfront.php": {
-      "confidence": 0.5,
-      "date": "2026-11-05 20:04:20",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "PowerShell script 'P603.ps1' seen from Pakistan, contacting toddloftindds.com/nfront.php and IP 23.94.145.243.",
-      "threat_type": "malware",
-      "tweet_id": "2118434257165001109",
-      "type": "url",
-      "value": "https://toddloftindds.com/nfront.php"
-    },
     "tofertilize.com": {
       "confidence": 0.7,
       "date": "2026-11-23 20:19:28",
@@ -76758,6 +75212,20 @@
       "tweet_id": "2120892844017647685",
       "type": "domain",
       "value": "tolfex.com"
+    },
+    "top.service-host.icu": {
+      "confidence": 0.4,
+      "date": "2026-12-05 22:36:52",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Russian-language lure zip about New Year bonus distribution, associated with domain top.service-host.icu.",
+      "threat_type": "malware",
+      "tweet_id": "2129344279105753365",
+      "type": "domain",
+      "value": "top.service-host.icu"
     },
     "touriwant.com": {
       "confidence": 0.55,
@@ -76804,18 +75272,6 @@
       "tweet_id": "2123749987507216596",
       "type": "domain",
       "value": "trabajoturismo-jp.com"
-    },
-    "trace9.web-nest.xyz": {
-      "confidence": 0.2,
-      "date": "2026-11-05 19:33:39",
-      "enriched_at": "2026-11-06T00:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "List of subdomains shared in reply to an abuse.ch post, with no explicit context; likely malicious infrastructure.",
-      "threat_type": "other",
-      "tweet_id": "2118426536152031544",
-      "type": "domain",
-      "value": "trace9.web-nest.xyz"
     },
     "traefik.robcospa.com": {
       "confidence": 0.8,
@@ -78040,6 +76496,20 @@
       "type": "url",
       "value": "https://verify-cloud-domain.click/#mwkq6zx4"
     },
+    "verify.yalesymposia.com": {
+      "confidence": 0.85,
+      "date": "2026-12-05 22:01:23",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site on verify.yalesymposia.com hosted at Hostwinds in the US.",
+      "threat_type": "phishing",
+      "tweet_id": "2129335350304952517",
+      "type": "domain",
+      "value": "verify.yalesymposia.com"
+    },
     "verifyidentrob01.cc": {
       "confidence": 0.85,
       "date": "2026-11-09 12:02:57",
@@ -79217,23 +77687,6 @@
       "tweet_id": "2128127491986399290",
       "type": "domain",
       "value": "weissachinterview.com"
-    },
-    "wekash.net": {
-      "confidence": 0.9,
-      "date": "2026-11-05 22:11:21",
-      "enriched_at": "2026-11-06T06:40:06Z",
-      "family": "Agent Tesla",
-      "suggested_tags": [
-        "agenttesla",
-        "infostealer",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Agent Tesla infostealer campaign with a OneDrive-themed phishing URL on a compromised domain, plus additional domains and five sample SHA256 hashes.",
-      "threat_type": "malware",
-      "tweet_id": "2118466222043844998",
-      "type": "domain",
-      "value": "wekash.net"
     },
     "wekosy.com": {
       "confidence": 0.85,
@@ -81676,6 +80129,36 @@
       "type": "domain",
       "value": "zenith.guide"
     },
+    "zequasa.kozow.com": {
+      "confidence": 0.6,
+      "date": "2026-12-05 21:05:50",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "malware"
+      ],
+      "summary": "Batch script 'UPDATED_SALARY_202627.bat' with TCP C2 at zequasa.kozow.com:4782.",
+      "threat_type": "c2",
+      "tweet_id": "2129321372098674786",
+      "type": "domain",
+      "value": "zequasa.kozow.com"
+    },
+    "zequasa.kozow.com:4782": {
+      "confidence": 0.6,
+      "date": "2026-12-05 21:05:50",
+      "enriched_at": "2026-12-06T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "malware"
+      ],
+      "summary": "Batch script 'UPDATED_SALARY_202627.bat' with TCP C2 at zequasa.kozow.com:4782.",
+      "threat_type": "c2",
+      "tweet_id": "2129321372098674786",
+      "type": "url",
+      "value": "http://zequasa.kozow.com:4782"
+    },
     "zgrongbo.com": {
       "confidence": 0.85,
       "date": "2026-11-22 22:41:06",
@@ -82119,6 +80602,6 @@
       "value": "\u8acb\u6c42\u66f8\u660e\u7d30\u66f8.pdf.zip"
     }
   },
-  "generated_at": "2026-12-05T18:40:04Z",
+  "generated_at": "2026-12-06T00:40:04Z",
   "window_days": 30
 }
