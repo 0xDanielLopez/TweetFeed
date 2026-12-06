@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-06 12:45:30 (UTC)</th>
+        <th colspan=4>2026-12-06 13:00:33 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,8 +187,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 11 | 1064 | 3567 | 43825 |
-| **:globe_with_meridians: Domains** | 9 | 793 | 2625 | 37245 |
+| **:link: URLs** | 12 | 1065 | 3568 | 43826 |
+| **:globe_with_meridians: Domains** | 10 | 794 | 2626 | 37246 |
 | **:triangular_flag_on_post: IPs** | 2 | 260 | 1192 | 8753 |
 | **:1234: SHA256** | 2 | 264 | 977 | 4045 |
 | **:1234: MD5** | 0 | 47 | 203 | 2099 |
@@ -233,8 +233,8 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#2** | [JAMESWT_WT](https://x.com/JAMESWT_WT) | 6 |
 | **#3** | [PhishStats](https://x.com/PhishStats) | 3 |
 | **#4** | [masaomi346](https://x.com/masaomi346) | 3 |
-| **#5** | [Fact_Finder03](https://x.com/Fact_Finder03) | 1 |
-| **#6** | [-](https://x.com/-) | 0 |
+| **#5** | [skocherhan](https://x.com/skocherhan) | 2 |
+| **#6** | [Fact_Finder03](https://x.com/Fact_Finder03) | 1 |
 | **#7** | [-](https://x.com/-) | 0 |
 | **#8** | [-](https://x.com/-) | 0 |
 | **#9** | [-](https://x.com/-) | 0 |
