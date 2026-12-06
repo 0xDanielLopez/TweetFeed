@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-06T16:15:35Z",
+ "generated_at": "2026-12-06T16:30:35Z",
  "pipeline": {
   "interval_seconds": 900,
   "stale_after_seconds": 1800
@@ -96,7 +96,7 @@
    {
     "id": "Malwarehunterr",
     "kind": "account",
-    "newest_item_at": "2026-12-05T19:27:00Z",
+    "newest_item_at": "2026-12-06T16:20:00Z",
     "rows_last_24h": 0,
     "dead_after_seconds": 2592000
    },
@@ -159,7 +159,7 @@
    {
     "id": "skocherhan",
     "kind": "account",
-    "newest_item_at": "2026-12-06T15:42:00Z",
+    "newest_item_at": "2026-12-06T16:00:00Z",
     "rows_last_24h": 33,
     "dead_after_seconds": 2592000
    },
@@ -222,7 +222,7 @@
    {
     "id": "TweetFeedListUrl",
     "kind": "account",
-    "newest_item_at": "2026-12-06T16:05:00Z",
+    "newest_item_at": "2026-12-06T16:19:00Z",
     "rows_last_24h": 0,
     "dead_after_seconds": 2592000
    },
@@ -377,7 +377,7 @@
     "id": "opendir",
     "kind": "hashtag",
     "newest_item_at": "2026-11-11T22:28:38Z",
-    "rows_last_24h": 0,
+    "rows_last_24h": 2,
     "dead_after_seconds": null
    },
    {
@@ -470,97 +470,97 @@
   "today.csv": {
    "kind": "tick",
    "path": "today.csv",
-   "updated_at": "2026-12-06T16:15:35Z",
+   "updated_at": "2026-12-06T16:30:35Z",
    "interval_seconds": 900,
    "stale_after_seconds": 1800,
    "window": "today",
-   "rows": 65,
+   "rows": 67,
    "first_row": "2026-12-06 01:05:07",
-   "last_row": "2026-12-06 16:01:02",
+   "last_row": "2026-12-06 16:20:51",
    "data_stale_after_seconds": 28800
   },
   "week.csv": {
    "kind": "tick",
    "path": "week.csv",
-   "updated_at": "2026-12-06T16:15:35Z",
+   "updated_at": "2026-12-06T16:30:35Z",
    "interval_seconds": 900,
    "stale_after_seconds": 1800,
    "window": "week",
-   "rows": 2469,
+   "rows": 2471,
    "first_row": "2026-11-30 00:03:00",
-   "last_row": "2026-12-06 16:01:02",
+   "last_row": "2026-12-06 16:20:51",
    "data_stale_after_seconds": 28800
   },
   "month.csv": {
    "kind": "tick",
    "path": "month.csv",
-   "updated_at": "2026-12-06T16:15:35Z",
+   "updated_at": "2026-12-06T16:30:35Z",
    "interval_seconds": 900,
    "stale_after_seconds": 1800,
    "window": "month",
-   "rows": 8605,
+   "rows": 8607,
    "first_row": "2026-11-06 00:57:53",
-   "last_row": "2026-12-06 16:01:02",
+   "last_row": "2026-12-06 16:20:51",
    "data_stale_after_seconds": 28800
   },
   "year.csv": {
    "kind": "tick",
    "path": "year.csv",
-   "updated_at": "2026-12-06T16:15:35Z",
+   "updated_at": "2026-12-06T16:30:35Z",
    "interval_seconds": 900,
    "stale_after_seconds": 1800,
    "window": "year",
-   "rows": 96008,
+   "rows": 96010,
    "first_row": "2025-12-07 01:00:10",
-   "last_row": "2026-12-06 16:01:02",
+   "last_row": "2026-12-06 16:20:51",
    "data_stale_after_seconds": 28800
   },
   "rss.xml": {
    "kind": "tick",
    "path": "rss.xml",
-   "updated_at": "2026-12-06T16:15:35Z",
+   "updated_at": "2026-12-06T16:30:35Z",
    "interval_seconds": 900,
    "stale_after_seconds": 1800
   },
   "counts.json": {
    "kind": "tick",
    "path": "counts.json",
-   "updated_at": "2026-12-06T16:15:35Z",
+   "updated_at": "2026-12-06T16:30:35Z",
    "interval_seconds": 900,
    "stale_after_seconds": 1800
   },
   "contributors.json": {
    "kind": "tick",
    "path": "contributors.json",
-   "updated_at": "2026-12-06T16:15:35Z",
+   "updated_at": "2026-12-06T16:30:35Z",
    "interval_seconds": 900,
    "stale_after_seconds": 1800
   },
   "misp": {
    "kind": "tick",
    "path": "misp/",
-   "updated_at": "2026-12-06T16:15:35Z",
+   "updated_at": "2026-12-06T16:30:35Z",
    "interval_seconds": 900,
    "stale_after_seconds": 1800
   },
   "stix": {
    "kind": "tick",
    "path": "stix/",
-   "updated_at": "2026-12-06T16:15:35Z",
+   "updated_at": "2026-12-06T16:30:35Z",
    "interval_seconds": 900,
    "stale_after_seconds": 1800
   },
   "blocklists": {
    "kind": "tick",
    "path": "blocklists/",
-   "updated_at": "2026-12-06T16:15:35Z",
+   "updated_at": "2026-12-06T16:30:35Z",
    "interval_seconds": 900,
    "stale_after_seconds": 1800
   },
   "exclusive.csv": {
    "kind": "tick",
    "path": "exclusive.csv",
-   "updated_at": "2026-12-06T16:15:35Z",
+   "updated_at": "2026-12-06T16:30:35Z",
    "interval_seconds": 900,
    "stale_after_seconds": 1800,
    "note": "30-day rows not listed by URLhaus, ThreatFox, MalwareBazaar, USOM or IPsum as of the last cross-check"
@@ -568,7 +568,7 @@
   "lookup": {
    "kind": "own-clock",
    "path": "lookup/",
-   "updated_at": "2026-12-06T16:15:28Z",
+   "updated_at": "2026-12-06T16:30:29Z",
    "interval_seconds": 900,
    "stale_after_seconds": 2700,
    "shards": 256
@@ -576,7 +576,7 @@
   "trends.json": {
    "kind": "own-clock",
    "path": "trends.json",
-   "updated_at": "2026-12-06T16:15:29Z",
+   "updated_at": "2026-12-06T16:30:30Z",
    "interval_seconds": 900,
    "stale_after_seconds": 2700
   },
@@ -621,7 +621,7 @@
   "domainmeta.json": {
    "kind": "change-driven",
    "path": "domainmeta.json",
-   "updated_at": "2026-12-06T13:30:51Z",
+   "updated_at": "2026-12-06T16:15:42Z",
    "interval_seconds": 900,
    "stale_after_seconds": null,
    "note": "runs after the git push and rewrites generated_at only when the resolved apex set changes; pipeline freshness is the signal"

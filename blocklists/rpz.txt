@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2375
-; Updated: 2026-12-06T16:15:28Z
+; Entries: 2376
+; Updated: 2026-12-06T16:30:30Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1796573728 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1796574630 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -1904,6 +1904,8 @@ forms.visme.co CNAME .
 *.forms.visme.co CNAME .
 fortegra.mountmykey.com CNAME .
 *.fortegra.mountmykey.com CNAME .
+forticlient-vpn.org CNAME .
+*.forticlient-vpn.org CNAME .
 fortna.mountmykey.com CNAME .
 *.fortna.mountmykey.com CNAME .
 forum.exploit.in CNAME .
