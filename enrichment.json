@@ -1,5 +1,5 @@
 {
-  "count": 5424,
+  "count": 5431,
   "dead_tweets": {
     "2123505733123588277": {
       "attempts": 2,
@@ -15566,20 +15566,6 @@
       "type": "md5",
       "value": "2fac89ddd1510a140b8cf5f27127d570"
     },
-    "2fcfbd.991jili.site": {
-      "confidence": 0.85,
-      "date": "2026-11-06 05:35:03",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Amazon-themed phishing site targeting Japanese users, hosted on an AS45102 IP.",
-      "threat_type": "phishing",
-      "tweet_id": "2118577882578710918",
-      "type": "domain",
-      "value": "2fcfbd.991jili.site"
-    },
     "2jcoasr.top": {
       "confidence": 0.75,
       "date": "2026-11-22 10:04:29",
@@ -16656,6 +16642,20 @@
       "tweet_id": "2127741213256417715",
       "type": "sha256",
       "value": "34ffc008c48aefd1180a04b54596998a846edb9263965b4d95fb60bcf63948e2"
+    },
+    "35.190.27.135": {
+      "confidence": 0.8,
+      "date": "2026-12-06 01:05:07",
+      "enriched_at": "2026-12-06T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site etruscaia.it hosted on Google Cloud (AS396982) detected by PhishStats.",
+      "threat_type": "phishing",
+      "tweet_id": "2129381588630704289",
+      "type": "ip",
+      "value": "35.190.27.135"
     },
     "35.200.59.251": {
       "confidence": 0.65,
@@ -19888,6 +19888,23 @@
       "type": "md5",
       "value": "45b3aa39bc33528650d9181cd946b2df"
     },
+    "45ba3f8a0848530b6231885104ab647aea0c822471aa4f6b2623d92f14ffa5dd": {
+      "confidence": 0.85,
+      "date": "2026-12-06 02:49:00",
+      "enriched_at": "2026-12-06T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware",
+        "scam"
+      ],
+      "summary": "Japanese phishing lure impersonating a health insurance high-cost medical care center; chain delivers a malicious Android APK hosted on AWS Lambda/S3.",
+      "threat_type": "phishing",
+      "tweet_id": "2129407733321634288",
+      "type": "sha256",
+      "value": "45ba3f8a0848530b6231885104ab647aea0c822471aa4f6b2623d92f14ffa5dd"
+    },
     "45c094b760d91635e58bd5e73baa9ca21ba081f97492dca1e066627fadde2590": {
       "confidence": 0.8,
       "date": "2026-11-16 16:58:01",
@@ -20396,20 +20413,6 @@
       "tweet_id": "2121241291514159580",
       "type": "ip",
       "value": "47.74.42.176"
-    },
-    "47.74.9.184": {
-      "confidence": 0.85,
-      "date": "2026-11-06 05:22:37",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site impersonating Matsui Securities targeting Japanese users, hosted on an AS45102 IP.",
-      "threat_type": "phishing",
-      "tweet_id": "2118574753263104388",
-      "type": "url",
-      "value": "http://47.74.9.184"
     },
     "47.76.174.189": {
       "confidence": 0.6,
@@ -20926,20 +20929,6 @@
       "tweet_id": "2121241291514159580",
       "type": "ip",
       "value": "47.79.90.200"
-    },
-    "47.79.90.89": {
-      "confidence": 0.85,
-      "date": "2026-11-06 05:35:03",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Amazon-themed phishing site targeting Japanese users, hosted on an AS45102 IP.",
-      "threat_type": "phishing",
-      "tweet_id": "2118577882578710918",
-      "type": "url",
-      "value": "http://47.79.90.89"
     },
     "47.79.91.115": {
       "confidence": 0.6,
@@ -21964,21 +21953,6 @@
       "tweet_id": "2128897118563909990",
       "type": "domain",
       "value": "4okx.cn"
-    },
-    "4rfgcfy780ok.sportsonotheweb.net": {
-      "confidence": 0.7,
-      "date": "2026-11-06 05:46:55",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": "Kimsuky",
-      "suggested_tags": [
-        "kimsuky",
-        "apt"
-      ],
-      "summary": "Kimsuky-attributed infrastructure: several free-hosting domains and two associated GitHub accounts.",
-      "threat_type": "malware",
-      "tweet_id": "2118580871766978652",
-      "type": "domain",
-      "value": "4rfgcfy780ok.sportsonotheweb.net"
     },
     "4yhqdcistf9bsk5.icu": {
       "confidence": 0.2,
@@ -25268,6 +25242,20 @@
       "tweet_id": "2122253163453661689",
       "type": "sha256",
       "value": "6edd21472292c81b1e28356d3341582dee07c617992c9972d497438537681d63"
+    },
+    "6ee17554545ebe2c31f1462e2758e1e16b0b5aacef1274ff6c57345b79eab1e2": {
+      "confidence": 0.5,
+      "date": "2026-11-16 22:13:00",
+      "enriched_at": "2026-12-06T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious PDF 'BP_PS_kapcsolata.pdf' seen from Hungary on MalwareBazaar, linked to a payload URL on deducationist.com.",
+      "threat_type": "malware",
+      "tweet_id": "2118432741155013063",
+      "type": "sha256",
+      "value": "6ee17554545ebe2c31f1462e2758e1e16b0b5aacef1274ff6c57345b79eab1e2"
     },
     "6f1827539a5a2471eb2c57a07e271c08a525f0b24e8f0dfc29a6b145607119fe": {
       "confidence": 0.5,
@@ -38932,6 +38920,22 @@
       "type": "sha256",
       "value": "b3204b13cb5f561ecd44abf614b4de2afbc922122a3422d23fe7a6e123da25c4"
     },
+    "b399c44a44157d21359f6f7cb4157a87e38f1325ffdf5f81fe76ba7ebfc2fab6": {
+      "confidence": 0.8,
+      "date": "2026-12-06 01:33:24",
+      "enriched_at": "2026-12-06T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware"
+      ],
+      "summary": "Android malware disguised as the My Number Portal, distributed via lmitchseelllaw.com phishing site.",
+      "threat_type": "malware",
+      "tweet_id": "2129388708206100554",
+      "type": "sha256",
+      "value": "b399c44a44157d21359f6f7cb4157a87e38f1325ffdf5f81fe76ba7ebfc2fab6"
+    },
     "b3b75f6802b189de6fdac7d6c786944b95c2f9cf44c74a1f351fd40ac33fd5a2": {
       "confidence": 0.85,
       "date": "2026-11-22 22:41:06",
@@ -41560,21 +41564,6 @@
       "type": "sha256",
       "value": "c5d1358ece7dff7834507a29f59fdc35a1a2afa3045ae8d754fb497f6f999296"
     },
-    "c5ldzz07.onlinewebshop.net": {
-      "confidence": 0.7,
-      "date": "2026-11-06 05:46:55",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": "Kimsuky",
-      "suggested_tags": [
-        "kimsuky",
-        "apt"
-      ],
-      "summary": "Kimsuky-attributed infrastructure: several free-hosting domains and two associated GitHub accounts.",
-      "threat_type": "malware",
-      "tweet_id": "2118580871766978652",
-      "type": "domain",
-      "value": "c5ldzz07.onlinewebshop.net"
-    },
     "c643ece35a5f4b1c6d8ab94be8b7b6249f7bc358000fe8ef285bb41ad7da551a": {
       "confidence": 0.65,
       "date": "2026-12-01 22:33:56",
@@ -41990,6 +41979,40 @@
       "tweet_id": "2127905701590659521",
       "type": "domain",
       "value": "call.eu.com"
+    },
+    "campaignbuildery.com": {
+      "confidence": 0.85,
+      "date": "2026-12-06 02:45:08",
+      "enriched_at": "2026-12-06T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware",
+        "scam"
+      ],
+      "summary": "Japanese smishing impersonating a national health insurance center; stroke120.com redirects to campaignbuildery.com to push a malicious Android APK.",
+      "threat_type": "phishing",
+      "tweet_id": "2129406758909353994",
+      "type": "domain",
+      "value": "campaignbuildery.com"
+    },
+    "campaignbuildery.com/p1.html": {
+      "confidence": 0.85,
+      "date": "2026-12-06 02:45:08",
+      "enriched_at": "2026-12-06T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware",
+        "scam"
+      ],
+      "summary": "Japanese smishing impersonating a national health insurance center; stroke120.com redirects to campaignbuildery.com to push a malicious Android APK.",
+      "threat_type": "phishing",
+      "tweet_id": "2129406758909353994",
+      "type": "url",
+      "value": "https://campaignbuildery.com/P1.html"
     },
     "caninadogtraining.com": {
       "confidence": 0.85,
@@ -46616,6 +46639,34 @@
       "type": "domain",
       "value": "dedication-presenting.tun.ply.gg"
     },
+    "deducationist.com": {
+      "confidence": 0.5,
+      "date": "2026-11-16 22:13:00",
+      "enriched_at": "2026-12-06T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious PDF 'BP_PS_kapcsolata.pdf' seen from Hungary on MalwareBazaar, linked to a payload URL on deducationist.com.",
+      "threat_type": "malware",
+      "tweet_id": "2118432741155013063",
+      "type": "domain",
+      "value": "deducationist.com"
+    },
+    "deducationist.com/rejets_6bc7c1/zibethdisowntexter.php?sabo=vsbejyf63fwhrvbhk4u8wy7gerh": {
+      "confidence": 0.5,
+      "date": "2026-11-16 22:13:00",
+      "enriched_at": "2026-12-06T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious PDF 'BP_PS_kapcsolata.pdf' seen from Hungary on MalwareBazaar, linked to a payload URL on deducationist.com.",
+      "threat_type": "malware",
+      "tweet_id": "2118432741155013063",
+      "type": "url",
+      "value": "https://deducationist.com/rejets_6bc7c1/zibethdisowntexter.php?Sabo=vsbejyf63fwhrvbhk4u8wy7gerh"
+    },
     "defendercdn.com": {
       "confidence": 0.5,
       "date": "2026-11-30 10:37:08",
@@ -48210,21 +48261,6 @@
       "tweet_id": "2123892590676210156",
       "type": "sha256",
       "value": "e16dd747d80343519a83d205191c9cb7d7169fb21453bb566981c91efd1d78ed"
-    },
-    "e1vfaomn3.onlinewebshop.net": {
-      "confidence": 0.7,
-      "date": "2026-11-06 05:46:55",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": "Kimsuky",
-      "suggested_tags": [
-        "kimsuky",
-        "apt"
-      ],
-      "summary": "Kimsuky-attributed infrastructure: several free-hosting domains and two associated GitHub accounts.",
-      "threat_type": "malware",
-      "tweet_id": "2118580871766978652",
-      "type": "domain",
-      "value": "e1vfaomn3.onlinewebshop.net"
     },
     "e23d199d79ddd7f7e54c62104b9803e28e4851976ebc747dc8b14e1d86652c1b": {
       "confidence": 0.4,
@@ -50548,6 +50584,20 @@
       "tweet_id": "2125293309941989395",
       "type": "domain",
       "value": "esyaccess.sectornm.net"
+    },
+    "etruscaia.it": {
+      "confidence": 0.8,
+      "date": "2026-12-06 01:05:07",
+      "enriched_at": "2026-12-06T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site etruscaia.it hosted on Google Cloud (AS396982) detected by PhishStats.",
+      "threat_type": "phishing",
+      "tweet_id": "2129381588630704289",
+      "type": "domain",
+      "value": "etruscaia.it"
     },
     "eucrds8h.s3.us-east-1.amazonaws.com": {
       "confidence": 0.9,
@@ -55488,33 +55538,39 @@
       "type": "domain",
       "value": "hms.mountmykey.com"
     },
-    "hnrtqbsfwxm.cfd": {
-      "confidence": 0.85,
-      "date": "2026-11-06 02:44:44",
-      "enriched_at": "2026-11-06T12:40:04Z",
+    "hnsdjt.com": {
+      "confidence": 0.75,
+      "date": "2026-12-06 02:08:41",
+      "enriched_at": "2026-12-06T06:40:04Z",
       "family": null,
       "suggested_tags": [
-        "phishing"
+        "phishing",
+        "android",
+        "malware",
+        "scam"
       ],
-      "summary": "Phishing site impersonating Matsui Securities targeting Japanese users.",
+      "summary": "Japanese scam email posing as Digital Agency/My Number Card certificate update; hnsdjt.com was offline (clientHold) but is tied to Android malware delivery.",
       "threat_type": "phishing",
-      "tweet_id": "2118535023771210233",
+      "tweet_id": "2129397585312166322",
       "type": "domain",
-      "value": "hnrtqbsfwxm.cfd"
+      "value": "hnsdjt.com"
     },
-    "hnrtqbsfwxm.cfd/drgsdfbdr/?__eat=d902583e17a9b55c#/index": {
-      "confidence": 0.85,
-      "date": "2026-11-06 02:44:44",
-      "enriched_at": "2026-11-06T12:40:04Z",
+    "hnsdjt.com/topics/zpzv": {
+      "confidence": 0.75,
+      "date": "2026-12-06 02:08:41",
+      "enriched_at": "2026-12-06T06:40:04Z",
       "family": null,
       "suggested_tags": [
-        "phishing"
+        "phishing",
+        "android",
+        "malware",
+        "scam"
       ],
-      "summary": "Phishing site impersonating Matsui Securities targeting Japanese users.",
+      "summary": "Japanese scam email posing as Digital Agency/My Number Card certificate update; hnsdjt.com was offline (clientHold) but is tied to Android malware delivery.",
       "threat_type": "phishing",
-      "tweet_id": "2118535023771210233",
+      "tweet_id": "2129397585312166322",
       "type": "url",
-      "value": "https://hnrtqbsfwxm.cfd/drgsdfbdr/?__eat=d902583e17a9b55c#/index"
+      "value": "https://hnsdjt.com/topics/zpzv"
     },
     "hollowly.cfd": {
       "confidence": 0.9,
@@ -59988,6 +60044,22 @@
       "type": "domain",
       "value": "lkmnhy.sbs"
     },
+    "lmitchseelllaw.com": {
+      "confidence": 0.8,
+      "date": "2026-12-06 01:33:24",
+      "enriched_at": "2026-12-06T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware"
+      ],
+      "summary": "Android malware disguised as the My Number Portal, distributed via lmitchseelllaw.com phishing site.",
+      "threat_type": "malware",
+      "tweet_id": "2129388708206100554",
+      "type": "domain",
+      "value": "lmitchseelllaw.com"
+    },
     "lnvpdjkv2bflmmotu3doqxhzks2m2svuiirdiizjfe7p3e5isfg4xqid.onion": {
       "confidence": 0.85,
       "date": "2026-11-19 15:02:57",
@@ -60015,6 +60087,20 @@
       "tweet_id": "2120084847607628250",
       "type": "domain",
       "value": "loaderyodclick.com"
+    },
+    "loanfairfield.com": {
+      "confidence": 0.7,
+      "date": "2026-11-07 22:55:57",
+      "enriched_at": "2026-12-06T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Globe Life/Pennie offers linking to unrelated phishing host loanfairfield.com.",
+      "threat_type": "phishing",
+      "tweet_id": "2119202222961758620",
+      "type": "domain",
+      "value": "loanfairfield.com"
     },
     "location.pansy.pw": {
       "confidence": 0.8,
@@ -69911,6 +69997,40 @@
       "type": "domain",
       "value": "rkm-20260904-1514.zip"
     },
+    "rllvjtklmxq3asyukcdc6de7vm0cneaa.lambda-url.ap-northeast-1.on.aws": {
+      "confidence": 0.85,
+      "date": "2026-12-06 02:49:00",
+      "enriched_at": "2026-12-06T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware",
+        "scam"
+      ],
+      "summary": "Japanese phishing lure impersonating a health insurance high-cost medical care center; chain delivers a malicious Android APK hosted on AWS Lambda/S3.",
+      "threat_type": "phishing",
+      "tweet_id": "2129407733321634288",
+      "type": "domain",
+      "value": "rllvjtklmxq3asyukcdc6de7vm0cneaa.lambda-url.ap-northeast-1.on.aws"
+    },
+    "rllvjtklmxq3asyukcdc6de7vm0cneaa.lambda-url.ap-northeast-1.on.aws/mhlw": {
+      "confidence": 0.85,
+      "date": "2026-12-06 02:49:00",
+      "enriched_at": "2026-12-06T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware",
+        "scam"
+      ],
+      "summary": "Japanese phishing lure impersonating a health insurance high-cost medical care center; chain delivers a malicious Android APK hosted on AWS Lambda/S3.",
+      "threat_type": "phishing",
+      "tweet_id": "2129407733321634288",
+      "type": "url",
+      "value": "https://rllvjtklmxq3asyukcdc6de7vm0cneaa.lambda-url.ap-northeast-1.on.aws/MHLW"
+    },
     "rlnqcentral.com": {
       "confidence": 0.2,
       "date": "2026-11-09 10:28:33",
@@ -73020,34 +73140,6 @@
       "type": "domain",
       "value": "spycorp.pro"
     },
-    "sqhwlbkpyax.cfd": {
-      "confidence": 0.85,
-      "date": "2026-11-06 05:22:37",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site impersonating Matsui Securities targeting Japanese users, hosted on an AS45102 IP.",
-      "threat_type": "phishing",
-      "tweet_id": "2118574753263104388",
-      "type": "domain",
-      "value": "sqhwlbkpyax.cfd"
-    },
-    "sqhwlbkpyax.cfd/drgsdfbdr/?__eat=b2667ed2d4270e7f#/index": {
-      "confidence": 0.85,
-      "date": "2026-11-06 05:22:37",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site impersonating Matsui Securities targeting Japanese users, hosted on an AS45102 IP.",
-      "threat_type": "phishing",
-      "tweet_id": "2118574753263104388",
-      "type": "url",
-      "value": "https://sqhwlbkpyax.cfd/drgsdfbdr/?__eat=b2667ed2d4270e7f#/index"
-    },
     "src.img-codes-cloude.info": {
       "confidence": 0.5,
       "date": "2026-11-21 22:59:50",
@@ -73381,6 +73473,40 @@
       "tweet_id": "2125023995175080005",
       "type": "domain",
       "value": "stride25.com"
+    },
+    "stroke120.com": {
+      "confidence": 0.85,
+      "date": "2026-12-06 02:45:08",
+      "enriched_at": "2026-12-06T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware",
+        "scam"
+      ],
+      "summary": "Japanese smishing impersonating a national health insurance center; stroke120.com redirects to campaignbuildery.com to push a malicious Android APK.",
+      "threat_type": "phishing",
+      "tweet_id": "2129406758909353994",
+      "type": "domain",
+      "value": "stroke120.com"
+    },
+    "stroke120.com/7yuozhl9rs.xhtml": {
+      "confidence": 0.85,
+      "date": "2026-12-06 02:45:08",
+      "enriched_at": "2026-12-06T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware",
+        "scam"
+      ],
+      "summary": "Japanese smishing impersonating a national health insurance center; stroke120.com redirects to campaignbuildery.com to push a malicious Android APK.",
+      "threat_type": "phishing",
+      "tweet_id": "2129406758909353994",
+      "type": "url",
+      "value": "https://stroke120.com/7yuoZHL9Rs.xhtml"
     },
     "stroygeotrans.ru": {
       "confidence": 0.9,
@@ -77080,20 +77206,39 @@
       "type": "domain",
       "value": "w5r3t.com"
     },
-    "w8l35buwr.onlinewebshop.net": {
-      "confidence": 0.7,
-      "date": "2026-11-06 05:46:55",
-      "enriched_at": "2026-11-06T12:40:04Z",
-      "family": "Kimsuky",
+    "w8xrpmn6teo4.s3.ap-northeast-1.amazonaws.com": {
+      "confidence": 0.85,
+      "date": "2026-12-06 02:49:00",
+      "enriched_at": "2026-12-06T06:40:04Z",
+      "family": null,
       "suggested_tags": [
-        "kimsuky",
-        "apt"
+        "phishing",
+        "android",
+        "malware",
+        "scam"
       ],
-      "summary": "Kimsuky-attributed infrastructure: several free-hosting domains and two associated GitHub accounts.",
-      "threat_type": "malware",
-      "tweet_id": "2118580871766978652",
+      "summary": "Japanese phishing lure impersonating a health insurance high-cost medical care center; chain delivers a malicious Android APK hosted on AWS Lambda/S3.",
+      "threat_type": "phishing",
+      "tweet_id": "2129407733321634288",
       "type": "domain",
-      "value": "w8l35buwr.onlinewebshop.net"
+      "value": "w8xrpmn6teo4.s3.ap-northeast-1.amazonaws.com"
+    },
+    "w8xrpmn6teo4.s3.ap-northeast-1.amazonaws.com/mhlw.apk": {
+      "confidence": 0.85,
+      "date": "2026-12-06 02:49:00",
+      "enriched_at": "2026-12-06T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware",
+        "scam"
+      ],
+      "summary": "Japanese phishing lure impersonating a health insurance high-cost medical care center; chain delivers a malicious Android APK hosted on AWS Lambda/S3.",
+      "threat_type": "phishing",
+      "tweet_id": "2129407733321634288",
+      "type": "url",
+      "value": "https://w8xrpmn6teo4.s3.ap-northeast-1.amazonaws.com/MHLW.apk"
     },
     "wageworks.mountmykey.com": {
       "confidence": 0.7,
@@ -79462,22 +79607,6 @@
       "type": "domain",
       "value": "xn--goog-yva5t.com"
     },
-    "xncdvoghw.wuaze.com": {
-      "confidence": 0.8,
-      "date": "2026-11-06 05:46:55",
-      "enriched_at": "2026-11-25T00:40:04Z",
-      "family": "Kimsuky",
-      "suggested_tags": [
-        "kimsuky",
-        "apt",
-        "dprk"
-      ],
-      "summary": "Kimsuky-attributed free-hosting domains and GitHub accounts used for infrastructure.",
-      "threat_type": "malware",
-      "tweet_id": "2118580871766978652",
-      "type": "domain",
-      "value": "xncdvoghw.wuaze.com"
-    },
     "xsvervd.sbs": {
       "confidence": 0.6,
       "date": "2026-11-10 16:38:42",
@@ -80602,6 +80731,6 @@
       "value": "\u8acb\u6c42\u66f8\u660e\u7d30\u66f8.pdf.zip"
     }
   },
-  "generated_at": "2026-12-06T00:40:04Z",
+  "generated_at": "2026-12-06T06:40:04Z",
   "window_days": 30
 }
