@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-06 14:00:33 (UTC)</th>
+        <th colspan=4>2026-12-06 14:15:32 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,8 +187,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 20 | 1073 | 3576 | 43834 |
-| **:globe_with_meridians: Domains** | 18 | 802 | 2634 | 37254 |
+| **:link: URLs** | 26 | 1079 | 3582 | 43840 |
+| **:globe_with_meridians: Domains** | 24 | 808 | 2640 | 37260 |
 | **:triangular_flag_on_post: IPs** | 2 | 260 | 1192 | 8753 |
 | **:1234: SHA256** | 4 | 266 | 979 | 4047 |
 | **:1234: MD5** | 0 | 47 | 203 | 2099 |
@@ -230,13 +230,13 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | Number | User | IOCs |
 | :--- | :---: | :---: |
 | **#1** | [skocherhan](https://x.com/skocherhan) | 18 |
-| **#2** | [harugasumi](https://x.com/harugasumi) | 11 |
-| **#3** | [JAMESWT_WT](https://x.com/JAMESWT_WT) | 6 |
-| **#4** | [PhishStats](https://x.com/PhishStats) | 3 |
-| **#5** | [masaomi346](https://x.com/masaomi346) | 3 |
-| **#6** | [byrne_emmy12099](https://x.com/byrne_emmy12099) | 2 |
-| **#7** | [Fact_Finder03](https://x.com/Fact_Finder03) | 1 |
-| **#8** | [-](https://x.com/-) | 0 |
+| **#2** | [TIE__SUN](https://x.com/TIE__SUN) | 12 |
+| **#3** | [harugasumi](https://x.com/harugasumi) | 11 |
+| **#4** | [JAMESWT_WT](https://x.com/JAMESWT_WT) | 6 |
+| **#5** | [PhishStats](https://x.com/PhishStats) | 3 |
+| **#6** | [masaomi346](https://x.com/masaomi346) | 3 |
+| **#7** | [byrne_emmy12099](https://x.com/byrne_emmy12099) | 2 |
+| **#8** | [Fact_Finder03](https://x.com/Fact_Finder03) | 1 |
 | **#9** | [-](https://x.com/-) | 0 |
 | **#10** | [-](https://x.com/-) | 0 |
 <!-- TOP_REPORTERS_END -->
