@@ -1,9 +1,9 @@
 # TweetFeed blocklist - full URL list, corroborated subset (proxy / IDS / enrichment)
 # Window: 30 days
-# Entries: 502
-# Updated: 2026-12-06T04:00:29Z
+# Entries: 507
+# Updated: 2026-12-06T13:30:29Z
 # Subset of urls.txt: entries also listed by at least one of URLhaus, ThreatFox, MalwareBazaar, USOM, IPsum
-# Cross-check refreshed: 2026-12-06T03:54:13Z
+# Cross-check refreshed: 2026-12-06T13:25:23Z
 # Set membership only - not a quality score and not a verdict
 # Regenerated every 15 min - poll at most every 15 min
 # Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
@@ -28,6 +28,7 @@ http://103.119.15.141:7998
 http://103.12.149.69
 http://103.153.182.197
 http://103.153.183.144
+http://103.190.0.140
 http://103.194.106.205
 http://103.235.74.71
 http://103.236.55.218
@@ -150,6 +151,9 @@ http://185.72.146.97
 http://185.99.96.149
 http://187.53.82.104
 http://189.105.68.230
+http://192.162.199.161:8080/dl/agent.jar
+http://192.162.199.161:8080/dl/deploy.ps1
+http://192.162.199.161:8080/dl/payload.dat
 http://193.124.46.95
 http://193.5.65.114
 http://194.150.166.244:8080
@@ -360,6 +364,7 @@ http://legal-paychex.com
 http://legal-pepsico.com
 http://legal-twitch.tv
 http://location.pansy.pw
+http://lolololololpopop.com
 http://lovelybake.googlecloudservices.com
 http://lunnar.icu
 http://mainsearchtools.com
