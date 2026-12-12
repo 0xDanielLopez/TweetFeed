@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-12 09:00:33 (UTC)</th>
+        <th colspan=4>2026-12-12 09:15:31 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 27 | 1172 | 4128 | 43985 |
-| **:globe_with_meridians: Domains** | 16 | 925 | 3064 | 37267 |
+| **:link: URLs** | 28 | 1173 | 4129 | 43986 |
+| **:globe_with_meridians: Domains** | 17 | 926 | 3065 | 37268 |
 | **:triangular_flag_on_post: IPs** | 12 | 237 | 1295 | 8881 |
-| **:1234: SHA256** | 16 | 244 | 1094 | 4258 |
+| **:1234: SHA256** | 17 | 245 | 1095 | 4259 |
 | **:1234: MD5** | 0 | 70 | 258 | 2128 |
 
 </div>
@@ -204,10 +204,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 35 | 379 | 2405 | 30865 |
+| **#phishing** | 38 | 382 | 2408 | 30868 |
 | **#Kimsuky** | 0 | 44 | 135 | 13448 |
 | **#DPRK** | 0 | 8 | 8 | 11695 |
-| **#malware** | 22 | 263 | 1521 | 5802 |
+| **#malware** | 25 | 266 | 1524 | 5805 |
 | **#C2** | 0 | 62 | 185 | 2157 |
 | **#scam** | 0 | 0 | 74 | 2017 |
 | **#ClickFix** | 0 | 18 | 417 | 1672 |
@@ -232,8 +232,8 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#1** | [LandscapeThreat](https://x.com/LandscapeThreat) | 20 |
 | **#2** | [patialavii](https://x.com/patialavii) | 19 |
 | **#3** | [harugasumi](https://x.com/harugasumi) | 17 |
-| **#4** | [kubotaa3](https://x.com/kubotaa3) | 7 |
-| **#5** | [masaomi346](https://x.com/masaomi346) | 5 |
+| **#4** | [masaomi346](https://x.com/masaomi346) | 8 |
+| **#5** | [kubotaa3](https://x.com/kubotaa3) | 7 |
 | **#6** | [skocherhan](https://x.com/skocherhan) | 2 |
 | **#7** | [PhishStats](https://x.com/PhishStats) | 1 |
 | **#8** | [-](https://x.com/-) | 0 |
