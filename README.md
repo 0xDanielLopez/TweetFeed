@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-12 10:00:33 (UTC)</th>
+        <th colspan=4>2026-12-12 10:15:32 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -189,8 +189,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | :--- | :---: | :---: | :---: | :---: |
 | **:link: URLs** | 31 | 1176 | 4132 | 43989 |
 | **:globe_with_meridians: Domains** | 19 | 928 | 3067 | 37270 |
-| **:triangular_flag_on_post: IPs** | 13 | 238 | 1296 | 8882 |
-| **:1234: SHA256** | 19 | 247 | 1097 | 4261 |
+| **:triangular_flag_on_post: IPs** | 15 | 240 | 1298 | 8884 |
+| **:1234: SHA256** | 20 | 248 | 1098 | 4262 |
 | **:1234: MD5** | 0 | 70 | 258 | 2128 |
 
 </div>
@@ -208,7 +208,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#Kimsuky** | 0 | 44 | 135 | 13448 |
 | **#DPRK** | 0 | 8 | 8 | 11695 |
 | **#malware** | 28 | 269 | 1527 | 5808 |
-| **#C2** | 0 | 62 | 185 | 2157 |
+| **#C2** | 3 | 65 | 188 | 2160 |
 | **#scam** | 0 | 0 | 74 | 2017 |
 | **#ClickFix** | 0 | 18 | 417 | 1672 |
 | **#APT** | 0 | 4 | 133 | 1505 |
@@ -235,9 +235,9 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#4** | [masaomi346](https://x.com/masaomi346) | 11 |
 | **#5** | [kubotaa3](https://x.com/kubotaa3) | 7 |
 | **#6** | [smica83](https://x.com/smica83) | 5 |
-| **#7** | [skocherhan](https://x.com/skocherhan) | 2 |
-| **#8** | [PhishStats](https://x.com/PhishStats) | 1 |
-| **#9** | [-](https://x.com/-) | 0 |
+| **#7** | [Fact_Finder03](https://x.com/Fact_Finder03) | 3 |
+| **#8** | [skocherhan](https://x.com/skocherhan) | 2 |
+| **#9** | [PhishStats](https://x.com/PhishStats) | 1 |
 | **#10** | [-](https://x.com/-) | 0 |
 <!-- TOP_REPORTERS_END -->
 
