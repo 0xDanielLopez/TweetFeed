@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2772
-; Updated: 2026-12-12T09:15:30Z
+; Entries: 2774
+; Updated: 2026-12-12T09:45:31Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1797066930 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1797068731 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -4562,6 +4562,8 @@ shenlimachinedbb-jp.com CNAME .
 *.shenlimachinedbb-jp.com CNAME .
 sherryprosser.com CNAME .
 *.sherryprosser.com CNAME .
+shidobaby.com CNAME .
+*.shidobaby.com CNAME .
 shinhan.mail-verify-center.com CNAME .
 *.shinhan.mail-verify-center.com CNAME .
 shinyazvxkdfoqmpht7xyqo2xa2vlqzzalkqqmkfq3nsfbinmkukhjad.onion CNAME .
@@ -5472,6 +5474,8 @@ yuf01.jp CNAME .
 *.yuf01.jp CNAME .
 yugernaut.com CNAME .
 *.yugernaut.com CNAME .
+yuhbvfd.eu.cc CNAME .
+*.yuhbvfd.eu.cc CNAME .
 yummyhomebase.com CNAME .
 *.yummyhomebase.com CNAME .
 yumrecipebox.com CNAME .

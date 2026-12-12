@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-12 09:30:32 (UTC)</th>
+        <th colspan=4>2026-12-12 09:45:32 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 28 | 1173 | 4129 | 43986 |
-| **:globe_with_meridians: Domains** | 17 | 926 | 3065 | 37268 |
-| **:triangular_flag_on_post: IPs** | 12 | 237 | 1295 | 8881 |
-| **:1234: SHA256** | 17 | 245 | 1095 | 4259 |
+| **:link: URLs** | 31 | 1176 | 4132 | 43989 |
+| **:globe_with_meridians: Domains** | 19 | 928 | 3067 | 37270 |
+| **:triangular_flag_on_post: IPs** | 13 | 238 | 1296 | 8882 |
+| **:1234: SHA256** | 19 | 247 | 1097 | 4261 |
 | **:1234: MD5** | 0 | 70 | 258 | 2128 |
 
 </div>
@@ -204,10 +204,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 38 | 382 | 2408 | 30868 |
+| **#phishing** | 41 | 385 | 2411 | 30871 |
 | **#Kimsuky** | 0 | 44 | 135 | 13448 |
 | **#DPRK** | 0 | 8 | 8 | 11695 |
-| **#malware** | 25 | 266 | 1524 | 5805 |
+| **#malware** | 28 | 269 | 1527 | 5808 |
 | **#C2** | 0 | 62 | 185 | 2157 |
 | **#scam** | 0 | 0 | 74 | 2017 |
 | **#ClickFix** | 0 | 18 | 417 | 1672 |
@@ -232,11 +232,11 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#1** | [LandscapeThreat](https://x.com/LandscapeThreat) | 20 |
 | **#2** | [patialavii](https://x.com/patialavii) | 19 |
 | **#3** | [harugasumi](https://x.com/harugasumi) | 17 |
-| **#4** | [masaomi346](https://x.com/masaomi346) | 8 |
+| **#4** | [masaomi346](https://x.com/masaomi346) | 11 |
 | **#5** | [kubotaa3](https://x.com/kubotaa3) | 7 |
-| **#6** | [skocherhan](https://x.com/skocherhan) | 2 |
-| **#7** | [PhishStats](https://x.com/PhishStats) | 1 |
-| **#8** | [-](https://x.com/-) | 0 |
+| **#6** | [smica83](https://x.com/smica83) | 5 |
+| **#7** | [skocherhan](https://x.com/skocherhan) | 2 |
+| **#8** | [PhishStats](https://x.com/PhishStats) | 1 |
 | **#9** | [-](https://x.com/-) | 0 |
 | **#10** | [-](https://x.com/-) | 0 |
 <!-- TOP_REPORTERS_END -->
