@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-12 05:45:29 (UTC)</th>
+        <th colspan=4>2026-12-12 06:00:32 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -189,8 +189,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | :--- | :---: | :---: | :---: | :---: |
 | **:link: URLs** | 20 | 1165 | 4121 | 43978 |
 | **:globe_with_meridians: Domains** | 9 | 918 | 3057 | 37260 |
-| **:triangular_flag_on_post: IPs** | 1 | 226 | 1284 | 8870 |
-| **:1234: SHA256** | 4 | 231 | 1081 | 4245 |
+| **:triangular_flag_on_post: IPs** | 10 | 235 | 1293 | 8879 |
+| **:1234: SHA256** | 15 | 243 | 1093 | 4257 |
 | **:1234: MD5** | 0 | 70 | 258 | 2128 |
 
 </div>
@@ -229,12 +229,12 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [patialavii](https://x.com/patialavii) | 19 |
-| **#2** | [kubotaa3](https://x.com/kubotaa3) | 7 |
-| **#3** | [masaomi346](https://x.com/masaomi346) | 5 |
-| **#4** | [skocherhan](https://x.com/skocherhan) | 2 |
-| **#5** | [PhishStats](https://x.com/PhishStats) | 1 |
-| **#6** | [-](https://x.com/-) | 0 |
+| **#1** | [LandscapeThreat](https://x.com/LandscapeThreat) | 20 |
+| **#2** | [patialavii](https://x.com/patialavii) | 19 |
+| **#3** | [kubotaa3](https://x.com/kubotaa3) | 7 |
+| **#4** | [masaomi346](https://x.com/masaomi346) | 5 |
+| **#5** | [skocherhan](https://x.com/skocherhan) | 2 |
+| **#6** | [PhishStats](https://x.com/PhishStats) | 1 |
 | **#7** | [-](https://x.com/-) | 0 |
 | **#8** | [-](https://x.com/-) | 0 |
 | **#9** | [-](https://x.com/-) | 0 |
