@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-12 06:15:32 (UTC)</th>
+        <th colspan=4>2026-12-12 06:30:32 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 20 | 1165 | 4121 | 43978 |
-| **:globe_with_meridians: Domains** | 9 | 918 | 3057 | 37260 |
-| **:triangular_flag_on_post: IPs** | 10 | 235 | 1293 | 8879 |
-| **:1234: SHA256** | 15 | 243 | 1093 | 4257 |
+| **:link: URLs** | 27 | 1172 | 4128 | 43985 |
+| **:globe_with_meridians: Domains** | 16 | 925 | 3064 | 37267 |
+| **:triangular_flag_on_post: IPs** | 12 | 237 | 1295 | 8881 |
+| **:1234: SHA256** | 16 | 244 | 1094 | 4258 |
 | **:1234: MD5** | 0 | 70 | 258 | 2128 |
 
 </div>
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 32 | 376 | 2402 | 30862 |
+| **#phishing** | 35 | 379 | 2405 | 30865 |
 | **#Kimsuky** | 0 | 44 | 135 | 13448 |
 | **#DPRK** | 0 | 8 | 8 | 11695 |
 | **#malware** | 22 | 263 | 1521 | 5802 |
@@ -231,11 +231,11 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | :--- | :---: | :---: |
 | **#1** | [LandscapeThreat](https://x.com/LandscapeThreat) | 20 |
 | **#2** | [patialavii](https://x.com/patialavii) | 19 |
-| **#3** | [kubotaa3](https://x.com/kubotaa3) | 7 |
-| **#4** | [masaomi346](https://x.com/masaomi346) | 5 |
-| **#5** | [skocherhan](https://x.com/skocherhan) | 2 |
-| **#6** | [PhishStats](https://x.com/PhishStats) | 1 |
-| **#7** | [-](https://x.com/-) | 0 |
+| **#3** | [harugasumi](https://x.com/harugasumi) | 17 |
+| **#4** | [kubotaa3](https://x.com/kubotaa3) | 7 |
+| **#5** | [masaomi346](https://x.com/masaomi346) | 5 |
+| **#6** | [skocherhan](https://x.com/skocherhan) | 2 |
+| **#7** | [PhishStats](https://x.com/PhishStats) | 1 |
 | **#8** | [-](https://x.com/-) | 0 |
 | **#9** | [-](https://x.com/-) | 0 |
 | **#10** | [-](https://x.com/-) | 0 |
