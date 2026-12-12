@@ -1,10 +1,6 @@
 {
-  "count": 6151,
+  "count": 6154,
   "dead_tweets": {
-    "2123505733123588277": {
-      "attempts": 2,
-      "last_attempt": "2026-12-05T06:40:04Z"
-    },
     "2125172475893817721": {
       "attempts": 2,
       "last_attempt": "2026-12-09T18:40:05Z"
@@ -1877,6 +1873,21 @@
       "tweet_id": "2123522140305539275",
       "type": "url",
       "value": "http://103.12.149.69"
+    },
+    "103.124.107.147": {
+      "confidence": 0.6,
+      "date": "2026-12-12 05:55:35",
+      "enriched_at": "2026-12-12T06:40:05Z",
+      "family": "NemesIIS",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "SOCRadar-shared IOCs for a successful NemesIIS webshell deployment: nine IP addresses and eleven SHA256 file hashes.",
+      "threat_type": "malware",
+      "tweet_id": "2131629015769231664",
+      "type": "ip",
+      "value": "103.124.107.147"
     },
     "103.139.48.154": {
       "confidence": 0.8,
@@ -5522,6 +5533,21 @@
       "type": "ip",
       "value": "138.68.251.161"
     },
+    "138.68.41.165": {
+      "confidence": 0.6,
+      "date": "2026-12-12 05:55:35",
+      "enriched_at": "2026-12-12T06:40:05Z",
+      "family": "NemesIIS",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "SOCRadar-shared IOCs for a successful NemesIIS webshell deployment: nine IP addresses and eleven SHA256 file hashes.",
+      "threat_type": "malware",
+      "tweet_id": "2131629015769231664",
+      "type": "ip",
+      "value": "138.68.41.165"
+    },
     "139.155.15.230": {
       "confidence": 0.55,
       "date": "2026-12-09 14:51:30",
@@ -8481,6 +8507,21 @@
       "type": "sha256",
       "value": "162dcad83a4b855c44a20c5da94291d9fc4e82de56b56b163026545b256db62d"
     },
+    "162e733b7faacddeb01319ad7a35c05aca5954a2832e1b23aad39ec49f6138b2": {
+      "confidence": 0.6,
+      "date": "2026-12-12 05:55:35",
+      "enriched_at": "2026-12-12T06:40:05Z",
+      "family": "NemesIIS",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "SOCRadar-shared IOCs for a successful NemesIIS webshell deployment: nine IP addresses and eleven SHA256 file hashes.",
+      "threat_type": "malware",
+      "tweet_id": "2131629015769231664",
+      "type": "sha256",
+      "value": "162e733b7faacddeb01319ad7a35c05aca5954a2832e1b23aad39ec49f6138b2"
+    },
     "163.245.41.12": {
       "confidence": 0.7,
       "date": "2026-12-08 13:45:30",
@@ -8707,6 +8748,21 @@
       "type": "url",
       "value": "http://167.104.101.174"
     },
+    "167.104.97.64": {
+      "confidence": 0.6,
+      "date": "2026-12-12 05:55:35",
+      "enriched_at": "2026-12-12T06:40:05Z",
+      "family": "NemesIIS",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "SOCRadar-shared IOCs for a successful NemesIIS webshell deployment: nine IP addresses and eleven SHA256 file hashes.",
+      "threat_type": "malware",
+      "tweet_id": "2131629015769231664",
+      "type": "ip",
+      "value": "167.104.97.64"
+    },
     "167.148.195.53": {
       "confidence": 0.3,
       "date": "2026-11-15 17:15:06",
@@ -8898,6 +8954,21 @@
       "tweet_id": "2125579874718908568",
       "type": "ip",
       "value": "168.143.104.44"
+    },
+    "168.144.139.48": {
+      "confidence": 0.6,
+      "date": "2026-12-12 05:55:35",
+      "enriched_at": "2026-12-12T06:40:05Z",
+      "family": "NemesIIS",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "SOCRadar-shared IOCs for a successful NemesIIS webshell deployment: nine IP addresses and eleven SHA256 file hashes.",
+      "threat_type": "malware",
+      "tweet_id": "2131629015769231664",
+      "type": "ip",
+      "value": "168.144.139.48"
     },
     "168.76.121.76": {
       "confidence": 0.5,
@@ -9118,30 +9189,6 @@
       "tweet_id": "2122586740569628820",
       "type": "url",
       "value": "http://170.205.30.27"
-    },
-    "170.205.30.46": {
-      "confidence": 0.45,
-      "date": "2026-11-12 06:26:04",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "ARTEX",
-      "suggested_tags": [],
-      "summary": "ARTEX AI pentest console variant 'AegisLoop' exposed on internet-facing hosts, with IPs, a domain and hunting queries for many variants.",
-      "threat_type": "other",
-      "tweet_id": "2120765049505775692",
-      "type": "ip",
-      "value": "170.205.30.46"
-    },
-    "170.205.30.46:8787": {
-      "confidence": 0.45,
-      "date": "2026-11-12 06:26:04",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "ARTEX",
-      "suggested_tags": [],
-      "summary": "ARTEX AI pentest console variant 'AegisLoop' exposed on internet-facing hosts, with IPs, a domain and hunting queries for many variants.",
-      "threat_type": "other",
-      "tweet_id": "2120765049505775692",
-      "type": "url",
-      "value": "http://170.205.30.46:8787"
     },
     "170.205.31.28": {
       "confidence": 0.9,
@@ -11356,30 +11403,6 @@
       "type": "url",
       "value": "http://189.105.68.230"
     },
-    "189.24.105.234": {
-      "confidence": 0.45,
-      "date": "2026-11-12 06:26:04",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "ARTEX",
-      "suggested_tags": [],
-      "summary": "ARTEX AI pentest console variant 'AegisLoop' exposed on internet-facing hosts, with IPs, a domain and hunting queries for many variants.",
-      "threat_type": "other",
-      "tweet_id": "2120765049505775692",
-      "type": "ip",
-      "value": "189.24.105.234"
-    },
-    "189.24.105.234:8787": {
-      "confidence": 0.45,
-      "date": "2026-11-12 06:26:04",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "ARTEX",
-      "suggested_tags": [],
-      "summary": "ARTEX AI pentest console variant 'AegisLoop' exposed on internet-facing hosts, with IPs, a domain and hunting queries for many variants.",
-      "threat_type": "other",
-      "tweet_id": "2120765049505775692",
-      "type": "url",
-      "value": "http://189.24.105.234:8787"
-    },
     "18aa9ed1c28930a013a52ce36a1b0c48057b78b3a2c1c94e7d29b217f7b0492a": {
       "confidence": 0.1,
       "date": "2026-12-09 10:54:33",
@@ -12539,6 +12562,21 @@
       "tweet_id": "2127430426952089859",
       "type": "url",
       "value": "http://198.2.236.93"
+    },
+    "198.211.100.122": {
+      "confidence": 0.6,
+      "date": "2026-12-12 05:55:35",
+      "enriched_at": "2026-12-12T06:40:05Z",
+      "family": "NemesIIS",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "SOCRadar-shared IOCs for a successful NemesIIS webshell deployment: nine IP addresses and eleven SHA256 file hashes.",
+      "threat_type": "malware",
+      "tweet_id": "2131629015769231664",
+      "type": "ip",
+      "value": "198.211.100.122"
     },
     "198.37.119.63": {
       "confidence": 0.9,
@@ -14244,18 +14282,6 @@
       "tweet_id": "2122337187459203318",
       "type": "url",
       "value": "http://206.119.104.149:8081/.cairn/references/Cairn%20OKF/.snapshots/"
-    },
-    "206.119.160.138": {
-      "confidence": 0.45,
-      "date": "2026-11-12 06:26:04",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "ARTEX",
-      "suggested_tags": [],
-      "summary": "ARTEX AI pentest console variant 'AegisLoop' exposed on internet-facing hosts, with IPs, a domain and hunting queries for many variants.",
-      "threat_type": "other",
-      "tweet_id": "2120765049505775692",
-      "type": "url",
-      "value": "http://206.119.160.138"
     },
     "206.119.180.223": {
       "confidence": 0.7,
@@ -16420,6 +16446,21 @@
       "type": "sha256",
       "value": "2b54da0c9fd123b94aa8ad862d3bb666a004c9426c3a415ecc663b47b1fbc517"
     },
+    "2b7b145985ecffb2c57b965d5fb3efc2fa5f96f2246bdd6226921cf132812117": {
+      "confidence": 0.6,
+      "date": "2026-12-12 05:55:35",
+      "enriched_at": "2026-12-12T06:40:05Z",
+      "family": "NemesIIS",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "SOCRadar-shared IOCs for a successful NemesIIS webshell deployment: nine IP addresses and eleven SHA256 file hashes.",
+      "threat_type": "malware",
+      "tweet_id": "2131629015769231664",
+      "type": "sha256",
+      "value": "2b7b145985ecffb2c57b965d5fb3efc2fa5f96f2246bdd6226921cf132812117"
+    },
     "2b93b8fd411e482da2c573eb681f08fd7215cdac31e3d49c022808ce43034a4b": {
       "confidence": 0.45,
       "date": "2026-11-19 20:03:36",
@@ -17616,6 +17657,21 @@
       "tweet_id": "2129943741947363675",
       "type": "ip",
       "value": "32.197.127.15"
+    },
+    "32265dba6092b3a07215cf747b4b74b5102c71121dbc517b536d1c8a2dc6e067": {
+      "confidence": 0.6,
+      "date": "2026-12-12 05:55:35",
+      "enriched_at": "2026-12-12T06:40:05Z",
+      "family": "NemesIIS",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "SOCRadar-shared IOCs for a successful NemesIIS webshell deployment: nine IP addresses and eleven SHA256 file hashes.",
+      "threat_type": "malware",
+      "tweet_id": "2131629015769231664",
+      "type": "sha256",
+      "value": "32265dba6092b3a07215cf747b4b74b5102c71121dbc517b536d1c8a2dc6e067"
     },
     "324911d9f045eaca8fc5ee292e75416e9f9af91f2833245600926ef0bea8edc6": {
       "confidence": 0.85,
@@ -20076,20 +20132,6 @@
       "type": "url",
       "value": "http://43.157.175.31"
     },
-    "43.162.93.46": {
-      "confidence": 0.8,
-      "date": "2026-11-12 01:03:17",
-      "enriched_at": "2026-11-16T12:40:06Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "New phishing URL on mifidelidad.click hosted at 43.162.93.46 (Tencent, AS132203).",
-      "threat_type": "phishing",
-      "tweet_id": "2120683819015475526",
-      "type": "ip",
-      "value": "43.162.93.46"
-    },
     "43.163.120.106": {
       "confidence": 0.9,
       "date": "2026-11-29 13:01:03",
@@ -21748,18 +21790,6 @@
       "type": "ip",
       "value": "46.151.182.203"
     },
-    "46.166.162.7": {
-      "confidence": 0.2,
-      "date": "2026-11-12 00:57:34",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Two IP addresses shared as IoCs along with Solana and EVM wallet addresses; no context on the threat type.",
-      "threat_type": "other",
-      "tweet_id": "2120682378360426757",
-      "type": "url",
-      "value": "http://46.166.162.7"
-    },
     "46.183.186.195": {
       "confidence": 0.7,
       "date": "2026-12-09 19:52:09",
@@ -21859,6 +21889,21 @@
       "tweet_id": "2127430426952089859",
       "type": "url",
       "value": "http://47.110.85.87"
+    },
+    "47.111.107.38": {
+      "confidence": 0.6,
+      "date": "2026-12-12 05:55:35",
+      "enriched_at": "2026-12-12T06:40:05Z",
+      "family": "NemesIIS",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "SOCRadar-shared IOCs for a successful NemesIIS webshell deployment: nine IP addresses and eleven SHA256 file hashes.",
+      "threat_type": "malware",
+      "tweet_id": "2131629015769231664",
+      "type": "ip",
+      "value": "47.111.107.38"
     },
     "47.236.178.151": {
       "confidence": 0.6,
@@ -22941,6 +22986,21 @@
       "tweet_id": "2121241291514159580",
       "type": "ip",
       "value": "47.91.16.87"
+    },
+    "47.97.105.84": {
+      "confidence": 0.6,
+      "date": "2026-12-12 05:55:35",
+      "enriched_at": "2026-12-12T06:40:05Z",
+      "family": "NemesIIS",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "SOCRadar-shared IOCs for a successful NemesIIS webshell deployment: nine IP addresses and eleven SHA256 file hashes.",
+      "threat_type": "malware",
+      "tweet_id": "2131629015769231664",
+      "type": "ip",
+      "value": "47.97.105.84"
     },
     "4718d7903ba81688f33f79a8939342447d0ca754d4edc9d6c3e1d7b1e572340c": {
       "confidence": 0.45,
@@ -24235,6 +24295,21 @@
       "tweet_id": "2129156341742850054",
       "type": "domain",
       "value": "526betyy.com"
+    },
+    "5291c6505d50e3d5797084929f250adddcc36f926bbe1bcf56af46c3bdae513c": {
+      "confidence": 0.6,
+      "date": "2026-12-12 05:55:35",
+      "enriched_at": "2026-12-12T06:40:05Z",
+      "family": "NemesIIS",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "SOCRadar-shared IOCs for a successful NemesIIS webshell deployment: nine IP addresses and eleven SHA256 file hashes.",
+      "threat_type": "malware",
+      "tweet_id": "2131629015769231664",
+      "type": "sha256",
+      "value": "5291c6505d50e3d5797084929f250adddcc36f926bbe1bcf56af46c3bdae513c"
     },
     "52popsoft.com": {
       "confidence": 0.7,
@@ -31130,6 +31205,21 @@
       "type": "ip",
       "value": "85.155.14.42"
     },
+    "85.155.149.11": {
+      "confidence": 0.6,
+      "date": "2026-12-12 05:55:35",
+      "enriched_at": "2026-12-12T06:40:05Z",
+      "family": "NemesIIS",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "SOCRadar-shared IOCs for a successful NemesIIS webshell deployment: nine IP addresses and eleven SHA256 file hashes.",
+      "threat_type": "malware",
+      "tweet_id": "2131629015769231664",
+      "type": "ip",
+      "value": "85.155.149.11"
+    },
     "85.193.68.173": {
       "confidence": 0.85,
       "date": "2026-12-09 18:35:16",
@@ -31264,6 +31354,21 @@
       "type": "sha256",
       "value": "8519988df02758e214e9cfe2836ff857caf346d513b0f3ab34339c74b6f27a1e"
     },
+    "8524fbc0d73e711e69d60c64f1f1b7bef35c986705880643dd4d5e17779e586d": {
+      "confidence": 0.6,
+      "date": "2026-12-12 05:55:35",
+      "enriched_at": "2026-12-12T06:40:05Z",
+      "family": "NemesIIS",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "SOCRadar-shared IOCs for a successful NemesIIS webshell deployment: nine IP addresses and eleven SHA256 file hashes.",
+      "threat_type": "malware",
+      "tweet_id": "2131629015769231664",
+      "type": "sha256",
+      "value": "8524fbc0d73e711e69d60c64f1f1b7bef35c986705880643dd4d5e17779e586d"
+    },
     "85979cd81142f80f8f84a12160e192760916ea3eaebee104be3db85e189c52e3": {
       "confidence": 0.9,
       "date": "2026-11-27 16:04:35",
@@ -31354,6 +31459,21 @@
       "tweet_id": "2125267967319437533",
       "type": "sha256",
       "value": "866dd289e94a2ed4c405858e3d0eb0faa68bf736d15cda3d016fe9df9641cedd"
+    },
+    "86c594cadd28bae02a1e24e70b1de54e0858cd0cdc6f54047fba80a5924ed60b": {
+      "confidence": 0.6,
+      "date": "2026-12-12 05:55:35",
+      "enriched_at": "2026-12-12T06:40:05Z",
+      "family": "NemesIIS",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "SOCRadar-shared IOCs for a successful NemesIIS webshell deployment: nine IP addresses and eleven SHA256 file hashes.",
+      "threat_type": "malware",
+      "tweet_id": "2131629015769231664",
+      "type": "sha256",
+      "value": "86c594cadd28bae02a1e24e70b1de54e0858cd0cdc6f54047fba80a5924ed60b"
     },
     "86c7d9be4b565f4eb73367df883bb9c5": {
       "confidence": 0.8,
@@ -31632,6 +31752,21 @@
       "tweet_id": "2127351683672138047",
       "type": "url",
       "value": "http://89.111.155.59"
+    },
+    "89.117.1.152": {
+      "confidence": 0.6,
+      "date": "2026-12-12 05:55:35",
+      "enriched_at": "2026-12-12T06:40:05Z",
+      "family": "NemesIIS",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "SOCRadar-shared IOCs for a successful NemesIIS webshell deployment: nine IP addresses and eleven SHA256 file hashes.",
+      "threat_type": "malware",
+      "tweet_id": "2131629015769231664",
+      "type": "ip",
+      "value": "89.117.1.152"
     },
     "89.124.71.212": {
       "confidence": 0.8,
@@ -32753,18 +32888,6 @@
       "type": "ip",
       "value": "91.92.34.122"
     },
-    "91.92.40.140": {
-      "confidence": 0.2,
-      "date": "2026-11-12 00:57:34",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Two IP addresses shared as IoCs along with Solana and EVM wallet addresses; no context on the threat type.",
-      "threat_type": "other",
-      "tweet_id": "2120682378360426757",
-      "type": "url",
-      "value": "http://91.92.40.140"
-    },
     "9181586.shop": {
       "confidence": 0.8,
       "date": "2026-12-03 14:52:09",
@@ -33564,6 +33687,21 @@
       "type": "md5",
       "value": "95a6a4b638cfdfbe3afc883d593a1f87"
     },
+    "95b115038debcff42c6fe6cf1a89e4072b3e03f360ef62460cffcf7f5f4bdda7": {
+      "confidence": 0.6,
+      "date": "2026-12-12 05:55:35",
+      "enriched_at": "2026-12-12T06:40:05Z",
+      "family": "NemesIIS",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "SOCRadar-shared IOCs for a successful NemesIIS webshell deployment: nine IP addresses and eleven SHA256 file hashes.",
+      "threat_type": "malware",
+      "tweet_id": "2131629015769231664",
+      "type": "sha256",
+      "value": "95b115038debcff42c6fe6cf1a89e4072b3e03f360ef62460cffcf7f5f4bdda7"
+    },
     "95ca55fecc7a890785bdc7daabcfe89bf37809e3c5f6f7978fdd168025201ef5": {
       "confidence": 0.8,
       "date": "2026-12-02 02:01:42",
@@ -34024,6 +34162,21 @@
       "tweet_id": "2129150538088337415",
       "type": "sha256",
       "value": "9a4cf7d0ec075d2512c214126fceff6cbad3d4173235885627d7c4c632cdbf5c"
+    },
+    "9a8e9d587b570d4074f1c8317b163aa8d0c566efd88f294d9d85bc7776352a28": {
+      "confidence": 0.6,
+      "date": "2026-12-12 05:55:35",
+      "enriched_at": "2026-12-12T06:40:05Z",
+      "family": "NemesIIS",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "SOCRadar-shared IOCs for a successful NemesIIS webshell deployment: nine IP addresses and eleven SHA256 file hashes.",
+      "threat_type": "malware",
+      "tweet_id": "2131629015769231664",
+      "type": "sha256",
+      "value": "9a8e9d587b570d4074f1c8317b163aa8d0c566efd88f294d9d85bc7776352a28"
     },
     "9ab61b55915b02355652e10dd0445702d2f44105cdef5e78bed99ec1b79177bc": {
       "confidence": 0.85,
@@ -35978,22 +36131,6 @@
       "type": "domain",
       "value": "acentria.mountmykey.com"
     },
-    "acidw.com": {
-      "confidence": 0.8,
-      "date": "2026-11-12 05:04:13",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Android malware masquerading as Rakuten, distributed via multiple lookalike domains, with an APK hash on VirusTotal.",
-      "threat_type": "malware",
-      "tweet_id": "2120744451358564679",
-      "type": "domain",
-      "value": "acidw.com"
-    },
     "acima.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -36008,22 +36145,6 @@
       "tweet_id": "2128403055179956707",
       "type": "domain",
       "value": "acima.mountmykey.com"
-    },
-    "acpdns.com": {
-      "confidence": 0.8,
-      "date": "2026-11-12 05:04:13",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Android malware masquerading as Rakuten, distributed via multiple lookalike domains, with an APK hash on VirusTotal.",
-      "threat_type": "malware",
-      "tweet_id": "2120744451358564679",
-      "type": "domain",
-      "value": "acpdns.com"
     },
     "acrobatfilereader.help": {
       "confidence": 0.8,
@@ -36416,22 +36537,6 @@
       "tweet_id": "2122014343495864483",
       "type": "sha256",
       "value": "aeded16494d74590f5fce1fe58b6b0d0195d50dbe94e9c8cf75581c0f7703188"
-    },
-    "aelogo.com": {
-      "confidence": 0.8,
-      "date": "2026-11-12 05:04:13",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Android malware masquerading as Rakuten, distributed via multiple lookalike domains, with an APK hash on VirusTotal.",
-      "threat_type": "malware",
-      "tweet_id": "2120744451358564679",
-      "type": "domain",
-      "value": "aelogo.com"
     },
     "aeon.dawtwlb.cn": {
       "confidence": 0.85,
@@ -37967,22 +38072,6 @@
       "tweet_id": "2121395803336089900",
       "type": "domain",
       "value": "analhos.com"
-    },
-    "ancreda.com": {
-      "confidence": 0.8,
-      "date": "2026-11-12 05:04:13",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Android malware masquerading as Rakuten, distributed via multiple lookalike domains, with an APK hash on VirusTotal.",
-      "threat_type": "malware",
-      "tweet_id": "2120744451358564679",
-      "type": "domain",
-      "value": "ancreda.com"
     },
     "android.12ok.cn": {
       "confidence": 0.75,
@@ -39557,22 +39646,6 @@
       "type": "domain",
       "value": "arisglobal.mountmykey.com"
     },
-    "armoky.com": {
-      "confidence": 0.8,
-      "date": "2026-11-12 05:04:13",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Android malware masquerading as Rakuten, distributed via multiple lookalike domains, with an APK hash on VirusTotal.",
-      "threat_type": "malware",
-      "tweet_id": "2120744451358564679",
-      "type": "domain",
-      "value": "armoky.com"
-    },
     "artex-1.com": {
       "confidence": 0.3,
       "date": "2026-12-06 13:15:15",
@@ -39596,18 +39669,6 @@
       "tweet_id": "2129565331974709316",
       "type": "domain",
       "value": "artex.best"
-    },
-    "artex.gunzi.me": {
-      "confidence": 0.45,
-      "date": "2026-11-12 06:26:04",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": "ARTEX",
-      "suggested_tags": [],
-      "summary": "ARTEX AI pentest console variant 'AegisLoop' exposed on internet-facing hosts, with IPs, a domain and hunting queries for many variants.",
-      "threat_type": "other",
-      "tweet_id": "2120765049505775692",
-      "type": "domain",
-      "value": "artex.gunzi.me"
     },
     "artex.homes": {
       "confidence": 0.3,
@@ -39896,6 +39957,20 @@
       "type": "domain",
       "value": "aspentech.mountmykey.com"
     },
+    "assetmaplewood.com": {
+      "confidence": 0.8,
+      "date": "2026-11-23 23:59:13",
+      "enriched_at": "2026-12-12T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing alert: loan and card lures using unrelated domain assetmaplewood.com.",
+      "threat_type": "phishing",
+      "tweet_id": "2125016348673884420",
+      "type": "domain",
+      "value": "assetmaplewood.com"
+    },
     "assurance-career-coordinated-cohen.trycloudflare.com": {
       "confidence": 0.5,
       "date": "2026-12-08 10:47:35",
@@ -39940,6 +40015,20 @@
       "tweet_id": "2125206295632560220",
       "type": "domain",
       "value": "attachment-gmail.com"
+    },
+    "au7cl4uhmcu4m4ewlesyjvvobaenjaiutnccs4rv2qbooz5hvi7g4lad.onion": {
+      "confidence": 0.85,
+      "date": "2026-12-12 02:36:33",
+      "enriched_at": "2026-12-12T06:40:05Z",
+      "family": "Shard",
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "New ransomware group 'Shard' added, with its onion leak/negotiation site address listed.",
+      "threat_type": "ransomware",
+      "tweet_id": "2131578925419491477",
+      "type": "domain",
+      "value": "au7cl4uhmcu4m4ewlesyjvvobaenjaiutnccs4rv2qbooz5hvi7g4lad.onion"
     },
     "au88-vn.biz": {
       "confidence": 0.7,
@@ -40536,22 +40625,6 @@
       "type": "sha256",
       "value": "b10d102266a4bb28b1662ed49dd862c23c8c81b620c1b23b120c699cc644020b"
     },
-    "b17d440501982c3353790c33333b77f662e225a9c59a39295e4b9a8bbb8b692f": {
-      "confidence": 0.8,
-      "date": "2026-11-12 00:54:54",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Android malware masquerading as Seven-Eleven, delivered via shanwttv.eu.cc, with an APK hash on VirusTotal.",
-      "threat_type": "malware",
-      "tweet_id": "2120681710014902452",
-      "type": "sha256",
-      "value": "b17d440501982c3353790c33333b77f662e225a9c59a39295e4b9a8bbb8b692f"
-    },
     "b1871fbbcb58fb660e574096bd9c3886cf9254178d99a96e1b0047e717ce12eb": {
       "confidence": 0.8,
       "date": "2026-11-26 06:25:07",
@@ -41009,6 +41082,21 @@
       "tweet_id": "2127391936428626214",
       "type": "sha256",
       "value": "b6a6efb36c55a841e9e401033ddac0a91853fe3fd78a105020986bc5b540ae56"
+    },
+    "b6d9d835f6ea5310e6c4d6766cead7645f87d07ea65050ac0e2ba9f5817321e7": {
+      "confidence": 0.6,
+      "date": "2026-12-12 05:55:35",
+      "enriched_at": "2026-12-12T06:40:05Z",
+      "family": "NemesIIS",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "SOCRadar-shared IOCs for a successful NemesIIS webshell deployment: nine IP addresses and eleven SHA256 file hashes.",
+      "threat_type": "malware",
+      "tweet_id": "2131629015769231664",
+      "type": "sha256",
+      "value": "b6d9d835f6ea5310e6c4d6766cead7645f87d07ea65050ac0e2ba9f5817321e7"
     },
     "b791c416988d068a3e548a0f21cd3518": {
       "confidence": 0.5,
@@ -41792,6 +41880,21 @@
       "tweet_id": "2126278176229777503",
       "type": "sha256",
       "value": "bdbbe28cde3dee061536e524bc2a14316015db0c958cad83023790d32a4f8d99"
+    },
+    "be02ad3f4d5a213a1e081ed5760cc0f062dc1cd60d259c45cde1b02f3d934bf4": {
+      "confidence": 0.6,
+      "date": "2026-12-12 05:55:35",
+      "enriched_at": "2026-12-12T06:40:05Z",
+      "family": "NemesIIS",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "SOCRadar-shared IOCs for a successful NemesIIS webshell deployment: nine IP addresses and eleven SHA256 file hashes.",
+      "threat_type": "malware",
+      "tweet_id": "2131629015769231664",
+      "type": "sha256",
+      "value": "be02ad3f4d5a213a1e081ed5760cc0f062dc1cd60d259c45cde1b02f3d934bf4"
     },
     "be1feaabddbccbdda8c7dae045f0be46": {
       "confidence": 0.55,
@@ -44579,34 +44682,6 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "canadiantire.mail-verify-center.com"
-    },
-    "caninadogtraining.com": {
-      "confidence": 0.85,
-      "date": "2026-11-12 02:52:47",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site impersonating Docomo, reported in Japanese.",
-      "threat_type": "phishing",
-      "tweet_id": "2120711373990875531",
-      "type": "domain",
-      "value": "caninadogtraining.com"
-    },
-    "caninadogtraining.com/qaernxiz": {
-      "confidence": 0.85,
-      "date": "2026-11-12 02:52:47",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site impersonating Docomo, reported in Japanese.",
-      "threat_type": "phishing",
-      "tweet_id": "2120711373990875531",
-      "type": "url",
-      "value": "https://caninadogtraining.com/QaerNxiz/"
     },
     "cantaskumlama.com": {
       "confidence": 0.65,
@@ -51877,6 +51952,22 @@
       "type": "sha256",
       "value": "e7d5e0232799ccbd59890c05d1e2fe0a09308990fbc58380cc1efd87ad611493"
     },
+    "e7e0960f25dc0a4e1e1699ded796a93462af924d950be77e43c0eab0a5baa9d5": {
+      "confidence": 0.7,
+      "date": "2026-12-11 23:26:12",
+      "enriched_at": "2026-12-12T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "malware",
+        "opendir"
+      ],
+      "summary": "Unauthenticated C2 panel on port 5000 showing live victim table and broadcast PowerShell push; stolen files stored on panel host.",
+      "threat_type": "c2",
+      "tweet_id": "2131531024244838571",
+      "type": "sha256",
+      "value": "e7e0960f25dc0a4e1e1699ded796a93462af924d950be77e43c0eab0a5baa9d5"
+    },
     "e80cb8d58ba0f4eba0f4642f22d967bda21bdc590e307dc8eeb155e2bc36a138": {
       "confidence": 0.5,
       "date": "2026-11-26 11:43:53",
@@ -51906,22 +51997,6 @@
       "tweet_id": "2130546216169546220",
       "type": "md5",
       "value": "e816514fec57a930fa8d0d8515fd8b9e"
-    },
-    "e8778e45d1dee2b6b76a7b42a8c2593c8e776b6738ac0e2d5ee0d7f9f75d5922": {
-      "confidence": 0.8,
-      "date": "2026-11-12 05:04:13",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Android malware masquerading as Rakuten, distributed via multiple lookalike domains, with an APK hash on VirusTotal.",
-      "threat_type": "malware",
-      "tweet_id": "2120744451358564679",
-      "type": "sha256",
-      "value": "e8778e45d1dee2b6b76a7b42a8c2593c8e776b6738ac0e2d5ee0d7f9f75d5922"
     },
     "e89af603663f52898be94a950e6c8d7f3372b325d7d2d6c8dccfdca9041b0af9": {
       "confidence": 0.8,
@@ -55017,6 +55092,22 @@
       "type": "sha256",
       "value": "fa3094661adf0a527a7cab703797c318d7365c298629f19636cb48811e460576"
     },
+    "fa374b64a6b99e2c4addf32811e54d4e3eacf5e51c9d7661dbc2e0537185fbf6": {
+      "confidence": 0.8,
+      "date": "2026-12-12 01:07:36",
+      "enriched_at": "2026-12-12T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "malware",
+        "phishing"
+      ],
+      "summary": "Android malware impersonating Japan's Ministry of Justice, distributed via a phishing site; sample SHA256 provided.",
+      "threat_type": "malware",
+      "tweet_id": "2131556541216239689",
+      "type": "sha256",
+      "value": "fa374b64a6b99e2c4addf32811e54d4e3eacf5e51c9d7661dbc2e0537185fbf6"
+    },
     "fa5b15.76k.site": {
       "confidence": 0.9,
       "date": "2026-11-18 03:56:53",
@@ -55645,6 +55736,21 @@
       "tweet_id": "2130601827175440588",
       "type": "sha256",
       "value": "fea27949328ba5b7bde681289d13f42d49bbeec76e830e4aca0a2fdced5bb74c"
+    },
+    "feddb10673b1a06b53de61fd871c66f13b199244ad3a58686a4d834674837838": {
+      "confidence": 0.6,
+      "date": "2026-12-12 05:55:35",
+      "enriched_at": "2026-12-12T06:40:05Z",
+      "family": "NemesIIS",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "SOCRadar-shared IOCs for a successful NemesIIS webshell deployment: nine IP addresses and eleven SHA256 file hashes.",
+      "threat_type": "malware",
+      "tweet_id": "2131629015769231664",
+      "type": "sha256",
+      "value": "feddb10673b1a06b53de61fd871c66f13b199244ad3a58686a4d834674837838"
     },
     "fedex-jp.com": {
       "confidence": 0.85,
@@ -66675,36 +66781,6 @@
       "type": "domain",
       "value": "lbank.mail-verify-center.com"
     },
-    "lc5o45m.medianewsonline.com": {
-      "confidence": 0.55,
-      "date": "2026-11-12 05:31:17",
-      "enriched_at": "2026-11-12T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "apt",
-        "malware"
-      ],
-      "summary": "Korean-language LNK lure disguised as a real estate development contract, fetching a payload from a remote PHP endpoint; tagged APT and suspicious by the reporter.",
-      "threat_type": "malware",
-      "tweet_id": "2120751264246149276",
-      "type": "domain",
-      "value": "lc5o45m.medianewsonline.com"
-    },
-    "lc5o45m.medianewsonline.com/setting.php": {
-      "confidence": 0.55,
-      "date": "2026-11-12 05:31:17",
-      "enriched_at": "2026-11-12T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "apt",
-        "malware"
-      ],
-      "summary": "Korean-language LNK lure disguised as a real estate development contract, fetching a payload from a remote PHP endpoint; tagged APT and suspicious by the reporter.",
-      "threat_type": "malware",
-      "tweet_id": "2120751264246149276",
-      "type": "url",
-      "value": "http://lc5o45m.medianewsonline.com/setting.php"
-    },
     "ld-me.cfd": {
       "confidence": 0.25,
       "date": "2026-11-24 18:16:39",
@@ -67991,6 +68067,48 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "lowes.mail-verify-center.com"
+    },
+    "ltikes-e.jnzxgg.com": {
+      "confidence": 0.9,
+      "date": "2026-12-12 03:38:42",
+      "enriched_at": "2026-12-12T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site impersonating Lawson ticket service at ltikes-e.jnzxgg.com/login-e.php.",
+      "threat_type": "phishing",
+      "tweet_id": "2131594567615234322",
+      "type": "domain",
+      "value": "ltikes-e.jnzxgg.com"
+    },
+    "ltikes-e.jnzxgg.com/login-e.php": {
+      "confidence": 0.9,
+      "date": "2026-12-12 03:38:42",
+      "enriched_at": "2026-12-12T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site impersonating Lawson ticket service at ltikes-e.jnzxgg.com/login-e.php.",
+      "threat_type": "phishing",
+      "tweet_id": "2131594567615234322",
+      "type": "url",
+      "value": "https://ltikes-e.jnzxgg.com/login-e.php"
+    },
+    "ltikes-e.jnzxgg.com/verify.php?next=%2flogin-e.php": {
+      "confidence": 0.85,
+      "date": "2026-12-12 04:00:51",
+      "enriched_at": "2026-12-12T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing URL on ltikes-e.jnzxgg.com (verify.php redirecting to login-e.php), hosted behind Cloudflare, reported via PhishStats.",
+      "threat_type": "phishing",
+      "tweet_id": "2131600140729454720",
+      "type": "url",
+      "value": "https://ltikes-e.jnzxgg.com/verify.php?next=%2Flogin-e.php"
     },
     "luabakcuopnew2026.blogspot.com": {
       "confidence": 0.45,
@@ -69689,34 +69807,6 @@
       "tweet_id": "2122217930972873117",
       "type": "domain",
       "value": "midwesttactical-jp.com"
-    },
-    "mifidelidad.click": {
-      "confidence": 0.8,
-      "date": "2026-11-12 01:03:17",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing URL on mifidelidad.click impersonating a Panamanian bank, hosted on Tencent infrastructure.",
-      "threat_type": "phishing",
-      "tweet_id": "2120683819015475526",
-      "type": "domain",
-      "value": "mifidelidad.click"
-    },
-    "mifidelidad.click/bac.pa": {
-      "confidence": 0.8,
-      "date": "2026-11-12 01:03:17",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing URL on mifidelidad.click impersonating a Panamanian bank, hosted on Tencent infrastructure.",
-      "threat_type": "phishing",
-      "tweet_id": "2120683819015475526",
-      "type": "url",
-      "value": "https://mifidelidad.click/bac.pa"
     },
     "mijn.overheid.berichtenbox.nl.bc1qqxg2n52zmawfxer0sqmlv5wfulcm08r5edqf4u.psrsteels.com": {
       "confidence": 0.9,
@@ -77506,22 +77596,6 @@
       "type": "url",
       "value": "https://rainbowlodges.com/main.html"
     },
-    "rainsu.com": {
-      "confidence": 0.8,
-      "date": "2026-11-12 05:04:13",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Android malware masquerading as Rakuten, distributed via multiple lookalike domains, with an APK hash on VirusTotal.",
-      "threat_type": "malware",
-      "tweet_id": "2120744451358564679",
-      "type": "domain",
-      "value": "rainsu.com"
-    },
     "rajasthanagroproduct.com": {
       "confidence": 0.8,
       "date": "2026-11-18 04:11:42",
@@ -78396,22 +78470,6 @@
       "type": "domain",
       "value": "realmadridistats.org"
     },
-    "rebenz.com": {
-      "confidence": 0.8,
-      "date": "2026-11-12 05:04:13",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Android malware masquerading as Rakuten, distributed via multiple lookalike domains, with an APK hash on VirusTotal.",
-      "threat_type": "malware",
-      "tweet_id": "2120744451358564679",
-      "type": "domain",
-      "value": "rebenz.com"
-    },
     "receitafederal.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -78914,22 +78972,6 @@
       "tweet_id": "2123520689915445369",
       "type": "domain",
       "value": "riensy.com"
-    },
-    "risooo.com": {
-      "confidence": 0.8,
-      "date": "2026-11-12 05:04:13",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Android malware masquerading as Rakuten, distributed via multiple lookalike domains, with an APK hash on VirusTotal.",
-      "threat_type": "malware",
-      "tweet_id": "2120744451358564679",
-      "type": "domain",
-      "value": "risooo.com"
     },
     "rivonela.shop": {
       "confidence": 0.8,
@@ -79776,6 +79818,20 @@
       "type": "domain",
       "value": "safesolution-jp.com"
     },
+    "sagawa-exp10g.club": {
+      "confidence": 0.9,
+      "date": "2026-12-12 01:14:49",
+      "enriched_at": "2026-12-12T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing domains impersonating Sagawa Express (Japanese courier), hosted on Alibaba infrastructure.",
+      "threat_type": "phishing",
+      "tweet_id": "2131558358885024138",
+      "type": "domain",
+      "value": "sagawa-exp10g.club"
+    },
     "sagawa-exp23.club": {
       "confidence": 0.9,
       "date": "2026-11-16 06:01:57",
@@ -79874,6 +79930,20 @@
       "type": "domain",
       "value": "sagawa-expco.club"
     },
+    "sagawa-expduc.club": {
+      "confidence": 0.9,
+      "date": "2026-12-12 01:14:49",
+      "enriched_at": "2026-12-12T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing domains impersonating Sagawa Express (Japanese courier), hosted on Alibaba infrastructure.",
+      "threat_type": "phishing",
+      "tweet_id": "2131558358885024138",
+      "type": "domain",
+      "value": "sagawa-expduc.club"
+    },
     "sagawa-expf0.club": {
       "confidence": 0.9,
       "date": "2026-11-16 06:01:57",
@@ -79929,6 +79999,20 @@
       "tweet_id": "2122208533135675767",
       "type": "domain",
       "value": "sagawa-exph9.club"
+    },
+    "sagawa-expigl.club": {
+      "confidence": 0.9,
+      "date": "2026-12-12 01:14:49",
+      "enriched_at": "2026-12-12T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing domains impersonating Sagawa Express (Japanese courier), hosted on Alibaba infrastructure.",
+      "threat_type": "phishing",
+      "tweet_id": "2131558358885024138",
+      "type": "domain",
+      "value": "sagawa-expigl.club"
     },
     "sagawa-expns.club": {
       "confidence": 0.9,
@@ -81269,22 +81353,6 @@
       "tweet_id": "2130205748688810080",
       "type": "domain",
       "value": "shaftgaft.click"
-    },
-    "shanwttv.eu.cc": {
-      "confidence": 0.8,
-      "date": "2026-11-12 00:54:54",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Android malware masquerading as Seven-Eleven, delivered via shanwttv.eu.cc, with an APK hash on VirusTotal.",
-      "threat_type": "malware",
-      "tweet_id": "2120681710014902452",
-      "type": "domain",
-      "value": "shanwttv.eu.cc"
     },
     "share.google/pyqa9ahrtpuadi0ep": {
       "confidence": 0.9,
@@ -86636,20 +86704,6 @@
       "type": "url",
       "value": "http://valisi.ru/jfgsdjcnjskdcasdkfnasdfg"
     },
-    "valuesmbc.tailieuctu.com": {
-      "confidence": 0.9,
-      "date": "2026-11-12 01:55:49",
-      "enriched_at": "2026-11-12T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site impersonating SMBC (Sumitomo Mitsui Banking Corporation), hosted behind Cloudflare (AS13335).",
-      "threat_type": "phishing",
-      "tweet_id": "2120697039973740652",
-      "type": "domain",
-      "value": "valuesmbc.tailieuctu.com"
-    },
     "vanguard.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -92000,6 +92054,6 @@
       "value": "\u8acb\u6c42\u66f8\u660e\u7d30\u66f8.pdf.zip"
     }
   },
-  "generated_at": "2026-12-12T00:40:04Z",
+  "generated_at": "2026-12-12T06:40:05Z",
   "window_days": 30
 }
