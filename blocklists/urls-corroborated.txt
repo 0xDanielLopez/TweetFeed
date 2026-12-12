@@ -1,9 +1,9 @@
 # TweetFeed blocklist - full URL list, corroborated subset (proxy / IDS / enrichment)
 # Window: 30 days
-# Entries: 565
-# Updated: 2026-12-12T00:00:36Z
+# Entries: 570
+# Updated: 2026-12-12T01:30:32Z
 # Subset of urls.txt: entries also listed by at least one of URLhaus, ThreatFox, MalwareBazaar, USOM, IPsum
-# Cross-check refreshed: 2026-12-11T19:25:10Z
+# Cross-check refreshed: 2026-12-12T01:27:11Z
 # Set membership only - not a quality score and not a verdict
 # Regenerated every 15 min - poll at most every 15 min
 # Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
@@ -33,7 +33,10 @@ http://103.235.74.71
 http://103.236.55.218
 http://103.236.55.31
 http://103.27.157.16/r.cmd
+http://103.30.76.164
 http://103.30.78.209
+http://103.46.184.50
+http://103.46.184.51
 http://103.67.162.131
 http://103.79.186.45
 http://103.87.10.216
@@ -88,6 +91,7 @@ http://136.0.141.71
 http://136.0.57.111
 http://137.175.16.28
 http://137.175.93.86
+http://137.220.219.142
 http://139.155.15.230:10004/qwoiruoiusafllqwrou/msys-2.0.dll
 http://139.224.72.151
 http://139.99.92.73
@@ -500,6 +504,7 @@ http://velmontriq.net
 http://veriearth.xyz
 http://version.ydns.eu
 http://videohostinginsort.net
+http://vietnam852.com
 http://vine-96.com
 http://wallpapersengine.com
 http://webffoo002.cc

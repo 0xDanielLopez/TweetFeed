@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2763
-; Updated: 2026-12-12T00:00:36Z
+; Entries: 2766
+; Updated: 2026-12-12T01:30:32Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1797033636 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1797039032 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -4368,6 +4368,8 @@ safepal.mail-verify-center.com CNAME .
 *.safepal.mail-verify-center.com CNAME .
 safesolution-jp.com CNAME .
 *.safesolution-jp.com CNAME .
+sagawa-exp10g.club CNAME .
+*.sagawa-exp10g.club CNAME .
 sagawa-exp23.club CNAME .
 *.sagawa-exp23.club CNAME .
 sagawa-exp34.club CNAME .
@@ -4382,6 +4384,8 @@ sagawa-expak.club CNAME .
 *.sagawa-expak.club CNAME .
 sagawa-expco.club CNAME .
 *.sagawa-expco.club CNAME .
+sagawa-expduc.club CNAME .
+*.sagawa-expduc.club CNAME .
 sagawa-expf0.club CNAME .
 *.sagawa-expf0.club CNAME .
 sagawa-expfx.club CNAME .
@@ -4390,6 +4394,8 @@ sagawa-expgk.club CNAME .
 *.sagawa-expgk.club CNAME .
 sagawa-exph9.club CNAME .
 *.sagawa-exph9.club CNAME .
+sagawa-expigl.club CNAME .
+*.sagawa-expigl.club CNAME .
 sagawa-expns.club CNAME .
 *.sagawa-expns.club CNAME .
 sagefoundry.live CNAME .
