@@ -1,5 +1,5 @@
 {
-  "count": 6136,
+  "count": 6151,
   "dead_tweets": {
     "2123505733123588277": {
       "attempts": 2,
@@ -1219,21 +1219,6 @@
       "tweet_id": "2129966419848622499",
       "type": "sha256",
       "value": "0ca9d43473d3495633acc71276881791fb92b81b3989a8fc6b6628872c5049b6"
-    },
-    "0cab9d1602f82e13431542da357c94fc02298618ec01fbc0e528398183312388": {
-      "confidence": 0.65,
-      "date": "2026-11-11 21:30:09",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "stealer"
-      ],
-      "summary": "macOS chain hashes: an AppleScript downloader, a second stage and a backdoor, fetched from forumvashgol.online.",
-      "threat_type": "malware",
-      "tweet_id": "2120630183216763083",
-      "type": "sha256",
-      "value": "0cab9d1602f82e13431542da357c94fc02298618ec01fbc0e528398183312388"
     },
     "0cc8e383efcb290a5678a3337519e5ec": {
       "confidence": 0.8,
@@ -5664,36 +5649,6 @@
       "type": "url",
       "value": "http://139.64.172.152"
     },
-    "139.84.216.27": {
-      "confidence": 0.5,
-      "date": "2026-11-11 22:28:38",
-      "enriched_at": "2026-11-12T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "opendir",
-        "malware"
-      ],
-      "summary": "Open directories on three IPs hosting suspected malicious tooling, possibly threat actor staging infrastructure.",
-      "threat_type": "other",
-      "tweet_id": "2120644899519467935",
-      "type": "ip",
-      "value": "139.84.216.27"
-    },
-    "139.84.216.27:443": {
-      "confidence": 0.5,
-      "date": "2026-11-11 22:28:38",
-      "enriched_at": "2026-11-12T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "opendir",
-        "malware"
-      ],
-      "summary": "Open directories on three IPs hosting suspected malicious tooling, possibly threat actor staging infrastructure.",
-      "threat_type": "other",
-      "tweet_id": "2120644899519467935",
-      "type": "url",
-      "value": "http://139.84.216.27:443"
-    },
     "139.99.69.109": {
       "confidence": 0.8,
       "date": "2026-11-14 14:18:03",
@@ -9082,6 +9037,22 @@
       "type": "sha256",
       "value": "16e11cb29554f59a87dbab25e00d2ce629ec054aa2c8dd7cf6c7344a1e484c8f"
     },
+    "16e2e13da76a39c25090bf7217efc09a0211193eac72a34ae85e81baaee57b23": {
+      "confidence": 0.85,
+      "date": "2026-12-11 20:22:22",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "phishing",
+        "opendir",
+        "malware"
+      ],
+      "summary": "Adobe Acrobat and Microsoft Store impersonation campaign delivering ScreenConnect RMM via fake updates and a VBScript downloader, found in an open directory.",
+      "threat_type": "phishing",
+      "tweet_id": "2131484761080180935",
+      "type": "sha256",
+      "value": "16e2e13da76a39c25090bf7217efc09a0211193eac72a34ae85e81baaee57b23"
+    },
     "170.205.28.162": {
       "confidence": 0.85,
       "date": "2026-12-04 20:02:13",
@@ -9952,6 +9923,21 @@
       "type": "ip",
       "value": "176.97.79.138"
     },
+    "177.104.169.18": {
+      "confidence": 0.6,
+      "date": "2026-12-11 20:19:46",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": "NemesIIS",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Executable (iis.exe) used after NemesIIS exploitation, communicating with vietnam852.com and an associated IP.",
+      "threat_type": "malware",
+      "tweet_id": "2131484106047328410",
+      "type": "url",
+      "value": "http://177.104.169.18"
+    },
     "177.107.24.82": {
       "confidence": 0.8,
       "date": "2026-11-16 06:25:40",
@@ -10187,6 +10173,20 @@
       "tweet_id": "2129914271727325661",
       "type": "sha256",
       "value": "17ac7d26a6bdc5f95eb33dc2978a9c9e3738a27d0c9e28e19f46c452de24b49c"
+    },
+    "17e273d297bea5776c1588ce20ecb300bc76c7ab7a76133bbd172a6058631e95": {
+      "confidence": 0.5,
+      "date": "2026-12-11 22:49:03",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious DLL (EasyConnectCompanion.dll) associated with a payload zip hosted on freshgardenhours.live.",
+      "threat_type": "malware",
+      "tweet_id": "2131521672121606309",
+      "type": "sha256",
+      "value": "17e273d297bea5776c1588ce20ecb300bc76c7ab7a76133bbd172a6058631e95"
     },
     "17fec58c9e6e02f7cd35e1c31490db26c0b2dd0970276732cb1e5430ff8d685b": {
       "confidence": 0.75,
@@ -10875,51 +10875,6 @@
       "tweet_id": "2122518322654949541",
       "type": "url",
       "value": "http://185.27.134.207"
-    },
-    "185.34.144.140": {
-      "confidence": 0.5,
-      "date": "2026-11-11 22:28:38",
-      "enriched_at": "2026-11-12T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "opendir",
-        "malware"
-      ],
-      "summary": "Open directories on three IPs hosting suspected malicious tooling, possibly threat actor staging infrastructure.",
-      "threat_type": "other",
-      "tweet_id": "2120644899519467935",
-      "type": "ip",
-      "value": "185.34.144.140"
-    },
-    "185.34.144.140:8080": {
-      "confidence": 0.5,
-      "date": "2026-11-11 22:28:38",
-      "enriched_at": "2026-11-12T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "opendir",
-        "malware"
-      ],
-      "summary": "Open directories on three IPs hosting suspected malicious tooling, possibly threat actor staging infrastructure.",
-      "threat_type": "other",
-      "tweet_id": "2120644899519467935",
-      "type": "url",
-      "value": "http://185.34.144.140:8080"
-    },
-    "185.34.144.140:8888": {
-      "confidence": 0.5,
-      "date": "2026-11-11 22:28:38",
-      "enriched_at": "2026-11-12T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "opendir",
-        "malware"
-      ],
-      "summary": "Open directories on three IPs hosting suspected malicious tooling, possibly threat actor staging infrastructure.",
-      "threat_type": "other",
-      "tweet_id": "2120644899519467935",
-      "type": "url",
-      "value": "http://185.34.144.140:8888"
     },
     "185.7.214.53": {
       "confidence": 0.4,
@@ -12496,6 +12451,21 @@
       "tweet_id": "2130775650965377029",
       "type": "url",
       "value": "http://196.251.122.187"
+    },
+    "196.251.122.187:5000": {
+      "confidence": 0.7,
+      "date": "2026-12-11 23:09:55",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": "macOS WS Agent",
+      "suggested_tags": [
+        "c2",
+        "malware"
+      ],
+      "summary": "Backdoor tracked as 'macOS WS Agent' with no overlap to known families; C2 at an IP on port 5000.",
+      "threat_type": "c2",
+      "tweet_id": "2131526925768421641",
+      "type": "url",
+      "value": "http://196.251.122.187:5000"
     },
     "196.251.122.52": {
       "confidence": 0.6,
@@ -14675,6 +14645,24 @@
       "type": "url",
       "value": "http://209.99.186.62"
     },
+    "209.99.187.102": {
+      "confidence": 0.85,
+      "date": "2026-12-11 16:35:37",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": "Remcos",
+      "suggested_tags": [
+        "remcos",
+        "remcosrat",
+        "rat",
+        "c2",
+        "malware"
+      ],
+      "summary": "Three delivery paths leading to Remcos RAT hosted on one IP, with C2 domain on port 8009 and a malformed C2 domain.",
+      "threat_type": "malware",
+      "tweet_id": "2131427695372501251",
+      "type": "ip",
+      "value": "209.99.187.102"
+    },
     "209.99.190.93": {
       "confidence": 0.5,
       "date": "2026-11-12 15:52:52",
@@ -14882,30 +14870,6 @@
       "tweet_id": "2127192792275251217",
       "type": "url",
       "value": "http://212.100.169.253"
-    },
-    "212.107.14.252": {
-      "confidence": 0.3,
-      "date": "2026-11-11 22:52:24",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "IP serving a panel titled 'r00tc // LOGIN' on port 3000; purpose unclear, possibly an attacker control panel.",
-      "threat_type": "other",
-      "tweet_id": "2120650879552369102",
-      "type": "ip",
-      "value": "212.107.14.252"
-    },
-    "212.107.14.252:3000": {
-      "confidence": 0.3,
-      "date": "2026-11-11 22:52:24",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "IP serving a panel titled 'r00tc // LOGIN' on port 3000; purpose unclear, possibly an attacker control panel.",
-      "threat_type": "other",
-      "tweet_id": "2120650879552369102",
-      "type": "url",
-      "value": "http://212.107.14.252:3000"
     },
     "212.118.41.197": {
       "confidence": 0.8,
@@ -17683,21 +17647,6 @@
       "type": "md5",
       "value": "325bed3cb7e71014788b4372fe94f63c"
     },
-    "32682585d83110f82c852559f04ad0d65897c503aa2ce56db4702182a0fa2012": {
-      "confidence": 0.35,
-      "date": "2026-11-11 20:51:08",
-      "enriched_at": "2026-11-12T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Researcher links setup.exe samples bundled with a dropper and outbound traffic to IP 93.152.223.79, hosted under the sinoworldwide-mnt network.",
-      "threat_type": "malware",
-      "tweet_id": "2120620364321505515",
-      "type": "sha256",
-      "value": "32682585d83110f82c852559f04ad0d65897c503aa2ce56db4702182a0fa2012"
-    },
     "32b03da03c2fec73d028114276a897da": {
       "confidence": 0.5,
       "date": "2026-12-11 07:48:33",
@@ -19366,6 +19315,22 @@
       "type": "sha256",
       "value": "3ca9d65046420592e726776bb26b08719721d108f6947fd22af1d5e7cac33edc"
     },
+    "3cb988eda2bed736b922af6868c263d4f802791c9db163fc1e2284f751028e53": {
+      "confidence": 0.85,
+      "date": "2026-12-11 20:22:22",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "phishing",
+        "opendir",
+        "malware"
+      ],
+      "summary": "Adobe Acrobat and Microsoft Store impersonation campaign delivering ScreenConnect RMM via fake updates and a VBScript downloader, found in an open directory.",
+      "threat_type": "phishing",
+      "tweet_id": "2131484761080180935",
+      "type": "sha256",
+      "value": "3cb988eda2bed736b922af6868c263d4f802791c9db163fc1e2284f751028e53"
+    },
     "3cf8fcbb7b6c5dbe56d8a34915cc402506cb28a7823a8dd265c753edbe07c5fb": {
       "confidence": 0.5,
       "date": "2026-12-07 14:18:55",
@@ -19577,6 +19542,20 @@
       "tweet_id": "2124123475321516093",
       "type": "domain",
       "value": "3echa.cam"
+    },
+    "3f062404cbc358e32f4d59a6bc777e10767ff2d7914f3ce526e859c4fa60394a": {
+      "confidence": 0.5,
+      "date": "2026-12-11 23:00:12",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious ISO file with a Japanese tax-notice filename submitted to MalwareBazaar.",
+      "threat_type": "malware",
+      "tweet_id": "2131524481885601958",
+      "type": "sha256",
+      "value": "3f062404cbc358e32f4d59a6bc777e10767ff2d7914f3ce526e859c4fa60394a"
     },
     "3fffe7d909dbf890ec3ae65480788e0c9e95a287ddfae97db52e970eaf378996": {
       "confidence": 0.5,
@@ -20673,36 +20652,6 @@
       "type": "ip",
       "value": "45.115.27.40"
     },
-    "45.117.179.48": {
-      "confidence": 0.5,
-      "date": "2026-11-11 22:28:38",
-      "enriched_at": "2026-11-12T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "opendir",
-        "malware"
-      ],
-      "summary": "Open directories on three IPs hosting suspected malicious tooling, possibly threat actor staging infrastructure.",
-      "threat_type": "other",
-      "tweet_id": "2120644899519467935",
-      "type": "ip",
-      "value": "45.117.179.48"
-    },
-    "45.117.179.48:18080": {
-      "confidence": 0.5,
-      "date": "2026-11-11 22:28:38",
-      "enriched_at": "2026-11-12T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "opendir",
-        "malware"
-      ],
-      "summary": "Open directories on three IPs hosting suspected malicious tooling, possibly threat actor staging infrastructure.",
-      "threat_type": "other",
-      "tweet_id": "2120644899519467935",
-      "type": "url",
-      "value": "http://45.117.179.48:18080"
-    },
     "45.12.53.205": {
       "confidence": 0.5,
       "date": "2026-12-11 05:54:23",
@@ -20874,6 +20823,36 @@
       "tweet_id": "2125439793446436889",
       "type": "ip",
       "value": "45.140.192.165"
+    },
+    "45.141.235.54": {
+      "confidence": 0.6,
+      "date": "2026-12-11 22:35:36",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "malware"
+      ],
+      "summary": "Loader executable (LoaderFile.exe) communicating with a TCP C2 server on port 8200.",
+      "threat_type": "c2",
+      "tweet_id": "2131518290912579863",
+      "type": "ip",
+      "value": "45.141.235.54"
+    },
+    "45.141.235.54:8200": {
+      "confidence": 0.6,
+      "date": "2026-12-11 22:35:36",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "malware"
+      ],
+      "summary": "Loader executable (LoaderFile.exe) communicating with a TCP C2 server on port 8200.",
+      "threat_type": "c2",
+      "tweet_id": "2131518290912579863",
+      "type": "url",
+      "value": "http://45.141.235.54:8200"
     },
     "45.142.143.218": {
       "confidence": 0.8,
@@ -21074,6 +21053,21 @@
       "tweet_id": "2128095400460472552",
       "type": "ip",
       "value": "45.156.87.176"
+    },
+    "45.158.196.141": {
+      "confidence": 0.55,
+      "date": "2026-11-12 21:33:49",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "VMware ESXi backdoor with associated infrastructure IPs and a sample on MalwareBazaar.",
+      "threat_type": "malware",
+      "tweet_id": "2120993491295875525",
+      "type": "url",
+      "value": "http://45.158.196.141"
     },
     "45.158.196.81": {
       "confidence": 0.6,
@@ -23408,6 +23402,21 @@
       "tweet_id": "2121711407897137302",
       "type": "sha256",
       "value": "4c86c07a76b3233330a0b97d4118bcb5647c34935dd851bd54163122fe6ae9e7"
+    },
+    "4cb8f7a1d096063a0ba9baeaa714f5195bee709be817fd4ee798425634beae30": {
+      "confidence": 0.5,
+      "date": "2026-12-11 22:31:51",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer"
+      ],
+      "summary": "Fake Exodus wallet updater executable (ExodusUpdate-windows.exe) seen from Germany, likely a crypto-wallet targeting malware.",
+      "threat_type": "malware",
+      "tweet_id": "2131517346741199113",
+      "type": "sha256",
+      "value": "4cb8f7a1d096063a0ba9baeaa714f5195bee709be817fd4ee798425634beae30"
     },
     "4cc3a823f4122368bcc401863c30b008602d4eabacf74f5a2e9387af335dffa0": {
       "confidence": 0.8,
@@ -26477,6 +26486,20 @@
       "type": "url",
       "value": "http://66.245.219.252"
     },
+    "66.29.148.123": {
+      "confidence": 0.7,
+      "date": "2026-12-11 20:02:00",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site on a punycode .shop domain with Google Ads tracking parameters, hosted on Namecheap in the US.",
+      "threat_type": "phishing",
+      "tweet_id": "2131479634382573664",
+      "type": "ip",
+      "value": "66.29.148.123"
+    },
     "660e82db8e57f5065b916f77739f1e9d": {
       "confidence": 0.8,
       "date": "2026-11-21 22:06:27",
@@ -26740,6 +26763,20 @@
       "tweet_id": "2122253163453661689",
       "type": "sha256",
       "value": "67e7bc1d3f43e71c45252de36861c59ab71d6006a317c285c6045d684b60e30f"
+    },
+    "67f8fd2ad8b49e8e1799369f8d16f7ea82ed6c7562859dfef7ab002d7c4fe82c": {
+      "confidence": 0.55,
+      "date": "2026-12-11 22:56:53",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious Excel macro document (xlsm) disguised as a marketing budget, using a Discord webhook URL, likely for exfiltration or C2.",
+      "threat_type": "malware",
+      "tweet_id": "2131523643599413292",
+      "type": "sha256",
+      "value": "67f8fd2ad8b49e8e1799369f8d16f7ea82ed6c7562859dfef7ab002d7c4fe82c"
     },
     "67f9850f005b01732961a6af890092ad": {
       "confidence": 0.8,
@@ -27165,6 +27202,20 @@
       "tweet_id": "2130205748688810080",
       "type": "sha256",
       "value": "6aa320a781cccdb2a7be19d67f929bacd9096ce2db958f72e6cc916ef403bd22"
+    },
+    "6ac7a8d860a20aaf2edea1d301f63062f2715093404abe6e5a2184c280a0b702": {
+      "confidence": 0.5,
+      "date": "2026-12-11 23:02:30",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious ISO file with a Japanese tax-themed filename (declaration approval notice) submitted to MalwareBazaar.",
+      "threat_type": "malware",
+      "tweet_id": "2131525059642896698",
+      "type": "sha256",
+      "value": "6ac7a8d860a20aaf2edea1d301f63062f2715093404abe6e5a2184c280a0b702"
     },
     "6afa4283b2164247b05668c063698157f5af9a6449d7f2736758f3fd4d720152": {
       "confidence": 0.6,
@@ -29392,6 +29443,38 @@
       "type": "url",
       "value": "http://8.153.163.254"
     },
+    "8.155.175.151": {
+      "confidence": 0.85,
+      "date": "2026-12-11 20:59:03",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "rat",
+        "malware"
+      ],
+      "summary": "Exposed Chinese-language Windows RAT C2 panel with 92 online clients, supporting remote shell, PowerShell, file exfiltration and screen capture.",
+      "threat_type": "c2",
+      "tweet_id": "2131493992911315020",
+      "type": "url",
+      "value": "http://8.155.175.151"
+    },
+    "8.155.175.151:5000": {
+      "confidence": 0.85,
+      "date": "2026-12-11 20:59:03",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "rat",
+        "malware"
+      ],
+      "summary": "Exposed Chinese-language Windows RAT C2 panel with 92 online clients, supporting remote shell, PowerShell, file exfiltration and screen capture.",
+      "threat_type": "c2",
+      "tweet_id": "2131493992911315020",
+      "type": "url",
+      "value": "http://8.155.175.151:5000"
+    },
     "8.208.100.41": {
       "confidence": 0.6,
       "date": "2026-11-13 13:58:29",
@@ -31064,50 +31147,6 @@
       "type": "url",
       "value": "http://85.193.68.173"
     },
-    "85.193.68.244": {
-      "confidence": 0.5,
-      "date": "2026-11-11 21:30:04",
-      "enriched_at": "2026-12-06T18:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Initial script downloader fetches the next stage via curl, with fallback URLs including Dropbox, Telegram, 85.193.68.244 and switchpumpkin.com.",
-      "threat_type": "malware",
-      "tweet_id": "2120630162848927957",
-      "type": "url",
-      "value": "http://85.193.68.244"
-    },
-    "85.193.68.245": {
-      "confidence": 0.6,
-      "date": "2026-11-11 21:30:10",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "stealer"
-      ],
-      "summary": "Fallback payload URLs (Dropbox, Telegram bot, switchpumpkin.com and IPs) used by a macOS AppleScript downloader chain.",
-      "threat_type": "malware",
-      "tweet_id": "2120630185452249463",
-      "type": "ip",
-      "value": "85.193.68.245"
-    },
-    "85.193.68.245/web/bot": {
-      "confidence": 0.65,
-      "date": "2026-11-11 21:30:07",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Last-stage obfuscated Go backdoor downloaded from an IP, with persistence, pbpaste polling and command execution via C2 polling.",
-      "threat_type": "malware",
-      "tweet_id": "2120630175910277571",
-      "type": "url",
-      "value": "http://85.193.68.245/web/bot"
-    },
     "85.193.69.250": {
       "confidence": 0.4,
       "date": "2026-11-25 13:18:28",
@@ -31374,6 +31413,20 @@
       "type": "ip",
       "value": "87.58.201.137"
     },
+    "87.76.142.168": {
+      "confidence": 0.8,
+      "date": "2026-12-11 22:04:19",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing page impersonating Adobe hosted on a compromised Turkish domain, resolving to an IP in Ukraine.",
+      "threat_type": "phishing",
+      "tweet_id": "2131510417092477365",
+      "type": "ip",
+      "value": "87.76.142.168"
+    },
     "87.83.64.84": {
       "confidence": 0.6,
       "date": "2026-12-10 12:59:02",
@@ -31431,21 +31484,6 @@
       "tweet_id": "2130630590005227767",
       "type": "sha256",
       "value": "87de80f7f4d70882efae35eb87633933bd3dd4167e943590b10b6fa3ab276e49"
-    },
-    "87e834b4cd393eccf0ad13565f4aef879c22314571f8d2653a3a96d1e81fb948": {
-      "confidence": 0.5,
-      "date": "2026-11-11 18:59:18",
-      "enriched_at": "2026-11-12T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "apt"
-      ],
-      "summary": "DLL 'NonElevatedDll.dll' uploaded from Taiwan abusing ASUS WebStorage; reportedly an advanced, possibly APT-linked sample with rising VT detections.",
-      "threat_type": "malware",
-      "tweet_id": "2120592219321286941",
-      "type": "sha256",
-      "value": "87e834b4cd393eccf0ad13565f4aef879c22314571f8d2653a3a96d1e81fb948"
     },
     "87f15313d424da1a564838120c8e5930652d3e23e43d9caf99337da489b73643": {
       "confidence": 0.95,
@@ -31553,6 +31591,21 @@
       "tweet_id": "2129966419848622499",
       "type": "sha256",
       "value": "88850c7b8233443f692d3997da55825a0684ef725e6fa044afb30e931748eada"
+    },
+    "88e93161d166a8ea801c68cb9e9539faf5965e76fd0520b179f3e20ce85641f6": {
+      "confidence": 0.6,
+      "date": "2026-12-11 20:19:46",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": "NemesIIS",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Executable (iis.exe) used after NemesIIS exploitation, communicating with vietnam852.com and an associated IP.",
+      "threat_type": "malware",
+      "tweet_id": "2131484106047328410",
+      "type": "sha256",
+      "value": "88e93161d166a8ea801c68cb9e9539faf5965e76fd0520b179f3e20ce85641f6"
     },
     "89.110.102.36": {
       "confidence": 0.8,
@@ -32655,6 +32708,36 @@
       "type": "url",
       "value": "http://91.92.243.204"
     },
+    "91.92.33.5": {
+      "confidence": 0.7,
+      "date": "2026-12-11 23:09:52",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "trojan"
+      ],
+      "summary": "Trojanized colorama package 'compress-template' 0.4.6 meant to run curl|bash from a remote host; an IndentationError stops it from executing.",
+      "threat_type": "malware",
+      "tweet_id": "2131526914045341993",
+      "type": "ip",
+      "value": "91.92.33.5"
+    },
+    "91.92.33.5/test": {
+      "confidence": 0.7,
+      "date": "2026-12-11 23:09:52",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "trojan"
+      ],
+      "summary": "Trojanized colorama package 'compress-template' 0.4.6 meant to run curl|bash from a remote host; an IndentationError stops it from executing.",
+      "threat_type": "malware",
+      "tweet_id": "2131526914045341993",
+      "type": "url",
+      "value": "http://91.92.33.5/test"
+    },
     "91.92.34.122": {
       "confidence": 0.6,
       "date": "2026-12-04 08:19:47",
@@ -32880,21 +32963,6 @@
       "tweet_id": "2125920699428532467",
       "type": "url",
       "value": "http://93.152.220.219"
-    },
-    "93.152.223.79": {
-      "confidence": 0.35,
-      "date": "2026-11-11 20:51:08",
-      "enriched_at": "2026-11-12T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Researcher links setup.exe samples bundled with a dropper and outbound traffic to IP 93.152.223.79, hosted under the sinoworldwide-mnt network.",
-      "threat_type": "malware",
-      "tweet_id": "2120620364321505515",
-      "type": "ip",
-      "value": "93.152.223.79"
     },
     "93.190.247.190": {
       "confidence": 0.8,
@@ -33544,20 +33612,6 @@
       "type": "md5",
       "value": "95d6ec3e93e40c79807669981f887d8d"
     },
-    "96.auroracovia.com": {
-      "confidence": 0.4,
-      "date": "2026-11-11 19:42:12",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malware details: internal DLL name NonElevatedDll.dll, a configured identifier at auroracovia.com, an XOR key and POST endpoints.",
-      "threat_type": "malware",
-      "tweet_id": "2120603015132725714",
-      "type": "domain",
-      "value": "96.auroracovia.com"
-    },
     "960d22e38c18ae79012e403316c58a7559f4bb4fac3296c8f3fb2ed5a178dd33": {
       "confidence": 0.3,
       "date": "2026-11-17 22:20:23",
@@ -33664,6 +33718,22 @@
       "tweet_id": "2130546216169546220",
       "type": "md5",
       "value": "96faf54b040d92a482351fc4bf788e71"
+    },
+    "97051dc3454ca1972b3346e4a2a49de8e33f21a34a0c25cc7b2af54849f423f4": {
+      "confidence": 0.75,
+      "date": "2026-12-11 22:43:56",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Android malware impersonating a Japanese health insurance association (Kenpo), distributed via a phishing site.",
+      "threat_type": "malware",
+      "tweet_id": "2131520385204240643",
+      "type": "sha256",
+      "value": "97051dc3454ca1972b3346e4a2a49de8e33f21a34a0c25cc7b2af54849f423f4"
     },
     "9744fb841ebb1e18ff0c9da65f67d27861cdd78c5e96b9ee82bdf4639443c33e": {
       "confidence": 0.8,
@@ -36249,22 +36319,6 @@
       "type": "domain",
       "value": "adsaosjai.cfd"
     },
-    "advertgalleryush-jp.com": {
-      "confidence": 0.8,
-      "date": "2026-11-12 00:37:02",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Android malware masquerading as Mitsui Sumitomo Card, delivered via two domains, with an APK hash on VirusTotal.",
-      "threat_type": "malware",
-      "tweet_id": "2120677212320104959",
-      "type": "domain",
-      "value": "advertgalleryush-jp.com"
-    },
     "ae44745919f4ef516581ebfaa97a0b4a": {
       "confidence": 0.85,
       "date": "2026-11-27 11:33:16",
@@ -36448,6 +36502,21 @@
       "tweet_id": "2123866734247440840",
       "type": "sha256",
       "value": "af37220b1c348e901febc36b68f37e79b9a38cbf5ab442344ef40728badaaa1c"
+    },
+    "af594248116738e5f9ec3f01190d616cf6934cd6ac75acc0ad52e4fffa09294b": {
+      "confidence": 0.5,
+      "date": "2026-12-11 22:52:39",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Malicious DLL seen from Indonesia communicating with a trycloudflare.com tunnel domain.",
+      "threat_type": "malware",
+      "tweet_id": "2131522578321666360",
+      "type": "sha256",
+      "value": "af594248116738e5f9ec3f01190d616cf6934cd6ac75acc0ad52e4fffa09294b"
     },
     "af6bdd2ffe4b345b4f71274a9406f81e4a76600c944681b00a15eba0c56b1ad0": {
       "confidence": 0.4,
@@ -38683,21 +38752,6 @@
       "type": "url",
       "value": "https://api.telegram.org/bot8531205750:AAGmREUmc6rhf75UeAm8ak1gYVFcGCb3ViY/sendMessage?chat_id=8451921654&text=%E2%9C%85%20Installation%20Complete%0A%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%0ADevice%3A%20%20DESKTOP-ET51AJO%0AModel%3A%20%20%20QEMU%20Standard%20PC%20(Q35%20%2B%20ICH9%2C%202009)%0AIP%3A%20%20%20%20%20%20107.167.166.66%0ACountry%3A%20%F0%9F%87%BA%F0%9F%87%B8%20United%20States%0ATime%3A%20%20%20%202026-11-24T17%3A58%3A10Z"
     },
-    "api.telegram.org/file/bot8750592563:aah2vf4ds5cp_t1lagpx5ipnq1oub01vv5c/documents/file_3": {
-      "confidence": 0.6,
-      "date": "2026-11-11 21:30:10",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "stealer"
-      ],
-      "summary": "Fallback payload URLs (Dropbox, Telegram bot, switchpumpkin.com and IPs) used by a macOS AppleScript downloader chain.",
-      "threat_type": "malware",
-      "tweet_id": "2120630185452249463",
-      "type": "url",
-      "value": "https://api.telegram.org/file/bot8750592563:AAH2VF4DS5cP_t1LAGpx5ipNQ1ouB01vV5c/documents/file_3"
-    },
     "api.telegram.org:443/bot9153299845:aahjlwb_mzs2logiqq-lbosrengrtqdxty0/senddocument": {
       "confidence": 0.6,
       "date": "2026-12-07 13:53:37",
@@ -39842,20 +39896,6 @@
       "type": "domain",
       "value": "aspentech.mountmykey.com"
     },
-    "assetmaplewood.com": {
-      "confidence": 0.75,
-      "date": "2026-11-12 00:03:34",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing alert: a cloud storage scare routes victims to the unrelated domain assetmaplewood.com.",
-      "threat_type": "phishing",
-      "tweet_id": "2120668792565219414",
-      "type": "domain",
-      "value": "assetmaplewood.com"
-    },
     "assurance-career-coordinated-cohen.trycloudflare.com": {
       "confidence": 0.5,
       "date": "2026-12-08 10:47:35",
@@ -40575,21 +40615,6 @@
       "type": "sha256",
       "value": "b1fa837841c9c83e51bf7dd582d72de11f7987ee31c16e6d7a6dc645db007ca8"
     },
-    "b254a50b540490852157e8f1f8f455c87820f083f3c00ebcd9841e3e242f61b8": {
-      "confidence": 0.65,
-      "date": "2026-11-11 21:30:09",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "stealer"
-      ],
-      "summary": "macOS chain hashes: an AppleScript downloader, a second stage and a backdoor, fetched from forumvashgol.online.",
-      "threat_type": "malware",
-      "tweet_id": "2120630183216763083",
-      "type": "sha256",
-      "value": "b254a50b540490852157e8f1f8f455c87820f083f3c00ebcd9841e3e242f61b8"
-    },
     "b2a75808295ca37d7ebc2587968edbaa7fdf388d3a792054ce2c414f21a97f84": {
       "confidence": 0.8,
       "date": "2026-11-21 22:06:27",
@@ -41124,20 +41149,6 @@
       "tweet_id": "2122774914990297267",
       "type": "sha256",
       "value": "b8e80639feec674c19ae1616e7f3d7514fe337a8b1a7205564320634be8ffb8c"
-    },
-    "b91ae5e86fa601e10b2fff5e4137f70b631b46ee5618897c05feff572507ceff": {
-      "confidence": 0.4,
-      "date": "2026-11-11 20:51:08",
-      "enriched_at": "2026-12-11T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "setup.exe sample bundled with other files, with outbound traffic and drops linked to an IP tied to the sinoworldwide-mnt maintainer.",
-      "threat_type": "malware",
-      "tweet_id": "2120620364321505515",
-      "type": "sha256",
-      "value": "b91ae5e86fa601e10b2fff5e4137f70b631b46ee5618897c05feff572507ceff"
     },
     "b962c0fdf6785bc6c84dc872da2b30c2032e698f5813db2a67ddd2148905004c": {
       "confidence": 0.85,
@@ -43698,6 +43709,22 @@
       "tweet_id": "2126346454771904642",
       "type": "sha256",
       "value": "c02822545654341c888cce46cb0cb15b300dc7eac246e44ab24154c1ea446c75"
+    },
+    "c08fd45b34f9b0b9fb30c03186e13bd8188733081a61fb42b1753b35d67bb595": {
+      "confidence": 0.85,
+      "date": "2026-12-11 20:22:22",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "phishing",
+        "opendir",
+        "malware"
+      ],
+      "summary": "Adobe Acrobat and Microsoft Store impersonation campaign delivering ScreenConnect RMM via fake updates and a VBScript downloader, found in an open directory.",
+      "threat_type": "phishing",
+      "tweet_id": "2131484761080180935",
+      "type": "sha256",
+      "value": "c08fd45b34f9b0b9fb30c03186e13bd8188733081a61fb42b1753b35d67bb595"
     },
     "c0bba4427fa2fe247d105a517b73b95a2a96d162f65a1b04440ec96d2dc78742": {
       "confidence": 0.5,
@@ -47449,22 +47476,6 @@
       "type": "url",
       "value": "https://coveragsywayo.com/main.html"
     },
-    "covtruck.com": {
-      "confidence": 0.8,
-      "date": "2026-11-12 00:37:02",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Android malware masquerading as Mitsui Sumitomo Card, delivered via two domains, with an APK hash on VirusTotal.",
-      "threat_type": "malware",
-      "tweet_id": "2120677212320104959",
-      "type": "domain",
-      "value": "covtruck.com"
-    },
     "cp.ketts.online": {
       "confidence": 0.8,
       "date": "2026-11-30 09:04:30",
@@ -47794,20 +47805,6 @@
       "tweet_id": "2126318048491831576",
       "type": "domain",
       "value": "cupidmy.cyou"
-    },
-    "customer-paypal-services.com": {
-      "confidence": 0.9,
-      "date": "2026-11-11 21:02:50",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "New PayPal phishing domain customer-paypal-services.com, registered the day before and hosted on Cloudflare.",
-      "threat_type": "phishing",
-      "tweet_id": "2120623307841999249",
-      "type": "domain",
-      "value": "customer-paypal-services.com"
     },
     "cxcatbox.com": {
       "confidence": 0.8,
@@ -48364,21 +48361,6 @@
       "tweet_id": "2124664867957440533",
       "type": "sha256",
       "value": "d55c5dd2286d669b3efb690ca9adcd5488e50b114c472589eaf1fccdfab17e71"
-    },
-    "d5898cbe1a48b3e992f088311eb5eceb7ec453ec82e7536a0bb9053c4a21ad47": {
-      "confidence": 0.4,
-      "date": "2026-11-11 23:24:06",
-      "enriched_at": "2026-11-12T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "stealer"
-      ],
-      "summary": "Malware sample 'updater.exe' seen from Uzbekistan; it communicates with api.telegram.org, which suggests Telegram-based exfiltration or C2.",
-      "threat_type": "malware",
-      "tweet_id": "2120658860000071914",
-      "type": "sha256",
-      "value": "d5898cbe1a48b3e992f088311eb5eceb7ec453ec82e7536a0bb9053c4a21ad47"
     },
     "d58c014f128fe85e655130472bea95baf284cf1426141039d18bc018b8504e92": {
       "confidence": 0.8,
@@ -50023,6 +50005,20 @@
       "tweet_id": "2123896341713531355",
       "type": "url",
       "value": "https://discord.com/api/webhooks/1565506809853247488/43crcNDt8AZD62AKYebmXjSk7-mNujLgO11o2iUc-a1RhuwoD61ACyRDT9gq1RLn2Cxj"
+    },
+    "discord.com/api/webhooks/1577497283006570606/6-f5syvyp4kywry2rxbtkfzwmwj4xzdeb4b9hfftk0b_xugruvysxladcd1gh5-1djwe": {
+      "confidence": 0.55,
+      "date": "2026-12-11 22:56:53",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious Excel macro document (xlsm) disguised as a marketing budget, using a Discord webhook URL, likely for exfiltration or C2.",
+      "threat_type": "malware",
+      "tweet_id": "2131523643599413292",
+      "type": "url",
+      "value": "https://discord.com/api/webhooks/1577497283006570606/6-F5SYVYp4KyWRy2rxbTKfZWmwj4xZdeb4b9hFFtK0B_XUGRuVySxladcd1gh5-1DJWE"
     },
     "discountdebt-jp.com": {
       "confidence": 0.8,
@@ -51974,22 +51970,6 @@
       "tweet_id": "2125478295097712829",
       "type": "sha256",
       "value": "e89fb5e59b4304e1fb2bccba7d24353ef83ea22b7b699c68a33828ae4420f735"
-    },
-    "e951f290448c76111037becd4944872350a5de5d0e2de05820a2015b67d4f818": {
-      "confidence": 0.8,
-      "date": "2026-11-12 00:37:02",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Android malware masquerading as Mitsui Sumitomo Card, delivered via two domains, with an APK hash on VirusTotal.",
-      "threat_type": "malware",
-      "tweet_id": "2120677212320104959",
-      "type": "sha256",
-      "value": "e951f290448c76111037becd4944872350a5de5d0e2de05820a2015b67d4f818"
     },
     "e958ee5e0b64f96e84097814cd346040": {
       "confidence": 0.5,
@@ -54856,21 +54836,6 @@
       "type": "md5",
       "value": "f7691dea0cf11e3059f4328aeb24a3bf"
     },
-    "f769b1e7f9b3bff809147f05fa6f1d08032fa9a4a64f0ed2c8ead97d1d72d2b8": {
-      "confidence": 0.4,
-      "date": "2026-11-11 21:50:56",
-      "enriched_at": "2026-11-12T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "trojan"
-      ],
-      "summary": "Malicious JavaScript file 'Adobe-Document-63010064032.js' seen from Norway, posing as an Adobe document lure; likely a malware downloader.",
-      "threat_type": "malware",
-      "tweet_id": "2120635414088208490",
-      "type": "sha256",
-      "value": "f769b1e7f9b3bff809147f05fa6f1d08032fa9a4a64f0ed2c8ead97d1d72d2b8"
-    },
     "f7d46c07ea06e9b2def9a048c58d8f2608842d055f69515755e7fb5e5d9fdeab": {
       "confidence": 0.6,
       "date": "2026-12-05 21:37:51",
@@ -55080,21 +55045,6 @@
       "tweet_id": "2127856649876435277",
       "type": "sha256",
       "value": "fa5d9de5992d0140d3fee658baef7f49623799fe4d11406e4737574964d4f135"
-    },
-    "fa8578201bc4633d696071062144c8002cdd153b70cc63256243c5f95101c4bf": {
-      "confidence": 0.35,
-      "date": "2026-11-11 20:51:08",
-      "enriched_at": "2026-11-12T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Researcher links setup.exe samples bundled with a dropper and outbound traffic to IP 93.152.223.79, hosted under the sinoworldwide-mnt network.",
-      "threat_type": "malware",
-      "tweet_id": "2120620364321505515",
-      "type": "sha256",
-      "value": "fa8578201bc4633d696071062144c8002cdd153b70cc63256243c5f95101c4bf"
     },
     "faceebook-ai.com": {
       "confidence": 0.85,
@@ -55578,6 +55528,21 @@
       "tweet_id": "2121989012256657767",
       "type": "domain",
       "value": "fcsskoolapps.co.in"
+    },
+    "fd0402189207424227f810c5b577966cfc9f3978f5efe18131652565f0135728": {
+      "confidence": 0.6,
+      "date": "2026-12-11 22:35:36",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "malware"
+      ],
+      "summary": "Loader executable (LoaderFile.exe) communicating with a TCP C2 server on port 8200.",
+      "threat_type": "c2",
+      "tweet_id": "2131518290912579863",
+      "type": "sha256",
+      "value": "fd0402189207424227f810c5b577966cfc9f3978f5efe18131652565f0135728"
     },
     "fd1289f98b181c593dc3b43cc7bbcba916ffc5ff6fd97259b4617880154d170f": {
       "confidence": 0.4,
@@ -56541,36 +56506,6 @@
       "type": "url",
       "value": "http://forum.exploit.in/topic/289891/"
     },
-    "forumvashgol.online": {
-      "confidence": 0.65,
-      "date": "2026-11-11 21:30:09",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "stealer"
-      ],
-      "summary": "macOS chain hashes: an AppleScript downloader, a second stage and a backdoor, fetched from forumvashgol.online.",
-      "threat_type": "malware",
-      "tweet_id": "2120630183216763083",
-      "type": "domain",
-      "value": "forumvashgol.online"
-    },
-    "forumvashgol.online/d/u92045219": {
-      "confidence": 0.65,
-      "date": "2026-11-11 21:30:09",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "stealer"
-      ],
-      "summary": "macOS chain hashes: an AppleScript downloader, a second stage and a backdoor, fetched from forumvashgol.online.",
-      "threat_type": "malware",
-      "tweet_id": "2120630183216763083",
-      "type": "url",
-      "value": "http://forumvashgol.online/d/u92045219"
-    },
     "frabjous-truffle-3505f4.netlify.app": {
       "confidence": 0.45,
       "date": "2026-12-02 12:00:33",
@@ -56720,6 +56655,34 @@
       "tweet_id": "2128403055179956707",
       "type": "domain",
       "value": "freenome.mountmykey.com"
+    },
+    "freshgardenhours.live": {
+      "confidence": 0.5,
+      "date": "2026-12-11 22:49:03",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious DLL (EasyConnectCompanion.dll) associated with a payload zip hosted on freshgardenhours.live.",
+      "threat_type": "malware",
+      "tweet_id": "2131521672121606309",
+      "type": "domain",
+      "value": "freshgardenhours.live"
+    },
+    "freshgardenhours.live/2.zip": {
+      "confidence": 0.5,
+      "date": "2026-12-11 22:49:03",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious DLL (EasyConnectCompanion.dll) associated with a payload zip hosted on freshgardenhours.live.",
+      "threat_type": "malware",
+      "tweet_id": "2131521672121606309",
+      "type": "url",
+      "value": "https://freshgardenhours.live/2.zip"
     },
     "freshmenuideas.com": {
       "confidence": 0.85,
@@ -57705,6 +57668,20 @@
       "tweet_id": "2131129785472704991",
       "type": "url",
       "value": "http://github.com/datastorecloud/ellipal_clarity/releases/download/v2.2.2/Ellipal_transcript-Docusign.bat"
+    },
+    "github.com/dotnet-runtime-libs/vcredist-packages/releases": {
+      "confidence": 0.6,
+      "date": "2026-12-11 22:33:05",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "GitHub releases page impersonating Microsoft runtime/vcredist packages to host malicious files.",
+      "threat_type": "malware",
+      "tweet_id": "2106456234207375699",
+      "type": "url",
+      "value": "https://github.com/dotnet-runtime-libs/vcredist-packages/releases"
     },
     "github.com/ihateapples/ariel-stealer": {
       "confidence": 0.85,
@@ -63012,51 +62989,6 @@
       "type": "domain",
       "value": "icefozomd2irxtl7ozyycevs4ggvffxmyvecninrczdv3j2vpmx23tad.onion"
     },
-    "icicilombardonlinerenewal.com": {
-      "confidence": 0.9,
-      "date": "2026-11-11 20:39:57",
-      "enriched_at": "2026-11-12T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "scam"
-      ],
-      "summary": "Phishing kit impersonating ICICI Lombard insurance renewal on several lookalike domains; card, OTP and UPI payments are held for live operator approval.",
-      "threat_type": "phishing",
-      "tweet_id": "2120617548547072051",
-      "type": "domain",
-      "value": "icicilombardonlinerenewal.com"
-    },
-    "icicilombardrenew.com": {
-      "confidence": 0.9,
-      "date": "2026-11-11 20:39:57",
-      "enriched_at": "2026-11-12T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "scam"
-      ],
-      "summary": "Phishing kit impersonating ICICI Lombard insurance renewal on several lookalike domains; card, OTP and UPI payments are held for live operator approval.",
-      "threat_type": "phishing",
-      "tweet_id": "2120617548547072051",
-      "type": "domain",
-      "value": "icicilombardrenew.com"
-    },
-    "icicilombardrenewal.com": {
-      "confidence": 0.9,
-      "date": "2026-11-11 20:39:57",
-      "enriched_at": "2026-11-12T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "scam"
-      ],
-      "summary": "Phishing kit impersonating ICICI Lombard insurance renewal on several lookalike domains; card, OTP and UPI payments are held for live operator approval.",
-      "threat_type": "phishing",
-      "tweet_id": "2120617548547072051",
-      "type": "domain",
-      "value": "icicilombardrenewal.com"
-    },
     "icioud.center": {
       "confidence": 0.85,
       "date": "2026-11-21 13:19:04",
@@ -63746,6 +63678,22 @@
       "type": "url",
       "value": "http://instance-ct4sfk-relay.screenconnect.com:443"
     },
+    "instance-hsiwi5-relay.screenconnect.com": {
+      "confidence": 0.7,
+      "date": "2026-11-15 02:12:37",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": "Sencillo RMM",
+      "suggested_tags": [
+        "opendir",
+        "c2",
+        "malware"
+      ],
+      "summary": "Sencillo RMM panel with open /tools/ directory hosting agent source, droppers, sideload packages and a ScreenConnect MSI tied to a relay instance.",
+      "threat_type": "malware",
+      "tweet_id": "2121788431101493720",
+      "type": "domain",
+      "value": "instance-hsiwi5-relay.screenconnect.com"
+    },
     "instance-mfdh1z-relay.screenconnect.com": {
       "confidence": 0.85,
       "date": "2026-11-21 11:44:17",
@@ -63777,6 +63725,38 @@
       "tweet_id": "2124106621018067077",
       "type": "url",
       "value": "http://instance-mfdh1z-relay.screenconnect.com:443"
+    },
+    "instance-nmj601-relay.screenconnect.com": {
+      "confidence": 0.85,
+      "date": "2026-12-11 20:22:22",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "phishing",
+        "opendir",
+        "malware"
+      ],
+      "summary": "Adobe Acrobat and Microsoft Store impersonation campaign delivering ScreenConnect RMM via fake updates and a VBScript downloader, found in an open directory.",
+      "threat_type": "phishing",
+      "tweet_id": "2131484761080180935",
+      "type": "domain",
+      "value": "instance-nmj601-relay.screenconnect.com"
+    },
+    "instance-nmj601-relay.screenconnect.com:443": {
+      "confidence": 0.85,
+      "date": "2026-12-11 20:22:22",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "phishing",
+        "opendir",
+        "malware"
+      ],
+      "summary": "Adobe Acrobat and Microsoft Store impersonation campaign delivering ScreenConnect RMM via fake updates and a VBScript downloader, found in an open directory.",
+      "threat_type": "phishing",
+      "tweet_id": "2131484761080180935",
+      "type": "url",
+      "value": "http://instance-nmj601-relay.screenconnect.com:443"
     },
     "instance-vzx9mk-relay.screenconnect.com": {
       "confidence": 0.85,
@@ -65805,6 +65785,24 @@
       "tweet_id": "2128918796228309493",
       "type": "domain",
       "value": "kipo123.duckdns.org"
+    },
+    "kit.zip": {
+      "confidence": 0.85,
+      "date": "2026-12-11 16:35:37",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": "Remcos",
+      "suggested_tags": [
+        "remcos",
+        "remcosrat",
+        "rat",
+        "c2",
+        "malware"
+      ],
+      "summary": "Three delivery paths leading to Remcos RAT hosted on one IP, with C2 domain on port 8009 and a malformed C2 domain.",
+      "threat_type": "malware",
+      "tweet_id": "2131427695372501251",
+      "type": "domain",
+      "value": "kit.zip"
     },
     "kitaslogistics.com": {
       "confidence": 0.8,
@@ -68816,6 +68814,21 @@
       "type": "domain",
       "value": "maui-cocktailbar.com"
     },
+    "maximize-advertisers-lamp-along.trycloudflare.com": {
+      "confidence": 0.5,
+      "date": "2026-12-11 22:52:39",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Malicious DLL seen from Indonesia communicating with a trycloudflare.com tunnel domain.",
+      "threat_type": "malware",
+      "tweet_id": "2131522578321666360",
+      "type": "domain",
+      "value": "maximize-advertisers-lamp-along.trycloudflare.com"
+    },
     "maybank.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -69660,36 +69673,6 @@
       "tweet_id": "2122798547468730503",
       "type": "domain",
       "value": "microsot-teams.com"
-    },
-    "midas-shell.xyz": {
-      "confidence": 0.7,
-      "date": "2026-11-11 21:30:06",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "stealer"
-      ],
-      "summary": "C++ stealer fetched by an AppleScript shows a fake Google services page and a password prompt, and polls status at midas-shell.xyz.",
-      "threat_type": "malware",
-      "tweet_id": "2120630168268288154",
-      "type": "domain",
-      "value": "midas-shell.xyz"
-    },
-    "midas-shell.xyz/log/status": {
-      "confidence": 0.7,
-      "date": "2026-11-11 21:30:06",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "stealer"
-      ],
-      "summary": "C++ stealer fetched by an AppleScript shows a fake Google services page and a password prompt, and polls status at midas-shell.xyz.",
-      "threat_type": "malware",
-      "tweet_id": "2120630168268288154",
-      "type": "url",
-      "value": "https://midas-shell.xyz/log/status"
     },
     "midwesttactical-jp.com": {
       "confidence": 0.8,
@@ -73002,21 +72985,6 @@
       "tweet_id": "2122798544985690609",
       "type": "domain",
       "value": "noventrax.us"
-    },
-    "ns.mo7sen.dev": {
-      "confidence": 0.45,
-      "date": "2026-11-12 00:15:26",
-      "enriched_at": "2026-11-12T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "rat",
-        "malware"
-      ],
-      "summary": "Domain still serving raw code, linked to attacks abusing compromised ScreenConnect panels at MSPs to deploy rogue remote access tools to customer endpoints.",
-      "threat_type": "malware",
-      "tweet_id": "2120671778271908037",
-      "type": "domain",
-      "value": "ns.mo7sen.dev"
     },
     "ns.parktons.com": {
       "confidence": 0.6,
@@ -78899,6 +78867,38 @@
       "type": "url",
       "value": "https://rfdty.j3.ink/TaxReturn.exe"
     },
+    "rheinmetall-automotive.screenconnect.com": {
+      "confidence": 0.85,
+      "date": "2026-12-11 20:22:22",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "phishing",
+        "opendir",
+        "malware"
+      ],
+      "summary": "Adobe Acrobat and Microsoft Store impersonation campaign delivering ScreenConnect RMM via fake updates and a VBScript downloader, found in an open directory.",
+      "threat_type": "phishing",
+      "tweet_id": "2131484761080180935",
+      "type": "domain",
+      "value": "rheinmetall-automotive.screenconnect.com"
+    },
+    "rheinmetall-automotive.screenconnect.com/bin/screenconnect.clientsetup.msi?e=access&y=guest": {
+      "confidence": 0.85,
+      "date": "2026-12-11 20:22:22",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "phishing",
+        "opendir",
+        "malware"
+      ],
+      "summary": "Adobe Acrobat and Microsoft Store impersonation campaign delivering ScreenConnect RMM via fake updates and a VBScript downloader, found in an open directory.",
+      "threat_type": "phishing",
+      "tweet_id": "2131484761080180935",
+      "type": "url",
+      "value": "https://rheinmetall-automotive.screenconnect.com/Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest"
+    },
     "riensy.com": {
       "confidence": 0.85,
       "date": "2026-11-19 20:56:00",
@@ -80884,6 +80884,182 @@
       "type": "domain",
       "value": "setappdlw.bdcqqm.cn"
     },
+    "setrak.com.tr": {
+      "confidence": 0.85,
+      "date": "2026-12-11 20:22:22",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "phishing",
+        "opendir",
+        "malware"
+      ],
+      "summary": "Adobe Acrobat and Microsoft Store impersonation campaign delivering ScreenConnect RMM via fake updates and a VBScript downloader, found in an open directory.",
+      "threat_type": "phishing",
+      "tweet_id": "2131484761080180935",
+      "type": "domain",
+      "value": "setrak.com.tr"
+    },
+    "setrak.com.tr/adobe": {
+      "confidence": 0.85,
+      "date": "2026-12-11 20:22:22",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "phishing",
+        "opendir",
+        "malware"
+      ],
+      "summary": "Adobe Acrobat and Microsoft Store impersonation campaign delivering ScreenConnect RMM via fake updates and a VBScript downloader, found in an open directory.",
+      "threat_type": "phishing",
+      "tweet_id": "2131484761080180935",
+      "type": "url",
+      "value": "https://setrak.com.tr/adobe/"
+    },
+    "setrak.com.tr/adobe.zip": {
+      "confidence": 0.85,
+      "date": "2026-12-11 20:22:22",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "phishing",
+        "opendir",
+        "malware"
+      ],
+      "summary": "Adobe Acrobat and Microsoft Store impersonation campaign delivering ScreenConnect RMM via fake updates and a VBScript downloader, found in an open directory.",
+      "threat_type": "phishing",
+      "tweet_id": "2131484761080180935",
+      "type": "url",
+      "value": "https://setrak.com.tr/adobe.zip"
+    },
+    "setrak.com.tr/adobe/store.html": {
+      "confidence": 0.85,
+      "date": "2026-12-11 20:22:22",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "phishing",
+        "opendir",
+        "malware"
+      ],
+      "summary": "Adobe Acrobat and Microsoft Store impersonation campaign delivering ScreenConnect RMM via fake updates and a VBScript downloader, found in an open directory.",
+      "threat_type": "phishing",
+      "tweet_id": "2131484761080180935",
+      "type": "url",
+      "value": "https://setrak.com.tr/adobe/store.html"
+    },
+    "setrak.com.tr/secure": {
+      "confidence": 0.85,
+      "date": "2026-12-11 20:22:22",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "phishing",
+        "opendir",
+        "malware"
+      ],
+      "summary": "Adobe Acrobat and Microsoft Store impersonation campaign delivering ScreenConnect RMM via fake updates and a VBScript downloader, found in an open directory.",
+      "threat_type": "phishing",
+      "tweet_id": "2131484761080180935",
+      "type": "url",
+      "value": "https://setrak.com.tr/secure/"
+    },
+    "setrak.com.tr/secure1": {
+      "confidence": 0.85,
+      "date": "2026-12-11 20:22:22",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "phishing",
+        "opendir",
+        "malware"
+      ],
+      "summary": "Adobe Acrobat and Microsoft Store impersonation campaign delivering ScreenConnect RMM via fake updates and a VBScript downloader, found in an open directory.",
+      "threat_type": "phishing",
+      "tweet_id": "2131484761080180935",
+      "type": "url",
+      "value": "https://setrak.com.tr/secure1/"
+    },
+    "setrak.com.tr/secureadobe": {
+      "confidence": 0.85,
+      "date": "2026-12-11 20:22:22",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "phishing",
+        "opendir",
+        "malware"
+      ],
+      "summary": "Adobe Acrobat and Microsoft Store impersonation campaign delivering ScreenConnect RMM via fake updates and a VBScript downloader, found in an open directory.",
+      "threat_type": "phishing",
+      "tweet_id": "2131484761080180935",
+      "type": "url",
+      "value": "https://setrak.com.tr/secureadobe/"
+    },
+    "setrak.com.tr/secureadobe/acrobatupdate": {
+      "confidence": 0.85,
+      "date": "2026-12-11 20:22:22",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "phishing",
+        "opendir",
+        "malware"
+      ],
+      "summary": "Adobe Acrobat and Microsoft Store impersonation campaign delivering ScreenConnect RMM via fake updates and a VBScript downloader, found in an open directory.",
+      "threat_type": "phishing",
+      "tweet_id": "2131484761080180935",
+      "type": "url",
+      "value": "https://setrak.com.tr/secureadobe/acrobatupdate/"
+    },
+    "setrak.com.tr/secureadobe/acrobatupdate/?dl=1": {
+      "confidence": 0.85,
+      "date": "2026-12-11 20:22:22",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "phishing",
+        "opendir",
+        "malware"
+      ],
+      "summary": "Adobe Acrobat and Microsoft Store impersonation campaign delivering ScreenConnect RMM via fake updates and a VBScript downloader, found in an open directory.",
+      "threat_type": "phishing",
+      "tweet_id": "2131484761080180935",
+      "type": "url",
+      "value": "https://setrak.com.tr/secureadobe/acrobatupdate/?dl=1"
+    },
+    "setrak.com.tr/secureadobe/acrobatupdate/telegram.php": {
+      "confidence": 0.85,
+      "date": "2026-12-11 20:22:22",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "phishing",
+        "opendir",
+        "malware"
+      ],
+      "summary": "Adobe Acrobat and Microsoft Store impersonation campaign delivering ScreenConnect RMM via fake updates and a VBScript downloader, found in an open directory.",
+      "threat_type": "phishing",
+      "tweet_id": "2131484761080180935",
+      "type": "url",
+      "value": "https://setrak.com.tr/secureadobe/acrobatupdate/telegram.php"
+    },
+    "setrak.com.tr/zoom": {
+      "confidence": 0.85,
+      "date": "2026-12-11 20:22:22",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": "ScreenConnect",
+      "suggested_tags": [
+        "phishing",
+        "opendir",
+        "malware"
+      ],
+      "summary": "Adobe Acrobat and Microsoft Store impersonation campaign delivering ScreenConnect RMM via fake updates and a VBScript downloader, found in an open directory.",
+      "threat_type": "phishing",
+      "tweet_id": "2131484761080180935",
+      "type": "url",
+      "value": "https://setrak.com.tr/zoom/"
+    },
     "settingsmap.online": {
       "confidence": 0.75,
       "date": "2026-11-18 18:29:56",
@@ -81846,6 +82022,60 @@
       "tweet_id": "2122798547468730503",
       "type": "domain",
       "value": "slack-huddle.com"
+    },
+    "slexr8000034dl2.com": {
+      "confidence": 0.85,
+      "date": "2026-12-11 16:35:37",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": "Remcos",
+      "suggested_tags": [
+        "remcos",
+        "remcosrat",
+        "rat",
+        "c2",
+        "malware"
+      ],
+      "summary": "Three delivery paths leading to Remcos RAT hosted on one IP, with C2 domain on port 8009 and a malformed C2 domain.",
+      "threat_type": "malware",
+      "tweet_id": "2131427695372501251",
+      "type": "domain",
+      "value": "slexr8000034dl2.com"
+    },
+    "slexr8000034dl2.com:8009": {
+      "confidence": 0.85,
+      "date": "2026-12-11 16:35:37",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": "Remcos",
+      "suggested_tags": [
+        "remcos",
+        "remcosrat",
+        "rat",
+        "c2",
+        "malware"
+      ],
+      "summary": "Three delivery paths leading to Remcos RAT hosted on one IP, with C2 domain on port 8009 and a malformed C2 domain.",
+      "threat_type": "malware",
+      "tweet_id": "2131427695372501251",
+      "type": "url",
+      "value": "http://slexr8000034dl2.com:8009"
+    },
+    "slexr8000034dl3200.com": {
+      "confidence": 0.85,
+      "date": "2026-12-11 16:35:37",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": "Remcos",
+      "suggested_tags": [
+        "remcos",
+        "remcosrat",
+        "rat",
+        "c2",
+        "malware"
+      ],
+      "summary": "Three delivery paths leading to Remcos RAT hosted on one IP, with C2 domain on port 8009 and a malformed C2 domain.",
+      "threat_type": "malware",
+      "tweet_id": "2131427695372501251",
+      "type": "domain",
+      "value": "slexr8000034dl3200.com"
     },
     "smallyu.us.ci": {
       "confidence": 0.75,
@@ -83843,36 +84073,6 @@
       "tweet_id": "2121983645322014891",
       "type": "domain",
       "value": "swissrdp.com"
-    },
-    "switchpumpkin.com": {
-      "confidence": 0.6,
-      "date": "2026-11-11 21:30:04",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "stealer"
-      ],
-      "summary": "AppleScript downloader fetches its next stage via curl, with fallback hosts including Dropbox, Telegram and switchpumpkin.com.",
-      "threat_type": "malware",
-      "tweet_id": "2120630162848927957",
-      "type": "url",
-      "value": "http://switchpumpkin.com"
-    },
-    "switchpumpkin.com/d/u7333572": {
-      "confidence": 0.6,
-      "date": "2026-11-11 21:30:10",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "stealer"
-      ],
-      "summary": "Fallback payload URLs (Dropbox, Telegram bot, switchpumpkin.com and IPs) used by a macOS AppleScript downloader chain.",
-      "threat_type": "malware",
-      "tweet_id": "2120630185452249463",
-      "type": "url",
-      "value": "http://switchpumpkin.com/d/u7333572"
     },
     "swordaa.com": {
       "confidence": 0.8,
@@ -86930,6 +87130,21 @@
       "type": "domain",
       "value": "videovisitors.com"
     },
+    "vietnam852.com": {
+      "confidence": 0.6,
+      "date": "2026-12-11 20:19:46",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": "NemesIIS",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Executable (iis.exe) used after NemesIIS exploitation, communicating with vietnam852.com and an associated IP.",
+      "threat_type": "malware",
+      "tweet_id": "2131484106047328410",
+      "type": "domain",
+      "value": "vietnam852.com"
+    },
     "viewsdocus.sbs": {
       "confidence": 0.85,
       "date": "2026-12-04 11:30:25",
@@ -87117,6 +87332,38 @@
       "tweet_id": "2128947975674274279",
       "type": "url",
       "value": "https://virtual-transfer.online/pages/"
+    },
+    "virtualfasditagent.com": {
+      "confidence": 0.75,
+      "date": "2026-12-11 22:43:56",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Android malware impersonating a Japanese health insurance association (Kenpo), distributed via a phishing site.",
+      "threat_type": "malware",
+      "tweet_id": "2131520385204240643",
+      "type": "domain",
+      "value": "virtualfasditagent.com"
+    },
+    "virtualfasditagent.com/main.html": {
+      "confidence": 0.75,
+      "date": "2026-12-11 22:43:56",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Android malware impersonating a Japanese health insurance association (Kenpo), distributed via a phishing site.",
+      "threat_type": "malware",
+      "tweet_id": "2131520385204240643",
+      "type": "url",
+      "value": "https://virtualfasditagent.com/main.html"
     },
     "virtualfitagent-jp.com": {
       "confidence": 0.8,
@@ -89063,21 +89310,6 @@
       "type": "url",
       "value": "https://www.dropbox.com/scl/fi/lty79d714qjm942f9v6u7/P_1796053256_7870.a3x?rlkey=ewzujcdkilu28w93ntriol0gv&dl=1"
     },
-    "www.dropbox.com/scl/fi/oqsepxwai2emvug6h3i3t/jojohub?rlkey=aqaqedsawbadflmvxquy0fahw&st=ob0v3yg1&dl=1": {
-      "confidence": 0.6,
-      "date": "2026-11-11 21:30:10",
-      "enriched_at": "2026-11-15T00:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "stealer"
-      ],
-      "summary": "Fallback payload URLs (Dropbox, Telegram bot, switchpumpkin.com and IPs) used by a macOS AppleScript downloader chain.",
-      "threat_type": "malware",
-      "tweet_id": "2120630185452249463",
-      "type": "url",
-      "value": "https://www.dropbox.com/scl/fi/oqsepxwai2emvug6h3i3t/JojoHub?rlkey=aqaqedsawbadflmvxquy0fahw&st=ob0v3yg1&dl=1"
-    },
     "www.dropbox.com/scl/fi/p41bus8quxq2xm8jo7e0h/updatepng.rar?rlkey=sq8x91zh9tte4n77am0nf1bis&st=l04nd506&dl=1": {
       "confidence": 0.8,
       "date": "2026-12-07 15:49:02",
@@ -90145,6 +90377,34 @@
       "tweet_id": "2128897118563909990",
       "type": "domain",
       "value": "xn--ghqs99cosdf29b.com"
+    },
+    "xn--megasoftcomputaci-wyb.shop": {
+      "confidence": 0.7,
+      "date": "2026-12-11 20:02:00",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site on a punycode .shop domain with Google Ads tracking parameters, hosted on Namecheap in the US.",
+      "threat_type": "phishing",
+      "tweet_id": "2131479634382573664",
+      "type": "domain",
+      "value": "xn--megasoftcomputaci-wyb.shop"
+    },
+    "xn--megasoftcomputaci-wyb.shop/?gad_source=1&amp;gad_campaignid=24587968742&amp;gbraid=0aaaabfuwlc2zpbebkfdhpopl3pu6fxxa-&amp": {
+      "confidence": 0.7,
+      "date": "2026-12-11 20:02:00",
+      "enriched_at": "2026-12-12T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site on a punycode .shop domain with Google Ads tracking parameters, hosted on Namecheap in the US.",
+      "threat_type": "phishing",
+      "tweet_id": "2131479634382573664",
+      "type": "url",
+      "value": "https://xn--megasoftcomputaci-wyb.shop/?gad_source=1&amp;gad_campaignid=24587968742&amp;gbraid=0AAAABFUWlC2zpBEbkfdhpoPl3pu6fXxA-&amp"
     },
     "xncdvoghw.wuaze.com": {
       "confidence": 0.8,
@@ -91740,6 +92000,6 @@
       "value": "\u8acb\u6c42\u66f8\u660e\u7d30\u66f8.pdf.zip"
     }
   },
-  "generated_at": "2026-12-11T18:40:05Z",
+  "generated_at": "2026-12-12T00:40:04Z",
   "window_days": 30
 }
