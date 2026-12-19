@@ -1,9 +1,9 @@
 # TweetFeed blocklist - full URL list, corroborated subset (proxy / IDS / enrichment)
 # Window: 30 days
-# Entries: 562
-# Updated: 2026-12-19T00:00:36Z
+# Entries: 565
+# Updated: 2026-12-19T01:30:31Z
 # Subset of urls.txt: entries also listed by at least one of URLhaus, ThreatFox, MalwareBazaar, USOM, IPsum
-# Cross-check refreshed: 2026-12-18T19:25:07Z
+# Cross-check refreshed: 2026-12-19T01:26:03Z
 # Set membership only - not a quality score and not a verdict
 # Regenerated every 15 min - poll at most every 15 min
 # Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
@@ -260,6 +260,8 @@ http://64.89.161.83/yrjrs/so.bba
 http://65.20.71.131
 http://66.245.219.252
 http://67.220.73.34
+http://68.164.16.50
+http://68.164.16.50:1080
 http://68.168.29.21
 http://69.80.225.96
 http://6nc051221a.co
@@ -324,6 +326,7 @@ http://best-pc-softs.top
 http://bleakmidnight.com
 http://bloonspace.com
 http://bold-surf-424f.abdullahscofield34.workers.dev
+http://bridgertonvalley.com
 http://browse-login.info
 http://bugsolve.net
 http://c05.45-39-198-18.sslip.io
