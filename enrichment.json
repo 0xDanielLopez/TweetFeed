@@ -1,5 +1,5 @@
 {
-  "count": 5900,
+  "count": 5913,
   "dead_tweets": {
     "2123505733123588277": {
       "attempts": 2,
@@ -1357,6 +1357,21 @@
       "type": "sha256",
       "value": "0e8f640045571efc26502970826315aeaaa2719551dfd46f57c8e7da5277aade"
     },
+    "0eb1e1a3dceced5083ce62933128085a64b6de36966d90861672c7596e0cc191": {
+      "confidence": 0.55,
+      "date": "2026-12-18 23:10:33",
+      "enriched_at": "2026-12-19T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "opendir"
+      ],
+      "summary": "Malicious executable zoom.exe hosted on an open HTTP server at 77.73.20.153:8000, sample uploaded to MalwareBazaar.",
+      "threat_type": "malware",
+      "tweet_id": "2134063801242964182",
+      "type": "sha256",
+      "value": "0eb1e1a3dceced5083ce62933128085a64b6de36966d90861672c7596e0cc191"
+    },
     "0f2c40d31887418de304ca182afb4f4fecfe95937068f11fc798778c2ca95e3f": {
       "confidence": 0.55,
       "date": "2026-11-19 15:58:05",
@@ -2172,6 +2187,46 @@
       "tweet_id": "2125167341197738011",
       "type": "ip",
       "value": "103.225.84.133"
+    },
+    "103.228.98.69": {
+      "confidence": 0.4,
+      "date": "2026-12-18 21:04:06",
+      "enriched_at": "2026-12-19T00:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Chinese-language post advertising a free open HTTP proxy at 103.228.98.69:8080, framed as a North Korea (Pyongyang) proxy.",
+      "threat_type": "other",
+      "tweet_id": "2134031978462588995",
+      "type": "ip",
+      "value": "103.228.98.69"
+    },
+    "103.231.57.172": {
+      "confidence": 0.7,
+      "date": "2026-11-19 13:16:25",
+      "enriched_at": "2026-12-19T00:40:04Z",
+      "family": "CoreSync",
+      "suggested_tags": [
+        "c2"
+      ],
+      "summary": "List of suspected CoreSync C2 panel infrastructure: IPs and wildcard domains (klenapp.live, map-service.online, settingsmap.online, uamapklenupdate.online).",
+      "threat_type": "c2",
+      "tweet_id": "2123405033362657623",
+      "type": "ip",
+      "value": "103.231.57.172"
+    },
+    "103.231.57.172:443": {
+      "confidence": 0.7,
+      "date": "2026-11-19 13:16:25",
+      "enriched_at": "2026-12-19T00:40:04Z",
+      "family": "CoreSync",
+      "suggested_tags": [
+        "c2"
+      ],
+      "summary": "List of suspected CoreSync C2 panel infrastructure: IPs and wildcard domains (klenapp.live, map-service.online, settingsmap.online, uamapklenupdate.online).",
+      "threat_type": "c2",
+      "tweet_id": "2123405033362657623",
+      "type": "url",
+      "value": "http://103.231.57.172:443"
     },
     "103.234.99.117": {
       "confidence": 0.7,
@@ -4224,6 +4279,36 @@
       "type": "ip",
       "value": "118.193.40.28"
     },
+    "119.10.136.190": {
+      "confidence": 0.7,
+      "date": "2026-12-18 22:23:39",
+      "enriched_at": "2026-12-19T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "malware"
+      ],
+      "summary": "ELF binary seen from China with C2 servers at 93.152.221.199:9851 (TCP) and 119.10.136.190:3389 (UDP).",
+      "threat_type": "c2",
+      "tweet_id": "2134051995015336168",
+      "type": "ip",
+      "value": "119.10.136.190"
+    },
+    "119.10.136.190:3389": {
+      "confidence": 0.7,
+      "date": "2026-12-18 22:23:39",
+      "enriched_at": "2026-12-19T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "malware"
+      ],
+      "summary": "ELF binary seen from China with C2 servers at 93.152.221.199:9851 (TCP) and 119.10.136.190:3389 (UDP).",
+      "threat_type": "c2",
+      "tweet_id": "2134051995015336168",
+      "type": "url",
+      "value": "http://119.10.136.190:3389"
+    },
     "119.28.112.56": {
       "confidence": 0.9,
       "date": "2026-11-27 14:49:32",
@@ -4898,6 +4983,34 @@
       "tweet_id": "2126708242445127894",
       "type": "ip",
       "value": "130.12.182.58"
+    },
+    "130.17.24.142": {
+      "confidence": 0.7,
+      "date": "2026-11-19 13:15:02",
+      "enriched_at": "2026-12-19T00:40:04Z",
+      "family": "CoreSync",
+      "suggested_tags": [
+        "c2"
+      ],
+      "summary": "IP address 130.17.24.142 identified as a CoreSync C2 panel.",
+      "threat_type": "c2",
+      "tweet_id": "2123404686963208494",
+      "type": "ip",
+      "value": "130.17.24.142"
+    },
+    "130.17.24.142:8081": {
+      "confidence": 0.7,
+      "date": "2026-11-19 13:16:25",
+      "enriched_at": "2026-12-19T00:40:04Z",
+      "family": "CoreSync",
+      "suggested_tags": [
+        "c2"
+      ],
+      "summary": "List of suspected CoreSync C2 panel infrastructure: IPs and wildcard domains (klenapp.live, map-service.online, settingsmap.online, uamapklenupdate.online).",
+      "threat_type": "c2",
+      "tweet_id": "2123405033362657623",
+      "type": "url",
+      "value": "http://130.17.24.142:8081"
     },
     "130.61.220.193": {
       "confidence": 0.9,
@@ -6323,6 +6436,20 @@
       "tweet_id": "2126721479865934278",
       "type": "ip",
       "value": "147.45.242.140"
+    },
+    "148.113.218.46": {
+      "confidence": 0.8,
+      "date": "2026-12-19 00:00:39",
+      "enriched_at": "2026-12-19T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing URL on 3dw.com.br hosted on OVH IP in Canada, reported by PhishStats.",
+      "threat_type": "phishing",
+      "tweet_id": "2134076408406385020",
+      "type": "ip",
+      "value": "148.113.218.46"
     },
     "148.113.3.159": {
       "confidence": 0.85,
@@ -9386,48 +9513,6 @@
       "type": "sha256",
       "value": "1710288e724fb86719aad4cb9ff17c844151e20bc5acc3c73ad24aa42e530478"
     },
-    "172.232.34.164": {
-      "confidence": 0.6,
-      "date": "2026-11-18 18:44:29",
-      "enriched_at": "2026-11-19T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "opendir"
-      ],
-      "summary": "Open directory found at 172.232.34.164:8080/cloud/.",
-      "threat_type": "other",
-      "tweet_id": "2123125204570480896",
-      "type": "ip",
-      "value": "172.232.34.164"
-    },
-    "172.232.34.164:8080/cloud": {
-      "confidence": 0.6,
-      "date": "2026-11-18 18:44:29",
-      "enriched_at": "2026-11-19T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "opendir"
-      ],
-      "summary": "Open directory found at 172.232.34.164:8080/cloud/.",
-      "threat_type": "other",
-      "tweet_id": "2123125204570480896",
-      "type": "url",
-      "value": "http://172.232.34.164:8080/cloud/"
-    },
-    "172.232.34.164:8766": {
-      "confidence": 0.5,
-      "date": "2026-11-18 18:52:35",
-      "enriched_at": "2026-11-19T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "Panel titled 'DLL NORMAL - dashboard' ('DeskPilot', private system) on 172.232.34.164:8766, likely a remote access/C2 control panel.",
-      "threat_type": "c2",
-      "tweet_id": "2123127246160544198",
-      "type": "url",
-      "value": "https://172.232.34.164:8766"
-    },
     "172.236.135.238": {
       "confidence": 0.5,
       "date": "2026-11-26 10:31:20",
@@ -9983,21 +10068,6 @@
       "type": "url",
       "value": "http://176.65.144.71"
     },
-    "176.65.148.2": {
-      "confidence": 0.7,
-      "date": "2026-11-18 22:53:52",
-      "enriched_at": "2026-11-19T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "opendir",
-        "cryptoscam"
-      ],
-      "summary": "Operation ArgonHunt: open directory on 176.65.148.2 exposed a Turkish crypto exchange breach with forged withdrawals and 44,000 stolen AI API keys.",
-      "threat_type": "other",
-      "tweet_id": "2123187964641411284",
-      "type": "ip",
-      "value": "176.65.148.2"
-    },
     "176.97.79.138": {
       "confidence": 0.7,
       "date": "2026-11-23 23:08:53",
@@ -10052,20 +10122,6 @@
       "tweet_id": "2127949943826731294",
       "type": "url",
       "value": "http://177.221.180.26"
-    },
-    "177.234.159.146": {
-      "confidence": 0.85,
-      "date": "2026-11-19 00:38:19",
-      "enriched_at": "2026-11-19T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing page on site.geratronic.com.br hosted in Brazil (AS53055), reported via PhishStats.",
-      "threat_type": "phishing",
-      "tweet_id": "2123214249686171668",
-      "type": "ip",
-      "value": "177.234.159.146"
     },
     "178.128.144.106": {
       "confidence": 0.9,
@@ -10689,6 +10745,34 @@
       "tweet_id": "2131782366129783119",
       "type": "ip",
       "value": "185.217.126.102"
+    },
+    "185.226.172.190": {
+      "confidence": 0.7,
+      "date": "2026-12-18 22:14:50",
+      "enriched_at": "2026-12-19T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "opendir"
+      ],
+      "summary": "Open directory exposed at 185.226.172.190:7777.",
+      "threat_type": "other",
+      "tweet_id": "2134049777029693900",
+      "type": "ip",
+      "value": "185.226.172.190"
+    },
+    "185.226.172.190:7777": {
+      "confidence": 0.7,
+      "date": "2026-12-18 22:14:50",
+      "enriched_at": "2026-12-19T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "opendir"
+      ],
+      "summary": "Open directory exposed at 185.226.172.190:7777.",
+      "threat_type": "other",
+      "tweet_id": "2134049777029693900",
+      "type": "url",
+      "value": "http://185.226.172.190:7777"
     },
     "185.239.69.96": {
       "confidence": 0.8,
@@ -11800,36 +11884,6 @@
       "type": "ip",
       "value": "193.34.145.201"
     },
-    "193.36.119.24": {
-      "confidence": 0.7,
-      "date": "2026-11-18 22:15:44",
-      "enriched_at": "2026-11-19T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "'winsuphelper.exe' seen from Turkey on MalwareBazaar, communicating with C2 at 193.36.119.24:7888.",
-      "threat_type": "c2",
-      "tweet_id": "2123178367868391838",
-      "type": "ip",
-      "value": "193.36.119.24"
-    },
-    "193.36.119.24:7888": {
-      "confidence": 0.7,
-      "date": "2026-11-18 22:15:44",
-      "enriched_at": "2026-11-19T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "'winsuphelper.exe' seen from Turkey on MalwareBazaar, communicating with C2 at 193.36.119.24:7888.",
-      "threat_type": "c2",
-      "tweet_id": "2123178367868391838",
-      "type": "url",
-      "value": "http://193.36.119.24:7888"
-    },
     "194.147.35.34": {
       "confidence": 0.2,
       "date": "2026-12-11 13:42:30",
@@ -12681,6 +12735,21 @@
       "tweet_id": "2126430845065920951",
       "type": "sha256",
       "value": "1dcb674d4e76d7cd39aedf1dee01c7f67a93d0f3589085762e106fcf92128b38"
+    },
+    "1ddfb7ecce9aad85fb12efafc490b5775e91f5e8a5362da761f0c821fede9b06": {
+      "confidence": 0.55,
+      "date": "2026-12-18 21:37:19",
+      "enriched_at": "2026-12-19T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "opendir"
+      ],
+      "summary": "Fake Java components (javaw.exe, JRE jar, JavaUpdater.exe) hosted on an open directory at 48.103.145.250, with ANY.RUN analyses.",
+      "threat_type": "malware",
+      "tweet_id": "2134040338541023576",
+      "type": "sha256",
+      "value": "1ddfb7ecce9aad85fb12efafc490b5775e91f5e8a5362da761f0c821fede9b06"
     },
     "1e3bab32083989a65ef223fc1287355a0fce67657609543a9f0962ce1f1ac9fd": {
       "confidence": 0.55,
@@ -14608,6 +14677,21 @@
       "type": "sha256",
       "value": "230b87a96d1eb549feffed4e34118d5786a8a1863feed6cd619d37b41d420a75"
     },
+    "23344f72d973818f65a9c0ff539fd7c4b5f6e83711853c4267f41583d0b106f0": {
+      "confidence": 0.7,
+      "date": "2026-12-18 22:23:39",
+      "enriched_at": "2026-12-19T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "malware"
+      ],
+      "summary": "ELF binary seen from China with C2 servers at 93.152.221.199:9851 (TCP) and 119.10.136.190:3389 (UDP).",
+      "threat_type": "c2",
+      "tweet_id": "2134051995015336168",
+      "type": "sha256",
+      "value": "23344f72d973818f65a9c0ff539fd7c4b5f6e83711853c4267f41583d0b106f0"
+    },
     "2360967336a462d12425140a6d6cb324996d1460b5eb25b06baaffb2f5878fda": {
       "confidence": 0.9,
       "date": "2026-11-27 16:04:35",
@@ -16530,6 +16614,34 @@
       "tweet_id": "2129283428579197174",
       "type": "url",
       "value": "http://31.59.220.100/ez/"
+    },
+    "31.59.220.90": {
+      "confidence": 0.55,
+      "date": "2026-12-18 22:34:28",
+      "enriched_at": "2026-12-19T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Linux x86_64 binary 'build.x86_64' served from an HTTP server at 31.59.220.90, sample on MalwareBazaar.",
+      "threat_type": "malware",
+      "tweet_id": "2134054719345803333",
+      "type": "ip",
+      "value": "31.59.220.90"
+    },
+    "31.59.220.90/build.x86_64": {
+      "confidence": 0.55,
+      "date": "2026-12-18 22:34:28",
+      "enriched_at": "2026-12-19T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Linux x86_64 binary 'build.x86_64' served from an HTTP server at 31.59.220.90, sample on MalwareBazaar.",
+      "threat_type": "malware",
+      "tweet_id": "2134054719345803333",
+      "type": "url",
+      "value": "http://31.59.220.90/build.x86_64"
     },
     "31.76.100.86": {
       "confidence": 0.7,
@@ -18690,6 +18802,34 @@
       "type": "sha256",
       "value": "3df6da7be521f5c9a7c296cdda640f26c471c7d2cb2c19200eb22f7c5245f3a2"
     },
+    "3dw.com.br": {
+      "confidence": 0.8,
+      "date": "2026-12-19 00:00:39",
+      "enriched_at": "2026-12-19T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing URL on 3dw.com.br hosted on OVH IP in Canada, reported by PhishStats.",
+      "threat_type": "phishing",
+      "tweet_id": "2134076408406385020",
+      "type": "domain",
+      "value": "3dw.com.br"
+    },
+    "3dw.com.br/?gad_source=1&amp;gad_campaignid=24587882385&amp;gbraid=0aaaabfvgppvdf7elijszobvdt7nbu-te3&amp;gclid=eaiaiqobchmint_a3t_lmamvdjiibr3n2s5nea": {
+      "confidence": 0.8,
+      "date": "2026-12-19 00:00:39",
+      "enriched_at": "2026-12-19T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing URL on 3dw.com.br hosted on OVH IP in Canada, reported by PhishStats.",
+      "threat_type": "phishing",
+      "tweet_id": "2134076408406385020",
+      "type": "url",
+      "value": "https://3dw.com.br/?gad_source=1&amp;gad_campaignid=24587882385&amp;gbraid=0AAAABFVgPPVdf7ElIJsZoBvDT7Nbu-tE3&amp;gclid=EAIaIQobChMInt_a3t_LmAMVdjIIBR3n2S5nEA"
+    },
     "3e0bdf6d0ea20101c5acae5621d33208": {
       "confidence": 0.85,
       "date": "2026-12-08 05:24:53",
@@ -19345,18 +19485,6 @@
       "tweet_id": "2132662369310671153",
       "type": "ip",
       "value": "43.153.162.234"
-    },
-    "43.157.175.31": {
-      "confidence": 0.2,
-      "date": "2026-11-18 21:48:05",
-      "enriched_at": "2026-11-19T00:40:03Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Bare IP 43.157.175.31 shared without context; likely malicious infrastructure.",
-      "threat_type": "other",
-      "tweet_id": "2123171408754683988",
-      "type": "url",
-      "value": "http://43.157.175.31"
     },
     "43.163.120.106": {
       "confidence": 0.9,
@@ -20275,18 +20403,6 @@
       "type": "ip",
       "value": "45.153.34.77"
     },
-    "45.155.255.134": {
-      "confidence": 0.2,
-      "date": "2026-11-18 22:53:43",
-      "enriched_at": "2026-11-19T00:40:03Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Bare IP 45.155.255.134 shared without context; likely malicious infrastructure or open directory.",
-      "threat_type": "other",
-      "tweet_id": "2123187926712635694",
-      "type": "url",
-      "value": "http://45.155.255.134"
-    },
     "45.156.87.102": {
       "confidence": 0.75,
       "date": "2026-11-24 13:06:05",
@@ -20848,6 +20964,34 @@
       "type": "url",
       "value": "http://45.92.111.116"
     },
+    "45.93.138.21": {
+      "confidence": 0.7,
+      "date": "2026-11-19 13:16:25",
+      "enriched_at": "2026-12-19T00:40:04Z",
+      "family": "CoreSync",
+      "suggested_tags": [
+        "c2"
+      ],
+      "summary": "List of suspected CoreSync C2 panel infrastructure: IPs and wildcard domains (klenapp.live, map-service.online, settingsmap.online, uamapklenupdate.online).",
+      "threat_type": "c2",
+      "tweet_id": "2123405033362657623",
+      "type": "ip",
+      "value": "45.93.138.21"
+    },
+    "45.93.138.21:8080": {
+      "confidence": 0.7,
+      "date": "2026-11-19 13:16:25",
+      "enriched_at": "2026-12-19T00:40:04Z",
+      "family": "CoreSync",
+      "suggested_tags": [
+        "c2"
+      ],
+      "summary": "List of suspected CoreSync C2 panel infrastructure: IPs and wildcard domains (klenapp.live, map-service.online, settingsmap.online, uamapklenupdate.online).",
+      "threat_type": "c2",
+      "tweet_id": "2123405033362657623",
+      "type": "url",
+      "value": "http://45.93.138.21:8080"
+    },
     "45213acadd52daa622985bc9ac8bdbacf37163a061cec8399dc4ce1f5fda53cc": {
       "confidence": 0.7,
       "date": "2026-12-03 07:56:22",
@@ -21059,6 +21203,21 @@
       "tweet_id": "2133182646222008504",
       "type": "sha256",
       "value": "46052c64f39b0569d806e8f0322d4574dc3ae6e0d460fad32d98f0cbfae0f8e9"
+    },
+    "469a98252015393fcce7927eb3355d3ddd566b95a7d97fd46702b6e63605fe4e": {
+      "confidence": 0.4,
+      "date": "2026-12-18 21:51:46",
+      "enriched_at": "2026-12-19T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "malware"
+      ],
+      "summary": "Script snippet referencing a strike C2 URL with ID 'midas-rtp' and a payload 'bb' hosted at 45.12.2.138.",
+      "threat_type": "c2",
+      "tweet_id": "2134043973144735964",
+      "type": "sha256",
+      "value": "469a98252015393fcce7927eb3355d3ddd566b95a7d97fd46702b6e63605fe4e"
     },
     "46a162b41cfa4337d197466067c3ee5a024e232200a3f87d35542a9b625edd59": {
       "confidence": 0.5,
@@ -21456,6 +21615,21 @@
       "tweet_id": "2125774510758543550",
       "type": "sha256",
       "value": "4899600bc2c13639f3217c319620372a6af39a50cd49c6a9a380d08c72982bb5"
+    },
+    "48d13cb297c1f21c0662803eebc855642867881439a8200561055faa8f78e0c5": {
+      "confidence": 0.55,
+      "date": "2026-12-18 21:37:19",
+      "enriched_at": "2026-12-19T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "opendir"
+      ],
+      "summary": "Fake Java components (javaw.exe, JRE jar, JavaUpdater.exe) hosted on an open directory at 48.103.145.250, with ANY.RUN analyses.",
+      "threat_type": "malware",
+      "tweet_id": "2134040338541023576",
+      "type": "sha256",
+      "value": "48d13cb297c1f21c0662803eebc855642867881439a8200561055faa8f78e0c5"
     },
     "49.13.159.119": {
       "confidence": 0.9,
@@ -22202,6 +22376,20 @@
       "type": "url",
       "value": "http://5.39.253.206"
     },
+    "50.31.174.56": {
+      "confidence": 0.8,
+      "date": "2026-12-18 22:46:45",
+      "enriched_at": "2026-12-19T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site at empresasbifpe.sbs hosted on a US SERVERCENTRAL IP, reported by PhishStats.",
+      "threat_type": "phishing",
+      "tweet_id": "2134057809645818148",
+      "type": "ip",
+      "value": "50.31.174.56"
+    },
     "502de9f86decef1f9f0dbc01cb16d376": {
       "confidence": 0.9,
       "date": "2026-12-16 02:55:29",
@@ -22220,6 +22408,21 @@
       "type": "md5",
       "value": "502de9f86decef1f9f0dbc01cb16d376"
     },
+    "502e2292b2109be045fd23673824ea29e87a9b66f69e42db7f6a0dc60b2dbcc0": {
+      "confidence": 0.55,
+      "date": "2026-12-18 21:37:19",
+      "enriched_at": "2026-12-19T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "opendir"
+      ],
+      "summary": "Fake Java components (javaw.exe, JRE jar, JavaUpdater.exe) hosted on an open directory at 48.103.145.250, with ANY.RUN analyses.",
+      "threat_type": "malware",
+      "tweet_id": "2134040338541023576",
+      "type": "sha256",
+      "value": "502e2292b2109be045fd23673824ea29e87a9b66f69e42db7f6a0dc60b2dbcc0"
+    },
     "50607e110490edf797760463f5b827cf806582b70a89bf4e2c812e575bd80a8c": {
       "confidence": 0.7,
       "date": "2026-11-29 12:16:38",
@@ -22234,21 +22437,6 @@
       "tweet_id": "2127013866156790189",
       "type": "sha256",
       "value": "50607e110490edf797760463f5b827cf806582b70a89bf4e2c812e575bd80a8c"
-    },
-    "50fa68c5768283accdbb967de7df5fb5caf9a6113b6eca0693a5117de17e7eec": {
-      "confidence": 0.55,
-      "date": "2026-11-18 19:11:05",
-      "enriched_at": "2026-11-19T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "trojan"
-      ],
-      "summary": "Hashes of a macOS multi-platform Python backdoor sample set, including a Python component and a backdoor payload.",
-      "threat_type": "malware",
-      "tweet_id": "2123131899233345683",
-      "type": "sha256",
-      "value": "50fa68c5768283accdbb967de7df5fb5caf9a6113b6eca0693a5117de17e7eec"
     },
     "51.158.203.95": {
       "confidence": 0.45,
@@ -22625,22 +22813,6 @@
       "tweet_id": "2130546216169546220",
       "type": "url",
       "value": "http://54.86.87.30"
-    },
-    "542a90a9a3dcbbaceda79ee40eed30e20553c1b97f60ac22d2260a96daba1919": {
-      "confidence": 0.8,
-      "date": "2026-11-18 23:43:54",
-      "enriched_at": "2026-11-19T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "malware",
-        "android"
-      ],
-      "summary": "Android malware and phishing sites impersonating ANA (Japanese airline), hosted on two lookalike -jp.com domains; sample hash shared via VirusTotal.",
-      "threat_type": "phishing",
-      "tweet_id": "2123200554700873918",
-      "type": "sha256",
-      "value": "542a90a9a3dcbbaceda79ee40eed30e20553c1b97f60ac22d2260a96daba1919"
     },
     "5437882d0738bfb5a7272f392b0d3121": {
       "confidence": 0.5,
@@ -23221,21 +23393,6 @@
       "type": "sha256",
       "value": "5a964825d7c3cbdc3b02607e8398002ec6face9d9af2ec9bed080ff4d71f909e"
     },
-    "5aa5104963cf74cb93156604a1c353c1f8902d2f1fd6746b344abf59e9fe647f": {
-      "confidence": 0.55,
-      "date": "2026-11-18 19:11:05",
-      "enriched_at": "2026-11-19T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "trojan"
-      ],
-      "summary": "Hashes of a macOS multi-platform Python backdoor sample set, including a Python component and a backdoor payload.",
-      "threat_type": "malware",
-      "tweet_id": "2123131899233345683",
-      "type": "sha256",
-      "value": "5aa5104963cf74cb93156604a1c353c1f8902d2f1fd6746b344abf59e9fe647f"
-    },
     "5aaec53db59897d84e55e4ba85545e57afaf8e5809ba8d8d782e9949b9641e42": {
       "confidence": 0.7,
       "date": "2026-12-14 18:49:43",
@@ -23342,6 +23499,18 @@
       "tweet_id": "2123685732443443536",
       "type": "sha256",
       "value": "5b50765f0e99b3bf5c61b001ce017f874948c08d68785636f743253c542cacd0"
+    },
+    "5b6b7cfe2fcc8500f7985a19307f0c873b1e83dc2e1019d484467e0e090bcace": {
+      "confidence": 0.25,
+      "date": "2026-12-18 22:33:39",
+      "enriched_at": "2026-12-19T00:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "List of three SHA256 hashes labeled xp.00, xp.01, xp.02 with no further context.",
+      "threat_type": "other",
+      "tweet_id": "2134054514030465461",
+      "type": "sha256",
+      "value": "5b6b7cfe2fcc8500f7985a19307f0c873b1e83dc2e1019d484467e0e090bcace"
     },
     "5b84afc377150af67cda4b4a28f58dfd25874d87ceff3d0bc10a31c03ec39578": {
       "confidence": 0.85,
@@ -24499,20 +24668,6 @@
       "tweet_id": "2125855211801674182",
       "type": "md5",
       "value": "649e90086a269053ea4e1295efcf865d"
-    },
-    "64a6601ba5783244ee68c42d8519c46b2af4bc8ea3a97a570e1f61c9c37fcea5": {
-      "confidence": 0.45,
-      "date": "2026-11-18 22:24:27",
-      "enriched_at": "2026-11-19T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Executable 'v6_installer.exe' seen from Russia on MalwareBazaar, associated with domain pomf2.lain.la, likely used for payload hosting.",
-      "threat_type": "malware",
-      "tweet_id": "2123180560701075543",
-      "type": "sha256",
-      "value": "64a6601ba5783244ee68c42d8519c46b2af4bc8ea3a97a570e1f61c9c37fcea5"
     },
     "64a9d7bfd8fe46440f80f3e5a878406c3370a8f5288e722e38865cba3db665eb": {
       "confidence": 0.7,
@@ -25851,6 +26006,22 @@
       "type": "sha256",
       "value": "6dec39c5070b55e66c3d20ccd47fb8315171026b0f9e1c73747f37f9ca3786ab"
     },
+    "6e0b53a892ff66beb6895942aa5edadb4609d97eeeb91731b77946a6bef57fa0": {
+      "confidence": 0.75,
+      "date": "2026-12-18 23:43:22",
+      "enriched_at": "2026-12-19T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Android malware disguised as a Japanese health insurance association, distributed via a phishing page with a linked malicious APK.",
+      "threat_type": "malware",
+      "tweet_id": "2134072056514011234",
+      "type": "sha256",
+      "value": "6e0b53a892ff66beb6895942aa5edadb4609d97eeeb91731b77946a6bef57fa0"
+    },
     "6e3a95cfc4b4dd81e62ee9ab9b758aef6c6478956271dd3bc0c24d8845271f57": {
       "confidence": 0.9,
       "date": "2026-11-27 16:04:35",
@@ -26130,20 +26301,6 @@
       "tweet_id": "2125918460135854315",
       "type": "url",
       "value": "http://70.34.211.171"
-    },
-    "70.36.107.74": {
-      "confidence": 0.6,
-      "date": "2026-11-18 18:51:52",
-      "enriched_at": "2026-11-19T00:40:03Z",
-      "family": "Ling",
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "Railway breach investigation: actor server 70.36.107.74 hosts 'Ling' (rebranded ARTEX) LLM-driven attack tooling targeting AI firms and harvesting cloud secrets.",
-      "threat_type": "other",
-      "tweet_id": "2123127062458147064",
-      "type": "url",
-      "value": "http://70.36.107.74"
     },
     "706f6e34fb31980bee3611dcce8d652c24a2a2778a09e963c3b98801492455fa": {
       "confidence": 0.8,
@@ -26600,6 +26757,20 @@
       "type": "sha256",
       "value": "748c350a5346245f8f905843fc16c2284a42e7ad24d45ae96018e2266a238227"
     },
+    "75038d32f7a4e1db5d5b8099b5f947b4d3f4a9efe3f83c24083a07873aab72f6": {
+      "confidence": 0.7,
+      "date": "2026-12-18 22:31:53",
+      "enriched_at": "2026-12-19T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Cryptocurrency miner sample (sx.exe) configured for a Monero wallet and the supportxmr pool, with associated IP 206.245.152.217:8008.",
+      "threat_type": "malware",
+      "tweet_id": "2134054070734205361",
+      "type": "sha256",
+      "value": "75038d32f7a4e1db5d5b8099b5f947b4d3f4a9efe3f83c24083a07873aab72f6"
+    },
     "7524fcf3ffc44fc2e9a53af761c2a308edac31d02df3dfb1a4b57504243aec48": {
       "confidence": 0.85,
       "date": "2026-11-27 11:33:16",
@@ -26629,20 +26800,6 @@
       "tweet_id": "2127403057441067489",
       "type": "sha256",
       "value": "753167628ed020dc130ef942accfb7c47c8dc381d6e0cccc952d17c8e84fa4ad"
-    },
-    "7573f14a5c10d49e805887e1ec7009ddabc4bdc3868b57a76ff122dcfba317a1": {
-      "confidence": 0.5,
-      "date": "2026-11-18 19:46:31",
-      "enriched_at": "2026-11-19T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "MSI installer 'wave9403.msi' seen from Pakistan, delivered from a Vercel-hosted URL with a postback tracking URL on lifeofarebel.com.",
-      "threat_type": "malware",
-      "tweet_id": "2123140815266701444",
-      "type": "sha256",
-      "value": "7573f14a5c10d49e805887e1ec7009ddabc4bdc3868b57a76ff122dcfba317a1"
     },
     "75b556fe67884d301a408b6170be17732f5c64385dd8d8e791ac62ff4b5bc321": {
       "confidence": 0.75,
@@ -28027,21 +28184,6 @@
       "tweet_id": "2128817746351669258",
       "type": "sha256",
       "value": "80cfd41a9372830fda61cee57733a9a0234fa0de5c77817038074fc0b536e03e"
-    },
-    "80effa5f7306b1cd477f73ae53f188291d3193eac00364dffc1ccc7972139803": {
-      "confidence": 0.6,
-      "date": "2026-11-18 19:10:57",
-      "enriched_at": "2026-11-19T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "trojan"
-      ],
-      "summary": "Double-extension compiled AppleScript file with embedded fake Word app bundle, Python installer and multi-platform Python backdoor, shared around OBTS.",
-      "threat_type": "malware",
-      "tweet_id": "2123131868191359374",
-      "type": "sha256",
-      "value": "80effa5f7306b1cd477f73ae53f188291d3193eac00364dffc1ccc7972139803"
     },
     "81.163.7.71": {
       "confidence": 0.3,
@@ -30354,6 +30496,18 @@
       "type": "url",
       "value": "http://9.247.136.91"
     },
+    "9049b072fc64b638cdf612352fdb966ac01f6ba6c7c9dd9a918dfdff79fff946": {
+      "confidence": 0.25,
+      "date": "2026-12-18 22:33:39",
+      "enriched_at": "2026-12-19T00:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "List of three SHA256 hashes labeled xp.00, xp.01, xp.02 with no further context.",
+      "threat_type": "other",
+      "tweet_id": "2134054514030465461",
+      "type": "sha256",
+      "value": "9049b072fc64b638cdf612352fdb966ac01f6ba6c7c9dd9a918dfdff79fff946"
+    },
     "907eaa7dec6fed43bd6ab21fdada943431fbe3464e39ccd4261c534216201bc7": {
       "confidence": 0.6,
       "date": "2026-11-30 23:06:40",
@@ -30968,6 +31122,36 @@
       "tweet_id": "2125920699428532467",
       "type": "url",
       "value": "http://93.152.220.219"
+    },
+    "93.152.221.199": {
+      "confidence": 0.7,
+      "date": "2026-12-18 22:23:39",
+      "enriched_at": "2026-12-19T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "malware"
+      ],
+      "summary": "ELF binary seen from China with C2 servers at 93.152.221.199:9851 (TCP) and 119.10.136.190:3389 (UDP).",
+      "threat_type": "c2",
+      "tweet_id": "2134051995015336168",
+      "type": "ip",
+      "value": "93.152.221.199"
+    },
+    "93.152.221.199:9851": {
+      "confidence": 0.7,
+      "date": "2026-12-18 22:23:39",
+      "enriched_at": "2026-12-19T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "c2",
+        "malware"
+      ],
+      "summary": "ELF binary seen from China with C2 servers at 93.152.221.199:9851 (TCP) and 119.10.136.190:3389 (UDP).",
+      "threat_type": "c2",
+      "tweet_id": "2134051995015336168",
+      "type": "url",
+      "value": "http://93.152.221.199:9851"
     },
     "93.152.221.74": {
       "confidence": 0.75,
@@ -31862,21 +32046,6 @@
       "type": "sha256",
       "value": "96ea35e40a6318091439058d0dac62feea7eb613c622f76a41d748b9b8cc7845"
     },
-    "96f17e614b17337b0254762b4d2fdb86a6ca73a67d2905d4d3feb9cf60c29c91": {
-      "confidence": 0.55,
-      "date": "2026-11-18 19:11:05",
-      "enriched_at": "2026-11-19T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "trojan"
-      ],
-      "summary": "Hashes of a macOS multi-platform Python backdoor sample set, including a Python component and a backdoor payload.",
-      "threat_type": "malware",
-      "tweet_id": "2123131899233345683",
-      "type": "sha256",
-      "value": "96f17e614b17337b0254762b4d2fdb86a6ca73a67d2905d4d3feb9cf60c29c91"
-    },
     "96faf54b040d92a482351fc4bf788e71": {
       "confidence": 0.75,
       "date": "2026-12-09 06:12:56",
@@ -32161,6 +32330,18 @@
       "tweet_id": "2126115040554307727",
       "type": "sha256",
       "value": "9a2db95eefbecfbb86b4307e76ff87e747503c07782dd8db2b0c3efafab1b601"
+    },
+    "9a3c5b62df1de6c5345aeb9d6bf8a8e8a8a4f468b8cbd8fad74707a61214417b": {
+      "confidence": 0.25,
+      "date": "2026-12-18 22:33:39",
+      "enriched_at": "2026-12-19T00:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "List of three SHA256 hashes labeled xp.00, xp.01, xp.02 with no further context.",
+      "threat_type": "other",
+      "tweet_id": "2134054514030465461",
+      "type": "sha256",
+      "value": "9a3c5b62df1de6c5345aeb9d6bf8a8e8a8a4f468b8cbd8fad74707a61214417b"
     },
     "9a4cf7d0ec075d2512c214126fceff6cbad3d4173235885627d7c4c632cdbf5c": {
       "confidence": 0.85,
@@ -34771,6 +34952,20 @@
       "tweet_id": "2127327904740590077",
       "type": "domain",
       "value": "aibigdatausa.com"
+    },
+    "aidkit.org": {
+      "confidence": 0.85,
+      "date": "2026-12-18 20:08:57",
+      "enriched_at": "2026-12-19T00:40:04Z",
+      "family": "Rhysida",
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "Ransomware leak-site post by Rhysida naming AidKit, a US government benefits technology company in Denver, as a victim.",
+      "threat_type": "ransomware",
+      "tweet_id": "2134018099682869275",
+      "type": "domain",
+      "value": "aidkit.org"
     },
     "aiprofitsystem.sbs": {
       "confidence": 0.85,
@@ -38443,6 +38638,20 @@
       "type": "sha256",
       "value": "b0d49061f65e312056163f26e27d0688b8f49ecdc185acdcc49138990154eb4f"
     },
+    "b0dcc12ef110d59a921a9a2e8efe1347493c0582ab785c7dfb5e35da43913995": {
+      "confidence": 0.55,
+      "date": "2026-12-18 22:34:28",
+      "enriched_at": "2026-12-19T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Linux x86_64 binary 'build.x86_64' served from an HTTP server at 31.59.220.90, sample on MalwareBazaar.",
+      "threat_type": "malware",
+      "tweet_id": "2134054719345803333",
+      "type": "sha256",
+      "value": "b0dcc12ef110d59a921a9a2e8efe1347493c0582ab785c7dfb5e35da43913995"
+    },
     "b1037a32a3d8d4bcf0ee350e284740c0b28d3d9e1bda33d50ba3bafd0a888fed": {
       "confidence": 0.5,
       "date": "2026-11-30 21:47:31",
@@ -41868,20 +42077,6 @@
       "type": "sha256",
       "value": "c12651f2988bb5e05afd1f4b1e6bce618111a4703f1aadc006bfacc6ac7e1d90"
     },
-    "c1398d51bfdd20e375cbc6f7931d8c996a174157b04286725b06486df2a3965b": {
-      "confidence": 0.35,
-      "date": "2026-11-18 22:54:55",
-      "enriched_at": "2026-11-19T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "dprk"
-      ],
-      "summary": "ELF 'trap' sample uploaded to MalwareBazaar, quoted string 'DPRK-GOSSIP-V1', likely a honeypot/trap file related to DPRK activity.",
-      "threat_type": "malware",
-      "tweet_id": "2123188228140212674",
-      "type": "sha256",
-      "value": "c1398d51bfdd20e375cbc6f7931d8c996a174157b04286725b06486df2a3965b"
-    },
     "c15812b305bf80e0ecfabb31e77325d77864afcfe545b2ebc5412f3144537158": {
       "confidence": 0.8,
       "date": "2026-12-15 12:53:57",
@@ -42399,21 +42594,6 @@
       "tweet_id": "2125080200077873363",
       "type": "domain",
       "value": "c7ee21.fk222.site"
-    },
-    "c811ed75c7307308c98e1e343025e50b06d1c9a029e1178c7f64dd8b79f290ea": {
-      "confidence": 0.7,
-      "date": "2026-11-18 22:15:44",
-      "enriched_at": "2026-11-19T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "'winsuphelper.exe' seen from Turkey on MalwareBazaar, communicating with C2 at 193.36.119.24:7888.",
-      "threat_type": "c2",
-      "tweet_id": "2123178367868391838",
-      "type": "sha256",
-      "value": "c811ed75c7307308c98e1e343025e50b06d1c9a029e1178c7f64dd8b79f290ea"
     },
     "c84401cd9064c580a25b2cbfdc5e0ac5f5fd9a393fbd401399e1eeac62527730": {
       "confidence": 0.85,
@@ -43070,6 +43250,23 @@
       "tweet_id": "2124449763433345373",
       "type": "url",
       "value": "https://cbcgsil.asia/EpdOFRrq/"
+    },
+    "cbsnews.date": {
+      "confidence": 0.85,
+      "date": "2026-12-19 00:04:23",
+      "enriched_at": "2026-12-19T00:40:04Z",
+      "family": "DotNetAgent",
+      "suggested_tags": [
+        "clickfix",
+        "apt",
+        "malware",
+        "phishing"
+      ],
+      "summary": "Suspected Iranian espionage campaign uses fake Atlantic Council and CBS News sites with ClickFix lures to deliver macOS and Windows backdoors (RandApp, DotNetAgent, umpdc.dll).",
+      "threat_type": "malware",
+      "tweet_id": "2134077347330474257",
+      "type": "domain",
+      "value": "cbsnews.date"
     },
     "cc-okx.net.cn": {
       "confidence": 0.75,
@@ -47915,6 +48112,24 @@
       "type": "domain",
       "value": "discover.mail-verify-center.com"
     },
+    "dist-cdn.net": {
+      "confidence": 0.85,
+      "date": "2026-12-14 17:44:52",
+      "enriched_at": "2026-12-19T00:40:04Z",
+      "family": "OtterCandy",
+      "suggested_tags": [
+        "clickfix",
+        "dprk",
+        "infostealer",
+        "netsupport",
+        "rat"
+      ],
+      "summary": "North Korea-linked Contagious Interview campaign delivering OtterCandy stealer/RAT via malicious Git filters and ClickFix, using staging domains updpkg.net and dist-cdn.net.",
+      "threat_type": "malware",
+      "tweet_id": "2132532288441504094",
+      "type": "domain",
+      "value": "dist-cdn.net"
+    },
     "djp.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -49209,21 +49424,6 @@
       "tweet_id": "2133089186441724165",
       "type": "md5",
       "value": "e1d593c3d3249778ed122469366f0c4b"
-    },
-    "e23d199d79ddd7f7e54c62104b9803e28e4851976ebc747dc8b14e1d86652c1b": {
-      "confidence": 0.4,
-      "date": "2026-11-18 19:42:12",
-      "enriched_at": "2026-11-19T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "stealer"
-      ],
-      "summary": "'WindowsSecurity.exe' seen from Uzbekistan on MalwareBazaar, uses api.telegram.org, likely Telegram-based exfiltration or C2.",
-      "threat_type": "malware",
-      "tweet_id": "2123139729545679229",
-      "type": "sha256",
-      "value": "e23d199d79ddd7f7e54c62104b9803e28e4851976ebc747dc8b14e1d86652c1b"
     },
     "e278a82521a2940798233470b910a7a8": {
       "confidence": 0.55,
@@ -50753,6 +50953,20 @@
       "tweet_id": "2130651270620803400",
       "type": "domain",
       "value": "employeecapture.com"
+    },
+    "empresasbifpe.sbs": {
+      "confidence": 0.8,
+      "date": "2026-12-18 22:46:45",
+      "enriched_at": "2026-12-19T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site at empresasbifpe.sbs hosted on a US SERVERCENTRAL IP, reported by PhishStats.",
+      "threat_type": "phishing",
+      "tweet_id": "2134057809645818148",
+      "type": "domain",
+      "value": "empresasbifpe.sbs"
     },
     "emqx.supbox.net": {
       "confidence": 0.8,
@@ -62689,6 +62903,20 @@
       "type": "domain",
       "value": "kland.75511.site"
     },
+    "klenapp.live": {
+      "confidence": 0.7,
+      "date": "2026-11-19 13:16:25",
+      "enriched_at": "2026-12-19T00:40:04Z",
+      "family": "CoreSync",
+      "suggested_tags": [
+        "c2"
+      ],
+      "summary": "List of suspected CoreSync C2 panel infrastructure: IPs and wildcard domains (klenapp.live, map-service.online, settingsmap.online, uamapklenupdate.online).",
+      "threat_type": "c2",
+      "tweet_id": "2123405033362657623",
+      "type": "domain",
+      "value": "klenapp.live"
+    },
     "klenna.top": {
       "confidence": 0.75,
       "date": "2026-11-22 10:04:29",
@@ -63277,34 +63505,6 @@
       "tweet_id": "2130810480360882593",
       "type": "domain",
       "value": "larastan.org"
-    },
-    "larchhelm4894.vercel.app": {
-      "confidence": 0.5,
-      "date": "2026-11-18 19:46:31",
-      "enriched_at": "2026-11-19T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "MSI installer 'wave9403.msi' seen from Pakistan, delivered from a Vercel-hosted URL with a postback tracking URL on lifeofarebel.com.",
-      "threat_type": "malware",
-      "tweet_id": "2123140815266701444",
-      "type": "domain",
-      "value": "larchhelm4894.vercel.app"
-    },
-    "larchhelm4894.vercel.app/wave9403.msi": {
-      "confidence": 0.5,
-      "date": "2026-11-18 19:46:31",
-      "enriched_at": "2026-11-19T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "MSI installer 'wave9403.msi' seen from Pakistan, delivered from a Vercel-hosted URL with a postback tracking URL on lifeofarebel.com.",
-      "threat_type": "malware",
-      "tweet_id": "2123140815266701444",
-      "type": "url",
-      "value": "https://larchhelm4894.vercel.app/wave9403.msi"
     },
     "lareserva.shop": {
       "confidence": 0.9,
@@ -64044,34 +64244,6 @@
       "type": "domain",
       "value": "lifemerovia.com"
     },
-    "lifeofarebel.com": {
-      "confidence": 0.5,
-      "date": "2026-11-18 19:46:31",
-      "enriched_at": "2026-11-19T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "MSI installer 'wave9403.msi' seen from Pakistan, delivered from a Vercel-hosted URL with a postback tracking URL on lifeofarebel.com.",
-      "threat_type": "malware",
-      "tweet_id": "2123140815266701444",
-      "type": "domain",
-      "value": "lifeofarebel.com"
-    },
-    "lifeofarebel.com/postback?cid=tgrot4b4i&subid=vg91077bb4": {
-      "confidence": 0.5,
-      "date": "2026-11-18 19:46:31",
-      "enriched_at": "2026-11-19T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "MSI installer 'wave9403.msi' seen from Pakistan, delivered from a Vercel-hosted URL with a postback tracking URL on lifeofarebel.com.",
-      "threat_type": "malware",
-      "tweet_id": "2123140815266701444",
-      "type": "url",
-      "value": "https://lifeofarebel.com/postback?cid=tgrot4b4i&subid=vg91077bb4"
-    },
     "lifestylevaluepoint.info": {
       "confidence": 0.85,
       "date": "2026-11-30 00:03:00",
@@ -64085,20 +64257,6 @@
       "tweet_id": "2127191631535444147",
       "type": "domain",
       "value": "lifestylevaluepoint.info"
-    },
-    "ling.uuun.de": {
-      "confidence": 0.6,
-      "date": "2026-11-18 18:51:52",
-      "enriched_at": "2026-11-19T00:40:03Z",
-      "family": "Ling",
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "Railway breach investigation: actor server 70.36.107.74 hosts 'Ling' (rebranded ARTEX) LLM-driven attack tooling targeting AI firms and harvesting cloud secrets.",
-      "threat_type": "other",
-      "tweet_id": "2123127062458147064",
-      "type": "domain",
-      "value": "ling.uuun.de"
     },
     "linkedin-verificatio-oknf.bolt.host": {
       "confidence": 0.9,
@@ -65722,6 +65880,20 @@
       "type": "domain",
       "value": "manpower.mountmykey.com"
     },
+    "map-service.online": {
+      "confidence": 0.7,
+      "date": "2026-11-19 13:16:25",
+      "enriched_at": "2026-12-19T00:40:04Z",
+      "family": "CoreSync",
+      "suggested_tags": [
+        "c2"
+      ],
+      "summary": "List of suspected CoreSync C2 panel infrastructure: IPs and wildcard domains (klenapp.live, map-service.online, settingsmap.online, uamapklenupdate.online).",
+      "threat_type": "c2",
+      "tweet_id": "2123405033362657623",
+      "type": "domain",
+      "value": "map-service.online"
+    },
     "marksandspencer.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -65883,22 +66055,6 @@
       "type": "domain",
       "value": "maybank.mail-verify-center.com"
     },
-    "mayhemmystery-jp.com": {
-      "confidence": 0.8,
-      "date": "2026-11-18 23:43:54",
-      "enriched_at": "2026-11-19T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "malware",
-        "android"
-      ],
-      "summary": "Android malware and phishing sites impersonating ANA (Japanese airline), hosted on two lookalike -jp.com domains; sample hash shared via VirusTotal.",
-      "threat_type": "phishing",
-      "tweet_id": "2123200554700873918",
-      "type": "domain",
-      "value": "mayhemmystery-jp.com"
-    },
     "mcmlxiv.ch": {
       "confidence": 0.75,
       "date": "2026-12-03 08:02:10",
@@ -66035,6 +66191,23 @@
       "tweet_id": "2123627329163530274",
       "type": "domain",
       "value": "meet-zoom-connect.com"
+    },
+    "meet.atlanticcouncil.co": {
+      "confidence": 0.85,
+      "date": "2026-12-19 00:04:23",
+      "enriched_at": "2026-12-19T00:40:04Z",
+      "family": "DotNetAgent",
+      "suggested_tags": [
+        "clickfix",
+        "apt",
+        "malware",
+        "phishing"
+      ],
+      "summary": "Suspected Iranian espionage campaign uses fake Atlantic Council and CBS News sites with ClickFix lures to deliver macOS and Windows backdoors (RandApp, DotNetAgent, umpdc.dll).",
+      "threat_type": "malware",
+      "tweet_id": "2134077347330474257",
+      "type": "domain",
+      "value": "meet.atlanticcouncil.co"
     },
     "meetlivegoogle.icu": {
       "confidence": 0.75,
@@ -71604,62 +71777,6 @@
       "tweet_id": "2129327096870875491",
       "type": "url",
       "value": "https://paste.c-net.org/PasadenaDeepest"
-    },
-    "paste.rs/9pyma": {
-      "confidence": 0.6,
-      "date": "2026-11-18 18:51:52",
-      "enriched_at": "2026-11-19T00:40:03Z",
-      "family": "Ling",
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "Railway breach investigation: actor server 70.36.107.74 hosts 'Ling' (rebranded ARTEX) LLM-driven attack tooling targeting AI firms and harvesting cloud secrets.",
-      "threat_type": "other",
-      "tweet_id": "2123127062458147064",
-      "type": "url",
-      "value": "https://paste.rs/9Pyma"
-    },
-    "paste.rs/a6218": {
-      "confidence": 0.6,
-      "date": "2026-11-18 18:51:52",
-      "enriched_at": "2026-11-19T00:40:03Z",
-      "family": "Ling",
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "Railway breach investigation: actor server 70.36.107.74 hosts 'Ling' (rebranded ARTEX) LLM-driven attack tooling targeting AI firms and harvesting cloud secrets.",
-      "threat_type": "other",
-      "tweet_id": "2123127062458147064",
-      "type": "url",
-      "value": "https://paste.rs/A6218"
-    },
-    "paste.rs/nzkwz": {
-      "confidence": 0.6,
-      "date": "2026-11-18 18:51:52",
-      "enriched_at": "2026-11-19T00:40:03Z",
-      "family": "Ling",
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "Railway breach investigation: actor server 70.36.107.74 hosts 'Ling' (rebranded ARTEX) LLM-driven attack tooling targeting AI firms and harvesting cloud secrets.",
-      "threat_type": "other",
-      "tweet_id": "2123127062458147064",
-      "type": "url",
-      "value": "https://paste.rs/NzKwZ"
-    },
-    "paste.rs/u93ef": {
-      "confidence": 0.6,
-      "date": "2026-11-18 18:51:52",
-      "enriched_at": "2026-11-19T00:40:03Z",
-      "family": "Ling",
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "Railway breach investigation: actor server 70.36.107.74 hosts 'Ling' (rebranded ARTEX) LLM-driven attack tooling targeting AI firms and harvesting cloud secrets.",
-      "threat_type": "other",
-      "tweet_id": "2123127062458147064",
-      "type": "url",
-      "value": "https://paste.rs/u93eF"
     },
     "pastebin.com/raw/bts1yn4z": {
       "confidence": 0.8,
@@ -77875,6 +77992,20 @@
       "type": "url",
       "value": "https://setrak.com.tr/zoom/"
     },
+    "settingsmap.online": {
+      "confidence": 0.7,
+      "date": "2026-11-19 13:16:25",
+      "enriched_at": "2026-12-19T00:40:04Z",
+      "family": "CoreSync",
+      "suggested_tags": [
+        "c2"
+      ],
+      "summary": "List of suspected CoreSync C2 panel infrastructure: IPs and wildcard domains (klenapp.live, map-service.online, settingsmap.online, uamapklenupdate.online).",
+      "threat_type": "c2",
+      "tweet_id": "2123405033362657623",
+      "type": "domain",
+      "value": "settingsmap.online"
+    },
     "setupkeyms.live": {
       "confidence": 0.82,
       "date": "2026-12-02 13:45:03",
@@ -78488,34 +78619,6 @@
       "tweet_id": "2128403055179956707",
       "type": "domain",
       "value": "sirva.mountmykey.com"
-    },
-    "site.geratronic.com.br": {
-      "confidence": 0.85,
-      "date": "2026-11-19 00:38:19",
-      "enriched_at": "2026-11-19T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing page on site.geratronic.com.br hosted in Brazil (AS53055), reported via PhishStats.",
-      "threat_type": "phishing",
-      "tweet_id": "2123214249686171668",
-      "type": "domain",
-      "value": "site.geratronic.com.br"
-    },
-    "site.geratronic.com.br/hello-world": {
-      "confidence": 0.85,
-      "date": "2026-11-19 00:38:19",
-      "enriched_at": "2026-11-19T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing page on site.geratronic.com.br hosted in Brazil (AS53055), reported via PhishStats.",
-      "threat_type": "phishing",
-      "tweet_id": "2123214249686171668",
-      "type": "url",
-      "value": "http://site.geratronic.com.br/hello-world/"
     },
     "site.jiancai008.com": {
       "confidence": 0.6,
@@ -79527,22 +79630,6 @@
       "type": "domain",
       "value": "steaksoiree.com"
     },
-    "sterlingdesigns-jp.com": {
-      "confidence": 0.8,
-      "date": "2026-11-18 23:43:54",
-      "enriched_at": "2026-11-19T00:40:03Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "malware",
-        "android"
-      ],
-      "summary": "Android malware and phishing sites impersonating ANA (Japanese airline), hosted on two lookalike -jp.com domains; sample hash shared via VirusTotal.",
-      "threat_type": "phishing",
-      "tweet_id": "2123200554700873918",
-      "type": "domain",
-      "value": "sterlingdesigns-jp.com"
-    },
     "stgeorge.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -79659,6 +79746,38 @@
       "tweet_id": "2131045169302786396",
       "type": "url",
       "value": "https://store-eu-par-8.gofile.io/download/direct/7827331b-0ae1-4675-99a6-1b9a3abd7e15/PL10-12-2026INV.vbs"
+    },
+    "stpataoliet.com": {
+      "confidence": 0.75,
+      "date": "2026-12-18 23:43:22",
+      "enriched_at": "2026-12-19T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Android malware disguised as a Japanese health insurance association, distributed via a phishing page with a linked malicious APK.",
+      "threat_type": "malware",
+      "tweet_id": "2134072056514011234",
+      "type": "domain",
+      "value": "stpataoliet.com"
+    },
+    "stpataoliet.com/p1.html": {
+      "confidence": 0.75,
+      "date": "2026-12-18 23:43:22",
+      "enriched_at": "2026-12-19T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Android malware disguised as a Japanese health insurance association, distributed via a phishing page with a linked malicious APK.",
+      "threat_type": "malware",
+      "tweet_id": "2134072056514011234",
+      "type": "url",
+      "value": "https://stpataoliet.com/P1.html"
     },
     "stride25.com": {
       "confidence": 0.85,
@@ -81398,6 +81517,20 @@
       "type": "domain",
       "value": "thegta6vault.net"
     },
+    "thiverval-grignon.com": {
+      "confidence": 0.8,
+      "date": "2026-12-18 21:08:12",
+      "enriched_at": "2026-12-19T00:40:04Z",
+      "family": "MedusaLocker",
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "Ransomware leak-site post by a group labeled 'Medusa Locker' naming the French municipality Thiverval-Grignon as a victim.",
+      "threat_type": "ransomware",
+      "tweet_id": "2134033010173366663",
+      "type": "domain",
+      "value": "thiverval-grignon.com"
+    },
     "thulie.com": {
       "confidence": 0.85,
       "date": "2026-11-19 20:56:00",
@@ -82113,6 +82246,20 @@
       "type": "url",
       "value": "https://uadudb5mnnjuro3eetszwl7nr40mqujn.lambda-url.ap-northeast-1.on.aws/npa"
     },
+    "uamapklenupdate.online": {
+      "confidence": 0.7,
+      "date": "2026-11-19 13:16:25",
+      "enriched_at": "2026-12-19T00:40:04Z",
+      "family": "CoreSync",
+      "suggested_tags": [
+        "c2"
+      ],
+      "summary": "List of suspected CoreSync C2 panel infrastructure: IPs and wildcard domains (klenapp.live, map-service.online, settingsmap.online, uamapklenupdate.online).",
+      "threat_type": "c2",
+      "tweet_id": "2123405033362657623",
+      "type": "domain",
+      "value": "uamapklenupdate.online"
+    },
     "uanwgad.eu.cc": {
       "confidence": 0.8,
       "date": "2026-11-26 04:42:31",
@@ -82497,6 +82644,24 @@
       "tweet_id": "2132524367703580752",
       "type": "domain",
       "value": "updateversion.site"
+    },
+    "updpkg.net": {
+      "confidence": 0.85,
+      "date": "2026-12-14 17:44:52",
+      "enriched_at": "2026-12-19T00:40:04Z",
+      "family": "OtterCandy",
+      "suggested_tags": [
+        "clickfix",
+        "dprk",
+        "infostealer",
+        "netsupport",
+        "rat"
+      ],
+      "summary": "North Korea-linked Contagious Interview campaign delivering OtterCandy stealer/RAT via malicious Git filters and ClickFix, using staging domains updpkg.net and dist-cdn.net.",
+      "threat_type": "malware",
+      "tweet_id": "2132532288441504094",
+      "type": "domain",
+      "value": "updpkg.net"
     },
     "upensx.com": {
       "confidence": 0.8,
@@ -87698,6 +87863,34 @@
       "type": "domain",
       "value": "zgrongbo.com"
     },
+    "zh.ch": {
+      "confidence": 0.8,
+      "date": "2026-12-18 21:07:32",
+      "enriched_at": "2026-12-19T00:40:04Z",
+      "family": "MedusaLocker",
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "Ransomware leak-site post by a group labeled 'Medusa Locker' naming the Z\u00fcrich cantonal Building Department (Switzerland) as a victim.",
+      "threat_type": "ransomware",
+      "tweet_id": "2134032842233450941",
+      "type": "domain",
+      "value": "zh.ch"
+    },
+    "zh.ch/de/baudirektion.html": {
+      "confidence": 0.8,
+      "date": "2026-12-18 21:07:32",
+      "enriched_at": "2026-12-19T00:40:04Z",
+      "family": "MedusaLocker",
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "Ransomware leak-site post by a group labeled 'Medusa Locker' naming the Z\u00fcrich cantonal Building Department (Switzerland) as a victim.",
+      "threat_type": "ransomware",
+      "tweet_id": "2134032842233450941",
+      "type": "url",
+      "value": "http://zh.ch/de/baudirektion.html"
+    },
     "zhengjianhuacs.win": {
       "confidence": 0.9,
       "date": "2026-11-19 17:54:58",
@@ -88293,6 +88486,6 @@
       "value": "\u8acb\u6c42\u66f8\u660e\u7d30\u66f8.pdf.zip"
     }
   },
-  "generated_at": "2026-12-18T18:40:04Z",
+  "generated_at": "2026-12-19T00:40:04Z",
   "window_days": 30
 }
