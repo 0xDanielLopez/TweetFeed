@@ -1,9 +1,9 @@
 # TweetFeed blocklist - full URL list, corroborated subset (proxy / IDS / enrichment)
 # Window: 30 days
-# Entries: 565
-# Updated: 2026-12-19T01:30:31Z
+# Entries: 567
+# Updated: 2026-12-19T07:30:31Z
 # Subset of urls.txt: entries also listed by at least one of URLhaus, ThreatFox, MalwareBazaar, USOM, IPsum
-# Cross-check refreshed: 2026-12-19T01:26:03Z
+# Cross-check refreshed: 2026-12-19T07:25:06Z
 # Set membership only - not a quality score and not a verdict
 # Regenerated every 15 min - poll at most every 15 min
 # Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
@@ -119,6 +119,7 @@ http://152.70.24.49:8443
 http://154.12.16.179
 http://154.12.94.90
 http://154.201.71.182
+http://154.201.91.13
 http://154.219.103.180
 http://154.81.181.2
 http://156.225.25.222
@@ -235,6 +236,7 @@ http://43.132.212.50
 http://43.166.239.166
 http://45.125.13.49
 http://45.125.32.79
+http://45.135.194.107
 http://45.156.87.102.sslip.io/s
 http://45.156.87.102/s
 http://45.156.87.102:8080/s
