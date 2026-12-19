@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-19 07:00:34 (UTC)</th>
+        <th colspan=4>2026-12-19 07:15:28 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,8 +187,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 10 | 661 | 3971 | 43733 |
-| **:globe_with_meridians: Domains** | 10 | 494 | 2932 | 36961 |
+| **:link: URLs** | 13 | 664 | 3974 | 43736 |
+| **:globe_with_meridians: Domains** | 13 | 497 | 2935 | 36964 |
 | **:triangular_flag_on_post: IPs** | 1 | 202 | 1142 | 9018 |
 | **:1234: SHA256** | 4 | 233 | 1137 | 4486 |
 | **:1234: MD5** | 0 | 69 | 254 | 2175 |
@@ -211,7 +211,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#C2** | 0 | 24 | 185 | 2204 |
 | **#scam** | 0 | 0 | 40 | 1939 |
 | **#ClickFix** | 4 | 17 | 316 | 1689 |
-| **#APT** | 4 | 46 | 134 | 1544 |
+| **#APT** | 10 | 52 | 140 | 1550 |
 | **#opendir** | 0 | 6 | 16 | 679 |
 | **#ransomware** | 0 | 10 | 45 | 674 |
 <!-- TAG_TABLE_END -->
@@ -231,11 +231,11 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | :--- | :---: | :---: |
 | **#1** | [TKemmerling](https://x.com/TKemmerling) | 6 |
 | **#2** | [masaomi346](https://x.com/masaomi346) | 6 |
-| **#3** | [JAMESWT_WT](https://x.com/JAMESWT_WT) | 4 |
-| **#4** | [byrne_emmy12099](https://x.com/byrne_emmy12099) | 4 |
-| **#5** | [PhishStats](https://x.com/PhishStats) | 3 |
-| **#6** | [skocherhan](https://x.com/skocherhan) | 2 |
-| **#7** | [-](https://x.com/-) | 0 |
+| **#3** | [500mk500](https://x.com/500mk500) | 6 |
+| **#4** | [JAMESWT_WT](https://x.com/JAMESWT_WT) | 4 |
+| **#5** | [byrne_emmy12099](https://x.com/byrne_emmy12099) | 4 |
+| **#6** | [PhishStats](https://x.com/PhishStats) | 3 |
+| **#7** | [skocherhan](https://x.com/skocherhan) | 2 |
 | **#8** | [-](https://x.com/-) | 0 |
 | **#9** | [-](https://x.com/-) | 0 |
 | **#10** | [-](https://x.com/-) | 0 |
