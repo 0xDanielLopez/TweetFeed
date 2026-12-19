@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-19T01:30:37Z",
+ "generated_at": "2026-12-19T01:45:33Z",
  "base_url": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/",
  "api_base": "https://api.tweetfeed.live",
  "note": "sha256/bytes/rows describe the files in the same commit as this manifest",
@@ -18,7 +18,7 @@
    "bytes": 2127,
    "rows": 16,
    "sha256": "0d24027747918db20898c441f8e072dc53fbade76d85173008484c1991a921aa",
-   "updated_at": "2026-12-19T01:30:37Z",
+   "updated_at": "2026-12-19T01:45:33Z",
    "url": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/today.csv",
    "api_url": "https://api.tweetfeed.live/v1/today"
   },
@@ -30,7 +30,7 @@
    "bytes": 208773,
    "rows": 1650,
    "sha256": "dac648c35a14447eb9c3f9f3232513d3de791c8747466097149f69c009a4789a",
-   "updated_at": "2026-12-19T01:30:37Z",
+   "updated_at": "2026-12-19T01:45:33Z",
    "url": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/week.csv",
    "api_url": "https://api.tweetfeed.live/v1/week"
   },
@@ -42,7 +42,7 @@
    "bytes": 1199433,
    "rows": 9427,
    "sha256": "b01b4afc42482cba258f8d91e7f7406e8b4da8f40661cb041aebe1c35fa289e1",
-   "updated_at": "2026-12-19T01:30:37Z",
+   "updated_at": "2026-12-19T01:45:33Z",
    "url": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/month.csv",
    "api_url": "https://api.tweetfeed.live/v1/month"
   },
@@ -54,7 +54,7 @@
    "bytes": 12092709,
    "rows": 96364,
    "sha256": "82c8f2d5e42d382587689613b93609ee98be4ec1cbb41fba0d0d0cc6c2dacc08",
-   "updated_at": "2026-12-19T01:30:37Z",
+   "updated_at": "2026-12-19T01:45:33Z",
    "url": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/year.csv",
    "api_url": "https://api.tweetfeed.live/v1/year"
   },
@@ -66,7 +66,7 @@
    "bytes": 942463,
    "rows": 7429,
    "sha256": "228b69c6d74b996baddc4d60aeb1a81b034322c1022a908da8df4f4852610225",
-   "updated_at": "2026-12-19T01:30:37Z",
+   "updated_at": "2026-12-19T01:45:33Z",
    "url": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/exclusive.csv",
    "api_url": null
   },
@@ -77,8 +77,8 @@
    "window": null,
    "bytes": 9440,
    "rows": null,
-   "sha256": "8ee775687dbbb8d5734b7d4a141053bea1a14aaf2a7e439991283d71c88700c2",
-   "updated_at": "2026-12-19T01:30:37Z",
+   "sha256": "14daa1ac4774751b35d2515a74446d78f6a4a296f321c6a97e09fa80c2b075a1",
+   "updated_at": "2026-12-19T01:45:33Z",
    "url": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/rss.xml",
    "api_url": null
   },
@@ -89,8 +89,8 @@
    "window": null,
    "bytes": 5612,
    "rows": null,
-   "sha256": "647941a0e81682c110988db0758ded814bc4ba7f560d18b28195e24d9a025c05",
-   "updated_at": "2026-12-19T01:30:37Z",
+   "sha256": "959487f5adc1d26996b929661148d22f9d3949959dd3393a3a47dade6142ebc2",
+   "updated_at": "2026-12-19T01:45:33Z",
    "url": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/counts.json",
    "api_url": "https://api.tweetfeed.live/v1/counts"
   },
@@ -101,8 +101,8 @@
    "window": null,
    "bytes": 127653,
    "rows": 597,
-   "sha256": "9fea855fdcb01430b85ccf839708a67ff75810c5257d32bdbbc095857b93a8ad",
-   "updated_at": "2026-12-19T01:30:37Z",
+   "sha256": "ddff7e3d9b7b7605775a3a6fdc9f824312cda90393fea68c06056afa551cbf2c",
+   "updated_at": "2026-12-19T01:45:33Z",
    "url": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/contributors.json",
    "api_url": "https://api.tweetfeed.live/v1/contributors"
   },
@@ -113,8 +113,8 @@
    "window": null,
    "bytes": 4474,
    "rows": null,
-   "sha256": "5c2a552a49c22f96af4dffe6621af60185a48746518577d4ab6a9ccd29da962d",
-   "updated_at": "2026-12-19T01:30:32Z",
+   "sha256": "414cbb54ca090437afb73517e88209acd53a6b98e308315565eedb4bf9030c99",
+   "updated_at": "2026-12-19T01:45:28Z",
    "url": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/trends.json",
    "api_url": "https://api.tweetfeed.live/v1/trends"
   },
@@ -147,10 +147,10 @@
    "path": "ipmeta.json",
    "format": "json",
    "window": null,
-   "bytes": 1350405,
-   "rows": 8134,
-   "sha256": "a49ae929a3d199321b5e3f8ac145ce2c015c874db36c32d9bc994a798211b48f",
-   "updated_at": "2026-12-18T19:35:42Z",
+   "bytes": 1346756,
+   "rows": 8107,
+   "sha256": "b89981f8df85813dde76b14a9600344cd5b2377d026926e46e005bde1b4642a3",
+   "updated_at": "2026-12-19T01:35:05Z",
    "url": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/ipmeta.json",
    "api_url": null
   },
@@ -185,8 +185,8 @@
    "window": null,
    "bytes": 14960,
    "rows": null,
-   "sha256": "5ee7338470d358b2797f34d68fadaef7cfbd9f15e88b86d0caee2804c5ee49ed",
-   "updated_at": "2026-12-19T01:30:37Z",
+   "sha256": "b2f55dcd183e4e108d1d89339c93b8834f43d0523e53dd28a2ea2a3d30810c93",
+   "updated_at": "2026-12-19T01:45:33Z",
    "url": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/status.json",
    "api_url": "https://api.tweetfeed.live/v1/status"
   },
@@ -198,7 +198,7 @@
    "bytes": 57285,
    "rows": 2630,
    "sha256": "6d665aa0a09715fe41b66cb09c5285be8adce8d8b343520f533307b44deb8f79",
-   "updated_at": "2026-12-19T01:30:37Z",
+   "updated_at": "2026-12-19T01:45:33Z",
    "url": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/blocklists/domains.txt",
    "api_url": "https://api.tweetfeed.live/v1/blocklist/domains.txt"
   },
@@ -210,7 +210,7 @@
    "bytes": 78302,
    "rows": 2630,
    "sha256": "e7add19e7e5d455c32c18a1c402c20fbbee6cc51aea27f8f41bc55acc0f19a75",
-   "updated_at": "2026-12-19T01:30:37Z",
+   "updated_at": "2026-12-19T01:45:33Z",
    "url": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/blocklists/hosts.txt",
    "api_url": "https://api.tweetfeed.live/v1/blocklist/hosts.txt"
   },
@@ -222,7 +222,7 @@
    "bytes": 65250,
    "rows": 2630,
    "sha256": "1e65707656313e8a1da2422c312ef25c02a94a67db26a7a742fe3dfe10a57c52",
-   "updated_at": "2026-12-19T01:30:37Z",
+   "updated_at": "2026-12-19T01:45:33Z",
    "url": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/blocklists/adguard.txt",
    "api_url": "https://api.tweetfeed.live/v1/blocklist/adguard.txt"
   },
@@ -234,7 +234,7 @@
    "bytes": 14996,
    "rows": 1027,
    "sha256": "99531af4de800b3c5af12bf2595f580bd2d799ccf99c0f29cf3ad4edda22b0e4",
-   "updated_at": "2026-12-19T01:30:37Z",
+   "updated_at": "2026-12-19T01:45:33Z",
    "url": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/blocklists/ips.txt",
    "api_url": "https://api.tweetfeed.live/v1/blocklist/ips.txt"
   },
@@ -246,7 +246,7 @@
    "bytes": 101992,
    "rows": 2630,
    "sha256": "fd2b61a20ad4f4d8a4d8f8edac08b36dbe07d23b66cf451fa9b64bf1c19b2101",
-   "updated_at": "2026-12-19T01:30:37Z",
+   "updated_at": "2026-12-19T01:45:33Z",
    "url": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/blocklists/dnsmasq.txt",
    "api_url": "https://api.tweetfeed.live/v1/blocklist/dnsmasq.txt"
   },
@@ -258,7 +258,7 @@
    "bytes": 161624,
    "rows": 2630,
    "sha256": "b907e6adc8ebdda2fa38f44750bd688c9276ce1a89a3b332f42282e56ed6e408",
-   "updated_at": "2026-12-19T01:30:37Z",
+   "updated_at": "2026-12-19T01:45:33Z",
    "url": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/blocklists/rpz.txt",
    "api_url": "https://api.tweetfeed.live/v1/blocklist/rpz.txt"
   },
@@ -270,7 +270,7 @@
    "bytes": 120398,
    "rows": 3639,
    "sha256": "e3ee27731e4499e9bddf60a79d1e011f4e79fdfbf08ccca1a8eacc7fced5442b",
-   "updated_at": "2026-12-19T01:30:37Z",
+   "updated_at": "2026-12-19T01:45:33Z",
    "url": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/blocklists/urls.txt",
    "api_url": "https://api.tweetfeed.live/v1/blocklist/urls.txt"
   },
@@ -282,7 +282,7 @@
    "bytes": 69771,
    "rows": 1067,
    "sha256": "8c5c824e03444e94e27b7df9fffd5565925331dcc23e813794271ebfb3983a4d",
-   "updated_at": "2026-12-19T01:30:37Z",
+   "updated_at": "2026-12-19T01:45:33Z",
    "url": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/blocklists/sha256.txt",
    "api_url": "https://api.tweetfeed.live/v1/blocklist/sha256.txt"
   },
@@ -294,7 +294,7 @@
    "bytes": 8229,
    "rows": 237,
    "sha256": "a9ed794ea92f7432aad0bed32736aceaa78f67bea84d28fdc20261f9cb27d53a",
-   "updated_at": "2026-12-19T01:30:37Z",
+   "updated_at": "2026-12-19T01:45:33Z",
    "url": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/blocklists/md5.txt",
    "api_url": "https://api.tweetfeed.live/v1/blocklist/md5.txt"
   },
@@ -306,7 +306,7 @@
    "bytes": 25606,
    "rows": 1164,
    "sha256": "8fb8ad9aab98cad51447f90069d6214540c280fc8460173ccc6e4efa4248054e",
-   "updated_at": "2026-12-19T01:30:37Z",
+   "updated_at": "2026-12-19T01:45:33Z",
    "url": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/blocklists/nrd-domains.txt",
    "api_url": "https://api.tweetfeed.live/v1/blocklist/nrd-domains.txt"
   },
@@ -318,7 +318,7 @@
    "bytes": 360655,
    "rows": 7244,
    "sha256": "4441ba5fac858d36193d354c11284b8c86c15d7fbc97c38b28994ca96d72cd7a",
-   "updated_at": "2026-12-19T01:30:37Z",
+   "updated_at": "2026-12-19T01:45:33Z",
    "url": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/blocklists/zeek-intel.txt",
    "api_url": "https://api.tweetfeed.live/v1/blocklist/zeek-intel.txt"
   },
@@ -330,7 +330,7 @@
    "bytes": 83172,
    "rows": 2630,
    "sha256": "dd801628d2b091368b698d199de75ac6cccee8913ca2a6fa2356730086f71c15",
-   "updated_at": "2026-12-19T01:30:37Z",
+   "updated_at": "2026-12-19T01:45:33Z",
    "url": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/blocklists/wazuh-domains.txt",
    "api_url": "https://api.tweetfeed.live/v1/blocklist/wazuh-domains.txt"
   },
@@ -342,7 +342,7 @@
    "bytes": 24882,
    "rows": 1027,
    "sha256": "8706ee7148aa0a73daf4d03286496639ec5c183f5ee0d1d930849ec345b1512a",
-   "updated_at": "2026-12-19T01:30:37Z",
+   "updated_at": "2026-12-19T01:45:33Z",
    "url": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/blocklists/wazuh-ips.txt",
    "api_url": "https://api.tweetfeed.live/v1/blocklist/wazuh-ips.txt"
   },
@@ -354,7 +354,7 @@
    "bytes": 6386,
    "rows": 315,
    "sha256": "5ff570574023d217ddac31747abe4a9d758fab53d5e795b78e6b7bcf90f1e7cc",
-   "updated_at": "2026-12-19T01:30:37Z",
+   "updated_at": "2026-12-19T01:45:33Z",
    "url": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/blocklists/domains-corroborated.txt",
    "api_url": "https://api.tweetfeed.live/v1/blocklist/domains-corroborated.txt"
   },
@@ -366,7 +366,7 @@
    "bytes": 5938,
    "rows": 371,
    "sha256": "c81ad095ea16904508e94a18b24ad1ee66fe31af7085b3dfa792103bd7e54096",
-   "updated_at": "2026-12-19T01:30:37Z",
+   "updated_at": "2026-12-19T01:45:33Z",
    "url": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/blocklists/ips-corroborated.txt",
    "api_url": "https://api.tweetfeed.live/v1/blocklist/ips-corroborated.txt"
   },
@@ -378,7 +378,7 @@
    "bytes": 15128,
    "rows": 565,
    "sha256": "835510a655c3a7a7a08064b71e5988b355c3dc1280a8f2170b508b15f3e98fa2",
-   "updated_at": "2026-12-19T01:30:37Z",
+   "updated_at": "2026-12-19T01:45:33Z",
    "url": "https://raw.githubusercontent.com/0xDanielLopez/TweetFeed/master/blocklists/urls-corroborated.txt",
    "api_url": "https://api.tweetfeed.live/v1/blocklist/urls-corroborated.txt"
   }
