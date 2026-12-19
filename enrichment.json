@@ -1,5 +1,5 @@
 {
-  "count": 5913,
+  "count": 5895,
   "dead_tweets": {
     "2123505733123588277": {
       "attempts": 2,
@@ -212,6 +212,22 @@
       "tweet_id": "2128540981670932542",
       "type": "domain",
       "value": "01hdkasiihfn.vu"
+    },
+    "024025bc9af3c85ed3791084780780585d828ad033fe2c38c4a6088ee8a2f034": {
+      "confidence": 0.8,
+      "date": "2026-12-19 01:01:13",
+      "enriched_at": "2026-12-19T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "malware",
+        "phishing"
+      ],
+      "summary": "Android malware impersonating Japan's National Tax Agency (e-Tax), distributed via a phishing site.",
+      "threat_type": "malware",
+      "tweet_id": "2134091650150621344",
+      "type": "sha256",
+      "value": "024025bc9af3c85ed3791084780780585d828ad033fe2c38c4a6088ee8a2f034"
     },
     "02ffab86036c1ba034e8b040f07728a27d2a3e8b554c73f47362a730d8a0cae4": {
       "confidence": 0.9,
@@ -14354,20 +14370,6 @@
       "type": "sha256",
       "value": "21f5dcbe9f44e6f05abb100b7be3a0dc104bddd6236786cb1e782960f32bd5e9"
     },
-    "2214ebe320c7064b0fe6198db428b8033b9fd9f97743770ab01132a3daacd253": {
-      "confidence": 0.5,
-      "date": "2026-11-19 03:54:13",
-      "enriched_at": "2026-11-19T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious RAR lure posing as a government portal document, with Greenshot.exe and Greenshot.Base.dll (likely DLL sideloading) and IP 5.253.28.160.",
-      "threat_type": "malware",
-      "tweet_id": "2123263549753655391",
-      "type": "sha256",
-      "value": "2214ebe320c7064b0fe6198db428b8033b9fd9f97743770ab01132a3daacd253"
-    },
     "222.112.82.148": {
       "confidence": 0.5,
       "date": "2026-11-30 15:51:54",
@@ -19543,21 +19545,6 @@
       "type": "ip",
       "value": "43.164.196.19"
     },
-    "43.165.128.22": {
-      "confidence": 0.9,
-      "date": "2026-11-19 02:43:00",
-      "enriched_at": "2026-12-17T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "scam"
-      ],
-      "summary": "Amazon-branded phishing page targeting Japanese users, hosted on aniv.dqtjvxa.cn and IP 43.165.128.22 (AS132203), reported via Team NA4Sec.",
-      "threat_type": "phishing",
-      "tweet_id": "2123245628109312402",
-      "type": "url",
-      "value": "http://43.165.128.22"
-    },
     "43.165.128.50": {
       "confidence": 0.85,
       "date": "2026-12-15 07:56:48",
@@ -22315,20 +22302,6 @@
       "type": "ip",
       "value": "5.231.240.40"
     },
-    "5.253.28.160": {
-      "confidence": 0.5,
-      "date": "2026-11-19 03:54:13",
-      "enriched_at": "2026-11-19T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious RAR lure posing as a government portal document, with Greenshot.exe and Greenshot.Base.dll (likely DLL sideloading) and IP 5.253.28.160.",
-      "threat_type": "malware",
-      "tweet_id": "2123263549753655391",
-      "type": "ip",
-      "value": "5.253.28.160"
-    },
     "5.253.86.163": {
       "confidence": 0.3,
       "date": "2026-12-04 19:04:45",
@@ -22813,6 +22786,22 @@
       "tweet_id": "2130546216169546220",
       "type": "url",
       "value": "http://54.86.87.30"
+    },
+    "542a90a9a3dcbbaceda79ee40eed30e20553c1b97f60ac22d2260a96daba1919": {
+      "confidence": 0.8,
+      "date": "2026-11-19 13:45:37",
+      "enriched_at": "2026-12-19T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "malware",
+        "phishing"
+      ],
+      "summary": "Android malware impersonating ANA (airline), distributed through phishing sites.",
+      "threat_type": "malware",
+      "tweet_id": "2123412380801782042",
+      "type": "sha256",
+      "value": "542a90a9a3dcbbaceda79ee40eed30e20553c1b97f60ac22d2260a96daba1919"
     },
     "5437882d0738bfb5a7272f392b0d3121": {
       "confidence": 0.5,
@@ -23455,6 +23444,22 @@
       "tweet_id": "2132765440753664292",
       "type": "md5",
       "value": "5b162de9a52e08ced040535209d051e7"
+    },
+    "5b217598f26d4a969fa07ae1cd42910b31ffff14b305bf3c5ffb4f1d31c9b7e1": {
+      "confidence": 0.6,
+      "date": "2026-12-19 02:29:59",
+      "enriched_at": "2026-12-19T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "apt",
+        "malware",
+        "c2"
+      ],
+      "summary": "Malicious LNK disguised as a page-by-page specification document, using Node.js and websocket C2 on an onrender.com subdomain; tagged APT.",
+      "threat_type": "c2",
+      "tweet_id": "2134113987189158303",
+      "type": "sha256",
+      "value": "5b217598f26d4a969fa07ae1cd42910b31ffff14b305bf3c5ffb4f1d31c9b7e1"
     },
     "5b2b829bc56c128fe6afcefddc949e4fcf9ca8921da364848ffc199968a78b14": {
       "confidence": 0.88,
@@ -28544,21 +28549,6 @@
       "type": "url",
       "value": "http://83.136.209.22"
     },
-    "83.141.90.19": {
-      "confidence": 0.7,
-      "date": "2026-11-19 04:24:35",
-      "enriched_at": "2026-11-19T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "malware"
-      ],
-      "summary": "ClickFix-style command downloads and executes a remote payload from external IP 83.141.90.19.",
-      "threat_type": "malware",
-      "tweet_id": "2123271193021366396",
-      "type": "ip",
-      "value": "83.141.90.19"
-    },
     "83.168.110.191": {
       "confidence": 0.4,
       "date": "2026-12-02 11:54:16",
@@ -29240,22 +29230,6 @@
       "tweet_id": "2130657086442733916",
       "type": "sha256",
       "value": "85b877fd1345835ee274f1d06b1642878ef1e5b3447fba7daa628c20b287fb44"
-    },
-    "85bb4cb9fd9590ca3549a4897255c6f01ea0d9eff77b487d031381c86db6b3c3": {
-      "confidence": 0.8,
-      "date": "2026-11-19 00:58:08",
-      "enriched_at": "2026-11-19T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "phishing",
-        "malware"
-      ],
-      "summary": "Phishing site dasge.eu.cc distributing Android malware disguised as Rakuten Insight app.",
-      "threat_type": "malware",
-      "tweet_id": "2123219238962041261",
-      "type": "sha256",
-      "value": "85bb4cb9fd9590ca3549a4897255c6f01ea0d9eff77b487d031381c86db6b3c3"
     },
     "85bf7b71578545a9e54ec7fbe5025575c3ec07c1d1cba517dd4c39b20b11419b": {
       "confidence": 0.85,
@@ -32588,22 +32562,6 @@
       "tweet_id": "2127872929501532603",
       "type": "sha256",
       "value": "9c9bd58b02b5ff54464822fed0233cb19a294a1c2acdd2cc1eb42cef15f20cf8"
-    },
-    "9c9d2e33898e946515a958c472d9d1e37642a9f30c896bcf1d0a95e15567c707": {
-      "confidence": 0.8,
-      "date": "2026-11-19 03:46:14",
-      "enriched_at": "2026-11-19T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "phishing",
-        "malware"
-      ],
-      "summary": "Phishing site lapartdesanges-jp.com distributing Android malware disguised as a Mitsui Sumitomo card app.",
-      "threat_type": "malware",
-      "tweet_id": "2123261543173566887",
-      "type": "sha256",
-      "value": "9c9d2e33898e946515a958c472d9d1e37642a9f30c896bcf1d0a95e15567c707"
     },
     "9d0be5e43042be826d3e5e2a880a311d.r2.cloudflarestorage.com": {
       "confidence": 0.55,
@@ -36352,21 +36310,6 @@
       "type": "url",
       "value": "https://aniv.dlnnbbz.cn/ap/signin"
     },
-    "aniv.dqtjvxa.cn": {
-      "confidence": 0.9,
-      "date": "2026-11-19 02:43:00",
-      "enriched_at": "2026-12-17T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "scam"
-      ],
-      "summary": "Amazon-branded phishing page targeting Japanese users, hosted on aniv.dqtjvxa.cn and IP 43.165.128.22 (AS132203), reported via Team NA4Sec.",
-      "threat_type": "phishing",
-      "tweet_id": "2123245628109312402",
-      "type": "domain",
-      "value": "aniv.dqtjvxa.cn"
-    },
     "aniv.dqtjvxa.cn/ap/signin": {
       "confidence": 0.85,
       "date": "2026-11-30 12:45:35",
@@ -36380,20 +36323,6 @@
       "tweet_id": "2127383539549385186",
       "type": "url",
       "value": "https://aniv.dqtjvxa.cn/ap/signin"
-    },
-    "aniv.dqtjvxa.cn/t10ijauryj": {
-      "confidence": 0.9,
-      "date": "2026-11-19 02:43:00",
-      "enriched_at": "2026-11-19T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Amazon-impersonating phishing URL targeting Japanese users, hosted on aniv.dqtjvxa.cn.",
-      "threat_type": "phishing",
-      "tweet_id": "2123245628109312402",
-      "type": "url",
-      "value": "https://aniv.dqtjvxa.cn/t10ijauryj"
     },
     "anondrop.net": {
       "confidence": 0.8,
@@ -40186,20 +40115,6 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "bestbuy.mail-verify-center.com"
-    },
-    "bestinsurancevault.com": {
-      "confidence": 0.7,
-      "date": "2026-11-19 01:58:38",
-      "enriched_at": "2026-12-16T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing alert about a RYSE investment lure using bestinsurancevault.com.",
-      "threat_type": "phishing",
-      "tweet_id": "2123234463316582748",
-      "type": "domain",
-      "value": "bestinsurancevault.com"
     },
     "bestnyzonsites.com": {
       "confidence": 0.8,
@@ -46883,22 +46798,6 @@
       "type": "domain",
       "value": "darty.mail-verify-center.com"
     },
-    "dasge.eu.cc": {
-      "confidence": 0.8,
-      "date": "2026-11-19 00:58:08",
-      "enriched_at": "2026-11-19T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "phishing",
-        "malware"
-      ],
-      "summary": "Phishing site dasge.eu.cc distributing Android malware disguised as Rakuten Insight app.",
-      "threat_type": "malware",
-      "tweet_id": "2123219238962041261",
-      "type": "domain",
-      "value": "dasge.eu.cc"
-    },
     "dashboard.gsresponder.live": {
       "confidence": 0.45,
       "date": "2026-12-13 14:41:46",
@@ -49527,20 +49426,6 @@
       "type": "sha256",
       "value": "e3a53ab5c3f4c889bb13edf07a62e1739075dc89c0f2866b356434ff2b46c526"
     },
-    "e3b3599d9efcaea3fd2c4835c31144b883b4858a9d17d8c1b3bd9a65e31181c5": {
-      "confidence": 0.5,
-      "date": "2026-11-19 03:54:13",
-      "enriched_at": "2026-11-19T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious RAR lure posing as a government portal document, with Greenshot.exe and Greenshot.Base.dll (likely DLL sideloading) and IP 5.253.28.160.",
-      "threat_type": "malware",
-      "tweet_id": "2123263549753655391",
-      "type": "sha256",
-      "value": "e3b3599d9efcaea3fd2c4835c31144b883b4858a9d17d8c1b3bd9a65e31181c5"
-    },
     "e41f35caee020a05f5d389c715c59c26c8e7ba05ad098a686a6600e401c53bc8": {
       "confidence": 0.8,
       "date": "2026-12-14 06:36:18",
@@ -49742,20 +49627,6 @@
       "tweet_id": "2130245093294829879",
       "type": "md5",
       "value": "e62ae3f45e8b4fbba7fae6bddf166833"
-    },
-    "e650a935e00bb51e2bcbf975a7bdfc0f03d18e9079e4bceaeff2c915d194231b": {
-      "confidence": 0.5,
-      "date": "2026-11-19 03:54:13",
-      "enriched_at": "2026-11-19T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious RAR lure posing as a government portal document, with Greenshot.exe and Greenshot.Base.dll (likely DLL sideloading) and IP 5.253.28.160.",
-      "threat_type": "malware",
-      "tweet_id": "2123263549753655391",
-      "type": "sha256",
-      "value": "e650a935e00bb51e2bcbf975a7bdfc0f03d18e9079e4bceaeff2c915d194231b"
     },
     "e683253477ca1b9b22c285cbc854a50284256b4d246b151e63dc171830bf7192": {
       "confidence": 0.9,
@@ -51951,6 +51822,22 @@
       "tweet_id": "2127532001418793006",
       "type": "sha256",
       "value": "f2cb9ab92097b4b2a49e41cd2829fc0c9ce2754027768ff4c7169932ed3e2ff4"
+    },
+    "f389da79264fcc60264902003f98189294644cc01fdae5ee2ca68c864436ca72": {
+      "confidence": 0.6,
+      "date": "2026-12-19 02:31:22",
+      "enriched_at": "2026-12-19T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "apt",
+        "malware",
+        "c2"
+      ],
+      "summary": "Malicious LNK file disguised as a UI/UX requirements document, linked to a C2 hosted on an onrender.com subdomain; tagged as APT activity.",
+      "threat_type": "malware",
+      "tweet_id": "2134114338118279547",
+      "type": "sha256",
+      "value": "f389da79264fcc60264902003f98189294644cc01fdae5ee2ca68c864436ca72"
     },
     "f38a6aee749ce28ffe3a0aa30beb3bd2": {
       "confidence": 0.3,
@@ -57877,6 +57764,22 @@
       "type": "domain",
       "value": "globalcapitali.trade"
     },
+    "goandrozidapk.com": {
+      "confidence": 0.8,
+      "date": "2026-12-19 01:01:13",
+      "enriched_at": "2026-12-19T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "malware",
+        "phishing"
+      ],
+      "summary": "Android malware impersonating Japan's National Tax Agency (e-Tax), distributed via a phishing site.",
+      "threat_type": "malware",
+      "tweet_id": "2134091650150621344",
+      "type": "domain",
+      "value": "goandrozidapk.com"
+    },
     "goibibo.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -61701,34 +61604,6 @@
       "type": "domain",
       "value": "jersyasonji.com"
     },
-    "jetripple.cfd": {
-      "confidence": 0.9,
-      "date": "2026-11-19 02:25:22",
-      "enriched_at": "2026-11-19T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site jetripple.cfd impersonating Matsui Securities, targeting Japanese users, behind Cloudflare.",
-      "threat_type": "phishing",
-      "tweet_id": "2123241191747793332",
-      "type": "domain",
-      "value": "jetripple.cfd"
-    },
-    "jetripple.cfd/trade/#/index": {
-      "confidence": 0.9,
-      "date": "2026-11-19 02:25:22",
-      "enriched_at": "2026-11-19T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site jetripple.cfd impersonating Matsui Securities, targeting Japanese users, behind Cloudflare.",
-      "threat_type": "phishing",
-      "tweet_id": "2123241191747793332",
-      "type": "url",
-      "value": "https://jetripple.cfd/trade/#/index"
-    },
     "jfjfjfjfjjf.duckdns.org": {
       "confidence": 0.6,
       "date": "2026-11-26 14:26:17",
@@ -63444,22 +63319,6 @@
       "type": "domain",
       "value": "lanternclip.live"
     },
-    "lapartdesanges-jp.com": {
-      "confidence": 0.8,
-      "date": "2026-11-19 03:46:14",
-      "enriched_at": "2026-11-19T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "phishing",
-        "malware"
-      ],
-      "summary": "Phishing site lapartdesanges-jp.com distributing Android malware disguised as a Mitsui Sumitomo card app.",
-      "threat_type": "malware",
-      "tweet_id": "2123261543173566887",
-      "type": "domain",
-      "value": "lapartdesanges-jp.com"
-    },
     "larasel5.com": {
       "confidence": 0.9,
       "date": "2026-12-08 13:57:08",
@@ -64668,20 +64527,6 @@
       "type": "domain",
       "value": "lnvpdjkv2bflmmotu3doqxhzks2m2svuiirdiizjfe7p3e5isfg4xqid.onion"
     },
-    "loanfairfield.com": {
-      "confidence": 0.85,
-      "date": "2026-11-19 02:57:15",
-      "enriched_at": "2026-12-17T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing lures themed on loans, Fortiva and refills using the unrelated domain loanfairfield.com.",
-      "threat_type": "phishing",
-      "tweet_id": "2123249214386004099",
-      "type": "domain",
-      "value": "loanfairfield.com"
-    },
     "localauthoritymethod.com": {
       "confidence": 0.85,
       "date": "2026-12-12 12:01:07",
@@ -65202,20 +65047,6 @@
       "tweet_id": "2124106621018067077",
       "type": "url",
       "value": "https://lumensupply.site/tele.js?v=20261114T223827Z-jUM"
-    },
-    "lumitakes5gcreatinedaily.xyz": {
-      "confidence": 0.85,
-      "date": "2026-11-19 02:00:01",
-      "enriched_at": "2026-11-19T06:40:04Z",
-      "family": "Emperador",
-      "suggested_tags": [
-        "ransomware"
-      ],
-      "summary": "Emperador ransomware group registered domain lumitakes5gcreatinedaily.xyz to host leaked victim data (364 GB).",
-      "threat_type": "ransomware",
-      "tweet_id": "2123234812710506684",
-      "type": "domain",
-      "value": "lumitakes5gcreatinedaily.xyz"
     },
     "lunatixcapital.live": {
       "confidence": 0.85,
@@ -66054,6 +65885,22 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "maybank.mail-verify-center.com"
+    },
+    "mayhemmystery-jp.com": {
+      "confidence": 0.8,
+      "date": "2026-11-19 13:45:37",
+      "enriched_at": "2026-12-19T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "malware",
+        "phishing"
+      ],
+      "summary": "Android malware impersonating ANA (airline), distributed through phishing sites.",
+      "threat_type": "malware",
+      "tweet_id": "2123412380801782042",
+      "type": "domain",
+      "value": "mayhemmystery-jp.com"
     },
     "mcmlxiv.ch": {
       "confidence": 0.75,
@@ -68014,48 +67861,6 @@
       "tweet_id": "2124225595357999112",
       "type": "url",
       "value": "http://msrcontrib.com:443"
-    },
-    "msteamsjoinmeetinginvite.online": {
-      "confidence": 0.85,
-      "date": "2026-11-19 02:39:58",
-      "enriched_at": "2026-11-19T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Three recently registered domains suspected of impersonating Microsoft Teams meeting invites for phishing.",
-      "threat_type": "phishing",
-      "tweet_id": "2123244865743909211",
-      "type": "domain",
-      "value": "msteamsjoinmeetinginvite.online"
-    },
-    "msteamsjoinmeetinginvites.online": {
-      "confidence": 0.85,
-      "date": "2026-11-19 02:39:58",
-      "enriched_at": "2026-11-19T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Three recently registered domains suspected of impersonating Microsoft Teams meeting invites for phishing.",
-      "threat_type": "phishing",
-      "tweet_id": "2123244865743909211",
-      "type": "domain",
-      "value": "msteamsjoinmeetinginvites.online"
-    },
-    "msteamsmeetings.online": {
-      "confidence": 0.85,
-      "date": "2026-11-19 02:39:58",
-      "enriched_at": "2026-11-19T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Three recently registered domains suspected of impersonating Microsoft Teams meeting invites for phishing.",
-      "threat_type": "phishing",
-      "tweet_id": "2123244865743909211",
-      "type": "domain",
-      "value": "msteamsmeetings.online"
     },
     "mu.tl1ic.shop": {
       "confidence": 0.95,
@@ -70434,20 +70239,6 @@
       "type": "domain",
       "value": "nurse.com"
     },
-    "nutmegbelfry.live": {
-      "confidence": 0.85,
-      "date": "2026-11-19 06:17:50",
-      "enriched_at": "2026-11-19T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site impersonating Interactive Brokers at nutmegbelfry.live.",
-      "threat_type": "phishing",
-      "tweet_id": "2123299694634058209",
-      "type": "domain",
-      "value": "nutmegbelfry.live"
-    },
     "nxlydz.com": {
       "confidence": 0.85,
       "date": "2026-12-10 07:02:42",
@@ -72022,20 +71813,6 @@
       "tweet_id": "2124161092381462743",
       "type": "domain",
       "value": "paypalsmm.shop"
-    },
-    "paypalverification.icu": {
-      "confidence": 0.85,
-      "date": "2026-11-19 02:44:33",
-      "enriched_at": "2026-11-19T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Recently registered domain paypalverification.icu suspected of impersonating PayPal.",
-      "threat_type": "phishing",
-      "tweet_id": "2123246016552173775",
-      "type": "domain",
-      "value": "paypalverification.icu"
     },
     "pctrainerhub.com": {
       "confidence": 0.8,
@@ -73739,21 +73516,6 @@
       "type": "url",
       "value": "http://pub-0f00789f1c724b34be97398aa1db8e64.r2.dev/ScreenConnect.ClientSetup.msi"
     },
-    "pub-25fc9e55d86448eb9be438db671dcfa4.r2.dev": {
-      "confidence": 0.6,
-      "date": "2026-11-19 02:58:29",
-      "enriched_at": "2026-11-19T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "malware"
-      ],
-      "summary": "Cloudflare R2 hosted page flagged as a confirmed scam by a web malware scanner.",
-      "threat_type": "scam",
-      "tweet_id": "2123249527104663752",
-      "type": "domain",
-      "value": "pub-25fc9e55d86448eb9be438db671dcfa4.r2.dev"
-    },
     "pub-265eee4dd87a48d68add94ed749ca831.r2.dev": {
       "confidence": 0.8,
       "date": "2026-11-24 19:52:31",
@@ -73871,21 +73633,6 @@
       "tweet_id": "2127327904740590077",
       "type": "domain",
       "value": "pub-cb179cd018c041348be41cd19c82bf40.r2.dev"
-    },
-    "pub-dad5144323dd4384b4198a74448f2cc7.r2.dev": {
-      "confidence": 0.6,
-      "date": "2026-11-19 03:03:25",
-      "enriched_at": "2026-11-19T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "malware"
-      ],
-      "summary": "Cloudflare R2 hosted page flagged as a confirmed scam by a web malware scanner.",
-      "threat_type": "scam",
-      "tweet_id": "2123250768081789054",
-      "type": "domain",
-      "value": "pub-dad5144323dd4384b4198a74448f2cc7.r2.dev"
     },
     "publicconsultinggroup.mountmykey.com": {
       "confidence": 0.7,
@@ -74398,34 +74145,6 @@
       "tweet_id": "2125711811404308621",
       "type": "domain",
       "value": "quanxinyin.com"
-    },
-    "quasarflow.cfd": {
-      "confidence": 0.9,
-      "date": "2026-11-19 02:13:36",
-      "enriched_at": "2026-11-19T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site quasarflow.cfd impersonating SBI Securities, targeting Japanese users, behind Cloudflare.",
-      "threat_type": "phishing",
-      "tweet_id": "2123238227838632305",
-      "type": "domain",
-      "value": "quasarflow.cfd"
-    },
-    "quasarflow.cfd/ljni/#/index": {
-      "confidence": 0.9,
-      "date": "2026-11-19 02:13:36",
-      "enriched_at": "2026-11-19T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site quasarflow.cfd impersonating SBI Securities, targeting Japanese users, behind Cloudflare.",
-      "threat_type": "phishing",
-      "tweet_id": "2123238227838632305",
-      "type": "url",
-      "value": "https://quasarflow.cfd/LJNI/#/index"
     },
     "quickaccess.sectornm.net": {
       "confidence": 0.85,
@@ -75487,6 +75206,20 @@
       "tweet_id": "2130892970123788572",
       "type": "url",
       "value": "https://red.iwfdtu.cn/NmSWcgGq/"
+    },
+    "redacted.com": {
+      "confidence": 0.7,
+      "date": "2026-12-19 00:14:36",
+      "enriched_at": "2026-12-19T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "Ransomware group HBHC lists a defunct US cybersecurity company as a victim on its leak site.",
+      "threat_type": "ransomware",
+      "tweet_id": "2134079917885149347",
+      "type": "domain",
+      "value": "redacted.com"
     },
     "reddit-legal.com": {
       "confidence": 0.7,
@@ -79629,6 +79362,22 @@
       "tweet_id": "2123520689915445369",
       "type": "domain",
       "value": "steaksoiree.com"
+    },
+    "sterlingdesigns-jp.com": {
+      "confidence": 0.8,
+      "date": "2026-11-19 13:45:37",
+      "enriched_at": "2026-12-19T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "malware",
+        "phishing"
+      ],
+      "summary": "Android malware impersonating ANA (airline), distributed through phishing sites.",
+      "threat_type": "malware",
+      "tweet_id": "2123412380801782042",
+      "type": "domain",
+      "value": "sterlingdesigns-jp.com"
     },
     "stgeorge.mail-verify-center.com": {
       "confidence": 0.85,
@@ -88486,6 +88235,6 @@
       "value": "\u8acb\u6c42\u66f8\u660e\u7d30\u66f8.pdf.zip"
     }
   },
-  "generated_at": "2026-12-19T00:40:04Z",
+  "generated_at": "2026-12-19T06:40:04Z",
   "window_days": 30
 }
