@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-19 00:00:37 (UTC)</th>
+        <th colspan=4>2026-12-19 00:15:31 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,9 +187,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 0 | 651 | 3961 | 43723 |
-| **:globe_with_meridians: Domains** | 0 | 484 | 2922 | 36951 |
-| **:triangular_flag_on_post: IPs** | 0 | 201 | 1141 | 9017 |
+| **:link: URLs** | 4 | 655 | 3965 | 43727 |
+| **:globe_with_meridians: Domains** | 4 | 488 | 2926 | 36955 |
+| **:triangular_flag_on_post: IPs** | 1 | 202 | 1142 | 9018 |
 | **:1234: SHA256** | 0 | 229 | 1133 | 4482 |
 | **:1234: MD5** | 0 | 69 | 254 | 2175 |
 
@@ -204,13 +204,13 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 0 | 474 | 2362 | 31052 |
+| **#phishing** | 5 | 479 | 2367 | 31057 |
 | **#Kimsuky** | 0 | 12 | 97 | 13460 |
 | **#DPRK** | 0 | 1 | 9 | 11696 |
 | **#malware** | 0 | 184 | 1389 | 6018 |
 | **#C2** | 0 | 24 | 185 | 2204 |
 | **#scam** | 0 | 0 | 40 | 1939 |
-| **#ClickFix** | 0 | 13 | 312 | 1685 |
+| **#ClickFix** | 4 | 17 | 316 | 1689 |
 | **#APT** | 0 | 42 | 130 | 1540 |
 | **#opendir** | 0 | 6 | 16 | 679 |
 | **#ransomware** | 0 | 10 | 45 | 674 |
@@ -229,9 +229,9 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [-](https://x.com/-) | 0 |
-| **#2** | [-](https://x.com/-) | 0 |
-| **#3** | [-](https://x.com/-) | 0 |
+| **#1** | [JAMESWT_WT](https://x.com/JAMESWT_WT) | 4 |
+| **#2** | [PhishStats](https://x.com/PhishStats) | 3 |
+| **#3** | [TKemmerling](https://x.com/TKemmerling) | 2 |
 | **#4** | [-](https://x.com/-) | 0 |
 | **#5** | [-](https://x.com/-) | 0 |
 | **#6** | [-](https://x.com/-) | 0 |
