@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-19 06:45:30 (UTC)</th>
+        <th colspan=4>2026-12-19 07:00:34 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 9 | 660 | 3970 | 43732 |
-| **:globe_with_meridians: Domains** | 9 | 493 | 2931 | 36960 |
+| **:link: URLs** | 10 | 661 | 3971 | 43733 |
+| **:globe_with_meridians: Domains** | 10 | 494 | 2932 | 36961 |
 | **:triangular_flag_on_post: IPs** | 1 | 202 | 1142 | 9018 |
-| **:1234: SHA256** | 3 | 232 | 1136 | 4485 |
+| **:1234: SHA256** | 4 | 233 | 1137 | 4486 |
 | **:1234: MD5** | 0 | 69 | 254 | 2175 |
 
 </div>
@@ -204,10 +204,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 12 | 486 | 2374 | 31064 |
+| **#phishing** | 15 | 489 | 2377 | 31067 |
 | **#Kimsuky** | 0 | 12 | 97 | 13460 |
 | **#DPRK** | 0 | 1 | 9 | 11696 |
-| **#malware** | 3 | 187 | 1392 | 6021 |
+| **#malware** | 6 | 190 | 1395 | 6024 |
 | **#C2** | 0 | 24 | 185 | 2204 |
 | **#scam** | 0 | 0 | 40 | 1939 |
 | **#ClickFix** | 4 | 17 | 316 | 1689 |
@@ -230,10 +230,10 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | Number | User | IOCs |
 | :--- | :---: | :---: |
 | **#1** | [TKemmerling](https://x.com/TKemmerling) | 6 |
-| **#2** | [JAMESWT_WT](https://x.com/JAMESWT_WT) | 4 |
-| **#3** | [byrne_emmy12099](https://x.com/byrne_emmy12099) | 4 |
-| **#4** | [PhishStats](https://x.com/PhishStats) | 3 |
-| **#5** | [masaomi346](https://x.com/masaomi346) | 3 |
+| **#2** | [masaomi346](https://x.com/masaomi346) | 6 |
+| **#3** | [JAMESWT_WT](https://x.com/JAMESWT_WT) | 4 |
+| **#4** | [byrne_emmy12099](https://x.com/byrne_emmy12099) | 4 |
+| **#5** | [PhishStats](https://x.com/PhishStats) | 3 |
 | **#6** | [skocherhan](https://x.com/skocherhan) | 2 |
 | **#7** | [-](https://x.com/-) | 0 |
 | **#8** | [-](https://x.com/-) | 0 |
