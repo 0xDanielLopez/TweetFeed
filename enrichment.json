@@ -1,5 +1,5 @@
 {
-  "count": 6320,
+  "count": 6300,
   "dead_tweets": {
     "2124925176165056710": {
       "attempts": 2,
@@ -102,21 +102,6 @@
       "tweet_id": "2135010934146097493",
       "type": "sha256",
       "value": "00c9edeaaa64d72d333f84ecadd37f4268017546c3d7a242c9bf64c703f97f68"
-    },
-    "010d16abdf45a544ae192a4eae1c5d11cfa690a827d7e6ba39e457cc774ee26d": {
-      "confidence": 0.7,
-      "date": "2026-11-26 18:12:18",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": "OceanLotus",
-      "suggested_tags": [
-        "apt",
-        "malware"
-      ],
-      "summary": "File hash IOCs attributed to OceanLotus (APT32), reported via SOCRadar.",
-      "threat_type": "malware",
-      "tweet_id": "2126016209170878825",
-      "type": "sha256",
-      "value": "010d16abdf45a544ae192a4eae1c5d11cfa690a827d7e6ba39e457cc774ee26d"
     },
     "0131d9baa73627cf8956bc7626aff61bdd6e2f46a400a3c68aaa171a69d2ac1a": {
       "confidence": 0.8,
@@ -521,21 +506,6 @@
       "type": "sha256",
       "value": "0549e8f0863d9cf7aa700abf396a87fb29eb4dab6c7afbe9163d26e9a6f7b222"
     },
-    "05661cacd2e107928f1dfba63d3a631cc3ff506359ae67ddc2214200b3009b4f": {
-      "confidence": 0.7,
-      "date": "2026-11-26 18:12:18",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": "OceanLotus",
-      "suggested_tags": [
-        "apt",
-        "malware"
-      ],
-      "summary": "File hash IOCs attributed to OceanLotus (APT32), reported via SOCRadar.",
-      "threat_type": "malware",
-      "tweet_id": "2126016209170878825",
-      "type": "sha256",
-      "value": "05661cacd2e107928f1dfba63d3a631cc3ff506359ae67ddc2214200b3009b4f"
-    },
     "05b5e742cb9eced121505139ec08cb98e5341647bfda2097fd6f311b7aec941f": {
       "confidence": 0.8,
       "date": "2026-12-10 05:20:05",
@@ -582,20 +552,6 @@
       "tweet_id": "2133452440267804787",
       "type": "sha256",
       "value": "05f68814129f57d2363692b35f5553ec83294d69a986aa4eb325564ac7acc374"
-    },
-    "05teste.im": {
-      "confidence": 0.5,
-      "date": "2026-11-26 14:21:07",
-      "enriched_at": "2026-11-26T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malware sample delivered as zip disguised as shipping notice, associated with domains 05teste[.]im and broilerberkah[.]com.",
-      "threat_type": "malware",
-      "tweet_id": "2125958031426875766",
-      "type": "domain",
-      "value": "05teste.im"
     },
     "0602131.mactv10.xyz": {
       "confidence": 0.85,
@@ -2437,37 +2393,6 @@
       "type": "ip",
       "value": "103.228.98.69"
     },
-    "103.234.99.117": {
-      "confidence": 0.7,
-      "date": "2026-11-26 12:47:04",
-      "enriched_at": "2026-11-26T18:40:04Z",
-      "family": "Coruna/DarkSword",
-      "suggested_tags": [
-        "malvertising",
-        "malware"
-      ],
-      "summary": "Hidden iframe on 3,821 Philippine casino sites routes iOS visitors to Coruna and DarkSword exploit chains; related Hong Kong server 103.234.99.117.",
-      "threat_type": "vulnerability",
-      "tweet_id": "2125934360092184596",
-      "type": "ip",
-      "value": "103.234.99.117"
-    },
-    "103.236.55.31": {
-      "confidence": 0.9,
-      "date": "2026-11-26 14:50:07",
-      "enriched_at": "2026-11-26T18:40:04Z",
-      "family": "Sliver",
-      "suggested_tags": [
-        "sliver",
-        "c2",
-        "malware"
-      ],
-      "summary": "Sliver C2 server IPs identified via Shodan, with additional IPs listed in an external IoC list.",
-      "threat_type": "c2",
-      "tweet_id": "2125965329524531685",
-      "type": "url",
-      "value": "http://103.236.55.31"
-    },
     "103.236.91.7": {
       "confidence": 0.4,
       "date": "2026-12-04 14:37:54",
@@ -2828,22 +2753,6 @@
       "tweet_id": "2127391934088130866",
       "type": "url",
       "value": "http://104.168.138.9"
-    },
-    "104.168.87.120": {
-      "confidence": 0.9,
-      "date": "2026-11-26 14:50:07",
-      "enriched_at": "2026-11-26T18:40:04Z",
-      "family": "Sliver",
-      "suggested_tags": [
-        "sliver",
-        "c2",
-        "malware"
-      ],
-      "summary": "Sliver C2 server IPs identified via Shodan, with additional IPs listed in an external IoC list.",
-      "threat_type": "c2",
-      "tweet_id": "2125965329524531685",
-      "type": "url",
-      "value": "http://104.168.87.120"
     },
     "104.194.11.61": {
       "confidence": 0.6,
@@ -9411,22 +9320,6 @@
       "type": "url",
       "value": "http://163.5.254.246"
     },
-    "163.52.135.137": {
-      "confidence": 0.9,
-      "date": "2026-11-26 14:50:07",
-      "enriched_at": "2026-11-26T18:40:04Z",
-      "family": "Sliver",
-      "suggested_tags": [
-        "sliver",
-        "c2",
-        "malware"
-      ],
-      "summary": "Sliver C2 server IPs identified via Shodan, with additional IPs listed in an external IoC list.",
-      "threat_type": "c2",
-      "tweet_id": "2125965329524531685",
-      "type": "url",
-      "value": "http://163.52.135.137"
-    },
     "164.152.26.73": {
       "confidence": 0.35,
       "date": "2026-12-09 13:33:29",
@@ -10325,6 +10218,20 @@
       "tweet_id": "2132633422812106992",
       "type": "sha256",
       "value": "1710288e724fb86719aad4cb9ff17c844151e20bc5acc3c73ad24aa42e530478"
+    },
+    "172.236.135.238": {
+      "confidence": 0.75,
+      "date": "2026-12-20 14:08:57",
+      "enriched_at": "2026-12-26T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "c2"
+      ],
+      "summary": "C2 panel login pages exposed on an IP and a DuckDNS domain.",
+      "threat_type": "c2",
+      "tweet_id": "2134652276115489080",
+      "type": "ip",
+      "value": "172.236.135.238"
     },
     "172.236.135.238/login": {
       "confidence": 0.75,
@@ -11445,6 +11352,34 @@
       "tweet_id": "2016126098384593287",
       "type": "ip",
       "value": "185.205.187.108"
+    },
+    "185.207.14.32": {
+      "confidence": 0.65,
+      "date": "2026-12-26 14:18:10",
+      "enriched_at": "2026-12-26T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious LNK posing as a PDF, seen from Ukraine, downloading a PowerShell script from 185.207.14.32; sample on MalwareBazaar.",
+      "threat_type": "malware",
+      "tweet_id": "2136828922985591185",
+      "type": "ip",
+      "value": "185.207.14.32"
+    },
+    "185.207.14.32/bnzc3d88/pathogenesiscitizenship.ps1": {
+      "confidence": 0.65,
+      "date": "2026-12-26 14:18:10",
+      "enriched_at": "2026-12-26T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious LNK posing as a PDF, seen from Ukraine, downloading a PowerShell script from 185.207.14.32; sample on MalwareBazaar.",
+      "threat_type": "malware",
+      "tweet_id": "2136828922985591185",
+      "type": "url",
+      "value": "http://185.207.14.32/bnZc3d88/pathogenesiscitizenship.ps1"
     },
     "185.207.15.254": {
       "confidence": 0.3,
@@ -14237,20 +14172,6 @@
       "type": "ip",
       "value": "2.27.62.222"
     },
-    "2.56.172.206": {
-      "confidence": 0.6,
-      "date": "2026-11-26 14:58:48",
-      "enriched_at": "2026-11-26T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "IP 2.56.172[.]206 observed as exploit host and scanner targeting CVE-2012-1823, CVE-2017-9841 and CVE-2021-42013.",
-      "threat_type": "vulnerability",
-      "tweet_id": "2125967515155411122",
-      "type": "url",
-      "value": "http://2.56.172.206"
-    },
     "2.56.3.209": {
       "confidence": 0.6,
       "date": "2026-12-24 11:14:35",
@@ -14949,22 +14870,6 @@
       "tweet_id": "2136057947230712306",
       "type": "url",
       "value": "http://206.0.29.250:8787/login"
-    },
-    "206.187.201.83": {
-      "confidence": 0.9,
-      "date": "2026-11-26 14:50:07",
-      "enriched_at": "2026-11-26T18:40:04Z",
-      "family": "Sliver",
-      "suggested_tags": [
-        "sliver",
-        "c2",
-        "malware"
-      ],
-      "summary": "Sliver C2 server IPs identified via Shodan, with additional IPs listed in an external IoC list.",
-      "threat_type": "c2",
-      "tweet_id": "2125965329524531685",
-      "type": "url",
-      "value": "http://206.187.201.83"
     },
     "206.189.215.249": {
       "confidence": 0.6,
@@ -17722,21 +17627,6 @@
       "type": "ip",
       "value": "3.13.3.0"
     },
-    "3.147.78.29": {
-      "confidence": 0.6,
-      "date": "2026-11-26 14:26:17",
-      "enriched_at": "2026-11-26T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Malicious JavaScript file 'Orcamento produto pra loja.pdf.js' observed with C2 domain on DuckDNS and IP 3.147.78.29.",
-      "threat_type": "malware",
-      "tweet_id": "2125959331631792306",
-      "type": "url",
-      "value": "http://3.147.78.29"
-    },
     "300b4c7076681e358323b7c4e71c5b866d60f7dff6d74eec0466d5288772b69b": {
       "confidence": 0.65,
       "date": "2026-12-14 08:23:33",
@@ -18864,21 +18754,6 @@
       "tweet_id": "2135659714621137321",
       "type": "md5",
       "value": "3527d2f3a1eea962f8a27d4efba6a63e"
-    },
-    "353209e5fcd0a3a7a48ddd095d416219f37a04520d96a203fdfe85257088dbac": {
-      "confidence": 0.7,
-      "date": "2026-11-26 18:12:18",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": "OceanLotus",
-      "suggested_tags": [
-        "apt",
-        "malware"
-      ],
-      "summary": "File hash IOCs attributed to OceanLotus (APT32), reported via SOCRadar.",
-      "threat_type": "malware",
-      "tweet_id": "2126016209170878825",
-      "type": "sha256",
-      "value": "353209e5fcd0a3a7a48ddd095d416219f37a04520d96a203fdfe85257088dbac"
     },
     "355a6397efc9f95360ea67efc73dc697e10aa3796dfd00aa68415a3f0d0693b2": {
       "confidence": 0.85,
@@ -23439,6 +23314,18 @@
       "type": "sha256",
       "value": "46052c64f39b0569d806e8f0322d4574dc3ae6e0d460fad32d98f0cbfae0f8e9"
     },
+    "4631ef4959ff802168a0d9fbda210976": {
+      "confidence": 0.1,
+      "date": "2026-12-26 15:00:54",
+      "enriched_at": "2026-12-26T18:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Bare MD5 hash posted with no context; threat cannot be determined.",
+      "threat_type": "other",
+      "tweet_id": "2136839677038526816",
+      "type": "md5",
+      "value": "4631ef4959ff802168a0d9fbda210976"
+    },
     "469a98252015393fcce7927eb3355d3ddd566b95a7d97fd46702b6e63605fe4e": {
       "confidence": 0.4,
       "date": "2026-12-18 21:51:46",
@@ -26346,6 +26233,18 @@
       "type": "domain",
       "value": "5oyn3l3purtznarb3qnmzw37nemg73knotmwuxsitxvuykcga3q5hkad.onion"
     },
+    "6.41.23.87": {
+      "confidence": 0.8,
+      "date": "2026-12-26 10:46:55",
+      "enriched_at": "2026-12-26T18:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Vulnerability in the signed Internet Download Manager driver idmwfp.sys allowing authenticated users arbitrary HKLM/HKU registry operations via IOCTL; the IP is a driver version.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2136775760572551515",
+      "type": "ip",
+      "value": "6.41.23.87"
+    },
     "60.identitygym.com.au": {
       "confidence": 0.6,
       "date": "2026-12-21 11:57:55",
@@ -27804,21 +27703,6 @@
       "type": "sha256",
       "value": "67ba299fcb5920f84e9211f40132d1e43d62608c1d3667c431fdcb017c583520"
     },
-    "67bf04460b177873bf52a5548df9c258f973ae9e41ab25a6fed26ae9b3790cd1": {
-      "confidence": 0.7,
-      "date": "2026-11-26 18:12:18",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": "OceanLotus",
-      "suggested_tags": [
-        "apt",
-        "malware"
-      ],
-      "summary": "File hash IOCs attributed to OceanLotus (APT32), reported via SOCRadar.",
-      "threat_type": "malware",
-      "tweet_id": "2126016209170878825",
-      "type": "sha256",
-      "value": "67bf04460b177873bf52a5548df9c258f973ae9e41ab25a6fed26ae9b3790cd1"
-    },
     "67d9798210bc4cd697856a794d58589d9a2209254bf036e773c282ab328ce91a": {
       "confidence": 0.8,
       "date": "2026-12-13 10:21:05",
@@ -27918,6 +27802,38 @@
       "tweet_id": "2132922703938207784",
       "type": "url",
       "value": "http://68.164.180.42"
+    },
+    "68.164.181.76": {
+      "confidence": 0.6,
+      "date": "2026-12-26 14:49:29",
+      "enriched_at": "2026-12-26T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "apt",
+        "c2",
+        "malware"
+      ],
+      "summary": "Russian-language malicious LNK file (docx lure) with a C2 server at 68.164.181.76:8088; tagged as APT activity.",
+      "threat_type": "c2",
+      "tweet_id": "2136836805861499247",
+      "type": "ip",
+      "value": "68.164.181.76"
+    },
+    "68.164.181.76:8088": {
+      "confidence": 0.6,
+      "date": "2026-12-26 14:49:29",
+      "enriched_at": "2026-12-26T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "apt",
+        "c2",
+        "malware"
+      ],
+      "summary": "Russian-language malicious LNK file (docx lure) with a C2 server at 68.164.181.76:8088; tagged as APT activity.",
+      "threat_type": "c2",
+      "tweet_id": "2136836805861499247",
+      "type": "url",
+      "value": "http://68.164.181.76:8088"
     },
     "68.164.182.108": {
       "confidence": 0.4,
@@ -29972,6 +29888,20 @@
       "type": "url",
       "value": "http://77.91.102.68:8787/login"
     },
+    "774c5d1464dfe566a48642f477a142d4b5bb3165f9ad3018ec551c3247b4e7e3": {
+      "confidence": 0.65,
+      "date": "2026-12-26 14:18:10",
+      "enriched_at": "2026-12-26T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious LNK posing as a PDF, seen from Ukraine, downloading a PowerShell script from 185.207.14.32; sample on MalwareBazaar.",
+      "threat_type": "malware",
+      "tweet_id": "2136828922985591185",
+      "type": "sha256",
+      "value": "774c5d1464dfe566a48642f477a142d4b5bb3165f9ad3018ec551c3247b4e7e3"
+    },
     "7759df9d7d413610bbc214962fa700ebd6dc614b77920d5582da0890488de905": {
       "confidence": 0.7,
       "date": "2026-12-15 00:26:45",
@@ -30656,20 +30586,6 @@
       "tweet_id": "2134958102164500494",
       "type": "sha256",
       "value": "7d8dd571d0d1bd0461bb1071b62f5e8505987f6f287e1b2bcac2cfc9e61f0d05"
-    },
-    "7d9a8067740da1ac1381c7199060d4709befd7035b03e2c0dfd8e0a8710f52fa": {
-      "confidence": 0.5,
-      "date": "2026-11-26 14:21:07",
-      "enriched_at": "2026-11-26T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malware sample delivered as zip disguised as shipping notice, associated with domains 05teste[.]im and broilerberkah[.]com.",
-      "threat_type": "malware",
-      "tweet_id": "2125958031426875766",
-      "type": "sha256",
-      "value": "7d9a8067740da1ac1381c7199060d4709befd7035b03e2c0dfd8e0a8710f52fa"
     },
     "7ded54bb80b35beced2280fae73bcbc7fde3d39b1a40ab169cc6943f67818b4c": {
       "confidence": 0.85,
@@ -31817,21 +31733,6 @@
       "tweet_id": "2132633422812106992",
       "type": "sha256",
       "value": "83523ecf05d88e5c61ddd9851e70a0a01c81dfd7f4094adc6dbfa53d7ccdb436"
-    },
-    "835e644ea7034a7e45db2d8089363b582e49eb99707776e5fc1a920f049b30e2": {
-      "confidence": 0.7,
-      "date": "2026-11-26 18:12:18",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": "OceanLotus",
-      "suggested_tags": [
-        "apt",
-        "malware"
-      ],
-      "summary": "File hash IOCs attributed to OceanLotus (APT32), reported via SOCRadar.",
-      "threat_type": "malware",
-      "tweet_id": "2126016209170878825",
-      "type": "sha256",
-      "value": "835e644ea7034a7e45db2d8089363b582e49eb99707776e5fc1a920f049b30e2"
     },
     "83f948f8518671302cea19d345300c5c37ab272ba699eaa5d41318765cde491a": {
       "confidence": 0.9,
@@ -32996,21 +32897,6 @@
       "type": "sha256",
       "value": "897eb0a3056c39cba9bdddb4dd8dcbc1ae71c453a4b674e9cb668a1806cbaec6"
     },
-    "89f0a42704db46de0340c13413de81b59830fa6727cb79cb6d3b1d28b2b74a2d": {
-      "confidence": 0.6,
-      "date": "2026-11-26 14:26:17",
-      "enriched_at": "2026-11-26T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Malicious JavaScript file 'Orcamento produto pra loja.pdf.js' observed with C2 domain on DuckDNS and IP 3.147.78.29.",
-      "threat_type": "malware",
-      "tweet_id": "2125959331631792306",
-      "type": "sha256",
-      "value": "89f0a42704db46de0340c13413de81b59830fa6727cb79cb6d3b1d28b2b74a2d"
-    },
     "89fj.com": {
       "confidence": 0.7,
       "date": "2026-12-22 11:56:25",
@@ -33299,21 +33185,6 @@
       "tweet_id": "2131206968933335411",
       "type": "sha256",
       "value": "8c8737bc6a34e2287cbecf3726defd0426afc0fd272132e83a9ccee35eb26795"
-    },
-    "8ccfca5bb4ef2c83dab0220dfb56d99bfe1e8d34f9e5e1fd7c99ca4f7a3c1eca": {
-      "confidence": 0.7,
-      "date": "2026-11-26 18:12:18",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": "OceanLotus",
-      "suggested_tags": [
-        "apt",
-        "malware"
-      ],
-      "summary": "File hash IOCs attributed to OceanLotus (APT32), reported via SOCRadar.",
-      "threat_type": "malware",
-      "tweet_id": "2126016209170878825",
-      "type": "sha256",
-      "value": "8ccfca5bb4ef2c83dab0220dfb56d99bfe1e8d34f9e5e1fd7c99ca4f7a3c1eca"
     },
     "8cefc2b5bb47d8ead60fc6f8b8ffbc0bf3f9ce8d54d3a30f304435db4d3122b3": {
       "confidence": 0.75,
@@ -34516,21 +34387,6 @@
       "type": "md5",
       "value": "93510d2837b1b7e508887ba69e274fb6"
     },
-    "935ea9f9f05a086362bec818be1b8a98d635fb864f8baf9820c2c5597e0fa03c": {
-      "confidence": 0.7,
-      "date": "2026-11-26 18:12:18",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": "OceanLotus",
-      "suggested_tags": [
-        "apt",
-        "malware"
-      ],
-      "summary": "File hash IOCs attributed to OceanLotus (APT32), reported via SOCRadar.",
-      "threat_type": "malware",
-      "tweet_id": "2126016209170878825",
-      "type": "sha256",
-      "value": "935ea9f9f05a086362bec818be1b8a98d635fb864f8baf9820c2c5597e0fa03c"
-    },
     "93694473622f770d539263ae211dde4715264b0f23c858ba69796adca76cae35": {
       "confidence": 0.5,
       "date": "2026-12-11 08:24:18",
@@ -34749,6 +34605,22 @@
       "type": "url",
       "value": "http://95.133.161.154:7443"
     },
+    "95.135.181.84": {
+      "confidence": 0.8,
+      "date": "2026-11-29 21:08:36",
+      "enriched_at": "2026-12-26T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "dprk",
+        "c2",
+        "malware"
+      ],
+      "summary": "DPRK loaders hidden via whitespace in a GitHub repo run an EtherHiding downloader; C2 at 95.135.181.84 reported live.",
+      "threat_type": "c2",
+      "tweet_id": "2127147742422303204",
+      "type": "url",
+      "value": "http://95.135.181.84"
+    },
     "95.137.189.219": {
       "confidence": 0.8,
       "date": "2026-12-22 11:54:21",
@@ -34936,20 +34808,6 @@
       "tweet_id": "2133109189144920230",
       "type": "url",
       "value": "http://95.40.209.12:8041"
-    },
-    "95.85.244.113": {
-      "confidence": 0.85,
-      "date": "2026-11-26 18:01:36",
-      "enriched_at": "2026-12-26T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site jeffshoub[.]com hosted at 95.85.244.113 (Czechia, NFS-AS, AS208885), reported by PhishStats.",
-      "threat_type": "phishing",
-      "tweet_id": "2126013516973019567",
-      "type": "ip",
-      "value": "95.85.244.113"
     },
     "95.85.244.126": {
       "confidence": 0.8,
@@ -35340,21 +35198,6 @@
       "tweet_id": "2128818465448271912",
       "type": "sha256",
       "value": "9744fb841ebb1e18ff0c9da65f67d27861cdd78c5e96b9ee82bdf4639443c33e"
-    },
-    "97630da7a0d17e94ab5db44c1fe6ddd52ac975d8df0d160bfca6102bdb4be265": {
-      "confidence": 0.7,
-      "date": "2026-11-26 18:12:18",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": "OceanLotus",
-      "suggested_tags": [
-        "apt",
-        "malware"
-      ],
-      "summary": "File hash IOCs attributed to OceanLotus (APT32), reported via SOCRadar.",
-      "threat_type": "malware",
-      "tweet_id": "2126016209170878825",
-      "type": "sha256",
-      "value": "97630da7a0d17e94ab5db44c1fe6ddd52ac975d8df0d160bfca6102bdb4be265"
     },
     "97e2505c5f665fdc4254df8fb1e33e9a1068c839b30c7a4c2e431a26bc764043": {
       "confidence": 0.5,
@@ -35991,21 +35834,6 @@
       "tweet_id": "2136004144226050522",
       "type": "sha256",
       "value": "9e99e7561a18bd393f7c807c755c7216336568cd5b4144578ec43b47900799bd"
-    },
-    "9ea20d46bb9939382c6c63548890239d0285b0c60b2f63f59f9a667373d5aef9": {
-      "confidence": 0.7,
-      "date": "2026-11-26 18:12:18",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": "OceanLotus",
-      "suggested_tags": [
-        "apt",
-        "malware"
-      ],
-      "summary": "File hash IOCs attributed to OceanLotus (APT32), reported via SOCRadar.",
-      "threat_type": "malware",
-      "tweet_id": "2126016209170878825",
-      "type": "sha256",
-      "value": "9ea20d46bb9939382c6c63548890239d0285b0c60b2f63f59f9a667373d5aef9"
     },
     "9f0d4d280ae6c70666a5b383712dd50c": {
       "confidence": 0.8,
@@ -42582,21 +42410,6 @@
       "type": "domain",
       "value": "b.cmnm.cc"
     },
-    "b0396c1e8a88004c678b603a92d4bf85d44c04a2f7d381f14fedcd2f5ce428f0": {
-      "confidence": 0.7,
-      "date": "2026-11-26 18:12:18",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": "OceanLotus",
-      "suggested_tags": [
-        "apt",
-        "malware"
-      ],
-      "summary": "File hash IOCs attributed to OceanLotus (APT32), reported via SOCRadar.",
-      "threat_type": "malware",
-      "tweet_id": "2126016209170878825",
-      "type": "sha256",
-      "value": "b0396c1e8a88004c678b603a92d4bf85d44c04a2f7d381f14fedcd2f5ce428f0"
-    },
     "b09ff6356f3c540ab735e25eeae925b02e5ca8acc0e63ac80ab709d6f886d3fb": {
       "confidence": 0.7,
       "date": "2026-12-15 00:26:45",
@@ -43187,6 +43000,22 @@
       "type": "sha256",
       "value": "b6a6efb36c55a841e9e401033ddac0a91853fe3fd78a105020986bc5b540ae56"
     },
+    "b6bd80bd2dfe014c8d8e5a9bec050248628d685642925e2796faf0a864aeed80": {
+      "confidence": 0.6,
+      "date": "2026-12-26 14:49:29",
+      "enriched_at": "2026-12-26T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "apt",
+        "c2",
+        "malware"
+      ],
+      "summary": "Russian-language malicious LNK file (docx lure) with a C2 server at 68.164.181.76:8088; tagged as APT activity.",
+      "threat_type": "c2",
+      "tweet_id": "2136836805861499247",
+      "type": "sha256",
+      "value": "b6bd80bd2dfe014c8d8e5a9bec050248628d685642925e2796faf0a864aeed80"
+    },
     "b6d9d835f6ea5310e6c4d6766cead7645f87d07ea65050ac0e2ba9f5817321e7": {
       "confidence": 0.6,
       "date": "2026-12-12 05:55:35",
@@ -43230,6 +43059,21 @@
       "tweet_id": "2132633422812106992",
       "type": "sha256",
       "value": "b722a866140a2886bf7b4d6e4568d23d73c734146d2501fa38821b587bf5becd"
+    },
+    "b7eb1f9605633a071617a63628edbfc8a0b4b072de96dd5a4518d19e54e9a5ac": {
+      "confidence": 0.5,
+      "date": "2026-12-26 14:32:36",
+      "enriched_at": "2026-12-26T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "apt",
+        "malware"
+      ],
+      "summary": "Malicious LNK file with a Russian-language xlsx lure, tagged as suspicious APT activity targeting Russia.",
+      "threat_type": "malware",
+      "tweet_id": "2136832554854645790",
+      "type": "sha256",
+      "value": "b7eb1f9605633a071617a63628edbfc8a0b4b072de96dd5a4518d19e54e9a5ac"
     },
     "b836ef770f54a26a2faba5562873df5d934b1b816089678f3a66f89e1c5e045e": {
       "confidence": 0.6,
@@ -44060,24 +43904,6 @@
       "tweet_id": "2135051019671445899",
       "type": "domain",
       "value": "bernamu.my"
-    },
-    "best-pc-softs.top": {
-      "confidence": 0.9,
-      "date": "2026-11-26 16:20:37",
-      "enriched_at": "2026-11-26T18:40:04Z",
-      "family": "SYS010",
-      "suggested_tags": [
-        "malvertising",
-        "malware",
-        "stealer",
-        "c2",
-        "infostealer"
-      ],
-      "summary": "SYS010 Meta malvertising campaign pushes fake Wallpaper Engine apps that drop a PHP bot and force-install browser extensions to steal Facebook business sessions.",
-      "threat_type": "malware",
-      "tweet_id": "2125988101885493638",
-      "type": "domain",
-      "value": "best-pc-softs.top"
     },
     "bestbuy.mail-verify-center.com": {
       "confidence": 0.85,
@@ -45735,20 +45561,6 @@
       "type": "domain",
       "value": "broadridge.mountmykey.com"
     },
-    "broilerberkah.com": {
-      "confidence": 0.5,
-      "date": "2026-11-26 14:21:07",
-      "enriched_at": "2026-11-26T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malware sample delivered as zip disguised as shipping notice, associated with domains 05teste[.]im and broilerberkah[.]com.",
-      "threat_type": "malware",
-      "tweet_id": "2125958031426875766",
-      "type": "domain",
-      "value": "broilerberkah.com"
-    },
     "bteyvwhukqa.a.pinggy.link": {
       "confidence": 0.6,
       "date": "2026-12-24 22:23:30",
@@ -46416,21 +46228,6 @@
       "type": "sha256",
       "value": "c4b0a85b9c6f02a43231ebd6c3900a56734d07cff59ae3952e8cc4017fa9a92a"
     },
-    "c4d6866c4003b92d4f996178198726ca9e702ecbd2c6ce66ee4ea311ffe336be": {
-      "confidence": 0.7,
-      "date": "2026-11-26 18:12:18",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": "OceanLotus",
-      "suggested_tags": [
-        "apt",
-        "malware"
-      ],
-      "summary": "File hash IOCs attributed to OceanLotus (APT32), reported via SOCRadar.",
-      "threat_type": "malware",
-      "tweet_id": "2126016209170878825",
-      "type": "sha256",
-      "value": "c4d6866c4003b92d4f996178198726ca9e702ecbd2c6ce66ee4ea311ffe336be"
-    },
     "c53ac3ab71a7b5e079d417ad1a6c3cd4": {
       "confidence": 0.65,
       "date": "2026-11-30 07:00:29",
@@ -46925,6 +46722,23 @@
       "tweet_id": "2127533529709871577",
       "type": "domain",
       "value": "cabinet-substitute-moves-ringtones.trycloudflare.com"
+    },
+    "calcal.ru": {
+      "confidence": 0.85,
+      "date": "2026-11-27 06:12:28",
+      "enriched_at": "2026-12-26T18:40:04Z",
+      "family": "Enterotoxin",
+      "suggested_tags": [
+        "malware",
+        "infostealer",
+        "stealer",
+        "rat"
+      ],
+      "summary": "npm package clamp4js tied to the Enterotoxin campaign: install-time loader fetches a Windows stealer/RAT that exfiltrates credentials via Telegram.",
+      "threat_type": "malware",
+      "tweet_id": "2126197443985547353",
+      "type": "domain",
+      "value": "calcal.ru"
     },
     "call-in.co": {
       "confidence": 0.8,
@@ -48094,21 +47908,6 @@
       "tweet_id": "2128403055179956707",
       "type": "domain",
       "value": "cf.mountmykey.com"
-    },
-    "cf0bc5f91eb9013123669826e212b9ba2a6c0123bbd3942237a3d1cb7b4cdd93": {
-      "confidence": 0.7,
-      "date": "2026-11-26 18:12:18",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": "OceanLotus",
-      "suggested_tags": [
-        "apt",
-        "malware"
-      ],
-      "summary": "File hash IOCs attributed to OceanLotus (APT32), reported via SOCRadar.",
-      "threat_type": "malware",
-      "tweet_id": "2126016209170878825",
-      "type": "sha256",
-      "value": "cf0bc5f91eb9013123669826e212b9ba2a6c0123bbd3942237a3d1cb7b4cdd93"
     },
     "cf193c4d4726cc51ad2fb73f76c46e782e6c3272d7546dd85ba29b5e44ce23f6": {
       "confidence": 0.7,
@@ -50382,21 +50181,6 @@
       "type": "sha256",
       "value": "d0538b83b2356dd4a81141847c0e2caebe4dc8f170be8dd5088efdca948e82b1"
     },
-    "d0ecc8020e9c7e56270ff4c926b926e0a045ebe5bac7007dbff04b1ec9fd5800": {
-      "confidence": 0.7,
-      "date": "2026-11-26 18:12:18",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": "OceanLotus",
-      "suggested_tags": [
-        "apt",
-        "malware"
-      ],
-      "summary": "File hash IOCs attributed to OceanLotus (APT32), reported via SOCRadar.",
-      "threat_type": "malware",
-      "tweet_id": "2126016209170878825",
-      "type": "sha256",
-      "value": "d0ecc8020e9c7e56270ff4c926b926e0a045ebe5bac7007dbff04b1ec9fd5800"
-    },
     "d0wnloadpdf.lat": {
       "confidence": 0.95,
       "date": "2026-12-21 08:56:38",
@@ -50923,20 +50707,17 @@
       "type": "sha256",
       "value": "d7af89db9032772c7638d2154705191731e6e1ecf575c6f02e099105924f275b"
     },
-    "d80ed38f848deb090cebec250721b9d2c6731b87982cae5fdfc1ef2f030e2d23": {
-      "confidence": 0.7,
-      "date": "2026-11-26 18:12:18",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": "OceanLotus",
-      "suggested_tags": [
-        "apt",
-        "malware"
-      ],
-      "summary": "File hash IOCs attributed to OceanLotus (APT32), reported via SOCRadar.",
-      "threat_type": "malware",
-      "tweet_id": "2126016209170878825",
+    "d7f2db3b224f3a5fe4365534d3c64bbf893f5329beabd698d3c65fb93964d01d": {
+      "confidence": 0.3,
+      "date": "2026-12-26 16:30:15",
+      "enriched_at": "2026-12-26T18:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Holiday greeting tweet adding a SHA256 hash linked to an oss-security mailing list post to VirusTotal monitoring; no clear threat details.",
+      "threat_type": "other",
+      "tweet_id": "2136862164950581491",
       "type": "sha256",
-      "value": "d80ed38f848deb090cebec250721b9d2c6731b87982cae5fdfc1ef2f030e2d23"
+      "value": "d7f2db3b224f3a5fe4365534d3c64bbf893f5329beabd698d3c65fb93964d01d"
     },
     "d8292c8baa491692e23fb20fba7a0ce4bc884f6b193cc8c35f41e01e864574b9": {
       "confidence": 0.85,
@@ -50968,21 +50749,6 @@
       "tweet_id": "2126346454771904642",
       "type": "sha256",
       "value": "d870675afdddfc62ba2f01750c67fc6348341f2d2be26ee57551a67c87385e76"
-    },
-    "d8a7dd1961d47068f87ef9c7d5021aec4febce1408bdf83023e5b47efece9ad6": {
-      "confidence": 0.7,
-      "date": "2026-11-26 18:12:18",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": "OceanLotus",
-      "suggested_tags": [
-        "apt",
-        "malware"
-      ],
-      "summary": "File hash IOCs attributed to OceanLotus (APT32), reported via SOCRadar.",
-      "threat_type": "malware",
-      "tweet_id": "2126016209170878825",
-      "type": "sha256",
-      "value": "d8a7dd1961d47068f87ef9c7d5021aec4febce1408bdf83023e5b47efece9ad6"
     },
     "d8c812d3bbb33b564e776717746eef3c89f695af4ef4975f62550b3d8d30cda1": {
       "confidence": 0.55,
@@ -53132,24 +52898,6 @@
       "type": "url",
       "value": "https://dng.screenconnect.com/Bin/ScreenConnect.ClientSetup.exe"
     },
-    "dnow.top": {
-      "confidence": 0.9,
-      "date": "2026-11-26 16:20:37",
-      "enriched_at": "2026-11-26T18:40:04Z",
-      "family": "SYS010",
-      "suggested_tags": [
-        "malvertising",
-        "malware",
-        "stealer",
-        "c2",
-        "infostealer"
-      ],
-      "summary": "SYS010 Meta malvertising campaign pushes fake Wallpaper Engine apps that drop a PHP bot and force-install browser extensions to steal Facebook business sessions.",
-      "threat_type": "malware",
-      "tweet_id": "2125988101885493638",
-      "type": "domain",
-      "value": "dnow.top"
-    },
     "dns.termius.net": {
       "confidence": 0.85,
       "date": "2026-12-22 15:31:28",
@@ -54241,6 +53989,21 @@
       "type": "md5",
       "value": "e278a82521a2940798233470b910a7a8"
     },
+    "e2a4d78fd69b839cc847f929d301456f436ede15921b8e3043e40f396a4d5f9e": {
+      "confidence": 0.6,
+      "date": "2026-12-26 15:43:12",
+      "enriched_at": "2026-12-26T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "apt",
+        "malware"
+      ],
+      "summary": "Malicious LNK file posing as a Sijilat (Bahrain) late renewal fine statement, fetching a PDF/PowerShell payload from a Cloudflare R2 URL; tagged APT.",
+      "threat_type": "malware",
+      "tweet_id": "2136850322672988660",
+      "type": "sha256",
+      "value": "e2a4d78fd69b839cc847f929d301456f436ede15921b8e3043e40f396a4d5f9e"
+    },
     "e2c9d44c415f4ab8ab66331d78be7438": {
       "confidence": 0.3,
       "date": "2026-12-08 10:16:23",
@@ -54568,21 +54331,6 @@
       "tweet_id": "2129345346111508848",
       "type": "sha256",
       "value": "e73e6cbdcef893edfeb6ed10b51f0e56e8e3f606707a899f9fa1e34b82a14563"
-    },
-    "e7d5e0232799ccbd59890c05d1e2fe0a09308990fbc58380cc1efd87ad611493": {
-      "confidence": 0.7,
-      "date": "2026-11-26 18:12:18",
-      "enriched_at": "2026-11-27T00:40:04Z",
-      "family": "OceanLotus",
-      "suggested_tags": [
-        "apt",
-        "malware"
-      ],
-      "summary": "File hash IOCs attributed to OceanLotus (APT32), reported via SOCRadar.",
-      "threat_type": "malware",
-      "tweet_id": "2126016209170878825",
-      "type": "sha256",
-      "value": "e7d5e0232799ccbd59890c05d1e2fe0a09308990fbc58380cc1efd87ad611493"
     },
     "e7e0960f25dc0a4e1e1699ded796a93462af924d950be77e43c0eab0a5baa9d5": {
       "confidence": 0.7,
@@ -56114,24 +55862,6 @@
       "type": "domain",
       "value": "es.mornlaser.com"
     },
-    "esora.top": {
-      "confidence": 0.9,
-      "date": "2026-11-26 16:20:37",
-      "enriched_at": "2026-11-26T18:40:04Z",
-      "family": "SYS010",
-      "suggested_tags": [
-        "malvertising",
-        "malware",
-        "stealer",
-        "c2",
-        "infostealer"
-      ],
-      "summary": "SYS010 Meta malvertising campaign pushes fake Wallpaper Engine apps that drop a PHP bot and force-install browser extensions to steal Facebook business sessions.",
-      "threat_type": "malware",
-      "tweet_id": "2125988101885493638",
-      "type": "domain",
-      "value": "esora.top"
-    },
     "espacolivestetica.com.br": {
       "confidence": 0.8,
       "date": "2026-12-21 08:10:19",
@@ -57492,6 +57222,20 @@
       "tweet_id": "2127872929501532603",
       "type": "url",
       "value": "https://factura-mkb.myz.info/1/Factura100293004294.zip"
+    },
+    "faf2dbee69fb648d5c5b26fd526ee28dd9fa71d13caa351de882c67075cb9edf": {
+      "confidence": 0.6,
+      "date": "2026-12-26 12:28:03",
+      "enriched_at": "2026-12-26T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "cryptoscam"
+      ],
+      "summary": "Report of a crypto service hack on 26 Dec 2026 with over $2M stolen; lists attacker wallet addresses. The hash is the TON address value, not a malware sample.",
+      "threat_type": "cryptoscam",
+      "tweet_id": "2136748990473322544",
+      "type": "sha256",
+      "value": "faf2dbee69fb648d5c5b26fd526ee28dd9fa71d13caa351de882c67075cb9edf"
     },
     "failproxy.space": {
       "confidence": 0.7,
@@ -59972,23 +59716,6 @@
       "tweet_id": "2129940704348790936",
       "type": "url",
       "value": "http://getnewdomains.shop:8080/ws"
-    },
-    "gets6.dynu.net": {
-      "confidence": 0.7,
-      "date": "2026-11-26 15:07:00",
-      "enriched_at": "2026-11-26T18:40:04Z",
-      "family": "Kimsuky",
-      "suggested_tags": [
-        "kimsuky",
-        "c2",
-        "apt",
-        "malware"
-      ],
-      "summary": "Kimsuky-attributed C2 domain gets6[.]dynu[.]net shared as an APT espionage indicator.",
-      "threat_type": "c2",
-      "tweet_id": "2125969576223789544",
-      "type": "domain",
-      "value": "gets6.dynu.net"
     },
     "gewl6qnbql597.s3.ap-northeast-1.amazonaws.com": {
       "confidence": 0.8,
@@ -66948,20 +66675,6 @@
       "type": "url",
       "value": "https://je-partage.online/fr/btp"
     },
-    "jeffshoub.com": {
-      "confidence": 0.8,
-      "date": "2026-11-26 18:01:36",
-      "enriched_at": "2026-11-26T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site jeffshoub[.]com reported via PhishStats, hosted on IP in Czechia (AS208885).",
-      "threat_type": "phishing",
-      "tweet_id": "2126013516973019567",
-      "type": "domain",
-      "value": "jeffshoub.com"
-    },
     "jersyasonji.com": {
       "confidence": 0.6,
       "date": "2026-12-11 17:08:19",
@@ -66976,21 +66689,6 @@
       "tweet_id": "2131435925716750718",
       "type": "domain",
       "value": "jersyasonji.com"
-    },
-    "jfjfjfjfjjf.duckdns.org": {
-      "confidence": 0.6,
-      "date": "2026-11-26 14:26:17",
-      "enriched_at": "2026-11-26T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Malicious JavaScript file 'Orcamento produto pra loja.pdf.js' observed with C2 domain on DuckDNS and IP 3.147.78.29.",
-      "threat_type": "malware",
-      "tweet_id": "2125959331631792306",
-      "type": "domain",
-      "value": "jfjfjfjfjjf.duckdns.org"
     },
     "jfrszvm.cfd": {
       "confidence": 0.9,
@@ -71566,24 +71264,6 @@
       "tweet_id": "2128464795737137357",
       "type": "domain",
       "value": "merecorporation.com"
-    },
-    "merio.top": {
-      "confidence": 0.9,
-      "date": "2026-11-26 16:20:37",
-      "enriched_at": "2026-11-26T18:40:04Z",
-      "family": "SYS010",
-      "suggested_tags": [
-        "malvertising",
-        "malware",
-        "stealer",
-        "c2",
-        "infostealer"
-      ],
-      "summary": "SYS010 Meta malvertising campaign pushes fake Wallpaper Engine apps that drop a PHP bot and force-install browser extensions to steal Facebook business sessions.",
-      "threat_type": "malware",
-      "tweet_id": "2125988101885493638",
-      "type": "domain",
-      "value": "merio.top"
     },
     "mesaccesstreaming.com": {
       "confidence": 0.8,
@@ -76780,20 +76460,6 @@
       "type": "url",
       "value": "https://paypal-4389id.icu/o/ob8hd/oferta/7356287734976512#product"
     },
-    "paypal.kinoloft.de": {
-      "confidence": 0.85,
-      "date": "2026-11-26 16:17:04",
-      "enriched_at": "2026-11-26T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "PayPal phishing page hosted at paypal.kinoloft[.]de.",
-      "threat_type": "phishing",
-      "tweet_id": "2125987210667135428",
-      "type": "domain",
-      "value": "paypal.kinoloft.de"
-    },
     "paypal.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -77842,38 +77508,6 @@
       "type": "domain",
       "value": "pre.hifive.net.au"
     },
-    "prem1um.onl": {
-      "confidence": 0.88,
-      "date": "2026-11-26 16:20:17",
-      "enriched_at": "2026-12-25T00:40:04Z",
-      "family": "Remus Stealer",
-      "suggested_tags": [
-        "stealer",
-        "infostealer",
-        "malware"
-      ],
-      "summary": "Remus Stealer deploys a fake Google Sheets Chrome extension to read Gmail, exfiltrating messages to prem1um.onl.",
-      "threat_type": "malware",
-      "tweet_id": "2125988020574720121",
-      "type": "domain",
-      "value": "prem1um.onl"
-    },
-    "prem1um.onl/m": {
-      "confidence": 0.88,
-      "date": "2026-11-26 16:20:17",
-      "enriched_at": "2026-12-25T00:40:04Z",
-      "family": "Remus Stealer",
-      "suggested_tags": [
-        "stealer",
-        "infostealer",
-        "malware"
-      ],
-      "summary": "Remus Stealer deploys a fake Google Sheets Chrome extension to read Gmail, exfiltrating messages to prem1um.onl.",
-      "threat_type": "malware",
-      "tweet_id": "2125988020574720121",
-      "type": "url",
-      "value": "https://prem1um.onl/m"
-    },
     "premium-soldier-eur-paperback.trycloudflare.com": {
       "confidence": 0.55,
       "date": "2026-12-18 10:40:11",
@@ -78435,6 +78069,36 @@
       "tweet_id": "2131129785472704991",
       "type": "url",
       "value": "http://pub-0f00789f1c724b34be97398aa1db8e64.r2.dev/ScreenConnect.ClientSetup.msi"
+    },
+    "pub-38c23020e9a6408d9621b63410ce4736.r2.dev": {
+      "confidence": 0.6,
+      "date": "2026-12-26 15:43:12",
+      "enriched_at": "2026-12-26T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "apt",
+        "malware"
+      ],
+      "summary": "Malicious LNK file posing as a Sijilat (Bahrain) late renewal fine statement, fetching a PDF/PowerShell payload from a Cloudflare R2 URL; tagged APT.",
+      "threat_type": "malware",
+      "tweet_id": "2136850322672988660",
+      "type": "domain",
+      "value": "pub-38c23020e9a6408d9621b63410ce4736.r2.dev"
+    },
+    "pub-38c23020e9a6408d9621b63410ce4736.r2.dev/vjyzgkdzaaxsmqy.pdf": {
+      "confidence": 0.6,
+      "date": "2026-12-26 15:43:12",
+      "enriched_at": "2026-12-26T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "apt",
+        "malware"
+      ],
+      "summary": "Malicious LNK file posing as a Sijilat (Bahrain) late renewal fine statement, fetching a PDF/PowerShell payload from a Cloudflare R2 URL; tagged APT.",
+      "threat_type": "malware",
+      "tweet_id": "2136850322672988660",
+      "type": "url",
+      "value": "https://pub-38c23020e9a6408d9621b63410ce4736.r2.dev/vjyZgKdZaaxsMQY.pdf"
     },
     "pub-438fd3e4cac34ec2a42d78b3819f70bc.r2.dev": {
       "confidence": 0.8,
@@ -79341,24 +79005,6 @@
       "tweet_id": "2136216983649780106",
       "type": "domain",
       "value": "rared.cn"
-    },
-    "rarer.top": {
-      "confidence": 0.9,
-      "date": "2026-11-26 16:20:37",
-      "enriched_at": "2026-11-26T18:40:04Z",
-      "family": "SYS010",
-      "suggested_tags": [
-        "malvertising",
-        "malware",
-        "stealer",
-        "c2",
-        "infostealer"
-      ],
-      "summary": "SYS010 Meta malvertising campaign pushes fake Wallpaper Engine apps that drop a PHP bot and force-install browser extensions to steal Facebook business sessions.",
-      "threat_type": "malware",
-      "tweet_id": "2125988101885493638",
-      "type": "domain",
-      "value": "rarer.top"
     },
     "rart.fr": {
       "confidence": 0.8,
@@ -84471,20 +84117,6 @@
       "type": "url",
       "value": "https://sprightlynotes.com/nfront.php"
     },
-    "spycorp.pro": {
-      "confidence": 0.8,
-      "date": "2026-11-26 17:52:05",
-      "enriched_at": "2026-11-26T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "ransomware"
-      ],
-      "summary": "New ransomware group 'Spycorp' added to leak-site tracking, with associated onion/clearnet domain spycorp[.]pro.",
-      "threat_type": "ransomware",
-      "tweet_id": "2126011122226811091",
-      "type": "domain",
-      "value": "spycorp.pro"
-    },
     "sqhd1kytsqd32h735vu02.site": {
       "confidence": 0.7,
       "date": "2026-12-22 11:56:25",
@@ -84688,24 +84320,6 @@
       "tweet_id": "2134588831047536951",
       "type": "domain",
       "value": "static.bscdnweb.com"
-    },
-    "static.docs-helper.top": {
-      "confidence": 0.9,
-      "date": "2026-11-26 16:20:37",
-      "enriched_at": "2026-11-26T18:40:04Z",
-      "family": "SYS010",
-      "suggested_tags": [
-        "malvertising",
-        "malware",
-        "stealer",
-        "c2",
-        "infostealer"
-      ],
-      "summary": "SYS010 Meta malvertising campaign pushes fake Wallpaper Engine apps that drop a PHP bot and force-install browser extensions to steal Facebook business sessions.",
-      "threat_type": "malware",
-      "tweet_id": "2125988101885493638",
-      "type": "domain",
-      "value": "static.docs-helper.top"
     },
     "station.northbridgeads.com": {
       "confidence": 0.85,
@@ -85800,6 +85414,23 @@
       "tweet_id": "2128625889089073165",
       "type": "domain",
       "value": "systemd.cfd"
+    },
+    "sysvolume.zip": {
+      "confidence": 0.85,
+      "date": "2026-11-27 06:12:28",
+      "enriched_at": "2026-12-26T18:40:04Z",
+      "family": "Enterotoxin",
+      "suggested_tags": [
+        "malware",
+        "infostealer",
+        "stealer",
+        "rat"
+      ],
+      "summary": "npm package clamp4js tied to the Enterotoxin campaign: install-time loader fetches a Windows stealer/RAT that exfiltrates credentials via Telegram.",
+      "threat_type": "malware",
+      "tweet_id": "2126197443985547353",
+      "type": "domain",
+      "value": "sysvolume.zip"
     },
     "syzymt.com": {
       "confidence": 0.85,
@@ -87984,6 +87615,23 @@
       "type": "domain",
       "value": "ur.aouhewo.cfd"
     },
+    "urlto.me": {
+      "confidence": 0.85,
+      "date": "2026-11-27 06:12:28",
+      "enriched_at": "2026-12-26T18:40:04Z",
+      "family": "Enterotoxin",
+      "suggested_tags": [
+        "malware",
+        "infostealer",
+        "stealer",
+        "rat"
+      ],
+      "summary": "npm package clamp4js tied to the Enterotoxin campaign: install-time loader fetches a Windows stealer/RAT that exfiltrates credentials via Telegram.",
+      "threat_type": "malware",
+      "tweet_id": "2126197443985547353",
+      "type": "domain",
+      "value": "urlto.me"
+    },
     "usaa.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -89375,24 +89023,6 @@
       "type": "url",
       "value": "https://wallpaperartisan.co.id/wp-admin/office/index.html"
     },
-    "wallpapersengine.com": {
-      "confidence": 0.9,
-      "date": "2026-11-26 16:20:37",
-      "enriched_at": "2026-11-26T18:40:04Z",
-      "family": "SYS010",
-      "suggested_tags": [
-        "malvertising",
-        "malware",
-        "stealer",
-        "c2",
-        "infostealer"
-      ],
-      "summary": "SYS010 Meta malvertising campaign pushes fake Wallpaper Engine apps that drop a PHP bot and force-install browser extensions to steal Facebook business sessions.",
-      "threat_type": "malware",
-      "tweet_id": "2125988101885493638",
-      "type": "domain",
-      "value": "wallpapersengine.com"
-    },
     "walmartca.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -90453,6 +90083,34 @@
       "tweet_id": "2134588831047536951",
       "type": "domain",
       "value": "wuvtl.com"
+    },
+    "wvvw-cliente.asesoriaenlinea-web.click": {
+      "confidence": 0.85,
+      "date": "2026-12-26 18:00:29",
+      "enriched_at": "2026-12-26T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing URL on a Cloudflare-hosted domain impersonating a Spanish-language online credit/benefit portal, reported by PhishStats.",
+      "threat_type": "phishing",
+      "tweet_id": "2136884870185951377",
+      "type": "domain",
+      "value": "wvvw-cliente.asesoriaenlinea-web.click"
+    },
+    "wvvw-cliente.asesoriaenlinea-web.click/informe/web-credito/beneficio": {
+      "confidence": 0.85,
+      "date": "2026-12-26 18:00:29",
+      "enriched_at": "2026-12-26T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing URL on a Cloudflare-hosted domain impersonating a Spanish-language online credit/benefit portal, reported by PhishStats.",
+      "threat_type": "phishing",
+      "tweet_id": "2136884870185951377",
+      "type": "url",
+      "value": "https://wvvw-cliente.asesoriaenlinea-web.click/informe/web-credito/beneficio/"
     },
     "ww.4551495684540239975514956845402399.djdhd.cn": {
       "confidence": 0.85,
@@ -93948,6 +93606,22 @@
       "type": "url",
       "value": "http://zsder56y0okdv98.atwebpages.com/setting.php?aaaaaa=DESKTOP-ET51AJO&bbbbbb=Bruno&cccccc=alpha"
     },
+    "zsdrt67ki834567.mypressonline.com": {
+      "confidence": 0.6,
+      "date": "2026-12-03 10:52:19",
+      "enriched_at": "2026-12-26T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "dprk",
+        "malware",
+        "apt"
+      ],
+      "summary": "Korean-named LNK sample, likely DPRK-related, beaconing host details to a mypressonline.com PHP endpoint; seen from South Korea.",
+      "threat_type": "malware",
+      "tweet_id": "2128442200845434916",
+      "type": "domain",
+      "value": "zsdrt67ki834567.mypressonline.com"
+    },
     "zsdrt67ki834567.mypressonline.com/setting.php?aaaaaa=desktop-et51ajo&bbbbbb=bruno&cccccc=alpha": {
       "confidence": 0.5,
       "date": "2026-12-03 10:52:19",
@@ -94272,6 +93946,6 @@
       "value": "\u8acb\u6c42\u66f8\u660e\u7d30\u66f8.pdf.zip"
     }
   },
-  "generated_at": "2026-12-26T12:40:04Z",
+  "generated_at": "2026-12-26T18:40:04Z",
   "window_days": 30
 }
