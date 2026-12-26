@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+   <channel>
+      <title>TweetFeed - #scam IOC feed</title>
+      <link>https://tweetfeed.live/tag/scam/</link>
+      <description>Real-time IOCs (URLs, domains, IPs, hashes) tagged #scam on TweetFeed. Refreshed every 15 minutes.</description>
+      <copyright>CC0 1.0 Public Domain - https://tweetfeed.live/tos/</copyright>
+      <image>
+         <url>https://tweetfeed.live/img/TweetFeed_card_og.png</url>
+         <title>TweetFeed - #scam IOC feed</title>
+         <link>https://tweetfeed.live/tag/scam/</link>
+      </image>
+      <atom:link href="https://tweetfeed.live/rss/tag/scam.xml" rel="self" type="application/rss+xml" />
+      <language>en</language>
+      <lastBuildDate>Sat, 26 Dec 2026 00:00:25 +0000</lastBuildDate>
+      <ttl>15</ttl>
+      <item>
+         <title>http://junipercrank.com</title>
+         <link>https://x.com/skocherhan/status/2136583157176512770</link>
+         <description>@skocherhan | url | #phishing #scam
+Value: http://junipercrank.com
+Tweet: https://x.com/skocherhan/status/2136583157176512770</description>
+         <guid isPermaLink="false">http://junipercrank.com</guid>
+         <pubDate>Fri, 25 Dec 2026 22:01:35 +0000</pubDate>
+         <category>url</category>
+         <category>#phishing</category>
+         <category>#scam</category>
+      </item>
+      <item>
+         <title>junipercrank.com</title>
+         <link>https://x.com/skocherhan/status/2136583157176512770</link>
+         <description>@skocherhan | domain | #phishing #scam
+Value: junipercrank.com
+Tweet: https://x.com/skocherhan/status/2136583157176512770</description>
+         <guid isPermaLink="false">junipercrank.com</guid>
+         <pubDate>Fri, 25 Dec 2026 22:01:35 +0000</pubDate>
+         <category>domain</category>
+         <category>#phishing</category>
+         <category>#scam</category>
+      </item>
+   </channel>
+</rss>
