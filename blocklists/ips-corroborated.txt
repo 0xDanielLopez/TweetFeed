@@ -1,9 +1,9 @@
 # TweetFeed blocklist - plain IP list, corroborated subset
 # Window: 30 days
-# Entries: 557
-# Updated: 2026-12-26T07:30:18Z
+# Entries: 560
+# Updated: 2026-12-26T13:30:16Z
 # Subset of ips.txt: entries also listed by at least one of URLhaus, ThreatFox, MalwareBazaar, USOM, IPsum
-# Cross-check refreshed: 2026-12-26T07:26:03Z
+# Cross-check refreshed: 2026-12-26T13:25:49Z
 # Set membership only - not a quality score and not a verdict
 # Regenerated every 15 min - poll at most every 15 min
 # Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
@@ -20,6 +20,7 @@
 101.34.208.175
 101.35.131.60
 101.35.137.250
+102.203.117.216
 102.220.161.229
 102.220.163.155
 102.220.163.30
@@ -198,6 +199,7 @@
 154.3.34.178
 154.81.181.2
 154.84.19.185
+155.103.71.34
 155.2.192.213
 156.225.25.222
 156.233.231.135
@@ -410,6 +412,7 @@
 38.76.161.95
 38.91.106.108
 38.97.254.24
+39.107.221.6
 43.129.162.44
 43.129.194.231
 43.132.115.221
@@ -473,6 +476,7 @@
 5.231.240.40
 5.231.63.11
 5.253.86.163
+51.79.146.254
 51.89.164.107
 52.128.242.74
 54.86.87.30
@@ -514,7 +518,6 @@
 8.213.149.29
 8.220.214.128
 80.47.3.184
-80.76.49.139
 82.114.182.29
 82.153.205.224
 82.157.157.54
