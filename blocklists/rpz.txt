@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2768
-; Updated: 2026-12-26T06:45:16Z
+; Entries: 2769
+; Updated: 2026-12-26T10:45:14Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1798267516 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1798281914 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -2640,6 +2640,8 @@ hyrqorvelanth.org CNAME .
 *.hyrqorvelanth.org CNAME .
 hyygu2.top CNAME .
 *.hyygu2.top CNAME .
+hzzdqc.com CNAME .
+*.hzzdqc.com CNAME .
 i.189190.cfd CNAME .
 *.i.189190.cfd CNAME .
 i.jiancai008.com CNAME .
