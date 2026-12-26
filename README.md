@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-26 20:30:17 (UTC)</th>
+        <th colspan=4>2026-12-26 20:45:16 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 35 | 1073 | 4203 | 43919 |
-| **:globe_with_meridians: Domains** | 22 | 700 | 3030 | 36894 |
+| **:link: URLs** | 40 | 1078 | 4208 | 43924 |
+| **:globe_with_meridians: Domains** | 27 | 705 | 3035 | 36899 |
 | **:triangular_flag_on_post: IPs** | 10 | 449 | 1253 | 9381 |
-| **:1234: SHA256** | 12 | 211 | 1162 | 4716 |
+| **:1234: SHA256** | 13 | 212 | 1163 | 4717 |
 | **:1234: MD5** | 1 | 60 | 259 | 2204 |
 
 </div>
@@ -234,11 +234,11 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#3** | [Malwarehunterr](https://x.com/Malwarehunterr) | 11 |
 | **#4** | [orlof_v](https://x.com/orlof_v) | 8 |
 | **#5** | [byrne_emmy12099](https://x.com/byrne_emmy12099) | 7 |
-| **#6** | [PhishStats](https://x.com/PhishStats) | 3 |
-| **#7** | [500mk500](https://x.com/500mk500) | 2 |
-| **#8** | [Fact_Finder03](https://x.com/Fact_Finder03) | 1 |
-| **#9** | [aby860](https://x.com/aby860) | 1 |
-| **#10** | [aml_crypto](https://x.com/aml_crypto) | 1 |
+| **#6** | [Sabi_SLTI](https://x.com/Sabi_SLTI) | 6 |
+| **#7** | [PhishStats](https://x.com/PhishStats) | 3 |
+| **#8** | [Tuxxin](https://x.com/Tuxxin) | 3 |
+| **#9** | [500mk500](https://x.com/500mk500) | 2 |
+| **#10** | [Scott_Helme](https://x.com/Scott_Helme) | 2 |
 <!-- TOP_REPORTERS_END -->
 
 </div>

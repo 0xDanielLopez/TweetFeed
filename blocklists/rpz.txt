@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2776
-; Updated: 2026-12-26T19:15:15Z
+; Entries: 2781
+; Updated: 2026-12-26T20:45:15Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1798312515 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1798317915 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -1908,6 +1908,8 @@ france-registre.com CNAME .
 *.france-registre.com CNAME .
 freeapzpshacks.com CNAME .
 *.freeapzpshacks.com CNAME .
+freeassange.tech CNAME .
+*.freeassange.tech CNAME .
 freebiebingo.com CNAME .
 *.freebiebingo.com CNAME .
 freenome.mountmykey.com CNAME .
@@ -2824,6 +2826,8 @@ jfrszvm.cfd CNAME .
 *.jfrszvm.cfd CNAME .
 jiancai008.com CNAME .
 *.jiancai008.com CNAME .
+jihiha.com CNAME .
+*.jihiha.com CNAME .
 jinankaitai.com CNAME .
 *.jinankaitai.com CNAME .
 jjcux-2a02-4780-c-85c7--1.run.pinggy-free.link CNAME .
@@ -3716,6 +3720,8 @@ northstarhealthe.com CNAME .
 *.northstarhealthe.com CNAME .
 note-access-nj2w.rob-c2d.workers.dev CNAME .
 *.note-access-nj2w.rob-c2d.workers.dev CNAME .
+notimundo.press CNAME .
+*.notimundo.press CNAME .
 nougatannex.live CNAME .
 *.nougatannex.live CNAME .
 nourishbeyondlife.info CNAME .
@@ -3986,6 +3992,8 @@ portal.paydayloans-lawtonok.com CNAME .
 *.portal.paydayloans-lawtonok.com CNAME .
 portal.xhtd816a.cc CNAME .
 *.portal.xhtd816a.cc CNAME .
+portalbillingonline.com CNAME .
+*.portalbillingonline.com CNAME .
 portalpasskey.com CNAME .
 *.portalpasskey.com CNAME .
 poslaivtw.com CNAME .
@@ -4350,6 +4358,8 @@ rqhheoe2iw5ppth3vjuk2glrdq0gptys.lambda-url.ap-northeast-3.on.aws CNAME .
 *.rqhheoe2iw5ppth3vjuk2glrdq0gptys.lambda-url.ap-northeast-3.on.aws CNAME .
 rs65zqkvi62fla3od5ajifrite0gmkgs.lambda-url.ap-northeast-3.on.aws CNAME .
 *.rs65zqkvi62fla3od5ajifrite0gmkgs.lambda-url.ap-northeast-3.on.aws CNAME .
+rt-english.com CNAME .
+*.rt-english.com CNAME .
 rtyfghb.cfd CNAME .
 *.rtyfghb.cfd CNAME .
 rustadmin.czh-productions.site CNAME .
