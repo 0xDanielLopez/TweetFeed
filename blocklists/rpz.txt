@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2770
-; Updated: 2026-12-26T16:00:17Z
+; Entries: 2771
+; Updated: 2026-12-26T18:15:17Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1798300817 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1798308917 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -5358,6 +5358,8 @@ wsymetals.com CNAME .
 *.wsymetals.com CNAME .
 wuvtl.com CNAME .
 *.wuvtl.com CNAME .
+wvvw-cliente.asesoriaenlinea-web.click CNAME .
+*.wvvw-cliente.asesoriaenlinea-web.click CNAME .
 ww.4551495684540239975514956845402399.djdhd.cn CNAME .
 *.ww.4551495684540239975514956845402399.djdhd.cn CNAME .
 ww2.hallmanlindsay.com CNAME .

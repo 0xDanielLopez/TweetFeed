@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-26 18:00:20 (UTC)</th>
+        <th colspan=4>2026-12-26 18:15:17 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 18 | 1056 | 4186 | 43902 |
-| **:globe_with_meridians: Domains** | 16 | 694 | 3024 | 36888 |
+| **:link: URLs** | 19 | 1057 | 4187 | 43903 |
+| **:globe_with_meridians: Domains** | 17 | 695 | 3025 | 36889 |
 | **:triangular_flag_on_post: IPs** | 5 | 444 | 1248 | 9376 |
-| **:1234: SHA256** | 8 | 207 | 1158 | 4712 |
+| **:1234: SHA256** | 9 | 208 | 1159 | 4713 |
 | **:1234: MD5** | 1 | 60 | 259 | 2204 |
 
 </div>
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 32 | 310 | 2122 | 31110 |
+| **#phishing** | 34 | 312 | 2124 | 31112 |
 | **#Kimsuky** | 0 | 2 | 56 | 13458 |
 | **#DPRK** | 0 | 0 | 9 | 11696 |
 | **#malware** | 31 | 178 | 1305 | 6288 |
@@ -231,14 +231,14 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | :--- | :---: | :---: |
 | **#1** | [masaomi346](https://x.com/masaomi346) | 31 |
 | **#2** | [byrne_emmy12099](https://x.com/byrne_emmy12099) | 7 |
-| **#3** | [smica83](https://x.com/smica83) | 3 |
-| **#4** | [500mk500](https://x.com/500mk500) | 2 |
-| **#5** | [PhishStats](https://x.com/PhishStats) | 1 |
+| **#3** | [PhishStats](https://x.com/PhishStats) | 3 |
+| **#4** | [smica83](https://x.com/smica83) | 3 |
+| **#5** | [500mk500](https://x.com/500mk500) | 2 |
 | **#6** | [Fact_Finder03](https://x.com/Fact_Finder03) | 1 |
 | **#7** | [aby860](https://x.com/aby860) | 1 |
-| **#8** | [skocherhan](https://x.com/skocherhan) | 1 |
-| **#9** | [Now_on_VT](https://x.com/Now_on_VT) | 1 |
-| **#10** | [-](https://x.com/-) | 0 |
+| **#8** | [aml_crypto](https://x.com/aml_crypto) | 1 |
+| **#9** | [skocherhan](https://x.com/skocherhan) | 1 |
+| **#10** | [Now_on_VT](https://x.com/Now_on_VT) | 1 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
