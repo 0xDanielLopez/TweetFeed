@@ -1,5 +1,5 @@
 {
-  "count": 6393,
+  "count": 6320,
   "dead_tweets": {
     "2124925176165056710": {
       "attempts": 2,
@@ -2261,20 +2261,6 @@
       "type": "ip",
       "value": "103.168.67.72"
     },
-    "103.179.143.219": {
-      "confidence": 0.7,
-      "date": "2026-11-26 10:57:06",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": "PolinRider",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "PolinRider campaign hides malware in force-pushed pull requests targeting open-source projects; file hashes and IP addresses published (StepSecurity).",
-      "threat_type": "malware",
-      "tweet_id": "2125906689559789867",
-      "type": "ip",
-      "value": "103.179.143.219"
-    },
     "103.183.115.177": {
       "confidence": 0.9,
       "date": "2026-12-12 23:40:53",
@@ -2493,20 +2479,6 @@
       "tweet_id": "2128861357973942448",
       "type": "ip",
       "value": "103.236.91.7"
-    },
-    "103.243.254.70": {
-      "confidence": 0.8,
-      "date": "2026-11-26 08:35:39",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam"
-      ],
-      "summary": "Japanese CEO fraud email received from IP 103.243.254.70 with a Reply-To address under a separate domain.",
-      "threat_type": "scam",
-      "tweet_id": "2125871090505265181",
-      "type": "ip",
-      "value": "103.243.254.70"
     },
     "103.244.243.155": {
       "confidence": 0.2,
@@ -3580,51 +3552,6 @@
       "tweet_id": "2134925000243298587",
       "type": "url",
       "value": "http://109.172.55.45"
-    },
-    "109.176.30.90": {
-      "confidence": 0.85,
-      "date": "2026-11-26 10:10:26",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "c2"
-      ],
-      "summary": "Fake Microsoft Teams phishing kit harvesting OTPs and passwords with keylogging and webcam/mic capture; one IP previously linked to MonsterV2 C2.",
-      "threat_type": "phishing",
-      "tweet_id": "2125894945810567215",
-      "type": "ip",
-      "value": "109.176.30.90"
-    },
-    "109.176.30.90:8080": {
-      "confidence": 0.85,
-      "date": "2026-11-26 10:10:26",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "c2"
-      ],
-      "summary": "Fake Microsoft Teams phishing kit harvesting OTPs and passwords with keylogging and webcam/mic capture; one IP previously linked to MonsterV2 C2.",
-      "threat_type": "phishing",
-      "tweet_id": "2125894945810567215",
-      "type": "url",
-      "value": "http://109.176.30.90:8080"
-    },
-    "109.176.30.90:8082": {
-      "confidence": 0.85,
-      "date": "2026-11-26 10:10:26",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "c2"
-      ],
-      "summary": "Fake Microsoft Teams phishing kit harvesting OTPs and passwords with keylogging and webcam/mic capture; one IP previously linked to MonsterV2 C2.",
-      "threat_type": "phishing",
-      "tweet_id": "2125894945810567215",
-      "type": "url",
-      "value": "http://109.176.30.90:8082"
     },
     "109.177.239.10": {
       "confidence": 0.85,
@@ -6530,22 +6457,6 @@
       "tweet_id": "2131257184675827740",
       "type": "url",
       "value": "http://143.92.52.68:9090"
-    },
-    "144.124.227.186": {
-      "confidence": 0.85,
-      "date": "2026-11-26 11:52:47",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": "HijackLoader",
-      "suggested_tags": [
-        "hijackloader",
-        "c2",
-        "malware"
-      ],
-      "summary": "Signed HijackLoader samples added to CertGraveyard; fake PrusaSlicer/Affinity installers deliver a backdoor. C2 domain and IPs listed.",
-      "threat_type": "c2",
-      "tweet_id": "2125920699428532467",
-      "type": "url",
-      "value": "http://144.124.227.186"
     },
     "144.172.103.226": {
       "confidence": 0.65,
@@ -9760,20 +9671,6 @@
       "type": "url",
       "value": "http://166.88.100.226"
     },
-    "166.88.134.75": {
-      "confidence": 0.7,
-      "date": "2026-11-26 10:57:06",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": "PolinRider",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "PolinRider campaign hides malware in force-pushed pull requests targeting open-source projects; file hashes and IP addresses published (StepSecurity).",
-      "threat_type": "malware",
-      "tweet_id": "2125906689559789867",
-      "type": "ip",
-      "value": "166.88.134.75"
-    },
     "166.88.26.8": {
       "confidence": 0.6,
       "date": "2026-12-17 22:27:04",
@@ -10428,20 +10325,6 @@
       "tweet_id": "2132633422812106992",
       "type": "sha256",
       "value": "1710288e724fb86719aad4cb9ff17c844151e20bc5acc3c73ad24aa42e530478"
-    },
-    "172.236.135.238": {
-      "confidence": 0.5,
-      "date": "2026-11-26 10:31:20",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "C2 panel infrastructure: two IP addresses and a DuckDNS hostname shared by researchers.",
-      "threat_type": "c2",
-      "tweet_id": "2125900203366699349",
-      "type": "ip",
-      "value": "172.236.135.238"
     },
     "172.236.135.238/login": {
       "confidence": 0.75,
@@ -11476,62 +11359,6 @@
       "tweet_id": "2135888571135361157",
       "type": "ip",
       "value": "185.136.15.59"
-    },
-    "185.165.169.121": {
-      "confidence": 0.9,
-      "date": "2026-11-26 09:12:11",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "AOL phishing page harvesting credentials and MFA/OTP codes with fingerprinting and fake wrong-password prompts; also reachable directly by IP.",
-      "threat_type": "phishing",
-      "tweet_id": "2125880282985410923",
-      "type": "ip",
-      "value": "185.165.169.121"
-    },
-    "185.165.169.121/?pass=1": {
-      "confidence": 0.9,
-      "date": "2026-11-26 09:12:11",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "AOL phishing page harvesting credentials and MFA/OTP codes with fingerprinting and fake wrong-password prompts; also reachable directly by IP.",
-      "threat_type": "phishing",
-      "tweet_id": "2125880282985410923",
-      "type": "url",
-      "value": "http://185.165.169.121/?pass=1"
-    },
-    "185.165.169.121:443/?pass=1": {
-      "confidence": 0.9,
-      "date": "2026-11-26 09:12:11",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "AOL phishing page harvesting credentials and MFA/OTP codes with fingerprinting and fake wrong-password prompts; also reachable directly by IP.",
-      "threat_type": "phishing",
-      "tweet_id": "2125880282985410923",
-      "type": "url",
-      "value": "http://185.165.169.121:443/?pass=1"
-    },
-    "185.165.169.121:8080/?pass=1": {
-      "confidence": 0.9,
-      "date": "2026-11-26 09:12:11",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "AOL phishing page harvesting credentials and MFA/OTP codes with fingerprinting and fake wrong-password prompts; also reachable directly by IP.",
-      "threat_type": "phishing",
-      "tweet_id": "2125880282985410923",
-      "type": "url",
-      "value": "http://185.165.169.121:8080/?pass=1"
     },
     "185.165.171.156": {
       "confidence": 0.75,
@@ -13139,20 +12966,6 @@
       "type": "url",
       "value": "http://193.32.204.47:8700/login"
     },
-    "193.34.145.201": {
-      "confidence": 0.9,
-      "date": "2026-11-26 08:00:50",
-      "enriched_at": "2026-12-20T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Bank of America phishing page on a compromised German domain hosted on a Contabo IP.",
-      "threat_type": "phishing",
-      "tweet_id": "2125862330663661698",
-      "type": "ip",
-      "value": "193.34.145.201"
-    },
     "193.36.84.21": {
       "confidence": 0.8,
       "date": "2026-12-22 10:19:54",
@@ -13179,20 +12992,6 @@
       "tweet_id": "2055709900723081396",
       "type": "ip",
       "value": "194.147.35.34"
-    },
-    "194.165.16.55": {
-      "confidence": 0.4,
-      "date": "2026-11-26 11:53:18",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious JavaScript file 'pdf-ref-045.js' submitted to MalwareBazaar from Hungary, associated with IP 194.165.16.55.",
-      "threat_type": "malware",
-      "tweet_id": "2125920830542520635",
-      "type": "url",
-      "value": "http://194.165.16.55"
     },
     "194.187.165.43": {
       "confidence": 0.85,
@@ -16461,20 +16260,6 @@
       "type": "url",
       "value": "http://23.26.23.92"
     },
-    "23.27.13.72": {
-      "confidence": 0.7,
-      "date": "2026-11-26 10:57:06",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": "PolinRider",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "PolinRider campaign hides malware in force-pushed pull requests targeting open-source projects; file hashes and IP addresses published (StepSecurity).",
-      "threat_type": "malware",
-      "tweet_id": "2125906689559789867",
-      "type": "ip",
-      "value": "23.27.13.72"
-    },
     "23.27.201.85": {
       "confidence": 0.5,
       "date": "2026-11-30 15:51:54",
@@ -17455,20 +17240,6 @@
       "type": "sha256",
       "value": "2b0c003d82630704ab911d0677e10807986f77b9ee3a8e87839f28c42459d022"
     },
-    "2b54da0c9fd123b94aa8ad862d3bb666a004c9426c3a415ecc663b47b1fbc517": {
-      "confidence": 0.4,
-      "date": "2026-11-26 11:53:18",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious JavaScript file 'pdf-ref-045.js' submitted to MalwareBazaar from Hungary, associated with IP 194.165.16.55.",
-      "threat_type": "malware",
-      "tweet_id": "2125920830542520635",
-      "type": "sha256",
-      "value": "2b54da0c9fd123b94aa8ad862d3bb666a004c9426c3a415ecc663b47b1fbc517"
-    },
     "2b7ad55da42fda2e69749c0cf7f7b77e42ab8deb10c048e0417b3f75826b307c": {
       "confidence": 0.75,
       "date": "2026-12-16 10:19:51",
@@ -18044,36 +17815,6 @@
       "type": "sha256",
       "value": "30f2587b89337ca4051bf718317a664cf2cfd28228c1d035152915b2e4f9ec84"
     },
-    "31.172.87.124": {
-      "confidence": 0.85,
-      "date": "2026-11-26 10:10:26",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "c2"
-      ],
-      "summary": "Fake Microsoft Teams phishing kit harvesting OTPs and passwords with keylogging and webcam/mic capture; one IP previously linked to MonsterV2 C2.",
-      "threat_type": "phishing",
-      "tweet_id": "2125894945810567215",
-      "type": "ip",
-      "value": "31.172.87.124"
-    },
-    "31.172.87.124:8080": {
-      "confidence": 0.85,
-      "date": "2026-11-26 10:10:26",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "c2"
-      ],
-      "summary": "Fake Microsoft Teams phishing kit harvesting OTPs and passwords with keylogging and webcam/mic capture; one IP previously linked to MonsterV2 C2.",
-      "threat_type": "phishing",
-      "tweet_id": "2125894945810567215",
-      "type": "url",
-      "value": "http://31.172.87.124:8080"
-    },
     "31.220.5.207": {
       "confidence": 0.6,
       "date": "2026-12-21 11:57:55",
@@ -18240,36 +17981,6 @@
       "tweet_id": "2127430426952089859",
       "type": "url",
       "value": "http://31.57.24.204"
-    },
-    "31.57.35.53": {
-      "confidence": 0.85,
-      "date": "2026-11-26 10:10:26",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "c2"
-      ],
-      "summary": "Fake Microsoft Teams phishing kit harvesting OTPs and passwords with keylogging and webcam/mic capture; one IP previously linked to MonsterV2 C2.",
-      "threat_type": "phishing",
-      "tweet_id": "2125894945810567215",
-      "type": "ip",
-      "value": "31.57.35.53"
-    },
-    "31.57.35.53:8082": {
-      "confidence": 0.85,
-      "date": "2026-11-26 10:10:26",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "c2"
-      ],
-      "summary": "Fake Microsoft Teams phishing kit harvesting OTPs and passwords with keylogging and webcam/mic capture; one IP previously linked to MonsterV2 C2.",
-      "threat_type": "phishing",
-      "tweet_id": "2125894945810567215",
-      "type": "url",
-      "value": "http://31.57.35.53:8082"
     },
     "31.58.216.211": {
       "confidence": 0.6,
@@ -20487,20 +20198,6 @@
       "type": "sha256",
       "value": "3ad6d566eab7a29f2c968e6068b1780f00e9f49c50bd8d4463a68f1f3bba30d2"
     },
-    "3ae470cabb9412bf5f0e64e1f71b458e14eb10b19070845597d5b8230b27d552": {
-      "confidence": 0.7,
-      "date": "2026-11-26 10:57:06",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": "PolinRider",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "PolinRider campaign hides malware in force-pushed pull requests targeting open-source projects; file hashes and IP addresses published (StepSecurity).",
-      "threat_type": "malware",
-      "tweet_id": "2125906689559789867",
-      "type": "sha256",
-      "value": "3ae470cabb9412bf5f0e64e1f71b458e14eb10b19070845597d5b8230b27d552"
-    },
     "3aeb3047cc9a64909a5e022db87b4e64747a80fbf5809fd5c18026ccc12f96e4": {
       "confidence": 0.6,
       "date": "2026-12-14 20:57:07",
@@ -21094,20 +20791,6 @@
       "type": "sha256",
       "value": "40dd141c262e3b700a1b2f5b06899c07f694ac3a65e089bacf7f1972fb3a04f0"
     },
-    "41a69ba3946396d2d1c15f2e43be705f0793e8773dee0f3dda89a541d31c00d9": {
-      "confidence": 0.7,
-      "date": "2026-11-26 10:57:06",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": "PolinRider",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "PolinRider campaign hides malware in force-pushed pull requests targeting open-source projects; file hashes and IP addresses published (StepSecurity).",
-      "threat_type": "malware",
-      "tweet_id": "2125906689559789867",
-      "type": "sha256",
-      "value": "41a69ba3946396d2d1c15f2e43be705f0793e8773dee0f3dda89a541d31c00d9"
-    },
     "42.98.227.153": {
       "confidence": 0.65,
       "date": "2026-11-26 20:19:53",
@@ -21345,6 +21028,21 @@
       "tweet_id": "2135310848981626906",
       "type": "ip",
       "value": "43.132.198.185"
+    },
+    "43.132.212.50": {
+      "confidence": 0.7,
+      "date": "2026-12-17 00:58:11",
+      "enriched_at": "2026-12-26T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Malware chain delivered via TaxReceipt image file that loads a DLL and executable; C2 communicates with 43.132.212.50 on port 443.",
+      "threat_type": "c2",
+      "tweet_id": "2133366109210640494",
+      "type": "ip",
+      "value": "43.132.212.50"
     },
     "43.132.212.50:443": {
       "confidence": 0.6,
@@ -23756,20 +23454,6 @@
       "type": "sha256",
       "value": "469a98252015393fcce7927eb3355d3ddd566b95a7d97fd46702b6e63605fe4e"
     },
-    "46a162b41cfa4337d197466067c3ee5a024e232200a3f87d35542a9b625edd59": {
-      "confidence": 0.5,
-      "date": "2026-11-26 10:16:13",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious LNK file seen from Ukraine on MalwareBazaar, contacting yvettesmallpetcare.com hosted on secureserver.net infrastructure.",
-      "threat_type": "malware",
-      "tweet_id": "2125896398717485071",
-      "type": "sha256",
-      "value": "46a162b41cfa4337d197466067c3ee5a024e232200a3f87d35542a9b625edd59"
-    },
     "46fda38553d6c73f17a95a9d494ad1a42c4576d03dde815dba30948903000184": {
       "confidence": 0.85,
       "date": "2026-12-21 16:27:34",
@@ -24625,20 +24309,6 @@
       "type": "sha256",
       "value": "4ff61216b1b59efedfa42ee2487a87fce72168c31a7474c6d6cb1b3191bd26de"
     },
-    "4j3hynfuxwmbxwc7oaama34o4bj7h6p37pzljbpu4gn7hjbkes42lsyd.onion": {
-      "confidence": 0.85,
-      "date": "2026-11-26 08:41:51",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": "Puppeteer",
-      "suggested_tags": [
-        "ransomware"
-      ],
-      "summary": "New ransomware group 'Puppeteer' added to leak-site tracking, with its onion address listed.",
-      "threat_type": "ransomware",
-      "tweet_id": "2125872651381948704",
-      "type": "domain",
-      "value": "4j3hynfuxwmbxwc7oaama34o4bj7h6p37pzljbpu4gn7hjbkes42lsyd.onion"
-    },
     "4okx.cn": {
       "confidence": 0.75,
       "date": "2026-12-04 17:00:00",
@@ -24793,6 +24463,20 @@
       "tweet_id": "2136057947230712306",
       "type": "url",
       "value": "http://5.199.164.76:8787/login"
+    },
+    "5.206.227.114": {
+      "confidence": 0.6,
+      "date": "2026-12-26 06:35:48",
+      "enriched_at": "2026-12-26T12:40:04Z",
+      "family": "HubOrgL",
+      "suggested_tags": [
+        "c2"
+      ],
+      "summary": "C2 panel hosted on an IP address, tagged as HubOrgL and reported to abuse.ch.",
+      "threat_type": "c2",
+      "tweet_id": "2136712566013603913",
+      "type": "ip",
+      "value": "5.206.227.114"
     },
     "5.230.74.211": {
       "confidence": 0.8,
@@ -25371,6 +25055,22 @@
       "tweet_id": "2129150538088337415",
       "type": "sha256",
       "value": "531573813d28eb8dcf0c34c08ec6a971ed6084df85aeed4692dff044faea6c2f"
+    },
+    "5334b9eb40c38e23d17e047ed0ebb2cb5c435c41ce3208146be40def425e460c": {
+      "confidence": 0.8,
+      "date": "2026-12-26 10:31:45",
+      "enriched_at": "2026-12-26T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "malware",
+        "phishing"
+      ],
+      "summary": "Android malware disguised as a VISA app, distributed via a phishing site at hzzdqc.com; a related file hash was shared via VirusTotal.",
+      "threat_type": "malware",
+      "tweet_id": "2136771943533875518",
+      "type": "sha256",
+      "value": "5334b9eb40c38e23d17e047ed0ebb2cb5c435c41ce3208146be40def425e460c"
     },
     "54.205.245.175": {
       "confidence": 0.6,
@@ -27508,6 +27208,18 @@
       "type": "url",
       "value": "http://64.89.163.223:443"
     },
+    "643.cc": {
+      "confidence": 0.3,
+      "date": "2026-12-26 01:26:17",
+      "enriched_at": "2026-12-26T12:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Researcher uses domain 643.cc as a pivot point to link roughly 19,972 related domains in a public trails repository commit.",
+      "threat_type": "other",
+      "tweet_id": "2136634672033538168",
+      "type": "domain",
+      "value": "643.cc"
+    },
     "6437fc6a8255b8070955a6a805046dbf0a635bbb148836c6a025088ffd9779ac": {
       "confidence": 0.35,
       "date": "2026-12-05 22:30:12",
@@ -27596,18 +27308,6 @@
       "tweet_id": "2135111818792030569",
       "type": "sha256",
       "value": "649e2201786cf4870ea69f25cff1db7bdc27eb29aebe375a0d9d9da0c36e2bca"
-    },
-    "649e90086a269053ea4e1295efcf865d": {
-      "confidence": 0.2,
-      "date": "2026-11-26 07:32:33",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Bare IOC list of MD5 hashes with a VirusTotal collection and graph link; no threat context given.",
-      "threat_type": "other",
-      "tweet_id": "2125855211801674182",
-      "type": "md5",
-      "value": "649e90086a269053ea4e1295efcf865d"
     },
     "64def55831c5fbfee1a2e72f2ff02766606329a073f2a5b532b5f847b48450ac": {
       "confidence": 0.8,
@@ -29340,21 +29040,6 @@
       "type": "url",
       "value": "http://70.185.124.57/login"
     },
-    "70.34.211.171": {
-      "confidence": 0.5,
-      "date": "2026-11-26 11:43:53",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "Zip package sample from Bangladesh on MalwareBazaar with C2 at 70.34.211.171 on TCP ports 3333 and 3334.",
-      "threat_type": "c2",
-      "tweet_id": "2125918460135854315",
-      "type": "url",
-      "value": "http://70.34.211.171"
-    },
     "703d10615279a8ce1d7a1f15fd00f871eaa95bc7c0bb05d3e945ddf48a01a58e": {
       "confidence": 0.9,
       "date": "2026-12-19 10:11:34",
@@ -29627,20 +29312,6 @@
       "tweet_id": "2134936069036494900",
       "type": "url",
       "value": "http://72.167.150.114:9000"
-    },
-    "72.167.226.9": {
-      "confidence": 0.5,
-      "date": "2026-11-26 10:16:13",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious LNK file seen from Ukraine on MalwareBazaar, contacting yvettesmallpetcare.com hosted on secureserver.net infrastructure.",
-      "threat_type": "malware",
-      "tweet_id": "2125896398717485071",
-      "type": "ip",
-      "value": "72.167.226.9"
     },
     "72.18.83.170": {
       "confidence": 0.5,
@@ -30620,20 +30291,6 @@
       "type": "ip",
       "value": "79.110.49.207"
     },
-    "79.142.77.192": {
-      "confidence": 0.85,
-      "date": "2026-11-26 08:30:08",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": "N0n",
-      "suggested_tags": [
-        "ransomware"
-      ],
-      "summary": "N0n ransomware defaces victim remote login with its ransom note; IP 79.142.77.192 seeds torrent data leaks of victims.",
-      "threat_type": "ransomware",
-      "tweet_id": "2125869703948112201",
-      "type": "ip",
-      "value": "79.142.77.192"
-    },
     "7900ed6785df91c8b644bfda2a36114de15f58ab5b928ce880e6cf7397c093c3": {
       "confidence": 0.85,
       "date": "2026-12-05 09:47:00",
@@ -30956,18 +30613,6 @@
       "tweet_id": "2133461640331063705",
       "type": "md5",
       "value": "7c3212d86245910280414c14eebfcc40"
-    },
-    "7c8c6e49cd4b4c7e224814360b5b202a": {
-      "confidence": 0.2,
-      "date": "2026-11-26 07:32:33",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Bare IOC list of MD5 hashes with a VirusTotal collection and graph link; no threat context given.",
-      "threat_type": "other",
-      "tweet_id": "2125855211801674182",
-      "type": "md5",
-      "value": "7c8c6e49cd4b4c7e224814360b5b202a"
     },
     "7c8d61172f1fdad865a01e75c27e7acef146bd915e46bf42420f20179bb721b0": {
       "confidence": 0.3,
@@ -32204,111 +31849,6 @@
       "type": "sha256",
       "value": "83f948f8518671302cea19d345300c5c37ab272ba699eaa5d41318765cde491a"
     },
-    "84.200.128.122": {
-      "confidence": 0.85,
-      "date": "2026-11-26 10:10:26",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "c2"
-      ],
-      "summary": "Fake Microsoft Teams phishing kit harvesting OTPs and passwords with keylogging and webcam/mic capture; one IP previously linked to MonsterV2 C2.",
-      "threat_type": "phishing",
-      "tweet_id": "2125894945810567215",
-      "type": "ip",
-      "value": "84.200.128.122"
-    },
-    "84.200.128.122:8080": {
-      "confidence": 0.85,
-      "date": "2026-11-26 10:10:26",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "c2"
-      ],
-      "summary": "Fake Microsoft Teams phishing kit harvesting OTPs and passwords with keylogging and webcam/mic capture; one IP previously linked to MonsterV2 C2.",
-      "threat_type": "phishing",
-      "tweet_id": "2125894945810567215",
-      "type": "url",
-      "value": "http://84.200.128.122:8080"
-    },
-    "84.200.128.122:8082": {
-      "confidence": 0.85,
-      "date": "2026-11-26 10:10:26",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "c2"
-      ],
-      "summary": "Fake Microsoft Teams phishing kit harvesting OTPs and passwords with keylogging and webcam/mic capture; one IP previously linked to MonsterV2 C2.",
-      "threat_type": "phishing",
-      "tweet_id": "2125894945810567215",
-      "type": "url",
-      "value": "http://84.200.128.122:8082"
-    },
-    "84.200.128.122:8083": {
-      "confidence": 0.85,
-      "date": "2026-11-26 10:10:26",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "c2"
-      ],
-      "summary": "Fake Microsoft Teams phishing kit harvesting OTPs and passwords with keylogging and webcam/mic capture; one IP previously linked to MonsterV2 C2.",
-      "threat_type": "phishing",
-      "tweet_id": "2125894945810567215",
-      "type": "url",
-      "value": "http://84.200.128.122:8083"
-    },
-    "84.200.128.122:8085": {
-      "confidence": 0.85,
-      "date": "2026-11-26 10:10:26",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "c2"
-      ],
-      "summary": "Fake Microsoft Teams phishing kit harvesting OTPs and passwords with keylogging and webcam/mic capture; one IP previously linked to MonsterV2 C2.",
-      "threat_type": "phishing",
-      "tweet_id": "2125894945810567215",
-      "type": "url",
-      "value": "http://84.200.128.122:8085"
-    },
-    "84.200.17.240": {
-      "confidence": 0.85,
-      "date": "2026-11-26 10:10:26",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "c2"
-      ],
-      "summary": "Fake Microsoft Teams phishing kit harvesting OTPs and passwords with keylogging and webcam/mic capture; one IP previously linked to MonsterV2 C2.",
-      "threat_type": "phishing",
-      "tweet_id": "2125894945810567215",
-      "type": "url",
-      "value": "http://84.200.17.240"
-    },
-    "84.200.17.240:8089": {
-      "confidence": 0.85,
-      "date": "2026-11-26 10:10:26",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "c2"
-      ],
-      "summary": "Fake Microsoft Teams phishing kit harvesting OTPs and passwords with keylogging and webcam/mic capture; one IP previously linked to MonsterV2 C2.",
-      "threat_type": "phishing",
-      "tweet_id": "2125894945810567215",
-      "type": "url",
-      "value": "http://84.200.17.240:8089"
-    },
     "84.200.193.196": {
       "confidence": 0.8,
       "date": "2026-12-25 11:42:56",
@@ -32752,22 +32292,6 @@
       "type": "url",
       "value": "http://85.239.144.120:8443"
     },
-    "85.239.149.174": {
-      "confidence": 0.85,
-      "date": "2026-11-26 11:52:47",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": "HijackLoader",
-      "suggested_tags": [
-        "hijackloader",
-        "c2",
-        "malware"
-      ],
-      "summary": "Signed HijackLoader samples added to CertGraveyard; fake PrusaSlicer/Affinity installers deliver a backdoor. C2 domain and IPs listed.",
-      "threat_type": "c2",
-      "tweet_id": "2125920699428532467",
-      "type": "url",
-      "value": "http://85.239.149.174"
-    },
     "8519988df02758e214e9cfe2836ff857caf346d513b0f3ab34339c74b6f27a1e": {
       "confidence": 0.6,
       "date": "2026-12-10 22:07:59",
@@ -33136,20 +32660,6 @@
       "tweet_id": "2129848684133101663",
       "type": "ip",
       "value": "88.198.34.212"
-    },
-    "88.198.96.92": {
-      "confidence": 0.5,
-      "date": "2026-11-26 10:31:20",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "C2 panel infrastructure: two IP addresses and a DuckDNS hostname shared by researchers.",
-      "threat_type": "c2",
-      "tweet_id": "2125900203366699349",
-      "type": "ip",
-      "value": "88.198.96.92"
     },
     "88.216.62.159": {
       "confidence": 0.6,
@@ -33864,18 +33374,6 @@
       "tweet_id": "2130629407962218726",
       "type": "sha256",
       "value": "8d8175e122afcfbc307dcbb66e7a66b9dff3a8cfda58f7a13b943b6afe5d0db5"
-    },
-    "8d9a0eecb40c1b857918aaa63fd05278": {
-      "confidence": 0.2,
-      "date": "2026-11-26 07:32:33",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Bare IOC list of MD5 hashes with a VirusTotal collection and graph link; no threat context given.",
-      "threat_type": "other",
-      "tweet_id": "2125855211801674182",
-      "type": "md5",
-      "value": "8d9a0eecb40c1b857918aaa63fd05278"
     },
     "8da0c5445a70d832f82b7d4cc72fb4c76c24e2b3e64d913e1540856fe8baa7e2": {
       "confidence": 0.85,
@@ -34687,21 +34185,6 @@
       "type": "ip",
       "value": "92.38.178.53"
     },
-    "926eaa3176b9403cf16a7038cb7de7cee62419c0945bbd92ac4451d6f79e967f": {
-      "confidence": 0.55,
-      "date": "2026-11-26 10:34:53",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "'implant.exe' sample from Finland using a Cloudflare Workers domain as C2 redirector, apparently undetected by AV.",
-      "threat_type": "c2",
-      "tweet_id": "2125901095536865783",
-      "type": "sha256",
-      "value": "926eaa3176b9403cf16a7038cb7de7cee62419c0945bbd92ac4451d6f79e967f"
-    },
     "9271398b9c751c39470ec5a40af58d97962ddd1b73a1342ffc4ae4a8cfe46251": {
       "confidence": 0.8,
       "date": "2026-12-09 02:12:51",
@@ -34944,22 +34427,6 @@
       "tweet_id": "2130090176802144462",
       "type": "ip",
       "value": "93.127.192.236"
-    },
-    "93.152.220.219": {
-      "confidence": 0.9,
-      "date": "2026-11-26 11:52:47",
-      "enriched_at": "2026-12-05T18:40:04Z",
-      "family": "HijackLoader",
-      "suggested_tags": [
-        "hijackloader",
-        "malware",
-        "c2"
-      ],
-      "summary": "Signed HijackLoader samples spread via fake PrusaSlicer/Affinity/GitHub Desktop installers; 93.152.220.219 listed among the C2 servers.",
-      "threat_type": "malware",
-      "tweet_id": "2125920699428532467",
-      "type": "url",
-      "value": "http://93.152.220.219"
     },
     "93.152.221.199": {
       "confidence": 0.7,
@@ -35281,34 +34748,6 @@
       "tweet_id": "2130707387439013977",
       "type": "url",
       "value": "http://95.133.161.154:7443"
-    },
-    "95.135.181.151": {
-      "confidence": 0.6,
-      "date": "2026-11-26 10:57:06",
-      "enriched_at": "2026-12-09T18:40:05Z",
-      "family": "PolinRider",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "PolinRider campaign hidden in force-pushed pull requests targeting open-source projects on GitHub, reported by StepSecurity, with associated IPs.",
-      "threat_type": "malware",
-      "tweet_id": "2125906689559789867",
-      "type": "ip",
-      "value": "95.135.181.151"
-    },
-    "95.135.181.84": {
-      "confidence": 0.7,
-      "date": "2026-11-26 10:57:06",
-      "enriched_at": "2026-12-23T00:40:04Z",
-      "family": "PolinRider",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "PolinRider hidden in force-pushed pull requests targeting open-source projects; IOC list includes IP 95.135.181.84.",
-      "threat_type": "malware",
-      "tweet_id": "2125906689559789867",
-      "type": "ip",
-      "value": "95.135.181.84"
     },
     "95.137.189.219": {
       "confidence": 0.8,
@@ -40195,34 +39634,6 @@
       "type": "url",
       "value": "https://americanemchude.bjjbsd.com/2ymmlo/hepe"
     },
-    "americanemthulotr.cqhhxx.com": {
-      "confidence": 0.85,
-      "date": "2026-11-26 10:21:29",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site impersonating American Express (Amex), reported by a Japanese researcher.",
-      "threat_type": "phishing",
-      "tweet_id": "2125897725938127296",
-      "type": "domain",
-      "value": "americanemthulotr.cqhhxx.com"
-    },
-    "americanemthulotr.cqhhxx.com/2ymmlo/hepe": {
-      "confidence": 0.85,
-      "date": "2026-11-26 10:21:29",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site impersonating American Express (Amex), reported by a Japanese researcher.",
-      "threat_type": "phishing",
-      "tweet_id": "2125897725938127296",
-      "type": "url",
-      "value": "https://americanemthulotr.cqhhxx.com/2ymmlo/hepe"
-    },
     "americanvans.com.br": {
       "confidence": 0.8,
       "date": "2026-12-21 08:10:19",
@@ -41325,76 +40736,6 @@
       "tweet_id": "2135049040626667610",
       "type": "domain",
       "value": "app.qoamxa.cam"
-    },
-    "app.smartsheet.com/b/form/01a1e9f50e447061832cc74018f0f403": {
-      "confidence": 0.9,
-      "date": "2026-11-26 08:34:32",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Sedgwick claims-themed phishing abusing Smartsheet forms, device-code phishing on workers.dev domains, a phishing page and a redirector.",
-      "threat_type": "phishing",
-      "tweet_id": "2125870808669299156",
-      "type": "url",
-      "value": "http://app.smartsheet.com/b/form/01a1e9f50e447061832cc74018f0f403"
-    },
-    "app.smartsheet.com/b/form/01a208bbc01b77328b9e0162ff4d46ee": {
-      "confidence": 0.9,
-      "date": "2026-11-26 08:34:32",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Sedgwick claims-themed phishing abusing Smartsheet forms, device-code phishing on workers.dev domains, a phishing page and a redirector.",
-      "threat_type": "phishing",
-      "tweet_id": "2125870808669299156",
-      "type": "url",
-      "value": "http://app.smartsheet.com/b/form/01a208bbc01b77328b9e0162ff4d46ee"
-    },
-    "app.smartsheet.com/b/form/01a2096941a87869a8ee70bb734f4d08": {
-      "confidence": 0.9,
-      "date": "2026-11-26 08:34:32",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Sedgwick claims-themed phishing abusing Smartsheet forms, device-code phishing on workers.dev domains, a phishing page and a redirector.",
-      "threat_type": "phishing",
-      "tweet_id": "2125870808669299156",
-      "type": "url",
-      "value": "http://app.smartsheet.com/b/form/01a2096941a87869a8ee70bb734f4d08"
-    },
-    "app.smartsheet.com/b/form/01a20a8e9bdb7825875406090a94d95a": {
-      "confidence": 0.9,
-      "date": "2026-11-26 08:34:32",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Sedgwick claims-themed phishing abusing Smartsheet forms, device-code phishing on workers.dev domains, a phishing page and a redirector.",
-      "threat_type": "phishing",
-      "tweet_id": "2125870808669299156",
-      "type": "url",
-      "value": "http://app.smartsheet.com/b/form/01a20a8e9bdb7825875406090a94d95a"
-    },
-    "app.smartsheet.com/b/form/01a20abaf744758d8069e4720a8167ca": {
-      "confidence": 0.9,
-      "date": "2026-11-26 08:34:32",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Sedgwick claims-themed phishing abusing Smartsheet forms, device-code phishing on workers.dev domains, a phishing page and a redirector.",
-      "threat_type": "phishing",
-      "tweet_id": "2125870808669299156",
-      "type": "url",
-      "value": "http://app.smartsheet.com/b/form/01a20abaf744758d8069e4720a8167ca"
     },
     "app.wap-bianance.cn": {
       "confidence": 0.95,
@@ -43241,20 +42582,6 @@
       "type": "domain",
       "value": "b.cmnm.cc"
     },
-    "b02a81974810532fff8f76903e09b20431857bfaff00f2473421f4a4fb8162b5": {
-      "confidence": 0.7,
-      "date": "2026-11-26 10:57:06",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": "PolinRider",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "PolinRider campaign hides malware in force-pushed pull requests targeting open-source projects; file hashes and IP addresses published (StepSecurity).",
-      "threat_type": "malware",
-      "tweet_id": "2125906689559789867",
-      "type": "sha256",
-      "value": "b02a81974810532fff8f76903e09b20431857bfaff00f2473421f4a4fb8162b5"
-    },
     "b0396c1e8a88004c678b603a92d4bf85d44c04a2f7d381f14fedcd2f5ce428f0": {
       "confidence": 0.7,
       "date": "2026-11-26 18:12:18",
@@ -44945,36 +44272,6 @@
       "tweet_id": "2132972155734258145",
       "type": "domain",
       "value": "bigbullmarketing.com"
-    },
-    "biglobe.myartsonline.com": {
-      "confidence": 0.65,
-      "date": "2026-11-26 09:00:36",
-      "enriched_at": "2026-12-19T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "apt",
-        "kimsuky"
-      ],
-      "summary": "Korean-language malicious LNK lure with a decoy HTML page and a payload URL on biglobe.myartsonline.com, attributed to APT activity (Kimsuky infrastructure).",
-      "threat_type": "malware",
-      "tweet_id": "2125877368615207097",
-      "type": "domain",
-      "value": "biglobe.myartsonline.com"
-    },
-    "biglobe.myartsonline.com/setting.php": {
-      "confidence": 0.55,
-      "date": "2026-11-26 09:00:36",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "apt",
-        "malware"
-      ],
-      "summary": "Korean-language LNK lure (fund source statement) with decoy HTML, fetching from a setting.php URL; tagged as APT activity.",
-      "threat_type": "malware",
-      "tweet_id": "2125877368615207097",
-      "type": "url",
-      "value": "http://biglobe.myartsonline.com/setting.php"
     },
     "biglots.mail-verify-center.com": {
       "confidence": 0.85,
@@ -47628,23 +46925,6 @@
       "tweet_id": "2127533529709871577",
       "type": "domain",
       "value": "cabinet-substitute-moves-ringtones.trycloudflare.com"
-    },
-    "calcal.ru": {
-      "confidence": 0.85,
-      "date": "2026-11-26 11:42:58",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": "Enterotoxin",
-      "suggested_tags": [
-        "malware",
-        "stealer",
-        "infostealer",
-        "rat"
-      ],
-      "summary": "Malicious npm package clamp4js in the Enterotoxin campaign; install-time loader fetches a Windows stealer that exfiltrates credentials via Telegram and installs a RAT.",
-      "threat_type": "malware",
-      "tweet_id": "2125918231558795463",
-      "type": "domain",
-      "value": "calcal.ru"
     },
     "call-in.co": {
       "confidence": 0.8,
@@ -54133,48 +53413,6 @@
       "type": "domain",
       "value": "docusignappadmin.help"
     },
-    "docviewerportal.com": {
-      "confidence": 0.9,
-      "date": "2026-11-26 09:12:11",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "AOL phishing page harvesting credentials and MFA/OTP codes with fingerprinting and fake wrong-password prompts; also reachable directly by IP.",
-      "threat_type": "phishing",
-      "tweet_id": "2125880282985410923",
-      "type": "domain",
-      "value": "docviewerportal.com"
-    },
-    "docviewerportal.com/?pass=1": {
-      "confidence": 0.9,
-      "date": "2026-11-26 09:12:11",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "AOL phishing page harvesting credentials and MFA/OTP codes with fingerprinting and fake wrong-password prompts; also reachable directly by IP.",
-      "threat_type": "phishing",
-      "tweet_id": "2125880282985410923",
-      "type": "url",
-      "value": "https://docviewerportal.com/?pass=1"
-    },
-    "docviewerportal.com/capture": {
-      "confidence": 0.9,
-      "date": "2026-11-26 09:12:11",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "AOL phishing page harvesting credentials and MFA/OTP codes with fingerprinting and fake wrong-password prompts; also reachable directly by IP.",
-      "threat_type": "phishing",
-      "tweet_id": "2125880282985410923",
-      "type": "url",
-      "value": "https://docviewerportal.com/capture"
-    },
     "dofpod.com": {
       "confidence": 0.85,
       "date": "2026-11-29 16:32:57",
@@ -55375,21 +54613,6 @@
       "tweet_id": "2133145934473076990",
       "type": "sha256",
       "value": "e7ef89ceb4b3128868d89fb73b9f966585ea2feac900143adb8d4c1b7d3187c5"
-    },
-    "e80cb8d58ba0f4eba0f4642f22d967bda21bdc590e307dc8eeb155e2bc36a138": {
-      "confidence": 0.5,
-      "date": "2026-11-26 11:43:53",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "Zip package sample from Bangladesh on MalwareBazaar with C2 at 70.34.211.171 on TCP ports 3333 and 3334.",
-      "threat_type": "c2",
-      "tweet_id": "2125918460135854315",
-      "type": "sha256",
-      "value": "e80cb8d58ba0f4eba0f4642f22d967bda21bdc590e307dc8eeb155e2bc36a138"
     },
     "e816514fec57a930fa8d0d8515fd8b9e": {
       "confidence": 0.75,
@@ -57359,20 +56582,6 @@
       "type": "sha256",
       "value": "f1e8c2e4680a0baa49f4d6c1e4af5571dfc95d737aa147b5dc806897a67f1442"
     },
-    "f1efb99564ad8a00002c9b3805f8223b8ebc4a692cf07d22d962e07c56d0f35b": {
-      "confidence": 0.35,
-      "date": "2026-11-26 10:26:30",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Zip archive with a Chinese adult-themed lure filename submitted to MalwareBazaar from Russia; payload not identified.",
-      "threat_type": "malware",
-      "tweet_id": "2125898985269277125",
-      "type": "sha256",
-      "value": "f1efb99564ad8a00002c9b3805f8223b8ebc4a692cf07d22d962e07c56d0f35b"
-    },
     "f1fe671bcefd4630e5ed8b87c9283534": {
       "confidence": 0.4,
       "date": "2026-12-04 11:38:33",
@@ -59198,20 +58407,6 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "fifththird.mail-verify-center.com"
-    },
-    "file-docu-sedgwick-4a36554.sedgwick-storage-file-cloud-efp0345.workers.dev": {
-      "confidence": 0.9,
-      "date": "2026-11-26 08:34:32",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Sedgwick claims-themed phishing abusing Smartsheet forms, device-code phishing on workers.dev domains, a phishing page and a redirector.",
-      "threat_type": "phishing",
-      "tweet_id": "2125870808669299156",
-      "type": "domain",
-      "value": "file-docu-sedgwick-4a36554.sedgwick-storage-file-cloud-efp0345.workers.dev"
     },
     "file.kiwi/9801fcd4#fw6sozxnnxmdeaxku6nvvw": {
       "confidence": 0.55,
@@ -66188,6 +65383,22 @@
       "type": "domain",
       "value": "hyygu2.top"
     },
+    "hzzdqc.com": {
+      "confidence": 0.8,
+      "date": "2026-12-26 10:31:45",
+      "enriched_at": "2026-12-26T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "malware",
+        "phishing"
+      ],
+      "summary": "Android malware disguised as a VISA app, distributed via a phishing site at hzzdqc.com; a related file hash was shared via VirusTotal.",
+      "threat_type": "malware",
+      "tweet_id": "2136771943533875518",
+      "type": "domain",
+      "value": "hzzdqc.com"
+    },
     "i.189190.cfd": {
       "confidence": 0.7,
       "date": "2026-12-22 11:56:25",
@@ -69375,34 +68586,6 @@
       "type": "domain",
       "value": "kuvvaitsecure.com"
     },
-    "kuwfdyhzoq.quthum.com": {
-      "confidence": 0.9,
-      "date": "2026-11-26 08:34:32",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Sedgwick claims-themed phishing abusing Smartsheet forms, device-code phishing on workers.dev domains, a phishing page and a redirector.",
-      "threat_type": "phishing",
-      "tweet_id": "2125870808669299156",
-      "type": "domain",
-      "value": "kuwfdyhzoq.quthum.com"
-    },
-    "kuwfdyhzoq.quthum.com/hill9": {
-      "confidence": 0.9,
-      "date": "2026-11-26 08:34:32",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Sedgwick claims-themed phishing abusing Smartsheet forms, device-code phishing on workers.dev domains, a phishing page and a redirector.",
-      "threat_type": "phishing",
-      "tweet_id": "2125870808669299156",
-      "type": "url",
-      "value": "http://kuwfdyhzoq.quthum.com/hill9"
-    },
     "l9t.xyz": {
       "confidence": 0.6,
       "date": "2026-12-01 11:35:30",
@@ -69642,34 +68825,6 @@
       "tweet_id": "2130810480360882593",
       "type": "domain",
       "value": "larastan.org"
-    },
-    "lareserva.shop": {
-      "confidence": 0.9,
-      "date": "2026-11-26 07:07:40",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Fake WordPress subscription renewal email leading to a phishing page that harvests card details and SMS OTPs via fake 3D Secure, with Telegram exfiltration.",
-      "threat_type": "phishing",
-      "tweet_id": "2125848947570979264",
-      "type": "domain",
-      "value": "lareserva.shop"
-    },
-    "lareserva.shop/wordpress/method-payment/wordpress-login": {
-      "confidence": 0.9,
-      "date": "2026-11-26 07:07:40",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Fake WordPress subscription renewal email leading to a phishing page that harvests card details and SMS OTPs via fake 3D Secure, with Telegram exfiltration.",
-      "threat_type": "phishing",
-      "tweet_id": "2125848947570979264",
-      "type": "url",
-      "value": "https://lareserva.shop/wordpress/method-payment/wordpress-login/"
     },
     "laswoo.com": {
       "confidence": 0.9,
@@ -71624,20 +70779,6 @@
       "type": "domain",
       "value": "m474.cc"
     },
-    "m9878464-sedgwick-shared-document-review-sign.live-document-m75483261.workers.dev": {
-      "confidence": 0.9,
-      "date": "2026-11-26 08:34:32",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Sedgwick claims-themed phishing abusing Smartsheet forms, device-code phishing on workers.dev domains, a phishing page and a redirector.",
-      "threat_type": "phishing",
-      "tweet_id": "2125870808669299156",
-      "type": "domain",
-      "value": "m9878464-sedgwick-shared-document-review-sign.live-document-m75483261.workers.dev"
-    },
     "macquarie.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -71940,34 +71081,6 @@
       "tweet_id": "2126099490562314337",
       "type": "domain",
       "value": "manageinvestoro.com"
-    },
-    "manager-eid927479-wordpress-checkrenewal.colosseum-winterberg.de": {
-      "confidence": 0.9,
-      "date": "2026-11-26 07:07:40",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Fake WordPress hosting suspension emails lead to a fake checkout page collecting payment details for a bogus domain renewal.",
-      "threat_type": "phishing",
-      "tweet_id": "2077311092758544492",
-      "type": "domain",
-      "value": "manager-eid927479-wordpress-checkrenewal.colosseum-winterberg.de"
-    },
-    "manager-eid927479-wordpress-checkrenewal.colosseum-winterberg.de/woerd/16eaa7a5d10e6b7430a5c2d027a70ad6/cart.html": {
-      "confidence": 0.9,
-      "date": "2026-11-26 07:07:40",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Fake WordPress hosting suspension emails lead to a fake checkout page collecting payment details for a bogus domain renewal.",
-      "threat_type": "phishing",
-      "tweet_id": "2077311092758544492",
-      "type": "url",
-      "value": "https://manager-eid927479-wordpress-checkrenewal.colosseum-winterberg.de/Woerd/16eaa7a5d10e6b7430a5c2d027a70ad6/cart.html"
     },
     "manlivep.org": {
       "confidence": 0.3,
@@ -74934,21 +74047,6 @@
       "tweet_id": "2134344026375790684",
       "type": "url",
       "value": "http://nbnb.fadada.me:49178"
-    },
-    "nbox48.dothome.co.kr": {
-      "confidence": 0.55,
-      "date": "2026-11-26 09:00:36",
-      "enriched_at": "2026-12-17T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "apt",
-        "malware"
-      ],
-      "summary": "Korean-language LNK lure about fund-source statement with decoy on nbox48.dothome.co.kr and payload fetched from biglobe.myartsonline.com, suspected APT.",
-      "threat_type": "malware",
-      "tweet_id": "2125877368615207097",
-      "type": "domain",
-      "value": "nbox48.dothome.co.kr"
     },
     "ncci.mountmykey.com": {
       "confidence": 0.7,
@@ -78002,6 +77100,34 @@
       "type": "domain",
       "value": "phoenix.mail-verify-center.com"
     },
+    "php-intesasanpaolo-assistenza.wasmer.app": {
+      "confidence": 0.9,
+      "date": "2026-12-01 06:00:05",
+      "enriched_at": "2026-12-26T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Verified Italian phishing URL on wasmer.app (/noaccount path) impersonating Intesa Sanpaolo customer assistance.",
+      "threat_type": "phishing",
+      "tweet_id": "2127643878954000457",
+      "type": "domain",
+      "value": "php-intesasanpaolo-assistenza.wasmer.app"
+    },
+    "php-intesasanpaolo-assistenza.wasmer.app/noaccount": {
+      "confidence": 0.9,
+      "date": "2026-12-01 06:00:05",
+      "enriched_at": "2026-12-26T12:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Verified Italian phishing URL on wasmer.app (/noaccount path) impersonating Intesa Sanpaolo customer assistance.",
+      "threat_type": "phishing",
+      "tweet_id": "2127643878954000457",
+      "type": "url",
+      "value": "https://php-intesasanpaolo-assistenza.wasmer.app/noaccount"
+    },
     "pinco159.fun": {
       "confidence": 0.8,
       "date": "2026-12-03 19:33:29",
@@ -80141,22 +79267,6 @@
       "tweet_id": "2130923044566880384",
       "type": "url",
       "value": "https://rainbowlodges.com/main.html"
-    },
-    "randomrandomicanseeyou.com": {
-      "confidence": 0.85,
-      "date": "2026-11-26 11:52:47",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": "HijackLoader",
-      "suggested_tags": [
-        "hijackloader",
-        "c2",
-        "malware"
-      ],
-      "summary": "Signed HijackLoader samples added to CertGraveyard; fake PrusaSlicer/Affinity installers deliver a backdoor. C2 domain and IPs listed.",
-      "threat_type": "c2",
-      "tweet_id": "2125920699428532467",
-      "type": "domain",
-      "value": "randomrandomicanseeyou.com"
     },
     "ransomware.live": {
       "confidence": 0.6,
@@ -82984,34 +82094,6 @@
       "type": "url",
       "value": "http://scaqas.com/RB1/"
     },
-    "schubert-kamphausen.de": {
-      "confidence": 0.9,
-      "date": "2026-11-26 08:00:50",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Bank of America phishing page on schubert-kamphausen.de hosted on Contabo infrastructure.",
-      "threat_type": "phishing",
-      "tweet_id": "2125862330663661698",
-      "type": "domain",
-      "value": "schubert-kamphausen.de"
-    },
-    "schubert-kamphausen.de/bankofamerica/?entity=28139406": {
-      "confidence": 0.9,
-      "date": "2026-11-26 08:00:50",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Bank of America phishing page on schubert-kamphausen.de hosted on Contabo infrastructure.",
-      "threat_type": "phishing",
-      "tweet_id": "2125862330663661698",
-      "type": "url",
-      "value": "http://schubert-kamphausen.de/bankofamerica/?entity=28139406"
-    },
     "schwab.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -83231,34 +82313,6 @@
       "type": "domain",
       "value": "sdvvfcda3234.eu.cc"
     },
-    "se0yfttvo0.whisperingmeadow.sbs": {
-      "confidence": 0.9,
-      "date": "2026-11-26 08:34:32",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Sedgwick claims-themed phishing abusing Smartsheet forms, device-code phishing on workers.dev domains, a phishing page and a redirector.",
-      "threat_type": "phishing",
-      "tweet_id": "2125870808669299156",
-      "type": "domain",
-      "value": "se0yfttvo0.whisperingmeadow.sbs"
-    },
-    "se0yfttvo0.whisperingmeadow.sbs/l/wkltsqefc5w": {
-      "confidence": 0.9,
-      "date": "2026-11-26 08:34:32",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Sedgwick claims-themed phishing abusing Smartsheet forms, device-code phishing on workers.dev domains, a phishing page and a redirector.",
-      "threat_type": "phishing",
-      "tweet_id": "2125870808669299156",
-      "type": "url",
-      "value": "http://se0yfttvo0.whisperingmeadow.sbs/l/wKltsQeFC5w"
-    },
     "searchtag.top": {
       "confidence": 0.85,
       "date": "2026-12-09 13:10:23",
@@ -83461,20 +82515,6 @@
       "tweet_id": "2135723850021171385",
       "type": "domain",
       "value": "securitycenter.ink"
-    },
-    "sedwick-docu-file-f627762362.file-shared-document-folder.workers.dev": {
-      "confidence": 0.9,
-      "date": "2026-11-26 08:34:32",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Sedgwick claims-themed phishing abusing Smartsheet forms, device-code phishing on workers.dev domains, a phishing page and a redirector.",
-      "threat_type": "phishing",
-      "tweet_id": "2125870808669299156",
-      "type": "domain",
-      "value": "sedwick-docu-file-f627762362.file-shared-document-folder.workers.dev"
     },
     "seed1.xyzandthehomebois.com": {
       "confidence": 0.8,
@@ -85297,21 +84337,6 @@
       "type": "domain",
       "value": "southwest.mail-verify-center.com"
     },
-    "spark-redirector.chicogamafonseca.workers.dev": {
-      "confidence": 0.55,
-      "date": "2026-11-26 10:34:53",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "'implant.exe' sample from Finland using a Cloudflare Workers domain as C2 redirector, apparently undetected by AV.",
-      "threat_type": "c2",
-      "tweet_id": "2125901095536865783",
-      "type": "domain",
-      "value": "spark-redirector.chicogamafonseca.workers.dev"
-    },
     "spaziotasso.com": {
       "confidence": 0.65,
       "date": "2026-12-11 06:46:55",
@@ -86775,23 +85800,6 @@
       "tweet_id": "2128625889089073165",
       "type": "domain",
       "value": "systemd.cfd"
-    },
-    "sysvolume.zip": {
-      "confidence": 0.85,
-      "date": "2026-11-26 11:42:58",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": "Enterotoxin",
-      "suggested_tags": [
-        "malware",
-        "stealer",
-        "infostealer",
-        "rat"
-      ],
-      "summary": "Malicious npm package clamp4js in the Enterotoxin campaign; install-time loader fetches a Windows stealer that exfiltrates credentials via Telegram and installs a RAT.",
-      "threat_type": "malware",
-      "tweet_id": "2125918231558795463",
-      "type": "domain",
-      "value": "sysvolume.zip"
     },
     "syzymt.com": {
       "confidence": 0.85,
@@ -88975,23 +87983,6 @@
       "tweet_id": "2128502556158542035",
       "type": "domain",
       "value": "ur.aouhewo.cfd"
-    },
-    "urlto.me": {
-      "confidence": 0.85,
-      "date": "2026-11-26 11:42:58",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": "Enterotoxin",
-      "suggested_tags": [
-        "malware",
-        "stealer",
-        "infostealer",
-        "rat"
-      ],
-      "summary": "Malicious npm package clamp4js in the Enterotoxin campaign; install-time loader fetches a Windows stealer that exfiltrates credentials via Telegram and installs a RAT.",
-      "threat_type": "malware",
-      "tweet_id": "2125918231558795463",
-      "type": "domain",
-      "value": "urlto.me"
     },
     "usaa.mail-verify-center.com": {
       "confidence": 0.85,
@@ -94434,20 +93425,6 @@
       "type": "url",
       "value": "https://yuyytbexr3d3pq.s3.ap-northeast-1.amazonaws.com/SMBC.apk"
     },
-    "yvettesmallpetcare.com": {
-      "confidence": 0.5,
-      "date": "2026-11-26 10:16:13",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious LNK file seen from Ukraine on MalwareBazaar, contacting yvettesmallpetcare.com hosted on secureserver.net infrastructure.",
-      "threat_type": "malware",
-      "tweet_id": "2125896398717485071",
-      "type": "domain",
-      "value": "yvettesmallpetcare.com"
-    },
     "yvkmrdz.cfd": {
       "confidence": 0.85,
       "date": "2026-12-18 07:05:32",
@@ -94971,36 +93948,6 @@
       "type": "url",
       "value": "http://zsder56y0okdv98.atwebpages.com/setting.php?aaaaaa=DESKTOP-ET51AJO&bbbbbb=Bruno&cccccc=alpha"
     },
-    "zsdrt67ki834567.mypressonline.com": {
-      "confidence": 0.65,
-      "date": "2026-11-26 08:59:46",
-      "enriched_at": "2026-12-25T06:40:05Z",
-      "family": "Alpha",
-      "suggested_tags": [
-        "malware",
-        "apt"
-      ],
-      "summary": "Malicious LNK file with a Korean tax-refund lure contacting a mypressonline.com host; tagged as APT Alpha.",
-      "threat_type": "malware",
-      "tweet_id": "2125877160514908375",
-      "type": "domain",
-      "value": "zsdrt67ki834567.mypressonline.com"
-    },
-    "zsdrt67ki834567.mypressonline.com/setting.php": {
-      "confidence": 0.55,
-      "date": "2026-11-26 08:59:46",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "apt",
-        "malware"
-      ],
-      "summary": "Korean-language LNK lure (national tax refund notice) contacting a setting.php URL; tagged as APT activity.",
-      "threat_type": "malware",
-      "tweet_id": "2125877160514908375",
-      "type": "url",
-      "value": "http://zsdrt67ki834567.mypressonline.com/setting.php"
-    },
     "zsdrt67ki834567.mypressonline.com/setting.php?aaaaaa=desktop-et51ajo&bbbbbb=bruno&cccccc=alpha": {
       "confidence": 0.5,
       "date": "2026-12-03 10:52:19",
@@ -95325,6 +94272,6 @@
       "value": "\u8acb\u6c42\u66f8\u660e\u7d30\u66f8.pdf.zip"
     }
   },
-  "generated_at": "2026-12-26T06:40:05Z",
+  "generated_at": "2026-12-26T12:40:04Z",
   "window_days": 30
 }
