@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-26 20:45:16 (UTC)</th>
+        <th colspan=4>2026-12-26 21:00:20 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,8 +187,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 40 | 1078 | 4208 | 43924 |
-| **:globe_with_meridians: Domains** | 27 | 705 | 3035 | 36899 |
+| **:link: URLs** | 43 | 1081 | 4211 | 43927 |
+| **:globe_with_meridians: Domains** | 29 | 707 | 3037 | 36901 |
 | **:triangular_flag_on_post: IPs** | 10 | 449 | 1253 | 9381 |
 | **:1234: SHA256** | 13 | 212 | 1163 | 4717 |
 | **:1234: MD5** | 1 | 60 | 259 | 2204 |
@@ -235,10 +235,10 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#4** | [orlof_v](https://x.com/orlof_v) | 8 |
 | **#5** | [byrne_emmy12099](https://x.com/byrne_emmy12099) | 7 |
 | **#6** | [Sabi_SLTI](https://x.com/Sabi_SLTI) | 6 |
-| **#7** | [PhishStats](https://x.com/PhishStats) | 3 |
-| **#8** | [Tuxxin](https://x.com/Tuxxin) | 3 |
-| **#9** | [500mk500](https://x.com/500mk500) | 2 |
-| **#10** | [Scott_Helme](https://x.com/Scott_Helme) | 2 |
+| **#7** | [Mother_Sphere](https://x.com/Mother_Sphere) | 5 |
+| **#8** | [PhishStats](https://x.com/PhishStats) | 3 |
+| **#9** | [Tuxxin](https://x.com/Tuxxin) | 3 |
+| **#10** | [500mk500](https://x.com/500mk500) | 2 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
