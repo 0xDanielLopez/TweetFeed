@@ -1,5 +1,5 @@
 {
-  "count": 6433,
+  "count": 6437,
   "dead_tweets": {
     "2124925176165056710": {
       "attempts": 2,
@@ -24,10 +24,6 @@
     "2129022707195052401": {
       "attempts": 2,
       "last_attempt": "2026-12-20T12:40:04Z"
-    },
-    "2131016433526071645": {
-      "attempts": 1,
-      "last_attempt": "2026-12-25T18:40:04Z"
     },
     "2131732605070393659": {
       "attempts": 2,
@@ -3732,6 +3728,18 @@
       "type": "url",
       "value": "http://109.238.87.164:8787/login"
     },
+    "109.238.87.4": {
+      "confidence": 0.4,
+      "date": "2026-12-04 16:56:23",
+      "enriched_at": "2026-12-26T00:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "IP 109.238.87.4 tied to the 'Black October' breaches affecting Novu, involving RCE, cloud credential theft and forged sessions.",
+      "threat_type": "other",
+      "tweet_id": "2128896206210482543",
+      "type": "url",
+      "value": "http://109.238.87.4"
+    },
     "10a123755d555076c074a657cf8a588b": {
       "confidence": 0.85,
       "date": "2026-12-10 04:41:11",
@@ -5938,78 +5946,6 @@
       "type": "ip",
       "value": "138.226.237.104"
     },
-    "138.226.237.34": {
-      "confidence": 0.9,
-      "date": "2026-11-25 19:58:35",
-      "enriched_at": "2026-11-26T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "infostealer",
-        "stealer",
-        "malware"
-      ],
-      "summary": "ClickFix fake CAPTCHA site delivering a PowerShell crypto wallet stealer (p.ps1); same server hosts lure, payload and exfiltration endpoint at 138.226.237.34:5000.",
-      "threat_type": "malware",
-      "tweet_id": "2125680568415424722",
-      "type": "ip",
-      "value": "138.226.237.34"
-    },
-    "138.226.237.34:5000": {
-      "confidence": 0.9,
-      "date": "2026-11-25 19:58:35",
-      "enriched_at": "2026-11-26T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "infostealer",
-        "stealer",
-        "malware"
-      ],
-      "summary": "ClickFix fake CAPTCHA site delivering a PowerShell crypto wallet stealer (p.ps1); same server hosts lure, payload and exfiltration endpoint at 138.226.237.34:5000.",
-      "threat_type": "malware",
-      "tweet_id": "2125680568415424722",
-      "type": "url",
-      "value": "http://138.226.237.34:5000"
-    },
-    "138.226.237.34:5000/payloads/p.ps1": {
-      "confidence": 0.9,
-      "date": "2026-11-25 19:58:35",
-      "enriched_at": "2026-11-26T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "infostealer",
-        "stealer",
-        "malware"
-      ],
-      "summary": "ClickFix fake CAPTCHA site delivering a PowerShell crypto wallet stealer (p.ps1); same server hosts lure, payload and exfiltration endpoint at 138.226.237.34:5000.",
-      "threat_type": "malware",
-      "tweet_id": "2125680568415424722",
-      "type": "url",
-      "value": "http://138.226.237.34:5000/payloads/p.ps1"
-    },
-    "138.226.237.34:5000/report": {
-      "confidence": 0.9,
-      "date": "2026-11-25 19:58:35",
-      "enriched_at": "2026-11-26T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "infostealer",
-        "stealer",
-        "malware"
-      ],
-      "summary": "ClickFix fake CAPTCHA site delivering a PowerShell crypto wallet stealer (p.ps1); same server hosts lure, payload and exfiltration endpoint at 138.226.237.34:5000.",
-      "threat_type": "malware",
-      "tweet_id": "2125680568415424722",
-      "type": "url",
-      "value": "http://138.226.237.34:5000/report"
-    },
     "138.255.160.138": {
       "confidence": 0.85,
       "date": "2026-12-20 19:21:59",
@@ -7957,156 +7893,6 @@
       "type": "url",
       "value": "http://154.12.94.90"
     },
-    "154.18.187.101": {
-      "confidence": 0.4,
-      "date": "2026-11-25 19:51:10",
-      "enriched_at": "2026-11-26T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "IOC list for automated LLM-assisted attacks: attacker IP range 154.18.187.x, LLM offensive tool panel, Go implant, tunnel artifact, webshell pa_sh.jsp and pinggy domain.",
-      "threat_type": "other",
-      "tweet_id": "2125678703363703073",
-      "type": "url",
-      "value": "http://154.18.187.101"
-    },
-    "154.18.187.105": {
-      "confidence": 0.4,
-      "date": "2026-11-25 19:51:10",
-      "enriched_at": "2026-11-26T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "IOC list for automated LLM-assisted attacks: attacker IP range 154.18.187.x, LLM offensive tool panel, Go implant, tunnel artifact, webshell pa_sh.jsp and pinggy domain.",
-      "threat_type": "other",
-      "tweet_id": "2125678703363703073",
-      "type": "url",
-      "value": "http://154.18.187.105"
-    },
-    "154.18.187.123": {
-      "confidence": 0.4,
-      "date": "2026-11-25 19:51:10",
-      "enriched_at": "2026-11-26T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "IOC list for automated LLM-assisted attacks: attacker IP range 154.18.187.x, LLM offensive tool panel, Go implant, tunnel artifact, webshell pa_sh.jsp and pinggy domain.",
-      "threat_type": "other",
-      "tweet_id": "2125678703363703073",
-      "type": "url",
-      "value": "http://154.18.187.123"
-    },
-    "154.18.187.126": {
-      "confidence": 0.4,
-      "date": "2026-11-25 19:51:10",
-      "enriched_at": "2026-11-26T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "IOC list for automated LLM-assisted attacks: attacker IP range 154.18.187.x, LLM offensive tool panel, Go implant, tunnel artifact, webshell pa_sh.jsp and pinggy domain.",
-      "threat_type": "other",
-      "tweet_id": "2125678703363703073",
-      "type": "url",
-      "value": "http://154.18.187.126"
-    },
-    "154.18.187.127": {
-      "confidence": 0.4,
-      "date": "2026-11-25 19:51:10",
-      "enriched_at": "2026-11-26T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "IOC list for automated LLM-assisted attacks: attacker IP range 154.18.187.x, LLM offensive tool panel, Go implant, tunnel artifact, webshell pa_sh.jsp and pinggy domain.",
-      "threat_type": "other",
-      "tweet_id": "2125678703363703073",
-      "type": "url",
-      "value": "http://154.18.187.127"
-    },
-    "154.18.187.210": {
-      "confidence": 0.4,
-      "date": "2026-11-25 19:51:10",
-      "enriched_at": "2026-11-26T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "IOC list for automated LLM-assisted attacks: attacker IP range 154.18.187.x, LLM offensive tool panel, Go implant, tunnel artifact, webshell pa_sh.jsp and pinggy domain.",
-      "threat_type": "other",
-      "tweet_id": "2125678703363703073",
-      "type": "url",
-      "value": "http://154.18.187.210"
-    },
-    "154.18.187.230": {
-      "confidence": 0.4,
-      "date": "2026-11-25 19:51:10",
-      "enriched_at": "2026-11-26T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "IOC list for automated LLM-assisted attacks: attacker IP range 154.18.187.x, LLM offensive tool panel, Go implant, tunnel artifact, webshell pa_sh.jsp and pinggy domain.",
-      "threat_type": "other",
-      "tweet_id": "2125678703363703073",
-      "type": "url",
-      "value": "http://154.18.187.230"
-    },
-    "154.18.187.250": {
-      "confidence": 0.4,
-      "date": "2026-11-25 19:51:10",
-      "enriched_at": "2026-11-26T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "IOC list for automated LLM-assisted attacks: attacker IP range 154.18.187.x, LLM offensive tool panel, Go implant, tunnel artifact, webshell pa_sh.jsp and pinggy domain.",
-      "threat_type": "other",
-      "tweet_id": "2125678703363703073",
-      "type": "url",
-      "value": "http://154.18.187.250"
-    },
-    "154.18.187.47": {
-      "confidence": 0.4,
-      "date": "2026-11-25 19:51:10",
-      "enriched_at": "2026-11-26T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "IOC list for automated LLM-assisted attacks: attacker IP range 154.18.187.x, LLM offensive tool panel, Go implant, tunnel artifact, webshell pa_sh.jsp and pinggy domain.",
-      "threat_type": "other",
-      "tweet_id": "2125678703363703073",
-      "type": "url",
-      "value": "http://154.18.187.47"
-    },
-    "154.18.187.65": {
-      "confidence": 0.4,
-      "date": "2026-11-25 19:51:10",
-      "enriched_at": "2026-11-26T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "IOC list for automated LLM-assisted attacks: attacker IP range 154.18.187.x, LLM offensive tool panel, Go implant, tunnel artifact, webshell pa_sh.jsp and pinggy domain.",
-      "threat_type": "other",
-      "tweet_id": "2125678703363703073",
-      "type": "url",
-      "value": "http://154.18.187.65"
-    },
     "154.201.71.182": {
       "confidence": 0.85,
       "date": "2026-11-30 09:41:06",
@@ -8338,21 +8124,6 @@
       "tweet_id": "2136057947230712306",
       "type": "url",
       "value": "http://154.84.19.185/login"
-    },
-    "154.9.244.37": {
-      "confidence": 0.4,
-      "date": "2026-11-25 19:51:10",
-      "enriched_at": "2026-11-26T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "IOC list for automated LLM-assisted attacks: attacker IP range 154.18.187.x, LLM offensive tool panel, Go implant, tunnel artifact, webshell pa_sh.jsp and pinggy domain.",
-      "threat_type": "other",
-      "tweet_id": "2125678703363703073",
-      "type": "url",
-      "value": "http://154.9.244.37"
     },
     "155.103.71.34": {
       "confidence": 0.55,
@@ -11659,6 +11430,20 @@
       "type": "ip",
       "value": "180.235.151.14"
     },
+    "181.104.41.119": {
+      "confidence": 0.8,
+      "date": "2026-12-25 18:47:50",
+      "enriched_at": "2026-12-26T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "RCE exploitation attempt against D-Link DIR-820L (CVE-2022-26258) via /cgi-bin/ViewLog.asp, dropping payloads from 78.154.103.9:13751.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2136534399915319450",
+      "type": "ip",
+      "value": "181.104.41.119"
+    },
     "181.214.136.51": {
       "confidence": 0.85,
       "date": "2026-12-21 08:01:31",
@@ -13048,6 +12833,70 @@
       "type": "url",
       "value": "http://192.229.81.203"
     },
+    "192.238.132.77": {
+      "confidence": 0.7,
+      "date": "2026-12-25 20:58:55",
+      "enriched_at": "2026-12-26T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "rat",
+        "c2",
+        "malware"
+      ],
+      "summary": ".NET RAT signed with a revoked Certum certificate, using a PDF decoy; delivery from 192.238.132.83:9000 and C2 at 192.238.132.77:9000.",
+      "threat_type": "c2",
+      "tweet_id": "2136567389437444458",
+      "type": "ip",
+      "value": "192.238.132.77"
+    },
+    "192.238.132.77:9000": {
+      "confidence": 0.7,
+      "date": "2026-12-25 20:58:55",
+      "enriched_at": "2026-12-26T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "rat",
+        "c2",
+        "malware"
+      ],
+      "summary": ".NET RAT signed with a revoked Certum certificate, using a PDF decoy; delivery from 192.238.132.83:9000 and C2 at 192.238.132.77:9000.",
+      "threat_type": "c2",
+      "tweet_id": "2136567389437444458",
+      "type": "url",
+      "value": "http://192.238.132.77:9000"
+    },
+    "192.238.132.83": {
+      "confidence": 0.7,
+      "date": "2026-12-25 20:58:55",
+      "enriched_at": "2026-12-26T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "rat",
+        "c2",
+        "malware"
+      ],
+      "summary": ".NET RAT signed with a revoked Certum certificate, using a PDF decoy; delivery from 192.238.132.83:9000 and C2 at 192.238.132.77:9000.",
+      "threat_type": "c2",
+      "tweet_id": "2136567389437444458",
+      "type": "ip",
+      "value": "192.238.132.83"
+    },
+    "192.238.132.83:9000": {
+      "confidence": 0.7,
+      "date": "2026-12-25 20:58:55",
+      "enriched_at": "2026-12-26T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "rat",
+        "c2",
+        "malware"
+      ],
+      "summary": ".NET RAT signed with a revoked Certum certificate, using a PDF decoy; delivery from 192.238.132.83:9000 and C2 at 192.238.132.77:9000.",
+      "threat_type": "c2",
+      "tweet_id": "2136567389437444458",
+      "type": "url",
+      "value": "http://192.238.132.83:9000"
+    },
     "192.238.177.151": {
       "confidence": 0.7,
       "date": "2026-11-30 08:13:55",
@@ -13945,21 +13794,6 @@
       "tweet_id": "2131090429890203756",
       "type": "ip",
       "value": "198.55.103.224"
-    },
-    "199.115.194.39": {
-      "confidence": 0.4,
-      "date": "2026-11-25 19:51:10",
-      "enriched_at": "2026-11-26T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "IOC list for automated LLM-assisted attacks: attacker IP range 154.18.187.x, LLM offensive tool panel, Go implant, tunnel artifact, webshell pa_sh.jsp and pinggy domain.",
-      "threat_type": "other",
-      "tweet_id": "2125678703363703073",
-      "type": "url",
-      "value": "http://199.115.194.39"
     },
     "199.192.27.207": {
       "confidence": 0.85,
@@ -16688,6 +16522,18 @@
       "tweet_id": "2126587115869741223",
       "type": "ip",
       "value": "23.235.201.123"
+    },
+    "23.26.23.92": {
+      "confidence": 0.2,
+      "date": "2026-12-25 21:29:47",
+      "enriched_at": "2026-12-26T00:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Suspicious IP address 23.26.23.92 shared without further context.",
+      "threat_type": "other",
+      "tweet_id": "2136575157368152342",
+      "type": "url",
+      "value": "http://23.26.23.92"
     },
     "23.27.13.72": {
       "confidence": 0.7,
@@ -19874,21 +19720,6 @@
       "tweet_id": "2136057947230712306",
       "type": "url",
       "value": "http://37.72.140.14:8787/login"
-    },
-    "37539c4bd9a656b12c766ff36f8e4f63bb3b7ba96baba7ee2adda2ac248da13f": {
-      "confidence": 0.4,
-      "date": "2026-11-25 19:51:10",
-      "enriched_at": "2026-11-26T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "IOC list for automated LLM-assisted attacks: attacker IP range 154.18.187.x, LLM offensive tool panel, Go implant, tunnel artifact, webshell pa_sh.jsp and pinggy domain.",
-      "threat_type": "other",
-      "tweet_id": "2125678703363703073",
-      "type": "sha256",
-      "value": "37539c4bd9a656b12c766ff36f8e4f63bb3b7ba96baba7ee2adda2ac248da13f"
     },
     "37778cafd4d8104f2d4bd83fc315c8256b91947aa037050e7713f412e7621d6d": {
       "confidence": 0.6,
@@ -23692,20 +23523,6 @@
       "type": "ip",
       "value": "45.86.64.192"
     },
-    "45.87.212.242": {
-      "confidence": 0.8,
-      "date": "2026-11-25 20:02:31",
-      "enriched_at": "2026-11-26T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site mail.invitation-meeting.us.com hosted at 45.87.212.242 (Germany, M247 AS9009), reported via PhishStats.",
-      "threat_type": "phishing",
-      "tweet_id": "2125681558409589066",
-      "type": "ip",
-      "value": "45.87.212.242"
-    },
     "45.9.14.63": {
       "confidence": 0.6,
       "date": "2026-12-08 20:15:42",
@@ -26858,21 +26675,6 @@
       "type": "sha256",
       "value": "5db23b704265282d2e48e79301548c18e753173ddbe368b8cad360491bc174e8"
     },
-    "5dc1701316ce1a29235b5705fbcaf831": {
-      "confidence": 0.7,
-      "date": "2026-11-26 00:23:31",
-      "enriched_at": "2026-11-26T06:40:05Z",
-      "family": "KuboShell",
-      "suggested_tags": [
-        "apt",
-        "malware"
-      ],
-      "summary": "MuddyWater campaign files: N-able RMM and a variant of the new KuboShell malware; hashes shared.",
-      "threat_type": "malware",
-      "tweet_id": "2125747240601809288",
-      "type": "md5",
-      "value": "5dc1701316ce1a29235b5705fbcaf831"
-    },
     "5de238595a3a5f2d70ae3a9cd44bc59700136301fb9a08a465d401f5e60945a0": {
       "confidence": 0.8,
       "date": "2026-12-04 03:52:57",
@@ -28095,6 +27897,21 @@
       "type": "sha256",
       "value": "6595ac8629113c2c15fb30d7ffd161283062a755a167cb9b7eb5f9cec16df523"
     },
+    "65a4f57fb3c8e8c758a40c634c04002ff18af6a3528f64fa0a3c7e08a8e3a7d5": {
+      "confidence": 0.5,
+      "date": "2026-12-25 22:19:53",
+      "enriched_at": "2026-12-26T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Executable 'vNAL2.exe' sample from Bulgaria linked to a Cloudflare trycloudflare.com tunnel domain used as likely malware infrastructure.",
+      "threat_type": "malware",
+      "tweet_id": "2136587763185004757",
+      "type": "sha256",
+      "value": "65a4f57fb3c8e8c758a40c634c04002ff18af6a3528f64fa0a3c7e08a8e3a7d5"
+    },
     "65c8ca8da6b31cd472d3ff37af1b8c841e35e6683c09e99313e0799e407f6b73": {
       "confidence": 0.9,
       "date": "2026-12-19 10:11:34",
@@ -28909,6 +28726,22 @@
       "tweet_id": "2130313643476865210",
       "type": "url",
       "value": "http://69.80.225.96"
+    },
+    "691ba6387e766aa87352aeda3367c09ffeccd7962ddd5f8e5d7839031355b030": {
+      "confidence": 0.7,
+      "date": "2026-12-25 20:58:55",
+      "enriched_at": "2026-12-26T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "rat",
+        "c2",
+        "malware"
+      ],
+      "summary": ".NET RAT signed with a revoked Certum certificate, using a PDF decoy; delivery from 192.238.132.83:9000 and C2 at 192.238.132.77:9000.",
+      "threat_type": "c2",
+      "tweet_id": "2136567389437444458",
+      "type": "sha256",
+      "value": "691ba6387e766aa87352aeda3367c09ffeccd7962ddd5f8e5d7839031355b030"
     },
     "69264638ae7af720af47884d9285540a1991db549da2ce33d89213e9869cde3c": {
       "confidence": 0.9,
@@ -30834,6 +30667,48 @@
       "type": "url",
       "value": "http://78.154.103.33:14296/xwe.sh"
     },
+    "78.154.103.9": {
+      "confidence": 0.8,
+      "date": "2026-12-25 18:47:50",
+      "enriched_at": "2026-12-26T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "RCE exploitation attempt against D-Link DIR-820L (CVE-2022-26258) via /cgi-bin/ViewLog.asp, dropping payloads from 78.154.103.9:13751.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2136534399915319450",
+      "type": "ip",
+      "value": "78.154.103.9"
+    },
+    "78.154.103.9:13751/dns/kworkerd": {
+      "confidence": 0.8,
+      "date": "2026-12-25 18:47:50",
+      "enriched_at": "2026-12-26T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "RCE exploitation attempt against D-Link DIR-820L (CVE-2022-26258) via /cgi-bin/ViewLog.asp, dropping payloads from 78.154.103.9:13751.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2136534399915319450",
+      "type": "url",
+      "value": "http://78.154.103.9:13751/dns/kworkerd"
+    },
+    "78.154.103.9:13751/panel.sh": {
+      "confidence": 0.8,
+      "date": "2026-12-25 18:47:50",
+      "enriched_at": "2026-12-26T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "RCE exploitation attempt against D-Link DIR-820L (CVE-2022-26258) via /cgi-bin/ViewLog.asp, dropping payloads from 78.154.103.9:13751.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2136534399915319450",
+      "type": "url",
+      "value": "http://78.154.103.9:13751/panel.sh"
+    },
     "78.159.131.183": {
       "confidence": 0.6,
       "date": "2026-12-21 11:57:55",
@@ -31427,33 +31302,6 @@
       "type": "sha256",
       "value": "7ef99caf729e11bf2881fe9e47c4a48e8b5dded17e461163c86969b7af1544d8"
     },
-    "7f2c4e0cd0d0daa57818feaa793a3f1a": {
-      "confidence": 0.7,
-      "date": "2026-11-26 00:23:37",
-      "enriched_at": "2026-11-26T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "apt",
-        "phishing"
-      ],
-      "summary": "MuddyWater spear-phishing campaign delivering the legitimate N-able RMM tool; file hashes shared.",
-      "threat_type": "malware",
-      "tweet_id": "2125747268271890539",
-      "type": "md5",
-      "value": "7f2c4e0cd0d0daa57818feaa793a3f1a"
-    },
-    "7f529d546c3c5db2aef5da1772841aa050e11ca4dbfadd3a7c8ac501c9befa52": {
-      "confidence": 0.2,
-      "date": "2026-11-25 22:30:22",
-      "enriched_at": "2026-11-26T00:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Bare SHA-256 hash posted with no context; no malware family or threat type can be determined.",
-      "threat_type": "other",
-      "tweet_id": "2125718767347069081",
-      "type": "sha256",
-      "value": "7f529d546c3c5db2aef5da1772841aa050e11ca4dbfadd3a7c8ac501c9befa52"
-    },
     "7f557ddd32a033e51839fc5817114b27eaf496b352a4ed48050dba57deb5a2c6": {
       "confidence": 0.5,
       "date": "2026-12-12 20:34:35",
@@ -31863,21 +31711,6 @@
       "tweet_id": "2135624283233898995",
       "type": "ip",
       "value": "80.76.49.139"
-    },
-    "80.87.206.183": {
-      "confidence": 0.5,
-      "date": "2026-11-25 22:33:21",
-      "enriched_at": "2026-11-26T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "cryptoscam",
-        "scam"
-      ],
-      "summary": "Onchain extortion-style message tied to a crypto theft, citing operator VPS 80.87.206.183 and demanding ETH return under a 'white-hat settlement' offer.",
-      "threat_type": "cryptoscam",
-      "tweet_id": "2125719517599080826",
-      "type": "ip",
-      "value": "80.87.206.183"
     },
     "800d54afc91faa1e577c6cf48b57ff390764397819e11c26e45d05d5fa830269": {
       "confidence": 0.55,
@@ -32537,21 +32370,6 @@
       "tweet_id": "2132944542034739707",
       "type": "sha256",
       "value": "83363227b9769f0a80c8abd4c96043202fd942f2006eacdbad22a425050d6d85"
-    },
-    "8346f7b23988e94b8e34a6929945fe6fc7b458a29e514b25a3d0624f9e22c083": {
-      "confidence": 0.4,
-      "date": "2026-11-25 19:51:10",
-      "enriched_at": "2026-11-26T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "IOC list for automated LLM-assisted attacks: attacker IP range 154.18.187.x, LLM offensive tool panel, Go implant, tunnel artifact, webshell pa_sh.jsp and pinggy domain.",
-      "threat_type": "other",
-      "tweet_id": "2125678703363703073",
-      "type": "sha256",
-      "value": "8346f7b23988e94b8e34a6929945fe6fc7b458a29e514b25a3d0624f9e22c083"
     },
     "83496b8a901b3ffe61d984d7f9130f8a1e9751439259afaea40100826b38acc2": {
       "confidence": 0.85,
@@ -34056,22 +33874,6 @@
       "tweet_id": "2134901916241170558",
       "type": "sha256",
       "value": "8ada5bb4a872a299e258851d1ba1b8606edbdc7bda6945c477a5f3c97225ac16"
-    },
-    "8af92b7a4530c83feadeb7ad50052161be3eace6c8b5367f2a7883e26d42ba50": {
-      "confidence": 0.6,
-      "date": "2026-11-25 23:46:17",
-      "enriched_at": "2026-11-26T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "phishing",
-        "malware"
-      ],
-      "summary": "Japanese-language phishing/fraud sites bjorbittwilight-jp.com and virtualfitagent-jp.com distributing an Android malware sample disguised as a legitimate app.",
-      "threat_type": "malware",
-      "tweet_id": "2125737872963826028",
-      "type": "sha256",
-      "value": "8af92b7a4530c83feadeb7ad50052161be3eace6c8b5367f2a7883e26d42ba50"
     },
     "8b2625f7b6696f51b1c7d23e71203f9dcec488f898b89c3dbae5bc96655c8a87": {
       "confidence": 0.45,
@@ -35892,6 +35694,23 @@
       "type": "url",
       "value": "http://95.181.173.169:4813"
     },
+    "95.182.82.35": {
+      "confidence": 0.85,
+      "date": "2026-11-26 01:10:23",
+      "enriched_at": "2026-12-26T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "clickfix",
+        "phishing",
+        "malware",
+        "fakecaptcha"
+      ],
+      "summary": "Fake Zoom lure sites leading to a ClickFix attack with fake Cloudflare check, MSI payload, BAT download, obfuscated JS, and Telegram/Discord click tracking.",
+      "threat_type": "malware",
+      "tweet_id": "2125759036134129743",
+      "type": "url",
+      "value": "http://95.182.82.35"
+    },
     "95.214.181.16": {
       "confidence": 0.8,
       "date": "2026-12-07 15:49:02",
@@ -35990,20 +35809,6 @@
       "tweet_id": "2133109189144920230",
       "type": "url",
       "value": "http://95.40.209.12:8041"
-    },
-    "95.85.244.113": {
-      "confidence": 0.8,
-      "date": "2026-11-25 22:02:44",
-      "enriched_at": "2026-11-26T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site quanxinyin.com hosted at 95.85.244.113 (Czechia, AS208885), reported via PhishStats.",
-      "threat_type": "phishing",
-      "tweet_id": "2125711811404308621",
-      "type": "ip",
-      "value": "95.85.244.113"
     },
     "95.85.244.126": {
       "confidence": 0.8,
@@ -36629,6 +36434,22 @@
       "type": "sha256",
       "value": "99e2740d5b3ce0b2d3b72e624530c20a48343333288eee41fa0cdd830abfefd9"
     },
+    "99e56532d35d71be3c13c26343f2537922635db99e3f2fb953952148c9445896": {
+      "confidence": 0.7,
+      "date": "2026-11-26 04:58:42",
+      "enriched_at": "2026-12-26T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "rat",
+        "c2",
+        "malware"
+      ],
+      "summary": "RAT with controls designed for AI agents, using C2 domain ai.stacklab.bid; linked to remote AI agent RDP spraying.",
+      "threat_type": "c2",
+      "tweet_id": "2125816494583886323",
+      "type": "sha256",
+      "value": "99e56532d35d71be3c13c26343f2537922635db99e3f2fb953952148c9445896"
+    },
     "9a18392bd7655b8854bd7e2fae9a2054c5960e796c4b7100e12b616ec34ff7ef": {
       "confidence": 0.8,
       "date": "2026-11-28 23:14:09",
@@ -36784,21 +36605,6 @@
       "tweet_id": "2127277648581947868",
       "type": "md5",
       "value": "9b3345d88dc3d09419bb33868699eb5a"
-    },
-    "9b5cfb8eccd30f3b91609a58fd3081729baca8573b1fa0ff6571501d4051553f": {
-      "confidence": 0.7,
-      "date": "2026-11-26 00:23:31",
-      "enriched_at": "2026-11-26T06:40:05Z",
-      "family": "KuboShell",
-      "suggested_tags": [
-        "apt",
-        "malware"
-      ],
-      "summary": "MuddyWater campaign files: N-able RMM and a variant of the new KuboShell malware; hashes shared.",
-      "threat_type": "malware",
-      "tweet_id": "2125747240601809288",
-      "type": "sha256",
-      "value": "9b5cfb8eccd30f3b91609a58fd3081729baca8573b1fa0ff6571501d4051553f"
     },
     "9b5f9250957e8d8c49fc464b744898abf1c864f612adc8e7ab634d0109cf7ec3": {
       "confidence": 0.5,
@@ -39591,6 +39397,22 @@
       "tweet_id": "2133532724761866633",
       "type": "domain",
       "value": "ai.lofy.cloud"
+    },
+    "ai.stacklab.bid": {
+      "confidence": 0.7,
+      "date": "2026-11-26 04:58:42",
+      "enriched_at": "2026-12-26T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "rat",
+        "c2",
+        "malware"
+      ],
+      "summary": "RAT with controls designed for AI agents, using C2 domain ai.stacklab.bid; linked to remote AI agent RDP spraying.",
+      "threat_type": "c2",
+      "tweet_id": "2125816494583886323",
+      "type": "domain",
+      "value": "ai.stacklab.bid"
     },
     "ai2.0neclaw.com": {
       "confidence": 0.6,
@@ -45587,6 +45409,21 @@
       "type": "domain",
       "value": "bijingzhilu.com"
     },
+    "bikes-slightly-audio-median.trycloudflare.com": {
+      "confidence": 0.5,
+      "date": "2026-12-25 20:27:29",
+      "enriched_at": "2026-12-26T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Executable disguised as 'MicrosoftEdgeUpdate.exe' linked to a trycloudflare.com tunnel domain used as likely malware infrastructure.",
+      "threat_type": "malware",
+      "tweet_id": "2136559475783786656",
+      "type": "domain",
+      "value": "bikes-slightly-audio-median.trycloudflare.com"
+    },
     "bikini-lee-adventure-bedroom.trycloudflare.com": {
       "confidence": 0.75,
       "date": "2026-12-09 12:57:40",
@@ -46236,22 +46073,6 @@
       "tweet_id": "2129015709888045266",
       "type": "domain",
       "value": "bjorbittrtytwilight.com"
-    },
-    "bjorbittwilight-jp.com": {
-      "confidence": 0.6,
-      "date": "2026-11-25 23:46:17",
-      "enriched_at": "2026-11-26T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "phishing",
-        "malware"
-      ],
-      "summary": "Japanese-language phishing/fraud sites bjorbittwilight-jp.com and virtualfitagent-jp.com distributing an Android malware sample disguised as a legitimate app.",
-      "threat_type": "malware",
-      "tweet_id": "2125737872963826028",
-      "type": "domain",
-      "value": "bjorbittwilight-jp.com"
     },
     "bjwchyy.com": {
       "confidence": 0.85,
@@ -47343,6 +47164,21 @@
       "tweet_id": "2128607864382242948",
       "type": "sha256",
       "value": "c0bba4427fa2fe247d105a517b73b95a2a96d162f65a1b04440ec96d2dc78742"
+    },
+    "c0ccf57ebb8b066118e74cc5850773c6fe472f82da75185aeba1cf2b0915030c": {
+      "confidence": 0.5,
+      "date": "2026-12-25 20:27:29",
+      "enriched_at": "2026-12-26T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Executable disguised as 'MicrosoftEdgeUpdate.exe' linked to a trycloudflare.com tunnel domain used as likely malware infrastructure.",
+      "threat_type": "malware",
+      "tweet_id": "2136559475783786656",
+      "type": "sha256",
+      "value": "c0ccf57ebb8b066118e74cc5850773c6fe472f82da75185aeba1cf2b0915030c"
     },
     "c0ce01e3a25603c92bfff3f4f55cd9900a44c8041e3e6679f90709624698d389": {
       "confidence": 0.7,
@@ -49513,21 +49349,6 @@
       "type": "domain",
       "value": "cfghvbjknmk.com"
     },
-    "cglue-154-18-187-47.run.pinggy-free.link": {
-      "confidence": 0.4,
-      "date": "2026-11-25 19:51:10",
-      "enriched_at": "2026-11-26T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "IOC list for automated LLM-assisted attacks: attacker IP range 154.18.187.x, LLM offensive tool panel, Go implant, tunnel artifact, webshell pa_sh.jsp and pinggy domain.",
-      "threat_type": "other",
-      "tweet_id": "2125678703363703073",
-      "type": "domain",
-      "value": "cglue-154-18-187-47.run.pinggy-free.link"
-    },
     "chalengercable.com": {
       "confidence": 0.9,
       "date": "2026-12-17 12:42:39",
@@ -50597,6 +50418,40 @@
       "tweet_id": "2134316959919726748",
       "type": "domain",
       "value": "cnpj-sistema-sim.mywire.org"
+    },
+    "cofic.cfd": {
+      "confidence": 0.85,
+      "date": "2026-11-26 01:10:23",
+      "enriched_at": "2026-12-26T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "clickfix",
+        "phishing",
+        "malware",
+        "fakecaptcha"
+      ],
+      "summary": "Fake Zoom lure sites leading to a ClickFix attack with fake Cloudflare check, MSI payload, BAT download, obfuscated JS, and Telegram/Discord click tracking.",
+      "threat_type": "malware",
+      "tweet_id": "2125759036134129743",
+      "type": "domain",
+      "value": "cofic.cfd"
+    },
+    "cofic.cfd/tzmp11u": {
+      "confidence": 0.85,
+      "date": "2026-11-26 01:10:23",
+      "enriched_at": "2026-12-26T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "clickfix",
+        "phishing",
+        "malware",
+        "fakecaptcha"
+      ],
+      "summary": "Fake Zoom lure sites leading to a ClickFix attack with fake Cloudflare check, MSI payload, BAT download, obfuscated JS, and Telegram/Discord click tracking.",
+      "threat_type": "malware",
+      "tweet_id": "2125759036134129743",
+      "type": "url",
+      "value": "http://cofic.cfd/tzmp11u"
     },
     "coibongda.com": {
       "confidence": 0.8,
@@ -52390,24 +52245,6 @@
       "tweet_id": "2128334184368443701",
       "type": "sha256",
       "value": "d9cf0d06765ab371ff88da9f02e1496ac569ad95bfa56a969b04f62cda6ed082"
-    },
-    "d9d8cd4d351b607e305ef6d64dc807f7814744c7cf9397082892b3d5e828288f": {
-      "confidence": 0.9,
-      "date": "2026-11-25 19:58:35",
-      "enriched_at": "2026-11-26T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "infostealer",
-        "stealer",
-        "malware"
-      ],
-      "summary": "ClickFix fake CAPTCHA site delivering a PowerShell crypto wallet stealer (p.ps1); same server hosts lure, payload and exfiltration endpoint at 138.226.237.34:5000.",
-      "threat_type": "malware",
-      "tweet_id": "2125680568415424722",
-      "type": "sha256",
-      "value": "d9d8cd4d351b607e305ef6d64dc807f7814744c7cf9397082892b3d5e828288f"
     },
     "d9f870fd8fe673cb9828d53a9c72ff6784d2d89a36ae910e69865b6de76eb6be": {
       "confidence": 0.4,
@@ -55795,21 +55632,6 @@
       "type": "sha256",
       "value": "e42c2231b45f33a2fdd079f2d9286fccd0b14babbbaa6305f18b9580001f58d9"
     },
-    "e459fb3e03f73c6fbcdad01dbe40679c32e9c82afd3d295b4f24a821ae672c8f": {
-      "confidence": 0.7,
-      "date": "2026-11-26 00:23:37",
-      "enriched_at": "2026-11-26T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "apt",
-        "phishing"
-      ],
-      "summary": "MuddyWater spear-phishing campaign delivering the legitimate N-able RMM tool; file hashes shared.",
-      "threat_type": "malware",
-      "tweet_id": "2125747268271890539",
-      "type": "sha256",
-      "value": "e459fb3e03f73c6fbcdad01dbe40679c32e9c82afd3d295b4f24a821ae672c8f"
-    },
     "e46df798bef5033e9ec7fcdff476b6761a2bddb2aa62a73ad614bdbda93d00b7": {
       "confidence": 0.65,
       "date": "2026-12-14 23:14:15",
@@ -57136,6 +56958,20 @@
       "tweet_id": "2130651270620803400",
       "type": "domain",
       "value": "employeecapture.com"
+    },
+    "empresariialklarmx.com": {
+      "confidence": 0.9,
+      "date": "2026-12-25 18:04:42",
+      "enriched_at": "2026-12-26T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing page mimicking 'Klar Empresarial' (Mexico) login that harvests 2FA codes and tries to steal TOTP seeds via exported authenticator QR, sent to Discord webhook.",
+      "threat_type": "phishing",
+      "tweet_id": "2136523545605746785",
+      "type": "domain",
+      "value": "empresariialklarmx.com"
     },
     "empresasbifpe.sbs": {
       "confidence": 0.8,
@@ -58802,6 +58638,21 @@
       "type": "sha256",
       "value": "fa5d9de5992d0140d3fee658baef7f49623799fe4d11406e4737574964d4f135"
     },
+    "fab52697047ec8607a85f207b8779ca0efea2ccb72b8a2643c2150b74136df1e": {
+      "confidence": 0.45,
+      "date": "2026-12-25 21:31:32",
+      "enriched_at": "2026-12-26T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "apt",
+        "malware"
+      ],
+      "summary": "Sample 'BrowserSecurityPatch zip' possibly tied to Chinese APT actors targeting Mongolia.",
+      "threat_type": "malware",
+      "tweet_id": "2136575596658323555",
+      "type": "sha256",
+      "value": "fab52697047ec8607a85f207b8779ca0efea2ccb72b8a2643c2150b74136df1e"
+    },
     "facc5d37f7c4184e3e55af7a2aea4000ebffcbfeacfb19b00dab4db324a09fe8": {
       "confidence": 0.8,
       "date": "2026-12-19 20:53:29",
@@ -59117,6 +58968,20 @@
       "tweet_id": "2126278176229777503",
       "type": "sha256",
       "value": "fc2993e6ad8cd9f82d56d7107018e0a77c90f66d4ba208b15f9fed5cd4609910"
+    },
+    "fc6b86b44e5a457c4244e77047405fa4": {
+      "confidence": 0.8,
+      "date": "2026-12-25 18:47:50",
+      "enriched_at": "2026-12-26T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "RCE exploitation attempt against D-Link DIR-820L (CVE-2022-26258) via /cgi-bin/ViewLog.asp, dropping payloads from 78.154.103.9:13751.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2136534399915319450",
+      "type": "md5",
+      "value": "fc6b86b44e5a457c4244e77047405fa4"
     },
     "fca7c9b31f5403524ac5283d8293e7bf": {
       "confidence": 0.6,
@@ -65284,6 +65149,21 @@
       "type": "url",
       "value": "https://happycamperevents.com/Qya4Y68l/"
     },
+    "harder-smoke-transparent-index.trycloudflare.com": {
+      "confidence": 0.5,
+      "date": "2026-12-25 22:19:53",
+      "enriched_at": "2026-12-26T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Executable 'vNAL2.exe' sample from Bulgaria linked to a Cloudflare trycloudflare.com tunnel domain used as likely malware infrastructure.",
+      "threat_type": "malware",
+      "tweet_id": "2136587763185004757",
+      "type": "domain",
+      "value": "harder-smoke-transparent-index.trycloudflare.com"
+    },
     "haritrade.rs": {
       "confidence": 0.85,
       "date": "2026-12-08 00:00:47",
@@ -65624,36 +65504,6 @@
       "tweet_id": "2128507717761589472",
       "type": "domain",
       "value": "help.paydayloanshooveral.com"
-    },
-    "help.windows64.men": {
-      "confidence": 0.5,
-      "date": "2026-11-25 20:24:21",
-      "enriched_at": "2026-11-26T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "opendir",
-        "wsgidav"
-      ],
-      "summary": "Open directory exposed at help.windows64.men/webdav/, a WebDAV path possibly hosting malicious files.",
-      "threat_type": "other",
-      "tweet_id": "2125687055187611924",
-      "type": "domain",
-      "value": "help.windows64.men"
-    },
-    "help.windows64.men/webdav": {
-      "confidence": 0.5,
-      "date": "2026-11-25 20:24:21",
-      "enriched_at": "2026-11-26T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "opendir",
-        "wsgidav"
-      ],
-      "summary": "Open directory exposed at help.windows64.men/webdav/, a WebDAV path possibly hosting malicious files.",
-      "threat_type": "other",
-      "tweet_id": "2125687055187611924",
-      "type": "url",
-      "value": "https://help.windows64.men/webdav/"
     },
     "helpdesk-coinbase.com": {
       "confidence": 0.85,
@@ -67436,6 +67286,23 @@
       "type": "url",
       "value": "https://investclub.otiohuli.com.br/wp-admin/css/colors/blue/65/wait/as/captcha.php"
     },
+    "invitation-meeting.us.com": {
+      "confidence": 0.85,
+      "date": "2026-11-26 01:10:23",
+      "enriched_at": "2026-12-26T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "clickfix",
+        "phishing",
+        "malware",
+        "fakecaptcha"
+      ],
+      "summary": "Fake Zoom lure sites leading to a ClickFix attack with fake Cloudflare check, MSI payload, BAT download, obfuscated JS, and Telegram/Discord click tracking.",
+      "threat_type": "malware",
+      "tweet_id": "2125759036134129743",
+      "type": "domain",
+      "value": "invitation-meeting.us.com"
+    },
     "invoice-apps.com": {
       "confidence": 0.9,
       "date": "2026-12-04 15:44:51",
@@ -68590,6 +68457,142 @@
       "type": "domain",
       "value": "jqzwex.com"
     },
+    "js-static.live": {
+      "confidence": 0.85,
+      "date": "2026-11-26 01:10:23",
+      "enriched_at": "2026-12-26T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "clickfix",
+        "phishing",
+        "malware",
+        "fakecaptcha"
+      ],
+      "summary": "Fake Zoom lure sites leading to a ClickFix attack with fake Cloudflare check, MSI payload, BAT download, obfuscated JS, and Telegram/Discord click tracking.",
+      "threat_type": "malware",
+      "tweet_id": "2125759036134129743",
+      "type": "domain",
+      "value": "js-static.live"
+    },
+    "js-static.live/embed.js": {
+      "confidence": 0.85,
+      "date": "2026-11-26 01:10:23",
+      "enriched_at": "2026-12-26T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "clickfix",
+        "phishing",
+        "malware",
+        "fakecaptcha"
+      ],
+      "summary": "Fake Zoom lure sites leading to a ClickFix attack with fake Cloudflare check, MSI payload, BAT download, obfuscated JS, and Telegram/Discord click tracking.",
+      "threat_type": "malware",
+      "tweet_id": "2125759036134129743",
+      "type": "url",
+      "value": "http://js-static.live/embed.js"
+    },
+    "js-static.sbs": {
+      "confidence": 0.85,
+      "date": "2026-11-26 01:10:23",
+      "enriched_at": "2026-12-26T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "clickfix",
+        "phishing",
+        "malware",
+        "fakecaptcha"
+      ],
+      "summary": "Fake Zoom lure sites leading to a ClickFix attack with fake Cloudflare check, MSI payload, BAT download, obfuscated JS, and Telegram/Discord click tracking.",
+      "threat_type": "malware",
+      "tweet_id": "2125759036134129743",
+      "type": "domain",
+      "value": "js-static.sbs"
+    },
+    "js-static.sbs/embed.js": {
+      "confidence": 0.85,
+      "date": "2026-11-26 01:10:23",
+      "enriched_at": "2026-12-26T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "clickfix",
+        "phishing",
+        "malware",
+        "fakecaptcha"
+      ],
+      "summary": "Fake Zoom lure sites leading to a ClickFix attack with fake Cloudflare check, MSI payload, BAT download, obfuscated JS, and Telegram/Discord click tracking.",
+      "threat_type": "malware",
+      "tweet_id": "2125759036134129743",
+      "type": "url",
+      "value": "http://js-static.sbs/embed.js"
+    },
+    "js-static.website": {
+      "confidence": 0.85,
+      "date": "2026-11-26 01:10:23",
+      "enriched_at": "2026-12-26T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "clickfix",
+        "phishing",
+        "malware",
+        "fakecaptcha"
+      ],
+      "summary": "Fake Zoom lure sites leading to a ClickFix attack with fake Cloudflare check, MSI payload, BAT download, obfuscated JS, and Telegram/Discord click tracking.",
+      "threat_type": "malware",
+      "tweet_id": "2125759036134129743",
+      "type": "domain",
+      "value": "js-static.website"
+    },
+    "js-static.website/embed.js": {
+      "confidence": 0.85,
+      "date": "2026-11-26 01:10:23",
+      "enriched_at": "2026-12-26T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "clickfix",
+        "phishing",
+        "malware",
+        "fakecaptcha"
+      ],
+      "summary": "Fake Zoom lure sites leading to a ClickFix attack with fake Cloudflare check, MSI payload, BAT download, obfuscated JS, and Telegram/Discord click tracking.",
+      "threat_type": "malware",
+      "tweet_id": "2125759036134129743",
+      "type": "url",
+      "value": "http://js-static.website/embed.js"
+    },
+    "js-static.world": {
+      "confidence": 0.85,
+      "date": "2026-11-26 01:10:23",
+      "enriched_at": "2026-12-26T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "clickfix",
+        "phishing",
+        "malware",
+        "fakecaptcha"
+      ],
+      "summary": "Fake Zoom lure sites leading to a ClickFix attack with fake Cloudflare check, MSI payload, BAT download, obfuscated JS, and Telegram/Discord click tracking.",
+      "threat_type": "malware",
+      "tweet_id": "2125759036134129743",
+      "type": "domain",
+      "value": "js-static.world"
+    },
+    "js-static.world/embed.js": {
+      "confidence": 0.85,
+      "date": "2026-11-26 01:10:23",
+      "enriched_at": "2026-12-26T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "clickfix",
+        "phishing",
+        "malware",
+        "fakecaptcha"
+      ],
+      "summary": "Fake Zoom lure sites leading to a ClickFix attack with fake Cloudflare check, MSI payload, BAT download, obfuscated JS, and Telegram/Discord click tracking.",
+      "threat_type": "malware",
+      "tweet_id": "2125759036134129743",
+      "type": "url",
+      "value": "http://js-static.world/embed.js"
+    },
     "js-staticdelivery.com": {
       "confidence": 0.4,
       "date": "2026-12-18 11:34:08",
@@ -68670,6 +68673,21 @@
       "tweet_id": "2126677750500978788",
       "type": "domain",
       "value": "jucai7.com"
+    },
+    "junipercrank.com": {
+      "confidence": 0.6,
+      "date": "2026-12-25 22:01:35",
+      "enriched_at": "2026-12-26T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "scam"
+      ],
+      "summary": "Domain junipercrank.com reported as phishing/scam.",
+      "threat_type": "phishing",
+      "tweet_id": "2136583157176512770",
+      "type": "domain",
+      "value": "junipercrank.com"
     },
     "justeat.mail-verify-center.com": {
       "confidence": 0.85,
@@ -72235,6 +72253,23 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "mail.f2op1.dns.army"
+    },
+    "mail.invitation-meeting.us.com": {
+      "confidence": 0.85,
+      "date": "2026-11-26 01:10:23",
+      "enriched_at": "2026-12-26T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "clickfix",
+        "phishing",
+        "malware",
+        "fakecaptcha"
+      ],
+      "summary": "Fake Zoom lure sites leading to a ClickFix attack with fake Cloudflare check, MSI payload, BAT download, obfuscated JS, and Telegram/Discord click tracking.",
+      "threat_type": "malware",
+      "tweet_id": "2125759036134129743",
+      "type": "domain",
+      "value": "mail.invitation-meeting.us.com"
     },
     "mail.paypay-card.610gm-kaiyun.cyou": {
       "confidence": 0.9,
@@ -77120,6 +77155,20 @@
       "type": "domain",
       "value": "olandokiw.com"
     },
+    "ollama-ko.com": {
+      "confidence": 0.8,
+      "date": "2026-12-10 13:21:24",
+      "enriched_at": "2026-12-26T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Fake Korean-language Ollama download site installs real Ollama while loading a vulnerable driver (BYOVD) to disable Korean security products.",
+      "threat_type": "malware",
+      "tweet_id": "2131016433526071645",
+      "type": "domain",
+      "value": "ollama-ko.com"
+    },
     "omnicell.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -77436,6 +77485,20 @@
       "tweet_id": "2136216983649780106",
       "type": "domain",
       "value": "origin.108038.cc"
+    },
+    "osiris3cis6yty3tv3itsqw5ks6ovhqursfezkogmtian47synembtad.onion": {
+      "confidence": 0.9,
+      "date": "2026-11-26 04:27:18",
+      "enriched_at": "2026-12-26T00:40:04Z",
+      "family": "Osiris",
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "Osiris2026 ransomware leak site on Tor listing 10 victims.",
+      "threat_type": "ransomware",
+      "tweet_id": "2125808593647857875",
+      "type": "domain",
+      "value": "osiris3cis6yty3tv3itsqw5ks6ovhqursfezkogmtian47synembtad.onion"
     },
     "osmalldocu.top": {
       "confidence": 0.85,
@@ -80383,20 +80446,6 @@
       "tweet_id": "2129854333202387163",
       "type": "url",
       "value": "https://quanbiwang.com/5oGgK00Ea3.expert"
-    },
-    "quanxinyin.com": {
-      "confidence": 0.8,
-      "date": "2026-11-25 22:02:44",
-      "enriched_at": "2026-11-26T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site quanxinyin.com hosted at 95.85.244.113 (Czechia, AS208885), reported via PhishStats.",
-      "threat_type": "phishing",
-      "tweet_id": "2125711811404308621",
-      "type": "domain",
-      "value": "quanxinyin.com"
     },
     "quidelortho.mountmykey.com": {
       "confidence": 0.7,
@@ -85283,6 +85332,40 @@
       "tweet_id": "2135832467458204145",
       "type": "domain",
       "value": "skjgquhjla.cn"
+    },
+    "sksports.pk": {
+      "confidence": 0.85,
+      "date": "2026-11-26 01:10:23",
+      "enriched_at": "2026-12-26T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "clickfix",
+        "phishing",
+        "malware",
+        "fakecaptcha"
+      ],
+      "summary": "Fake Zoom lure sites leading to a ClickFix attack with fake Cloudflare check, MSI payload, BAT download, obfuscated JS, and Telegram/Discord click tracking.",
+      "threat_type": "malware",
+      "tweet_id": "2125759036134129743",
+      "type": "domain",
+      "value": "sksports.pk"
+    },
+    "sksports.pk/join_zoom_interview.bat": {
+      "confidence": 0.85,
+      "date": "2026-11-26 01:10:23",
+      "enriched_at": "2026-12-26T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "clickfix",
+        "phishing",
+        "malware",
+        "fakecaptcha"
+      ],
+      "summary": "Fake Zoom lure sites leading to a ClickFix attack with fake Cloudflare check, MSI payload, BAT download, obfuscated JS, and Telegram/Discord click tracking.",
+      "threat_type": "malware",
+      "tweet_id": "2125759036134129743",
+      "type": "url",
+      "value": "https://sksports.pk/join_zoom_interview.bat"
     },
     "skytiles.net": {
       "confidence": 0.85,
@@ -90484,22 +90567,6 @@
       "tweet_id": "2131520385204240643",
       "type": "url",
       "value": "https://virtualfasditagent.com/main.html"
-    },
-    "virtualfitagent-jp.com": {
-      "confidence": 0.75,
-      "date": "2026-11-25 23:46:17",
-      "enriched_at": "2026-12-24T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "phishing",
-        "malware"
-      ],
-      "summary": "Android malware impersonating Daiichi Life (Japan), distributed via phishing domains including virtualfitagent-jp.com.",
-      "threat_type": "malware",
-      "tweet_id": "2125737872963826028",
-      "type": "domain",
-      "value": "virtualfitagent-jp.com"
     },
     "virtualsheetmusic.com": {
       "confidence": 0.85,
@@ -95962,6 +96029,6 @@
       "value": "\u8acb\u6c42\u66f8\u660e\u7d30\u66f8.pdf.zip"
     }
   },
-  "generated_at": "2026-12-25T18:40:04Z",
+  "generated_at": "2026-12-26T00:40:04Z",
   "window_days": 30
 }
