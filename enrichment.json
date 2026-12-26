@@ -1,5 +1,5 @@
 {
-  "count": 6437,
+  "count": 6393,
   "dead_tweets": {
     "2124925176165056710": {
       "attempts": 2,
@@ -6185,51 +6185,6 @@
       "type": "domain",
       "value": "13d.pw"
     },
-    "14.128.53.155": {
-      "confidence": 0.55,
-      "date": "2026-11-26 02:16:10",
-      "enriched_at": "2026-11-26T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Malware disguised as a Japanese tax accounting checklist EXE, with CRClient.dll, communicating with C2 at 14.128.53.155 on ports 21131 and 21132.",
-      "threat_type": "malware",
-      "tweet_id": "2125775592834670865",
-      "type": "ip",
-      "value": "14.128.53.155"
-    },
-    "14.128.53.155:21131": {
-      "confidence": 0.55,
-      "date": "2026-11-26 02:16:10",
-      "enriched_at": "2026-11-26T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Malware disguised as a Japanese tax accounting checklist EXE, with CRClient.dll, communicating with C2 at 14.128.53.155 on ports 21131 and 21132.",
-      "threat_type": "malware",
-      "tweet_id": "2125775592834670865",
-      "type": "url",
-      "value": "http://14.128.53.155:21131"
-    },
-    "14.128.53.155:21132": {
-      "confidence": 0.55,
-      "date": "2026-11-26 02:16:10",
-      "enriched_at": "2026-11-26T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Malware disguised as a Japanese tax accounting checklist EXE, with CRClient.dll, communicating with C2 at 14.128.53.155 on ports 21131 and 21132.",
-      "threat_type": "malware",
-      "tweet_id": "2125775592834670865",
-      "type": "url",
-      "value": "http://14.128.53.155:21132"
-    },
     "14.128.53.168": {
       "confidence": 0.6,
       "date": "2026-12-24 11:14:35",
@@ -7829,21 +7784,6 @@
       "tweet_id": "2134981688308732294",
       "type": "url",
       "value": "http://153.79.251.234"
-    },
-    "1532ca559b584413f33163807f47ef88": {
-      "confidence": 0.55,
-      "date": "2026-11-26 02:16:10",
-      "enriched_at": "2026-11-26T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Malware disguised as a Japanese tax accounting checklist EXE, with CRClient.dll, communicating with C2 at 14.128.53.155 on ports 21131 and 21132.",
-      "threat_type": "malware",
-      "tweet_id": "2125775592834670865",
-      "type": "md5",
-      "value": "1532ca559b584413f33163807f47ef88"
     },
     "154.12.16.179": {
       "confidence": 0.5,
@@ -12502,6 +12442,23 @@
       "type": "sha256",
       "value": "18de3663086b2cd4ba4dc210447b81efc25a2be12e57e887dc84b35726f5f149"
     },
+    "18fdf3ed9bc91e45f9ce544a003a6945e92cb80cb0b79bb523d26b2067274276": {
+      "confidence": 0.75,
+      "date": "2026-12-26 00:35:47",
+      "enriched_at": "2026-12-26T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware",
+        "scam"
+      ],
+      "summary": "Android malware disguised as the official Takarakuji (Japanese lottery) site at sunnyinspaco.com; phishing lure distributing a malicious APK.",
+      "threat_type": "malware",
+      "tweet_id": "2136621963053522968",
+      "type": "sha256",
+      "value": "18fdf3ed9bc91e45f9ce544a003a6945e92cb80cb0b79bb523d26b2067274276"
+    },
     "191.217.233.4": {
       "confidence": 0.75,
       "date": "2026-12-17 15:04:26",
@@ -14695,23 +14652,6 @@
       "type": "url",
       "value": "http://201.58.239.41:8787"
     },
-    "2019b7f65bd2d8398c60027cd3681df99a0e3d102c7eefe7451eaf1ae54c3a63": {
-      "confidence": 0.95,
-      "date": "2026-11-26 02:11:53",
-      "enriched_at": "2026-11-26T06:40:05Z",
-      "family": "FormBook",
-      "suggested_tags": [
-        "formbook",
-        "infostealer",
-        "malware",
-        "c2"
-      ],
-      "summary": "FormBook malspam campaign using ZIP/JS and RAR/VBE downloaders, AES-encrypted PowerShell crypters and .NET injectors hollowing aspnet_compiler.exe; two C2 URLs.",
-      "threat_type": "malware",
-      "tweet_id": "2125774510758543550",
-      "type": "sha256",
-      "value": "2019b7f65bd2d8398c60027cd3681df99a0e3d102c7eefe7451eaf1ae54c3a63"
-    },
     "202.10.44.102": {
       "confidence": 0.6,
       "date": "2026-12-23 13:57:43",
@@ -15996,20 +15936,6 @@
       "type": "url",
       "value": "http://216.158.83.35/123"
     },
-    "216.172.172.72": {
-      "confidence": 0.85,
-      "date": "2026-11-26 00:56:23",
-      "enriched_at": "2026-11-26T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing page on a Brazilian company's sso subdomain, hosted at an Oracle Cloud IP in the US.",
-      "threat_type": "phishing",
-      "tweet_id": "2125755510825914680",
-      "type": "ip",
-      "value": "216.172.172.72"
-    },
     "216.195.210.38": {
       "confidence": 0.6,
       "date": "2026-12-24 11:14:35",
@@ -16975,6 +16901,23 @@
       "tweet_id": "2133657450259918910",
       "type": "md5",
       "value": "267ba914ef0cbaf898054f097745b81e"
+    },
+    "26f7549b9c6e03d0663535acdf6c8e87d8e7bbfcbfcaf5f58371799668f52bbf": {
+      "confidence": 0.75,
+      "date": "2026-12-26 00:20:59",
+      "enriched_at": "2026-12-26T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware",
+        "scam"
+      ],
+      "summary": "Android malware disguised as an adult TikTok app, distributed via fdxtkgroup and fdctiokogroup domains; phishing lure with an associated APK hash.",
+      "threat_type": "malware",
+      "tweet_id": "2136618240474501504",
+      "type": "sha256",
+      "value": "26f7549b9c6e03d0663535acdf6c8e87d8e7bbfcbfcaf5f58371799668f52bbf"
     },
     "27.112.79.97": {
       "confidence": 0.3,
@@ -18054,23 +17997,6 @@
       "type": "sha256",
       "value": "300d30b5858b27ab57fa5f41018043f735507451637736a1097380894102b64d"
     },
-    "309c208446868fbcf9aea57c81e91125a0e15ee0b04763db1c1e2967ada1e4fc": {
-      "confidence": 0.95,
-      "date": "2026-11-26 02:11:53",
-      "enriched_at": "2026-11-26T06:40:05Z",
-      "family": "FormBook",
-      "suggested_tags": [
-        "formbook",
-        "infostealer",
-        "malware",
-        "c2"
-      ],
-      "summary": "FormBook malspam campaign using ZIP/JS and RAR/VBE downloaders, AES-encrypted PowerShell crypters and .NET injectors hollowing aspnet_compiler.exe; two C2 URLs.",
-      "threat_type": "malware",
-      "tweet_id": "2125774510758543550",
-      "type": "sha256",
-      "value": "309c208446868fbcf9aea57c81e91125a0e15ee0b04763db1c1e2967ada1e4fc"
-    },
     "30a23a23fc1c9596fc3542670480ce7bf47760b4086dd4fa5f217fcd2fab4942": {
       "confidence": 0.45,
       "date": "2026-11-30 14:11:43",
@@ -18617,21 +18543,6 @@
       "type": "sha256",
       "value": "3134541a910e35851c41f6ad468d7787dafeab0edc9d8e91cbbfdd3d2c57a28a"
     },
-    "3193298f95a62987b99628e34dd14c2b234cdb6e558fc6cb1abb1c184908eec6": {
-      "confidence": 0.55,
-      "date": "2026-11-26 02:26:27",
-      "enriched_at": "2026-11-26T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Malware samples (an EXE and active_desktop_render_x64.dll) communicating with a C2 at 43.132.212.50:9090.",
-      "threat_type": "malware",
-      "tweet_id": "2125778176802779290",
-      "type": "sha256",
-      "value": "3193298f95a62987b99628e34dd14c2b234cdb6e558fc6cb1abb1c184908eec6"
-    },
     "31f2a1a37ae9e558260408719bf386695d2d66fb86f78c3331d95031e22056d8": {
       "confidence": 0.7,
       "date": "2026-12-08 23:50:59",
@@ -19094,22 +19005,6 @@
       "tweet_id": "2128832849717465439",
       "type": "sha256",
       "value": "34df0d4a9cdcf865b4dda529223d01ae79d577f129e6633c60bb59ee3dbe7481"
-    },
-    "34e35e7eeffef54929b8cb9673b2b8a4bda7d379c084b44a9ee8063df89c899a": {
-      "confidence": 0.8,
-      "date": "2026-11-26 01:36:23",
-      "enriched_at": "2026-11-26T06:40:05Z",
-      "family": "XWorm",
-      "suggested_tags": [
-        "xworm",
-        "rat",
-        "malware"
-      ],
-      "summary": "Japanese-language malspam with a 7z-archived fake price quotation PDF attachment, associated with XWorm.",
-      "threat_type": "malware",
-      "tweet_id": "2125765576949915931",
-      "type": "sha256",
-      "value": "34e35e7eeffef54929b8cb9673b2b8a4bda7d379c084b44a9ee8063df89c899a"
     },
     "34ffc008c48aefd1180a04b54596998a846edb9263965b4d95fb60bcf63948e2": {
       "confidence": 0.6,
@@ -19749,21 +19644,6 @@
       "tweet_id": "2127748822205964583",
       "type": "sha256",
       "value": "379d12ef3232e827e2d09e2ee51b71fd8848aec6035e8ff1dc09aa2802c8794f"
-    },
-    "37b0779c5597c01665b1c85e86fd861c": {
-      "confidence": 0.55,
-      "date": "2026-11-26 02:16:10",
-      "enriched_at": "2026-11-26T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Malware disguised as a Japanese tax accounting checklist EXE, with CRClient.dll, communicating with C2 at 14.128.53.155 on ports 21131 and 21132.",
-      "threat_type": "malware",
-      "tweet_id": "2125775592834670865",
-      "type": "md5",
-      "value": "37b0779c5597c01665b1c85e86fd861c"
     },
     "37e8a9ed8b4828be4ccd395e222be21feff7391599462c7d27413e74afe44e76": {
       "confidence": 0.75,
@@ -21466,21 +21346,6 @@
       "type": "ip",
       "value": "43.132.198.185"
     },
-    "43.132.212.50": {
-      "confidence": 0.6,
-      "date": "2026-11-26 02:26:27",
-      "enriched_at": "2026-12-20T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Malware sample RKM-20261124-1514.exe with active_desktop_render_x64.dll, communicating with 43.132.212.50:9090.",
-      "threat_type": "malware",
-      "tweet_id": "2125778176802779290",
-      "type": "ip",
-      "value": "43.132.212.50"
-    },
     "43.132.212.50:443": {
       "confidence": 0.6,
       "date": "2026-12-17 00:58:11",
@@ -21495,21 +21360,6 @@
       "tweet_id": "2133366109210640494",
       "type": "url",
       "value": "http://43.132.212.50:443"
-    },
-    "43.132.212.50:9090": {
-      "confidence": 0.6,
-      "date": "2026-11-26 02:26:27",
-      "enriched_at": "2026-12-20T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Malware sample (RKM-20261124-1514.exe) with a companion DLL, communicating with a C2 at port 9090.",
-      "threat_type": "malware",
-      "tweet_id": "2125778176802779290",
-      "type": "url",
-      "value": "http://43.132.212.50:9090"
     },
     "43.133.164.223": {
       "confidence": 0.75,
@@ -24216,23 +24066,6 @@
       "type": "url",
       "value": "https://48.102.170.4:8101"
     },
-    "4899600bc2c13639f3217c319620372a6af39a50cd49c6a9a380d08c72982bb5": {
-      "confidence": 0.95,
-      "date": "2026-11-26 02:11:53",
-      "enriched_at": "2026-11-26T06:40:05Z",
-      "family": "FormBook",
-      "suggested_tags": [
-        "formbook",
-        "infostealer",
-        "malware",
-        "c2"
-      ],
-      "summary": "FormBook malspam campaign using ZIP/JS and RAR/VBE downloaders, AES-encrypted PowerShell crypters and .NET injectors hollowing aspnet_compiler.exe; two C2 URLs.",
-      "threat_type": "malware",
-      "tweet_id": "2125774510758543550",
-      "type": "sha256",
-      "value": "4899600bc2c13639f3217c319620372a6af39a50cd49c6a9a380d08c72982bb5"
-    },
     "48d13cb297c1f21c0662803eebc855642867881439a8200561055faa8f78e0c5": {
       "confidence": 0.55,
       "date": "2026-12-18 21:37:19",
@@ -25770,23 +25603,6 @@
       "type": "sha256",
       "value": "551e5744b24019f016f9ee8dd3a2c00429da587b20321abaef55c18c0a655a5d"
     },
-    "5547fa8c4fc76486cd99a98bd9e33ffedd980c848430c494322e18ad3d6284f1": {
-      "confidence": 0.95,
-      "date": "2026-11-26 02:11:53",
-      "enriched_at": "2026-11-26T06:40:05Z",
-      "family": "FormBook",
-      "suggested_tags": [
-        "formbook",
-        "infostealer",
-        "malware",
-        "c2"
-      ],
-      "summary": "FormBook malspam campaign using ZIP/JS and RAR/VBE downloaders, AES-encrypted PowerShell crypters and .NET injectors hollowing aspnet_compiler.exe; two C2 URLs.",
-      "threat_type": "malware",
-      "tweet_id": "2125774510758543550",
-      "type": "sha256",
-      "value": "5547fa8c4fc76486cd99a98bd9e33ffedd980c848430c494322e18ad3d6284f1"
-    },
     "557f3d9dcea0207bc334935a3d81e5d8": {
       "confidence": 0.85,
       "date": "2026-12-22 11:51:18",
@@ -26612,21 +26428,6 @@
       "tweet_id": "2129864821948465245",
       "type": "sha256",
       "value": "5c51f0eb71665f4bb297f44b9f4c9351400a954340b7824c3689773bb96f44c2"
-    },
-    "5ccace770cfea54ab43c0c1a8a5f532b7916a1bdbbabd31d2c6bd45c5d819ba1": {
-      "confidence": 0.6,
-      "date": "2026-11-26 02:26:27",
-      "enriched_at": "2026-12-20T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Malware sample (RKM-20261124-1514.exe) with a companion DLL, communicating with a C2 at port 9090.",
-      "threat_type": "malware",
-      "tweet_id": "2125778176802779290",
-      "type": "sha256",
-      "value": "5ccace770cfea54ab43c0c1a8a5f532b7916a1bdbbabd31d2c6bd45c5d819ba1"
     },
     "5ce43d2bf65b224ffb576aed30a92be7": {
       "confidence": 0.9,
@@ -27976,21 +27777,6 @@
       "type": "sha256",
       "value": "65fd3e98119cdbbc9d47e6c521e35f3f382fadad31a3053bc019bdbf57ad687a"
     },
-    "65ff3d6cec8692123956aac3c4fce257": {
-      "confidence": 0.55,
-      "date": "2026-11-26 02:26:27",
-      "enriched_at": "2026-11-26T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Malware samples (an EXE and active_desktop_render_x64.dll) communicating with a C2 at 43.132.212.50:9090.",
-      "threat_type": "malware",
-      "tweet_id": "2125778176802779290",
-      "type": "md5",
-      "value": "65ff3d6cec8692123956aac3c4fce257"
-    },
     "66.116.239.171": {
       "confidence": 0.85,
       "date": "2026-12-17 06:04:38",
@@ -29215,21 +29001,6 @@
       "tweet_id": "2131849402461675558",
       "type": "domain",
       "value": "6czlbd2jfiy6765fbnbnzuwuqocg57ebvp3tbm35kib425k4qnmiiiqd.onion"
-    },
-    "6d150500fda6d8138a47a10b3fb5af5d991722547e712adac1cb329662de5a96": {
-      "confidence": 0.55,
-      "date": "2026-11-26 02:16:10",
-      "enriched_at": "2026-11-26T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Malware disguised as a Japanese tax accounting checklist EXE, with CRClient.dll, communicating with C2 at 14.128.53.155 on ports 21131 and 21132.",
-      "threat_type": "malware",
-      "tweet_id": "2125775592834670865",
-      "type": "sha256",
-      "value": "6d150500fda6d8138a47a10b3fb5af5d991722547e712adac1cb329662de5a96"
     },
     "6d41f61d1939d38b8c971769de10abc7": {
       "confidence": 0.9,
@@ -32610,40 +32381,6 @@
       "type": "url",
       "value": "http://84.32.70.155:23457/rs_pool_000.exe"
     },
-    "84.38.129.107": {
-      "confidence": 0.85,
-      "date": "2026-11-26 01:36:23",
-      "enriched_at": "2026-11-26T06:40:05Z",
-      "family": "XWorm",
-      "suggested_tags": [
-        "xworm",
-        "rat",
-        "c2",
-        "malware"
-      ],
-      "summary": "XWorm information-stealing malware sample with C2 at 84.38.129.107:2020.",
-      "threat_type": "c2",
-      "tweet_id": "2125765579500081185",
-      "type": "ip",
-      "value": "84.38.129.107"
-    },
-    "84.38.129.107:2020": {
-      "confidence": 0.85,
-      "date": "2026-11-26 01:36:23",
-      "enriched_at": "2026-11-26T06:40:05Z",
-      "family": "XWorm",
-      "suggested_tags": [
-        "xworm",
-        "rat",
-        "c2",
-        "malware"
-      ],
-      "summary": "XWorm information-stealing malware sample with C2 at 84.38.129.107:2020.",
-      "threat_type": "c2",
-      "tweet_id": "2125765579500081185",
-      "type": "url",
-      "value": "http://84.38.129.107:2020"
-    },
     "84.75.40.95": {
       "confidence": 0.6,
       "date": "2026-12-07 18:29:13",
@@ -33385,23 +33122,6 @@
       "tweet_id": "2130630590005227767",
       "type": "sha256",
       "value": "87de80f7f4d70882efae35eb87633933bd3dd4167e943590b10b6fa3ab276e49"
-    },
-    "87f15313d424da1a564838120c8e5930652d3e23e43d9caf99337da489b73643": {
-      "confidence": 0.95,
-      "date": "2026-11-26 02:11:53",
-      "enriched_at": "2026-11-26T06:40:05Z",
-      "family": "FormBook",
-      "suggested_tags": [
-        "formbook",
-        "infostealer",
-        "malware",
-        "c2"
-      ],
-      "summary": "FormBook malspam campaign using ZIP/JS and RAR/VBE downloaders, AES-encrypted PowerShell crypters and .NET injectors hollowing aspnet_compiler.exe; two C2 URLs.",
-      "threat_type": "malware",
-      "tweet_id": "2125774510758543550",
-      "type": "sha256",
-      "value": "87f15313d424da1a564838120c8e5930652d3e23e43d9caf99337da489b73643"
     },
     "88.198.34.212": {
       "confidence": 0.85,
@@ -34261,21 +33981,6 @@
       "tweet_id": "2128218385548796186",
       "type": "sha256",
       "value": "8f78b24d52a5bc317698ddc9cf23a2bee33b90c7e9e522a3c33145e634684bea"
-    },
-    "8f7ed7ad77a38dd7f6babb7b4f7933f12a2ef01ecafc8a0bfeb050ebdad0d563": {
-      "confidence": 0.5,
-      "date": "2026-11-26 06:30:45",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Malicious DLL/EXE sideloading sample with C2 at 43.132.212.50:9090; sandbox reports linked.",
-      "threat_type": "malware",
-      "tweet_id": "2125839657372184912",
-      "type": "sha256",
-      "value": "8f7ed7ad77a38dd7f6babb7b4f7933f12a2ef01ecafc8a0bfeb050ebdad0d563"
     },
     "8f8f055dc2c3e573f31719ff31f7ddc8": {
       "confidence": 0.6,
@@ -35694,23 +35399,6 @@
       "type": "url",
       "value": "http://95.181.173.169:4813"
     },
-    "95.182.82.35": {
-      "confidence": 0.85,
-      "date": "2026-11-26 01:10:23",
-      "enriched_at": "2026-12-26T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "phishing",
-        "malware",
-        "fakecaptcha"
-      ],
-      "summary": "Fake Zoom lure sites leading to a ClickFix attack with fake Cloudflare check, MSI payload, BAT download, obfuscated JS, and Telegram/Discord click tracking.",
-      "threat_type": "malware",
-      "tweet_id": "2125759036134129743",
-      "type": "url",
-      "value": "http://95.182.82.35"
-    },
     "95.214.181.16": {
       "confidence": 0.8,
       "date": "2026-12-07 15:49:02",
@@ -35809,6 +35497,20 @@
       "tweet_id": "2133109189144920230",
       "type": "url",
       "value": "http://95.40.209.12:8041"
+    },
+    "95.85.244.113": {
+      "confidence": 0.85,
+      "date": "2026-11-26 18:01:36",
+      "enriched_at": "2026-12-26T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site jeffshoub[.]com hosted at 95.85.244.113 (Czechia, NFS-AS, AS208885), reported by PhishStats.",
+      "threat_type": "phishing",
+      "tweet_id": "2126013516973019567",
+      "type": "ip",
+      "value": "95.85.244.113"
     },
     "95.85.244.126": {
       "confidence": 0.8,
@@ -36004,6 +35706,20 @@
       "tweet_id": "2131881902588191205",
       "type": "url",
       "value": "http://96.126.191.254"
+    },
+    "96.62.214.40": {
+      "confidence": 0.85,
+      "date": "2026-12-26 02:04:43",
+      "enriched_at": "2026-12-26T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site fdxtkonline[.]autos hosted at 96.62.214.40 (Japan, CDNEXT Datacamp, AS212238), reported by PhishStats.",
+      "threat_type": "phishing",
+      "tweet_id": "2136644346048897394",
+      "type": "ip",
+      "value": "96.62.214.40"
     },
     "96.62.77.125": {
       "confidence": 0.55,
@@ -36434,22 +36150,6 @@
       "type": "sha256",
       "value": "99e2740d5b3ce0b2d3b72e624530c20a48343333288eee41fa0cdd830abfefd9"
     },
-    "99e56532d35d71be3c13c26343f2537922635db99e3f2fb953952148c9445896": {
-      "confidence": 0.7,
-      "date": "2026-11-26 04:58:42",
-      "enriched_at": "2026-12-26T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "rat",
-        "c2",
-        "malware"
-      ],
-      "summary": "RAT with controls designed for AI agents, using C2 domain ai.stacklab.bid; linked to remote AI agent RDP spraying.",
-      "threat_type": "c2",
-      "tweet_id": "2125816494583886323",
-      "type": "sha256",
-      "value": "99e56532d35d71be3c13c26343f2537922635db99e3f2fb953952148c9445896"
-    },
     "9a18392bd7655b8854bd7e2fae9a2054c5960e796c4b7100e12b616ec34ff7ef": {
       "confidence": 0.8,
       "date": "2026-11-28 23:14:09",
@@ -36663,23 +36363,6 @@
       "tweet_id": "2130811832332140582",
       "type": "sha256",
       "value": "9c2754fb92b9da8540fa2a270dd47e1230178f4261c429cc47123ef44d802d7f"
-    },
-    "9c3d82525f656680ff8aee83ba04258218f4f89d0e9405f8d67727b002cde7a9": {
-      "confidence": 0.95,
-      "date": "2026-11-26 02:11:53",
-      "enriched_at": "2026-11-26T06:40:05Z",
-      "family": "FormBook",
-      "suggested_tags": [
-        "formbook",
-        "infostealer",
-        "malware",
-        "c2"
-      ],
-      "summary": "FormBook malspam campaign using ZIP/JS and RAR/VBE downloaders, AES-encrypted PowerShell crypters and .NET injectors hollowing aspnet_compiler.exe; two C2 URLs.",
-      "threat_type": "malware",
-      "tweet_id": "2125774510758543550",
-      "type": "sha256",
-      "value": "9c3d82525f656680ff8aee83ba04258218f4f89d0e9405f8d67727b002cde7a9"
     },
     "9c4ee7aab60090b3319e0717f4f0ff2942b329d221e7f6dc85035c581b45b750": {
       "confidence": 0.55,
@@ -36960,22 +36643,6 @@
       "tweet_id": "2128897118563909990",
       "type": "domain",
       "value": "9okx.cn"
-    },
-    "_20261123.zip": {
-      "confidence": 0.8,
-      "date": "2026-11-26 06:25:07",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": "ValleyRAT",
-      "suggested_tags": [
-        "valleyrat",
-        "rat",
-        "malware"
-      ],
-      "summary": "Japanese malspam with a tax-themed zip attachment sideloading CRClient.dll, tagged ValleyRAT.",
-      "threat_type": "malware",
-      "tweet_id": "2125838239257010474",
-      "type": "domain",
-      "value": "_20261123.zip"
     },
     "_dmarc.synergywi.cyou": {
       "confidence": 0.85,
@@ -38368,23 +38035,6 @@
       "type": "sha256",
       "value": "ac0fae83caf6ed0125afca8fb2ce5984cf2e5c289e6a1e4042cd04a844b0e645"
     },
-    "aca4ef6cddb5da1ae4c6a3f086c062df2b3838a8804b92beadb9a05f3d3f9d07": {
-      "confidence": 0.95,
-      "date": "2026-11-26 02:11:53",
-      "enriched_at": "2026-11-26T06:40:05Z",
-      "family": "FormBook",
-      "suggested_tags": [
-        "formbook",
-        "infostealer",
-        "malware",
-        "c2"
-      ],
-      "summary": "FormBook malspam campaign using ZIP/JS and RAR/VBE downloaders, AES-encrypted PowerShell crypters and .NET injectors hollowing aspnet_compiler.exe; two C2 URLs.",
-      "threat_type": "malware",
-      "tweet_id": "2125774510758543550",
-      "type": "sha256",
-      "value": "aca4ef6cddb5da1ae4c6a3f086c062df2b3838a8804b92beadb9a05f3d3f9d07"
-    },
     "accenture.mountmykey.com": {
       "confidence": 0.7,
       "date": "2026-12-03 08:16:46",
@@ -39397,22 +39047,6 @@
       "tweet_id": "2133532724761866633",
       "type": "domain",
       "value": "ai.lofy.cloud"
-    },
-    "ai.stacklab.bid": {
-      "confidence": 0.7,
-      "date": "2026-11-26 04:58:42",
-      "enriched_at": "2026-12-26T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "rat",
-        "c2",
-        "malware"
-      ],
-      "summary": "RAT with controls designed for AI agents, using C2 domain ai.stacklab.bid; linked to remote AI agent RDP spraying.",
-      "threat_type": "c2",
-      "tweet_id": "2125816494583886323",
-      "type": "domain",
-      "value": "ai.stacklab.bid"
     },
     "ai2.0neclaw.com": {
       "confidence": 0.6,
@@ -43741,23 +43375,6 @@
       "type": "sha256",
       "value": "b129cf74f4f912a9f178fc099c0e764eec4fb95d24c72a7c93cdd29e4f10629d"
     },
-    "b1871fbbcb58fb660e574096bd9c3886cf9254178d99a96e1b0047e717ce12eb": {
-      "confidence": 0.8,
-      "date": "2026-11-26 06:25:07",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": "ValleyRAT",
-      "suggested_tags": [
-        "valleyrat",
-        "rat",
-        "malware",
-        "c2"
-      ],
-      "summary": "Japanese malspam with tax-themed IMG attachment sideloading a DLL, tagged ValleyRAT, with C2 at 103.118.42.120:16808.",
-      "threat_type": "malware",
-      "tweet_id": "2109980523649176027",
-      "type": "sha256",
-      "value": "b1871fbbcb58fb660e574096bd9c3886cf9254178d99a96e1b0047e717ce12eb"
-    },
     "b1a182bb476d2edbd5ac6f85f8d84be8e83b9d81b7d5b3c508fed369154e6c98": {
       "confidence": 0.6,
       "date": "2026-12-18 15:44:43",
@@ -45287,23 +44904,6 @@
       "tweet_id": "2134662224803229783",
       "type": "sha256",
       "value": "bfaeb6c0bec19d0e3e7b88aaffbb55c5252e0630e88aee1266f3825b93703e9f"
-    },
-    "bfbb45bcca95d637c8f2e235636333e5063fb4dc8066d05adc87fa4ed5b2cb73": {
-      "confidence": 0.95,
-      "date": "2026-11-26 02:11:53",
-      "enriched_at": "2026-11-26T06:40:05Z",
-      "family": "FormBook",
-      "suggested_tags": [
-        "formbook",
-        "infostealer",
-        "malware",
-        "c2"
-      ],
-      "summary": "FormBook malspam campaign using ZIP/JS and RAR/VBE downloaders, AES-encrypted PowerShell crypters and .NET injectors hollowing aspnet_compiler.exe; two C2 URLs.",
-      "threat_type": "malware",
-      "tweet_id": "2125774510758543550",
-      "type": "sha256",
-      "value": "bfbb45bcca95d637c8f2e235636333e5063fb4dc8066d05adc87fa4ed5b2cb73"
     },
     "bfc2a43780723d36a7cb4b2a08d09a03": {
       "confidence": 0.5,
@@ -47446,21 +47046,6 @@
       "tweet_id": "2133689657166856479",
       "type": "sha256",
       "value": "c3c5f1aee144dea4faded129dbba6a882516a329d0f1d2e038b84aa170b9944e"
-    },
-    "c3dbb0a70ac05beb537ecb1c3f27d178": {
-      "confidence": 0.6,
-      "date": "2026-11-26 02:26:27",
-      "enriched_at": "2026-12-20T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2"
-      ],
-      "summary": "Malware sample (RKM-20261124-1514.exe) with a companion DLL, communicating with a C2 at port 9090.",
-      "threat_type": "malware",
-      "tweet_id": "2125778176802779290",
-      "type": "md5",
-      "value": "c3dbb0a70ac05beb537ecb1c3f27d178"
     },
     "c3f7c37711a4563a8ebc77e9f4dea100ef849b4050c9460a590dbdbdc6e11e87": {
       "confidence": 0.5,
@@ -50419,40 +50004,6 @@
       "type": "domain",
       "value": "cnpj-sistema-sim.mywire.org"
     },
-    "cofic.cfd": {
-      "confidence": 0.85,
-      "date": "2026-11-26 01:10:23",
-      "enriched_at": "2026-12-26T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "phishing",
-        "malware",
-        "fakecaptcha"
-      ],
-      "summary": "Fake Zoom lure sites leading to a ClickFix attack with fake Cloudflare check, MSI payload, BAT download, obfuscated JS, and Telegram/Discord click tracking.",
-      "threat_type": "malware",
-      "tweet_id": "2125759036134129743",
-      "type": "domain",
-      "value": "cofic.cfd"
-    },
-    "cofic.cfd/tzmp11u": {
-      "confidence": 0.85,
-      "date": "2026-11-26 01:10:23",
-      "enriched_at": "2026-12-26T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "phishing",
-        "malware",
-        "fakecaptcha"
-      ],
-      "summary": "Fake Zoom lure sites leading to a ClickFix attack with fake Cloudflare check, MSI payload, BAT download, obfuscated JS, and Telegram/Discord click tracking.",
-      "threat_type": "malware",
-      "tweet_id": "2125759036134129743",
-      "type": "url",
-      "value": "http://cofic.cfd/tzmp11u"
-    },
     "coibongda.com": {
       "confidence": 0.8,
       "date": "2026-12-03 08:44:40",
@@ -52604,22 +52155,6 @@
       "tweet_id": "2135073446165950886",
       "type": "sha256",
       "value": "db6dd622e002b36e74aa48f06252df4db952f9de21475541a1bf7bd77ee54546"
-    },
-    "db962f92c09dd6733b7b77fe987b02fac9a61d5d598ed77f9b86b94ee6a86623": {
-      "confidence": 0.8,
-      "date": "2026-11-26 04:42:31",
-      "enriched_at": "2026-11-26T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "phishing",
-        "malware"
-      ],
-      "summary": "Android malware disguised as Seven-Eleven, delivered via a phishing site; sample hash reported on VirusTotal.",
-      "threat_type": "malware",
-      "tweet_id": "2125812421260705998",
-      "type": "sha256",
-      "value": "db962f92c09dd6733b7b77fe987b02fac9a61d5d598ed77f9b86b94ee6a86623"
     },
     "dbbee86c5437dc17a29146f829b311e864220739c533009d48df7dd5eb233dbc": {
       "confidence": 0.75,
@@ -55164,34 +54699,6 @@
       "tweet_id": "2131341350113272103",
       "type": "domain",
       "value": "dude-understand-oem-its.trycloudflare.com"
-    },
-    "duskhaven.cfd": {
-      "confidence": 0.9,
-      "date": "2026-11-26 01:46:19",
-      "enriched_at": "2026-11-26T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site impersonating SBI Securities.",
-      "threat_type": "phishing",
-      "tweet_id": "2125768077921169913",
-      "type": "domain",
-      "value": "duskhaven.cfd"
-    },
-    "duskhaven.cfd/ljni/#/index": {
-      "confidence": 0.9,
-      "date": "2026-11-26 01:46:19",
-      "enriched_at": "2026-11-26T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site impersonating SBI Securities.",
-      "threat_type": "phishing",
-      "tweet_id": "2125768077921169913",
-      "type": "url",
-      "value": "https://duskhaven.cfd/LJNI/#/index"
     },
     "dv188.services": {
       "confidence": 0.75,
@@ -59100,6 +58607,204 @@
       "tweet_id": "2131262927076491613",
       "type": "md5",
       "value": "fd9b1b8c331bc4dfa0d5ef0eb36401d5"
+    },
+    "fdctiokogroup.click": {
+      "confidence": 0.75,
+      "date": "2026-12-26 00:20:59",
+      "enriched_at": "2026-12-26T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware",
+        "scam"
+      ],
+      "summary": "Android malware disguised as an adult TikTok app, distributed via fdxtkgroup and fdctiokogroup domains; phishing lure with an associated APK hash.",
+      "threat_type": "malware",
+      "tweet_id": "2136618240474501504",
+      "type": "domain",
+      "value": "fdctiokogroup.click"
+    },
+    "fdctiokogroup.help": {
+      "confidence": 0.75,
+      "date": "2026-12-26 00:20:59",
+      "enriched_at": "2026-12-26T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware",
+        "scam"
+      ],
+      "summary": "Android malware disguised as an adult TikTok app, distributed via fdxtkgroup and fdctiokogroup domains; phishing lure with an associated APK hash.",
+      "threat_type": "malware",
+      "tweet_id": "2136618240474501504",
+      "type": "domain",
+      "value": "fdctiokogroup.help"
+    },
+    "fdctiokogroup.wiki": {
+      "confidence": 0.75,
+      "date": "2026-12-26 00:20:59",
+      "enriched_at": "2026-12-26T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware",
+        "scam"
+      ],
+      "summary": "Android malware disguised as an adult TikTok app, distributed via fdxtkgroup and fdctiokogroup domains; phishing lure with an associated APK hash.",
+      "threat_type": "malware",
+      "tweet_id": "2136618240474501504",
+      "type": "domain",
+      "value": "fdctiokogroup.wiki"
+    },
+    "fdctiokoonline.click": {
+      "confidence": 0.65,
+      "date": "2026-12-26 00:23:18",
+      "enriched_at": "2026-12-26T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "malware",
+        "scam"
+      ],
+      "summary": "Cluster of phishing domains (fdctiokoonline and fdxtkonline on multiple TLDs) tagged as phishing/malware, likely tied to an Android malware campaign.",
+      "threat_type": "phishing",
+      "tweet_id": "2136618824074150040",
+      "type": "domain",
+      "value": "fdctiokoonline.click"
+    },
+    "fdctiokoonline.sbs": {
+      "confidence": 0.65,
+      "date": "2026-12-26 00:23:18",
+      "enriched_at": "2026-12-26T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "malware",
+        "scam"
+      ],
+      "summary": "Cluster of phishing domains (fdctiokoonline and fdxtkonline on multiple TLDs) tagged as phishing/malware, likely tied to an Android malware campaign.",
+      "threat_type": "phishing",
+      "tweet_id": "2136618824074150040",
+      "type": "domain",
+      "value": "fdctiokoonline.sbs"
+    },
+    "fdxtkgroup.hair": {
+      "confidence": 0.75,
+      "date": "2026-12-26 00:20:59",
+      "enriched_at": "2026-12-26T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware",
+        "scam"
+      ],
+      "summary": "Android malware disguised as an adult TikTok app, distributed via fdxtkgroup and fdctiokogroup domains; phishing lure with an associated APK hash.",
+      "threat_type": "malware",
+      "tweet_id": "2136618240474501504",
+      "type": "domain",
+      "value": "fdxtkgroup.hair"
+    },
+    "fdxtkgroup.sbs": {
+      "confidence": 0.75,
+      "date": "2026-12-26 00:20:59",
+      "enriched_at": "2026-12-26T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware",
+        "scam"
+      ],
+      "summary": "Android malware disguised as an adult TikTok app, distributed via fdxtkgroup and fdctiokogroup domains; phishing lure with an associated APK hash.",
+      "threat_type": "malware",
+      "tweet_id": "2136618240474501504",
+      "type": "domain",
+      "value": "fdxtkgroup.sbs"
+    },
+    "fdxtkgroup.top": {
+      "confidence": 0.75,
+      "date": "2026-12-26 00:20:59",
+      "enriched_at": "2026-12-26T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware",
+        "scam"
+      ],
+      "summary": "Android malware disguised as an adult TikTok app, distributed via fdxtkgroup and fdctiokogroup domains; phishing lure with an associated APK hash.",
+      "threat_type": "malware",
+      "tweet_id": "2136618240474501504",
+      "type": "domain",
+      "value": "fdxtkgroup.top"
+    },
+    "fdxtkonline.autos": {
+      "confidence": 0.65,
+      "date": "2026-12-26 00:23:18",
+      "enriched_at": "2026-12-26T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "malware",
+        "scam"
+      ],
+      "summary": "Cluster of phishing domains (fdctiokoonline and fdxtkonline on multiple TLDs) tagged as phishing/malware, likely tied to an Android malware campaign.",
+      "threat_type": "phishing",
+      "tweet_id": "2136618824074150040",
+      "type": "domain",
+      "value": "fdxtkonline.autos"
+    },
+    "fdxtkonline.hair": {
+      "confidence": 0.65,
+      "date": "2026-12-26 00:23:18",
+      "enriched_at": "2026-12-26T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "malware",
+        "scam"
+      ],
+      "summary": "Cluster of phishing domains (fdctiokoonline and fdxtkonline on multiple TLDs) tagged as phishing/malware, likely tied to an Android malware campaign.",
+      "threat_type": "phishing",
+      "tweet_id": "2136618824074150040",
+      "type": "domain",
+      "value": "fdxtkonline.hair"
+    },
+    "fdxtkonline.icu": {
+      "confidence": 0.65,
+      "date": "2026-12-26 00:23:18",
+      "enriched_at": "2026-12-26T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "malware",
+        "scam"
+      ],
+      "summary": "Cluster of phishing domains (fdctiokoonline and fdxtkonline on multiple TLDs) tagged as phishing/malware, likely tied to an Android malware campaign.",
+      "threat_type": "phishing",
+      "tweet_id": "2136618824074150040",
+      "type": "domain",
+      "value": "fdxtkonline.icu"
+    },
+    "fdxtkonline.top": {
+      "confidence": 0.65,
+      "date": "2026-12-26 00:23:18",
+      "enriched_at": "2026-12-26T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "malware",
+        "scam"
+      ],
+      "summary": "Cluster of phishing domains (fdctiokoonline and fdxtkonline on multiple TLDs) tagged as phishing/malware, likely tied to an Android malware campaign.",
+      "threat_type": "phishing",
+      "tweet_id": "2136618824074150040",
+      "type": "domain",
+      "value": "fdxtkonline.top"
     },
     "fe7ec093fbfe3d4e5524e90a65d5cb3fe1b0ea0b74a4b3366a116275ad33eedf": {
       "confidence": 0.7,
@@ -67286,23 +66991,6 @@
       "type": "url",
       "value": "https://investclub.otiohuli.com.br/wp-admin/css/colors/blue/65/wait/as/captcha.php"
     },
-    "invitation-meeting.us.com": {
-      "confidence": 0.85,
-      "date": "2026-11-26 01:10:23",
-      "enriched_at": "2026-12-26T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "phishing",
-        "malware",
-        "fakecaptcha"
-      ],
-      "summary": "Fake Zoom lure sites leading to a ClickFix attack with fake Cloudflare check, MSI payload, BAT download, obfuscated JS, and Telegram/Discord click tracking.",
-      "threat_type": "malware",
-      "tweet_id": "2125759036134129743",
-      "type": "domain",
-      "value": "invitation-meeting.us.com"
-    },
     "invoice-apps.com": {
       "confidence": 0.9,
       "date": "2026-12-04 15:44:51",
@@ -68456,142 +68144,6 @@
       "tweet_id": "2136508439383654880",
       "type": "domain",
       "value": "jqzwex.com"
-    },
-    "js-static.live": {
-      "confidence": 0.85,
-      "date": "2026-11-26 01:10:23",
-      "enriched_at": "2026-12-26T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "phishing",
-        "malware",
-        "fakecaptcha"
-      ],
-      "summary": "Fake Zoom lure sites leading to a ClickFix attack with fake Cloudflare check, MSI payload, BAT download, obfuscated JS, and Telegram/Discord click tracking.",
-      "threat_type": "malware",
-      "tweet_id": "2125759036134129743",
-      "type": "domain",
-      "value": "js-static.live"
-    },
-    "js-static.live/embed.js": {
-      "confidence": 0.85,
-      "date": "2026-11-26 01:10:23",
-      "enriched_at": "2026-12-26T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "phishing",
-        "malware",
-        "fakecaptcha"
-      ],
-      "summary": "Fake Zoom lure sites leading to a ClickFix attack with fake Cloudflare check, MSI payload, BAT download, obfuscated JS, and Telegram/Discord click tracking.",
-      "threat_type": "malware",
-      "tweet_id": "2125759036134129743",
-      "type": "url",
-      "value": "http://js-static.live/embed.js"
-    },
-    "js-static.sbs": {
-      "confidence": 0.85,
-      "date": "2026-11-26 01:10:23",
-      "enriched_at": "2026-12-26T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "phishing",
-        "malware",
-        "fakecaptcha"
-      ],
-      "summary": "Fake Zoom lure sites leading to a ClickFix attack with fake Cloudflare check, MSI payload, BAT download, obfuscated JS, and Telegram/Discord click tracking.",
-      "threat_type": "malware",
-      "tweet_id": "2125759036134129743",
-      "type": "domain",
-      "value": "js-static.sbs"
-    },
-    "js-static.sbs/embed.js": {
-      "confidence": 0.85,
-      "date": "2026-11-26 01:10:23",
-      "enriched_at": "2026-12-26T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "phishing",
-        "malware",
-        "fakecaptcha"
-      ],
-      "summary": "Fake Zoom lure sites leading to a ClickFix attack with fake Cloudflare check, MSI payload, BAT download, obfuscated JS, and Telegram/Discord click tracking.",
-      "threat_type": "malware",
-      "tweet_id": "2125759036134129743",
-      "type": "url",
-      "value": "http://js-static.sbs/embed.js"
-    },
-    "js-static.website": {
-      "confidence": 0.85,
-      "date": "2026-11-26 01:10:23",
-      "enriched_at": "2026-12-26T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "phishing",
-        "malware",
-        "fakecaptcha"
-      ],
-      "summary": "Fake Zoom lure sites leading to a ClickFix attack with fake Cloudflare check, MSI payload, BAT download, obfuscated JS, and Telegram/Discord click tracking.",
-      "threat_type": "malware",
-      "tweet_id": "2125759036134129743",
-      "type": "domain",
-      "value": "js-static.website"
-    },
-    "js-static.website/embed.js": {
-      "confidence": 0.85,
-      "date": "2026-11-26 01:10:23",
-      "enriched_at": "2026-12-26T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "phishing",
-        "malware",
-        "fakecaptcha"
-      ],
-      "summary": "Fake Zoom lure sites leading to a ClickFix attack with fake Cloudflare check, MSI payload, BAT download, obfuscated JS, and Telegram/Discord click tracking.",
-      "threat_type": "malware",
-      "tweet_id": "2125759036134129743",
-      "type": "url",
-      "value": "http://js-static.website/embed.js"
-    },
-    "js-static.world": {
-      "confidence": 0.85,
-      "date": "2026-11-26 01:10:23",
-      "enriched_at": "2026-12-26T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "phishing",
-        "malware",
-        "fakecaptcha"
-      ],
-      "summary": "Fake Zoom lure sites leading to a ClickFix attack with fake Cloudflare check, MSI payload, BAT download, obfuscated JS, and Telegram/Discord click tracking.",
-      "threat_type": "malware",
-      "tweet_id": "2125759036134129743",
-      "type": "domain",
-      "value": "js-static.world"
-    },
-    "js-static.world/embed.js": {
-      "confidence": 0.85,
-      "date": "2026-11-26 01:10:23",
-      "enriched_at": "2026-12-26T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "phishing",
-        "malware",
-        "fakecaptcha"
-      ],
-      "summary": "Fake Zoom lure sites leading to a ClickFix attack with fake Cloudflare check, MSI payload, BAT download, obfuscated JS, and Telegram/Discord click tracking.",
-      "threat_type": "malware",
-      "tweet_id": "2125759036134129743",
-      "type": "url",
-      "value": "http://js-static.world/embed.js"
     },
     "js-staticdelivery.com": {
       "confidence": 0.4,
@@ -72253,23 +71805,6 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "mail.f2op1.dns.army"
-    },
-    "mail.invitation-meeting.us.com": {
-      "confidence": 0.85,
-      "date": "2026-11-26 01:10:23",
-      "enriched_at": "2026-12-26T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "phishing",
-        "malware",
-        "fakecaptcha"
-      ],
-      "summary": "Fake Zoom lure sites leading to a ClickFix attack with fake Cloudflare check, MSI payload, BAT download, obfuscated JS, and Telegram/Discord click tracking.",
-      "threat_type": "malware",
-      "tweet_id": "2125759036134129743",
-      "type": "domain",
-      "value": "mail.invitation-meeting.us.com"
     },
     "mail.paypay-card.610gm-kaiyun.cyou": {
       "confidence": 0.9,
@@ -77486,20 +77021,6 @@
       "type": "domain",
       "value": "origin.108038.cc"
     },
-    "osiris3cis6yty3tv3itsqw5ks6ovhqursfezkogmtian47synembtad.onion": {
-      "confidence": 0.9,
-      "date": "2026-11-26 04:27:18",
-      "enriched_at": "2026-12-26T00:40:04Z",
-      "family": "Osiris",
-      "suggested_tags": [
-        "ransomware"
-      ],
-      "summary": "Osiris2026 ransomware leak site on Tor listing 10 victims.",
-      "threat_type": "ransomware",
-      "tweet_id": "2125808593647857875",
-      "type": "domain",
-      "value": "osiris3cis6yty3tv3itsqw5ks6ovhqursfezkogmtian47synembtad.onion"
-    },
     "osmalldocu.top": {
       "confidence": 0.85,
       "date": "2026-12-22 21:13:53",
@@ -78480,34 +78001,6 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "phoenix.mail-verify-center.com"
-    },
-    "php-intesasanpaolo-assistenza.wasmer.app": {
-      "confidence": 0.9,
-      "date": "2026-11-26 06:00:05",
-      "enriched_at": "2026-11-26T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Verified phishing URL on wasmer.app impersonating Intesa Sanpaolo customer assistance.",
-      "threat_type": "phishing",
-      "tweet_id": "2125831942281040309",
-      "type": "domain",
-      "value": "php-intesasanpaolo-assistenza.wasmer.app"
-    },
-    "php-intesasanpaolo-assistenza.wasmer.app/noaccount": {
-      "confidence": 0.85,
-      "date": "2026-11-26 06:20:04",
-      "enriched_at": "2026-11-26T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Verified phishing URL on wasmer.app impersonating Intesa Sanpaolo (Italian bank) support.",
-      "threat_type": "phishing",
-      "tweet_id": "2125836969758343405",
-      "type": "url",
-      "value": "https://php-intesasanpaolo-assistenza.wasmer.app/noaccount"
     },
     "pinco159.fun": {
       "confidence": 0.8,
@@ -83240,40 +82733,6 @@
       "type": "domain",
       "value": "salcg.cn"
     },
-    "sanpaul.ae": {
-      "confidence": 0.95,
-      "date": "2026-11-26 02:11:53",
-      "enriched_at": "2026-11-26T06:40:05Z",
-      "family": "FormBook",
-      "suggested_tags": [
-        "formbook",
-        "infostealer",
-        "malware",
-        "c2"
-      ],
-      "summary": "FormBook malspam campaign using ZIP/JS and RAR/VBE downloaders, AES-encrypted PowerShell crypters and .NET injectors hollowing aspnet_compiler.exe; two C2 URLs.",
-      "threat_type": "malware",
-      "tweet_id": "2125774510758543550",
-      "type": "domain",
-      "value": "sanpaul.ae"
-    },
-    "sanpaul.ae/new/secured_stub.ps1": {
-      "confidence": 0.95,
-      "date": "2026-11-26 02:11:53",
-      "enriched_at": "2026-11-26T06:40:05Z",
-      "family": "FormBook",
-      "suggested_tags": [
-        "formbook",
-        "infostealer",
-        "malware",
-        "c2"
-      ],
-      "summary": "FormBook malspam campaign using ZIP/JS and RAR/VBE downloaders, AES-encrypted PowerShell crypters and .NET injectors hollowing aspnet_compiler.exe; two C2 URLs.",
-      "threat_type": "malware",
-      "tweet_id": "2125774510758543550",
-      "type": "url",
-      "value": "https://sanpaul.ae/new/secured_stub.ps1"
-    },
     "santanderbr.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -85333,40 +84792,6 @@
       "type": "domain",
       "value": "skjgquhjla.cn"
     },
-    "sksports.pk": {
-      "confidence": 0.85,
-      "date": "2026-11-26 01:10:23",
-      "enriched_at": "2026-12-26T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "phishing",
-        "malware",
-        "fakecaptcha"
-      ],
-      "summary": "Fake Zoom lure sites leading to a ClickFix attack with fake Cloudflare check, MSI payload, BAT download, obfuscated JS, and Telegram/Discord click tracking.",
-      "threat_type": "malware",
-      "tweet_id": "2125759036134129743",
-      "type": "domain",
-      "value": "sksports.pk"
-    },
-    "sksports.pk/join_zoom_interview.bat": {
-      "confidence": 0.85,
-      "date": "2026-11-26 01:10:23",
-      "enriched_at": "2026-12-26T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "phishing",
-        "malware",
-        "fakecaptcha"
-      ],
-      "summary": "Fake Zoom lure sites leading to a ClickFix attack with fake Cloudflare check, MSI payload, BAT download, obfuscated JS, and Telegram/Discord click tracking.",
-      "threat_type": "malware",
-      "tweet_id": "2125759036134129743",
-      "type": "url",
-      "value": "https://sksports.pk/join_zoom_interview.bat"
-    },
     "skytiles.net": {
       "confidence": 0.85,
       "date": "2026-12-23 13:12:53",
@@ -86065,20 +85490,6 @@
       "tweet_id": "2136462738738257933",
       "type": "domain",
       "value": "sqwas.shapelie.com"
-    },
-    "sso.valoreempreendimentos.com.br": {
-      "confidence": 0.85,
-      "date": "2026-11-26 00:56:23",
-      "enriched_at": "2026-11-26T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing page on a Brazilian company's sso subdomain, hosted at an Oracle Cloud IP in the US.",
-      "threat_type": "phishing",
-      "tweet_id": "2125755510825914680",
-      "type": "domain",
-      "value": "sso.valoreempreendimentos.com.br"
     },
     "sso.ytcs076.cc": {
       "confidence": 0.85,
@@ -86810,6 +86221,23 @@
       "tweet_id": "2135985435029786660",
       "type": "domain",
       "value": "sunkes.info"
+    },
+    "sunnyinspaco.com": {
+      "confidence": 0.75,
+      "date": "2026-12-26 00:35:47",
+      "enriched_at": "2026-12-26T06:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "android",
+        "malware",
+        "scam"
+      ],
+      "summary": "Android malware disguised as the official Takarakuji (Japanese lottery) site at sunnyinspaco.com; phishing lure distributing a malicious APK.",
+      "threat_type": "malware",
+      "tweet_id": "2136621963053522968",
+      "type": "domain",
+      "value": "sunnyinspaco.com"
     },
     "sunnywear.ru": {
       "confidence": 0.4,
@@ -88011,40 +87439,6 @@
       "type": "domain",
       "value": "temu.mail-verify-center.com"
     },
-    "tensealservices.com": {
-      "confidence": 0.95,
-      "date": "2026-11-26 02:11:53",
-      "enriched_at": "2026-11-26T06:40:05Z",
-      "family": "FormBook",
-      "suggested_tags": [
-        "formbook",
-        "infostealer",
-        "malware",
-        "c2"
-      ],
-      "summary": "FormBook malspam campaign using ZIP/JS and RAR/VBE downloaders, AES-encrypted PowerShell crypters and .NET injectors hollowing aspnet_compiler.exe; two C2 URLs.",
-      "threat_type": "malware",
-      "tweet_id": "2125774510758543550",
-      "type": "domain",
-      "value": "tensealservices.com"
-    },
-    "tensealservices.com/wp-admin/user/cc/secured_stcub.ps1": {
-      "confidence": 0.95,
-      "date": "2026-11-26 02:11:53",
-      "enriched_at": "2026-11-26T06:40:05Z",
-      "family": "FormBook",
-      "suggested_tags": [
-        "formbook",
-        "infostealer",
-        "malware",
-        "c2"
-      ],
-      "summary": "FormBook malspam campaign using ZIP/JS and RAR/VBE downloaders, AES-encrypted PowerShell crypters and .NET injectors hollowing aspnet_compiler.exe; two C2 URLs.",
-      "threat_type": "malware",
-      "tweet_id": "2125774510758543550",
-      "type": "url",
-      "value": "https://tensealservices.com/wp-admin/user/cc/secured_stcub.ps1"
-    },
     "tenwriter.com": {
       "confidence": 0.8,
       "date": "2026-12-15 03:46:42",
@@ -88273,40 +87667,6 @@
       "tweet_id": "2134491562327658780",
       "type": "domain",
       "value": "tgvcsw65243.eu.cc"
-    },
-    "thecalmdogguide.com": {
-      "confidence": 0.95,
-      "date": "2026-11-26 02:11:53",
-      "enriched_at": "2026-11-26T06:40:05Z",
-      "family": "FormBook",
-      "suggested_tags": [
-        "formbook",
-        "infostealer",
-        "malware",
-        "c2"
-      ],
-      "summary": "FormBook malspam campaign using ZIP/JS and RAR/VBE downloaders, AES-encrypted PowerShell crypters and .NET injectors hollowing aspnet_compiler.exe; two C2 URLs.",
-      "threat_type": "malware",
-      "tweet_id": "2125774510758543550",
-      "type": "domain",
-      "value": "thecalmdogguide.com"
-    },
-    "thecalmdogguide.com/t2rs": {
-      "confidence": 0.95,
-      "date": "2026-11-26 02:11:53",
-      "enriched_at": "2026-11-26T06:40:05Z",
-      "family": "FormBook",
-      "suggested_tags": [
-        "formbook",
-        "infostealer",
-        "malware",
-        "c2"
-      ],
-      "summary": "FormBook malspam campaign using ZIP/JS and RAR/VBE downloaders, AES-encrypted PowerShell crypters and .NET injectors hollowing aspnet_compiler.exe; two C2 URLs.",
-      "threat_type": "malware",
-      "tweet_id": "2125774510758543550",
-      "type": "url",
-      "value": "http://thecalmdogguide.com/t2rs/"
     },
     "theholidaymarkets.com": {
       "confidence": 0.75,
@@ -89127,22 +88487,6 @@
       "tweet_id": "2127235977626497065",
       "type": "url",
       "value": "https://uadudb5mnnjuro3eetszwl7nr40mqujn.lambda-url.ap-northeast-1.on.aws/npa"
-    },
-    "uanwgad.eu.cc": {
-      "confidence": 0.8,
-      "date": "2026-11-26 04:42:31",
-      "enriched_at": "2026-11-26T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "phishing",
-        "malware"
-      ],
-      "summary": "Android malware disguised as Seven-Eleven, delivered via a phishing site; sample hash reported on VirusTotal.",
-      "threat_type": "malware",
-      "tweet_id": "2125812421260705998",
-      "type": "domain",
-      "value": "uanwgad.eu.cc"
     },
     "uber.mail-verify-center.com": {
       "confidence": 0.85,
@@ -91956,40 +91300,6 @@
       "type": "domain",
       "value": "workerrail.com"
     },
-    "workfriction.com": {
-      "confidence": 0.95,
-      "date": "2026-11-26 02:11:53",
-      "enriched_at": "2026-11-26T06:40:05Z",
-      "family": "FormBook",
-      "suggested_tags": [
-        "formbook",
-        "infostealer",
-        "malware",
-        "c2"
-      ],
-      "summary": "FormBook malspam campaign using ZIP/JS and RAR/VBE downloaders, AES-encrypted PowerShell crypters and .NET injectors hollowing aspnet_compiler.exe; two C2 URLs.",
-      "threat_type": "malware",
-      "tweet_id": "2125774510758543550",
-      "type": "domain",
-      "value": "workfriction.com"
-    },
-    "workfriction.com/2soo": {
-      "confidence": 0.95,
-      "date": "2026-11-26 02:11:53",
-      "enriched_at": "2026-11-26T06:40:05Z",
-      "family": "FormBook",
-      "suggested_tags": [
-        "formbook",
-        "infostealer",
-        "malware",
-        "c2"
-      ],
-      "summary": "FormBook malspam campaign using ZIP/JS and RAR/VBE downloaders, AES-encrypted PowerShell crypters and .NET injectors hollowing aspnet_compiler.exe; two C2 URLs.",
-      "threat_type": "malware",
-      "tweet_id": "2125774510758543550",
-      "type": "url",
-      "value": "http://workfriction.com/2soo/"
-    },
     "workplace.lc": {
       "confidence": 0.85,
       "date": "2026-12-01 23:20:25",
@@ -93740,20 +93050,6 @@
       "tweet_id": "2130601827175440588",
       "type": "url",
       "value": "http://www.smallyu.us.ci"
-    },
-    "www.sso.valoreempreendimentos.com.br/cgi-/laid/blob.html": {
-      "confidence": 0.85,
-      "date": "2026-11-26 00:56:23",
-      "enriched_at": "2026-11-26T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing page on a Brazilian company's sso subdomain, hosted at an Oracle Cloud IP in the US.",
-      "threat_type": "phishing",
-      "tweet_id": "2125755510825914680",
-      "type": "url",
-      "value": "https://www.sso.valoreempreendimentos.com.br/cgi-/laid/blob.html"
     },
     "www.t52j093vfcgq3gi4fgi1iu.site": {
       "confidence": 0.7,
@@ -96029,6 +95325,6 @@
       "value": "\u8acb\u6c42\u66f8\u660e\u7d30\u66f8.pdf.zip"
     }
   },
-  "generated_at": "2026-12-26T00:40:04Z",
+  "generated_at": "2026-12-26T06:40:05Z",
   "window_days": 30
 }
