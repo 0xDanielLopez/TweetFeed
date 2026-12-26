@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2026-12-26 19:00:18 (UTC)</th>
+        <th colspan=4>2026-12-26 19:15:15 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 19 | 1057 | 4187 | 43903 |
-| **:globe_with_meridians: Domains** | 17 | 695 | 3025 | 36889 |
-| **:triangular_flag_on_post: IPs** | 5 | 444 | 1248 | 9376 |
-| **:1234: SHA256** | 9 | 208 | 1159 | 4713 |
+| **:link: URLs** | 35 | 1073 | 4203 | 43919 |
+| **:globe_with_meridians: Domains** | 22 | 700 | 3030 | 36894 |
+| **:triangular_flag_on_post: IPs** | 10 | 449 | 1253 | 9381 |
+| **:1234: SHA256** | 12 | 211 | 1162 | 4716 |
 | **:1234: MD5** | 1 | 60 | 259 | 2204 |
 
 </div>
@@ -207,7 +207,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#phishing** | 34 | 312 | 2124 | 31112 |
 | **#Kimsuky** | 0 | 2 | 56 | 13458 |
 | **#DPRK** | 0 | 0 | 9 | 11696 |
-| **#malware** | 31 | 178 | 1305 | 6288 |
+| **#malware** | 50 | 197 | 1324 | 6307 |
 | **#C2** | 1 | 54 | 225 | 2243 |
 | **#scam** | 0 | 2 | 21 | 1858 |
 | **#ClickFix** | 0 | 22 | 251 | 1841 |
@@ -230,15 +230,15 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | Number | User | IOCs |
 | :--- | :---: | :---: |
 | **#1** | [masaomi346](https://x.com/masaomi346) | 31 |
-| **#2** | [byrne_emmy12099](https://x.com/byrne_emmy12099) | 7 |
-| **#3** | [PhishStats](https://x.com/PhishStats) | 3 |
-| **#4** | [smica83](https://x.com/smica83) | 3 |
-| **#5** | [500mk500](https://x.com/500mk500) | 2 |
-| **#6** | [Fact_Finder03](https://x.com/Fact_Finder03) | 1 |
-| **#7** | [aby860](https://x.com/aby860) | 1 |
-| **#8** | [aml_crypto](https://x.com/aml_crypto) | 1 |
-| **#9** | [skocherhan](https://x.com/skocherhan) | 1 |
-| **#10** | [Now_on_VT](https://x.com/Now_on_VT) | 1 |
+| **#2** | [smica83](https://x.com/smica83) | 13 |
+| **#3** | [Malwarehunterr](https://x.com/Malwarehunterr) | 11 |
+| **#4** | [orlof_v](https://x.com/orlof_v) | 8 |
+| **#5** | [byrne_emmy12099](https://x.com/byrne_emmy12099) | 7 |
+| **#6** | [PhishStats](https://x.com/PhishStats) | 3 |
+| **#7** | [500mk500](https://x.com/500mk500) | 2 |
+| **#8** | [Fact_Finder03](https://x.com/Fact_Finder03) | 1 |
+| **#9** | [aby860](https://x.com/aby860) | 1 |
+| **#10** | [aml_crypto](https://x.com/aml_crypto) | 1 |
 <!-- TOP_REPORTERS_END -->
 
 </div>

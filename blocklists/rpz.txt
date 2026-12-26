@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2771
-; Updated: 2026-12-26T18:15:17Z
+; Entries: 2776
+; Updated: 2026-12-26T19:15:15Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1798308917 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1798312515 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -144,6 +144,8 @@ $TTL 300
 *.4j3hynfuxwmbxwc7oaama34o4bj7h6p37pzljbpu4gn7hjbkes42lsyd.onion CNAME .
 4okx.cn CNAME .
 *.4okx.cn CNAME .
+504e1aea.host.njalla.net CNAME .
+*.504e1aea.host.njalla.net CNAME .
 5111111.xyz CNAME .
 *.5111111.xyz CNAME .
 526betyy.com CNAME .
@@ -1854,6 +1856,8 @@ files.gobusiness.sbs CNAME .
 *.files.gobusiness.sbs CNAME .
 filetoshare.xyz CNAME .
 *.filetoshare.xyz CNAME .
+finals-nelson-eval-rounds.trycloudflare.com CNAME .
+*.finals-nelson-eval-rounds.trycloudflare.com CNAME .
 finanzamt.mail-verify-center.com CNAME .
 *.finanzamt.mail-verify-center.com CNAME .
 find-cloudb-us.help CNAME .
@@ -2496,6 +2500,8 @@ hanakk.co.kr CNAME .
 *.hanakk.co.kr CNAME .
 hanoidoclab.org CNAME .
 *.hanoidoclab.org CNAME .
+hans-beaver-bars-mariah.trycloudflare.com CNAME .
+*.hans-beaver-bars-mariah.trycloudflare.com CNAME .
 happycamperevents.com CNAME .
 *.happycamperevents.com CNAME .
 harder-smoke-transparent-index.trycloudflare.com CNAME .
@@ -3616,6 +3622,8 @@ ndqyglzx.b2b.trueland.net CNAME .
 *.ndqyglzx.b2b.trueland.net CNAME .
 nec-reforms-cottage-norman.trycloudflare.com CNAME .
 *.nec-reforms-cottage-norman.trycloudflare.com CNAME .
+necessarily-starts-descending-black.trycloudflare.com CNAME .
+*.necessarily-starts-descending-black.trycloudflare.com CNAME .
 needle.483rm5yr.cyou CNAME .
 *.needle.483rm5yr.cyou CNAME .
 nelsonworldwide.mountmykey.com CNAME .
@@ -4282,6 +4290,8 @@ rheinmetall-automotive.screenconnect.com CNAME .
 *.rheinmetall-automotive.screenconnect.com CNAME .
 rhp.wmcrhk.asia CNAME .
 *.rhp.wmcrhk.asia CNAME .
+ripe-finals-elliott-quantum.trycloudflare.com CNAME .
+*.ripe-finals-elliott-quantum.trycloudflare.com CNAME .
 rivonela.shop CNAME .
 *.rivonela.shop CNAME .
 rkm-20260817-3684.zip CNAME .
