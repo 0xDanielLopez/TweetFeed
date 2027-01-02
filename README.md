@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2027-01-02 08:45:15 (UTC)</th>
+        <th colspan=4>2027-01-02 09:00:20 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,8 +187,8 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 7 | 832 | 4413 | 43887 |
-| **:globe_with_meridians: Domains** | 7 | 566 | 3190 | 36686 |
+| **:link: URLs** | 15 | 840 | 4421 | 43895 |
+| **:globe_with_meridians: Domains** | 12 | 571 | 3195 | 36691 |
 | **:triangular_flag_on_post: IPs** | 3 | 247 | 1248 | 9581 |
 | **:1234: SHA256** | 5 | 176 | 1107 | 4889 |
 | **:1234: MD5** | 0 | 72 | 303 | 2234 |
@@ -229,13 +229,13 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 <!-- TOP_REPORTERS_START -->
 | Number | User | IOCs |
 | :--- | :---: | :---: |
-| **#1** | [masaomi346](https://x.com/masaomi346) | 9 |
-| **#2** | [patialavii](https://x.com/patialavii) | 9 |
-| **#3** | [skocherhan](https://x.com/skocherhan) | 1 |
-| **#4** | [PhishStats](https://x.com/PhishStats) | 1 |
-| **#5** | [ShelbyfoxIAHub](https://x.com/ShelbyfoxIAHub) | 1 |
-| **#6** | [smica83](https://x.com/smica83) | 1 |
-| **#7** | [-](https://x.com/-) | 0 |
+| **#1** | [Malwarehunterr](https://x.com/Malwarehunterr) | 13 |
+| **#2** | [masaomi346](https://x.com/masaomi346) | 9 |
+| **#3** | [patialavii](https://x.com/patialavii) | 9 |
+| **#4** | [skocherhan](https://x.com/skocherhan) | 1 |
+| **#5** | [PhishStats](https://x.com/PhishStats) | 1 |
+| **#6** | [ShelbyfoxIAHub](https://x.com/ShelbyfoxIAHub) | 1 |
+| **#7** | [smica83](https://x.com/smica83) | 1 |
 | **#8** | [-](https://x.com/-) | 0 |
 | **#9** | [-](https://x.com/-) | 0 |
 | **#10** | [-](https://x.com/-) | 0 |
