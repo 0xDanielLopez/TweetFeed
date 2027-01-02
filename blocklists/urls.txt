@@ -1,7 +1,7 @@
 # TweetFeed blocklist - full URL list (proxy / IDS / enrichment)
 # Window: 30 days
-# Entries: 4193
-# Updated: 2027-01-02T17:45:17Z
+# Entries: 4194
+# Updated: 2027-01-02T18:15:15Z
 # Regenerated every 15 min - poll at most every 15 min
 # Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 # License: CC0
@@ -674,6 +674,7 @@ http://45.153.127.249
 http://45.153.34.121
 http://45.154.98.148:8080
 http://45.192.203.156/login
+http://45.194.92.59:48180/spider.x86_64
 http://45.196.97.119
 http://45.197.2.213
 http://45.202.1.249:9090

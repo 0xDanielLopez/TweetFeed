@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2027-01-02 18:00:17 (UTC)</th>
+        <th colspan=4>2027-01-02 18:15:16 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,9 +187,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 52 | 877 | 4458 | 43932 |
+| **:link: URLs** | 53 | 878 | 4459 | 43933 |
 | **:globe_with_meridians: Domains** | 42 | 601 | 3225 | 36721 |
-| **:triangular_flag_on_post: IPs** | 19 | 263 | 1264 | 9597 |
+| **:triangular_flag_on_post: IPs** | 21 | 265 | 1266 | 9599 |
 | **:1234: SHA256** | 13 | 184 | 1115 | 4897 |
 | **:1234: MD5** | 5 | 77 | 308 | 2239 |
 
@@ -230,7 +230,7 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | Number | User | IOCs |
 | :--- | :---: | :---: |
 | **#1** | [Malwarehunterr](https://x.com/Malwarehunterr) | 67 |
-| **#2** | [sicehice](https://x.com/sicehice) | 16 |
+| **#2** | [sicehice](https://x.com/sicehice) | 19 |
 | **#3** | [masaomi346](https://x.com/masaomi346) | 9 |
 | **#4** | [patialavii](https://x.com/patialavii) | 9 |
 | **#5** | [PhishStats](https://x.com/PhishStats) | 6 |
