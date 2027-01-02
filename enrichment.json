@@ -1,5 +1,5 @@
 {
-  "count": 6737,
+  "count": 6735,
   "dead_tweets": {
     "2126618225509380306": {
       "attempts": 1,
@@ -22,8 +22,8 @@
       "last_attempt": "2027-01-02T00:40:04Z"
     },
     "2133683186605437095": {
-      "attempts": 1,
-      "last_attempt": "2027-01-02T00:40:04Z"
+      "attempts": 2,
+      "last_attempt": "2027-01-02T06:40:04Z"
     },
     "2135297116461473840": {
       "attempts": 2,
@@ -628,6 +628,22 @@
       "tweet_id": "2138070707783573584",
       "type": "sha256",
       "value": "0611dfcb9547d89567ade92a5a064e3451cfab522c496c82b1bffed0f644e262"
+    },
+    "0624abe43310fc02b1591b0fda5dd7ba8da9c8b0c174bc0e1170ff225aa627fc": {
+      "confidence": 0.7,
+      "date": "2027-01-02 01:00:34",
+      "enriched_at": "2027-01-02T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "malware",
+        "phishing"
+      ],
+      "summary": "Android malware impersonating the Public Prosecutors Office, distributed via fengshuimirror.com.",
+      "threat_type": "malware",
+      "tweet_id": "2139164917106450480",
+      "type": "sha256",
+      "value": "0624abe43310fc02b1591b0fda5dd7ba8da9c8b0c174bc0e1170ff225aa627fc"
     },
     "0682bec9532ce39bde465e28ff3c9227a0d0f053dee17fffdf6786a2ca339588": {
       "confidence": 0.8,
@@ -9061,6 +9077,22 @@
       "type": "sha256",
       "value": "15cb8b3b7ea79e8c08cff144b8aca6a3be387e267c177de439e85c8b67af2f8b"
     },
+    "15d99ed9c0396603c1846fd5114f8c6101cef5251810a399820c1ddf2ea8e3ce": {
+      "confidence": 0.7,
+      "date": "2027-01-02 02:30:39",
+      "enriched_at": "2027-01-02T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "malware",
+        "phishing"
+      ],
+      "summary": "Android malware disguised as a Tsuruha Drug/Welcia pharmacy app, distributed via phishing site drkjyl.com.",
+      "threat_type": "malware",
+      "tweet_id": "2139187587189498351",
+      "type": "sha256",
+      "value": "15d99ed9c0396603c1846fd5114f8c6101cef5251810a399820c1ddf2ea8e3ce"
+    },
     "16.192.192.5": {
       "confidence": 0.4,
       "date": "2026-12-22 12:19:33",
@@ -11270,23 +11302,6 @@
       "tweet_id": "2136057947230712306",
       "type": "url",
       "value": "http://179.43.149.140/login"
-    },
-    "179.43.172.100": {
-      "confidence": 0.85,
-      "date": "2026-12-03 00:52:02",
-      "enriched_at": "2026-12-03T06:40:05Z",
-      "family": "SnappyClient",
-      "suggested_tags": [
-        "malware",
-        "infostealer",
-        "stealer",
-        "c2"
-      ],
-      "summary": "SnappyClient intrusion: malware injects into browsers, collects browser data into an encrypted 7z archive with altered magic bytes; C2 wo-dzwdozw.rest and 179.43.172.100.",
-      "threat_type": "malware",
-      "tweet_id": "2128291134631793094",
-      "type": "url",
-      "value": "http://179.43.172.100"
     },
     "179.43.175.22": {
       "confidence": 0.7,
@@ -17208,6 +17223,20 @@
       "type": "url",
       "value": "http://23.81.42.159:8041"
     },
+    "23.94.153.152": {
+      "confidence": 0.6,
+      "date": "2027-01-02 05:27:32",
+      "enriched_at": "2027-01-02T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing infrastructure on HostPapa IP 23.94.153.152 hosting domains homedesk.live, homedesk.space and adobfilish.online, tagged as RMM-related.",
+      "threat_type": "phishing",
+      "tweet_id": "2139232102428340523",
+      "type": "ip",
+      "value": "23.94.153.152"
+    },
     "23.94.252.63": {
       "confidence": 0.6,
       "date": "2026-12-24 22:23:30",
@@ -20707,38 +20736,6 @@
       "tweet_id": "2134981688308732294",
       "type": "url",
       "value": "http://38.43.89.158:8787/login"
-    },
-    "38.46.222.130": {
-      "confidence": 0.9,
-      "date": "2026-12-03 06:06:37",
-      "enriched_at": "2026-12-03T06:40:05Z",
-      "family": "GreedyRat",
-      "suggested_tags": [
-        "c2",
-        "malware",
-        "trojan"
-      ],
-      "summary": "GreedyRat, a Golang botnet with ~450,000 infected devices, uses MQTT-based C2 (38.46.222.130:1884) and abuses bandwidth-sharing SDKs; spreads via malicious firmware.",
-      "threat_type": "c2",
-      "tweet_id": "2128370298848157951",
-      "type": "ip",
-      "value": "38.46.222.130"
-    },
-    "38.46.222.130:1884": {
-      "confidence": 0.9,
-      "date": "2026-12-03 06:06:37",
-      "enriched_at": "2026-12-03T06:40:05Z",
-      "family": "GreedyRat",
-      "suggested_tags": [
-        "c2",
-        "malware",
-        "trojan"
-      ],
-      "summary": "GreedyRat, a Golang botnet with ~450,000 infected devices, uses MQTT-based C2 (38.46.222.130:1884) and abuses bandwidth-sharing SDKs; spreads via malicious firmware.",
-      "threat_type": "c2",
-      "tweet_id": "2128370298848157951",
-      "type": "url",
-      "value": "http://38.46.222.130:1884"
     },
     "38.49.218.121": {
       "confidence": 0.6,
@@ -34779,6 +34776,20 @@
       "type": "url",
       "value": "http://88.216.62.159:8787/login"
     },
+    "881923b766692e7192f80eddf05a2aeb52ea95ce90bb82d9b89eb56503a393c6": {
+      "confidence": 0.4,
+      "date": "2027-01-02 00:27:48",
+      "enriched_at": "2027-01-02T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malicious MSI installer 'v2-msi-2.msi' sample seen from Poland, shared via MalwareBazaar.",
+      "threat_type": "malware",
+      "tweet_id": "2139156671536726283",
+      "type": "sha256",
+      "value": "881923b766692e7192f80eddf05a2aeb52ea95ce90bb82d9b89eb56503a393c6"
+    },
     "883a7166154421ffb264ff987faa31bb62b59b85f6832be0059db499914bfa12": {
       "confidence": 0.8,
       "date": "2026-12-22 19:01:52",
@@ -35296,22 +35307,6 @@
       "type": "sha256",
       "value": "8ba374dbe296ad90b4f834673af57a0bc2618c2501e4c8e0e5f912eaf0bd81f5"
     },
-    "8bba7660d83498620180f3db3812b1e1797ec0bca09c1de554f2d55c58e2fe10": {
-      "confidence": 0.8,
-      "date": "2026-12-03 00:51:54",
-      "enriched_at": "2026-12-03T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Android malware disguised as the My Number Portal (Japan), distributed via hawaiiislando.com.",
-      "threat_type": "malware",
-      "tweet_id": "2128291099286630762",
-      "type": "sha256",
-      "value": "8bba7660d83498620180f3db3812b1e1797ec0bca09c1de554f2d55c58e2fe10"
-    },
     "8bdc7c358e559ca13259ebfd184aaf74300dc2c45007a8c9c8d0ba8c3a2bb50e": {
       "confidence": 0.55,
       "date": "2026-12-23 16:25:32",
@@ -35584,6 +35579,20 @@
       "tweet_id": "2137268872298234181",
       "type": "domain",
       "value": "8ex2l6o1ikgwx2u1fj2dzi8.cfd"
+    },
+    "8f78b24d52a5bc317698ddc9cf23a2bee33b90c7e9e522a3c33145e634684bea": {
+      "confidence": 0.35,
+      "date": "2026-12-03 11:19:49",
+      "enriched_at": "2027-01-02T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "ELF binary sample uploaded to MalwareBazaar; family and behavior not specified in the tweet.",
+      "threat_type": "malware",
+      "tweet_id": "2128449118922318287",
+      "type": "sha256",
+      "value": "8f78b24d52a5bc317698ddc9cf23a2bee33b90c7e9e522a3c33145e634684bea"
     },
     "8fab7f738b2491d62b882044e2a1746fc8cdcd9b94cc8231c1bd7b77451efe9b": {
       "confidence": 0.85,
@@ -40365,6 +40374,20 @@
       "type": "domain",
       "value": "adobeofficial-update.com"
     },
+    "adobfilish.online": {
+      "confidence": 0.6,
+      "date": "2027-01-02 05:27:32",
+      "enriched_at": "2027-01-02T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing infrastructure on HostPapa IP 23.94.153.152 hosting domains homedesk.live, homedesk.space and adobfilish.online, tagged as RMM-related.",
+      "threat_type": "phishing",
+      "tweet_id": "2139232102428340523",
+      "type": "domain",
+      "value": "adobfilish.online"
+    },
     "ador.n3ws.net": {
       "confidence": 0.8,
       "date": "2026-12-10 22:03:20",
@@ -40505,23 +40528,6 @@
       "tweet_id": "2134924412092899647",
       "type": "domain",
       "value": "aeconom.com"
-    },
-    "aed03d17b03fa1337de442eb17d1740db5bac1ca530b9615b520724180933d46": {
-      "confidence": 0.85,
-      "date": "2026-12-03 00:52:02",
-      "enriched_at": "2026-12-03T06:40:05Z",
-      "family": "SnappyClient",
-      "suggested_tags": [
-        "malware",
-        "infostealer",
-        "stealer",
-        "c2"
-      ],
-      "summary": "SnappyClient intrusion: malware injects into browsers, collects browser data into an encrypted 7z archive with altered magic bytes; C2 wo-dzwdozw.rest and 179.43.172.100.",
-      "threat_type": "malware",
-      "tweet_id": "2128291134631793094",
-      "type": "sha256",
-      "value": "aed03d17b03fa1337de442eb17d1740db5bac1ca530b9615b520724180933d46"
     },
     "aegiscold.com": {
       "confidence": 0.4,
@@ -40957,22 +40963,6 @@
       "tweet_id": "2135103927796302267",
       "type": "domain",
       "value": "ai2.0neclaw.com"
-    },
-    "aibigdatausa.com": {
-      "confidence": 0.85,
-      "date": "2026-12-03 06:06:37",
-      "enriched_at": "2026-12-30T18:40:05Z",
-      "family": "GreedyRat",
-      "suggested_tags": [
-        "malware",
-        "c2",
-        "rat"
-      ],
-      "summary": "GreedyRat Golang botnet with about 450,000 infected nodes, using MQTT-based C2, bandwidth-sharing SDK abuse and cloud phone modules.",
-      "threat_type": "malware",
-      "tweet_id": "2128370298848157951",
-      "type": "domain",
-      "value": "aibigdatausa.com"
     },
     "aiprofitsystem.sbs": {
       "confidence": 0.85,
@@ -48497,6 +48487,20 @@
       "type": "url",
       "value": "http://bratha.co.za/ndgohs/3415201.png"
     },
+    "braze-okta.com": {
+      "confidence": 0.5,
+      "date": "2027-01-02 04:49:59",
+      "enriched_at": "2027-01-02T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Suspicious domain braze-okta.com impersonating Okta/Braze, likely used for credential phishing.",
+      "threat_type": "phishing",
+      "tweet_id": "2139222650937544771",
+      "type": "domain",
+      "value": "braze-okta.com"
+    },
     "breached.st": {
       "confidence": 0.7,
       "date": "2026-12-08 00:12:00",
@@ -54208,22 +54212,6 @@
       "type": "sha256",
       "value": "d9ab68eb8629b7bad9f57aa35a802ae28529d3a7e69a352df65f10776a02e5e6"
     },
-    "d9cf0d06765ab371ff88da9f02e1496ac569ad95bfa56a969b04f62cda6ed082": {
-      "confidence": 0.8,
-      "date": "2026-12-03 03:43:06",
-      "enriched_at": "2026-12-03T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Android malware disguised as a phishing countermeasures council app, distributed via nougatannex.live.",
-      "threat_type": "malware",
-      "tweet_id": "2128334184368443701",
-      "type": "sha256",
-      "value": "d9cf0d06765ab371ff88da9f02e1496ac569ad95bfa56a969b04f62cda6ed082"
-    },
     "d9f870fd8fe673cb9828d53a9c72ff6784d2d89a36ae910e69865b6de76eb6be": {
       "confidence": 0.4,
       "date": "2026-12-03 09:48:56",
@@ -55773,22 +55761,6 @@
       "type": "url",
       "value": "https://dgjunlin.com/hmkpo/verify"
     },
-    "dhcp.pansy.pw": {
-      "confidence": 0.85,
-      "date": "2026-12-03 06:06:37",
-      "enriched_at": "2026-12-30T18:40:05Z",
-      "family": "GreedyRat",
-      "suggested_tags": [
-        "malware",
-        "c2",
-        "rat"
-      ],
-      "summary": "GreedyRat Golang botnet with about 450,000 infected nodes, using MQTT-based C2, bandwidth-sharing SDK abuse and cloud phone modules.",
-      "threat_type": "malware",
-      "tweet_id": "2128370298848157951",
-      "type": "domain",
-      "value": "dhcp.pansy.pw"
-    },
     "dhfnsedd.eu.cc": {
       "confidence": 0.8,
       "date": "2026-12-17 06:41:14",
@@ -57033,6 +57005,22 @@
       "tweet_id": "2131897107577545025",
       "type": "domain",
       "value": "drivewindows.com"
+    },
+    "drkjyl.com": {
+      "confidence": 0.7,
+      "date": "2027-01-02 02:30:39",
+      "enriched_at": "2027-01-02T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "malware",
+        "phishing"
+      ],
+      "summary": "Android malware disguised as a Tsuruha Drug/Welcia pharmacy app, distributed via phishing site drkjyl.com.",
+      "threat_type": "malware",
+      "tweet_id": "2139187587189498351",
+      "type": "domain",
+      "value": "drkjyl.com"
     },
     "dropbox.com/scl/fi/8a58a58n1ngqmw39ais26/pdf_account_statement_-pc_version-a-2-0-26-3175-8472-1213.zip": {
       "confidence": 0.5,
@@ -61763,6 +61751,22 @@
       "tweet_id": "2134924412092899647",
       "type": "domain",
       "value": "feiralargodaordem.com.br"
+    },
+    "fengshuimirror.com": {
+      "confidence": 0.7,
+      "date": "2027-01-02 01:00:34",
+      "enriched_at": "2027-01-02T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "malware",
+        "phishing"
+      ],
+      "summary": "Android malware impersonating the Public Prosecutors Office, distributed via fengshuimirror.com.",
+      "threat_type": "malware",
+      "tweet_id": "2139164917106450480",
+      "type": "domain",
+      "value": "fengshuimirror.com"
     },
     "fentanylfacta.com": {
       "confidence": 0.8,
@@ -68233,22 +68237,6 @@
       "type": "url",
       "value": "https://hasanjamali.ir/invitee/download.html"
     },
-    "hawaiiislando.com": {
-      "confidence": 0.8,
-      "date": "2026-12-03 00:51:54",
-      "enriched_at": "2026-12-03T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Android malware disguised as the My Number Portal (Japan), distributed via hawaiiislando.com.",
-      "threat_type": "malware",
-      "tweet_id": "2128291099286630762",
-      "type": "domain",
-      "value": "hawaiiislando.com"
-    },
     "hawaiiprize.com": {
       "confidence": 0.85,
       "date": "2026-12-19 20:13:31",
@@ -69314,6 +69302,34 @@
       "tweet_id": "2136216983649780106",
       "type": "domain",
       "value": "home.syyxin.eu.org"
+    },
+    "homedesk.live": {
+      "confidence": 0.6,
+      "date": "2027-01-02 05:27:32",
+      "enriched_at": "2027-01-02T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing infrastructure on HostPapa IP 23.94.153.152 hosting domains homedesk.live, homedesk.space and adobfilish.online, tagged as RMM-related.",
+      "threat_type": "phishing",
+      "tweet_id": "2139232102428340523",
+      "type": "domain",
+      "value": "homedesk.live"
+    },
+    "homedesk.space": {
+      "confidence": 0.6,
+      "date": "2027-01-02 05:27:32",
+      "enriched_at": "2027-01-02T06:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing infrastructure on HostPapa IP 23.94.153.152 hosting domains homedesk.live, homedesk.space and adobfilish.online, tagged as RMM-related.",
+      "threat_type": "phishing",
+      "tweet_id": "2139232102428340523",
+      "type": "domain",
+      "value": "homedesk.space"
     },
     "horizonlauncher.net": {
       "confidence": 0.8,
@@ -70844,22 +70860,6 @@
       "tweet_id": "2132108762819518626",
       "type": "domain",
       "value": "iosusclient.icu"
-    },
-    "iot.pansy.pw": {
-      "confidence": 0.85,
-      "date": "2026-12-03 06:06:37",
-      "enriched_at": "2026-12-30T18:40:05Z",
-      "family": "GreedyRat",
-      "suggested_tags": [
-        "malware",
-        "c2",
-        "rat"
-      ],
-      "summary": "GreedyRat Golang botnet with about 450,000 infected nodes, using MQTT-based C2, bandwidth-sharing SDK abuse and cloud phone modules.",
-      "threat_type": "malware",
-      "tweet_id": "2128370298848157951",
-      "type": "domain",
-      "value": "iot.pansy.pw"
     },
     "iplaybundle.com": {
       "confidence": 0.8,
@@ -76855,20 +76855,6 @@
       "type": "url",
       "value": "http://microsoft.enterprisesupportcenter.com/?k=pQTn2VZ"
     },
-    "microsoft365-notification.com": {
-      "confidence": 0.8,
-      "date": "2026-12-03 03:52:59",
-      "enriched_at": "2026-12-03T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Suspected Microsoft 365 impersonation domain microsoft365-notification.com, recently registered, flagged as phishing.",
-      "threat_type": "phishing",
-      "tweet_id": "2128336670504423930",
-      "type": "domain",
-      "value": "microsoft365-notification.com"
-    },
     "microsoftonlinesecurity.com": {
       "confidence": 0.55,
       "date": "2026-12-30 22:29:06",
@@ -80272,22 +80258,6 @@
       "tweet_id": "2138008190055014822",
       "type": "domain",
       "value": "nortcare.top"
-    },
-    "nougatannex.live": {
-      "confidence": 0.8,
-      "date": "2026-12-03 03:43:06",
-      "enriched_at": "2026-12-03T06:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Android malware disguised as a phishing countermeasures council app, distributed via nougatannex.live.",
-      "threat_type": "malware",
-      "tweet_id": "2128334184368443701",
-      "type": "domain",
-      "value": "nougatannex.live"
     },
     "nougatannex.live/p/wy2qilcu": {
       "confidence": 0.8,
@@ -84450,6 +84420,18 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "raiffeisen.mail-verify-center.com"
+    },
+    "rainbowlodges.com": {
+      "confidence": 0.3,
+      "date": "2026-12-10 07:10:19",
+      "enriched_at": "2027-01-02T06:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Domain rainbowlodges.com serving main.html alongside related domains on IP 43.167.88.107, likely malicious hosting.",
+      "threat_type": "other",
+      "tweet_id": "2130923044566880384",
+      "type": "domain",
+      "value": "rainbowlodges.com"
     },
     "rainbowlodges.com/main.html": {
       "confidence": 0.7,
@@ -88767,20 +88749,6 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "shopify.mail-verify-center.com"
-    },
-    "shoppingculture.info": {
-      "confidence": 0.75,
-      "date": "2026-12-03 00:57:31",
-      "enriched_at": "2026-12-25T12:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Fake AT&T internet offer lure using phishing domain shoppingculture.info.",
-      "threat_type": "phishing",
-      "tweet_id": "2128292511588532579",
-      "type": "domain",
-      "value": "shoppingculture.info"
     },
     "shumaker.secureappsettings.com": {
       "confidence": 0.75,
@@ -95641,23 +95609,6 @@
       "type": "domain",
       "value": "wnnnsaadevopdds.com"
     },
-    "wo-dzwdozw.rest": {
-      "confidence": 0.85,
-      "date": "2026-12-03 00:52:02",
-      "enriched_at": "2026-12-03T06:40:05Z",
-      "family": "SnappyClient",
-      "suggested_tags": [
-        "malware",
-        "infostealer",
-        "stealer",
-        "c2"
-      ],
-      "summary": "SnappyClient intrusion: malware injects into browsers, collects browser data into an encrypted 7z archive with altered magic bytes; C2 wo-dzwdozw.rest and 179.43.172.100.",
-      "threat_type": "malware",
-      "tweet_id": "2128291134631793094",
-      "type": "domain",
-      "value": "wo-dzwdozw.rest"
-    },
     "wocdj.com": {
       "confidence": 0.9,
       "date": "2026-12-08 13:57:08",
@@ -100313,6 +100264,6 @@
       "value": "\u8acb\u6c42\u66f8\u660e\u7d30\u66f8.pdf.zip"
     }
   },
-  "generated_at": "2027-01-02T00:40:04Z",
+  "generated_at": "2027-01-02T06:40:04Z",
   "window_days": 30
 }
