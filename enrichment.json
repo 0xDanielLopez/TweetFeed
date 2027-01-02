@@ -1,5 +1,5 @@
 {
-  "count": 6735,
+  "count": 6534,
   "dead_tweets": {
     "2126618225509380306": {
       "attempts": 1,
@@ -458,20 +458,6 @@
       "tweet_id": "2138515142635843907",
       "type": "md5",
       "value": "040c4c23e06bc6d313317791ad522e0c"
-    },
-    "0412060c7006169ec699c3bab979eb9d1822822f5612e0e1d0e4afac8672e7ea": {
-      "confidence": 0.45,
-      "date": "2026-12-03 10:33:03",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious LNK disguised as a Dutch-language PDF report seen from Belgium, associated with IP 43.228.157.249.",
-      "threat_type": "malware",
-      "tweet_id": "2128437350539604115",
-      "type": "sha256",
-      "value": "0412060c7006169ec699c3bab979eb9d1822822f5612e0e1d0e4afac8672e7ea"
     },
     "053ca8ebe332ca02e620f9e8a208c80dc34c489e21b8c64348c205edb45fc695": {
       "confidence": 0.5,
@@ -1151,22 +1137,6 @@
       "type": "md5",
       "value": "0a9346f6e55ebfc7b9a2261871047dad"
     },
-    "0aae7b23cde71d5e16726ae96ad136ae": {
-      "confidence": 0.8,
-      "date": "2026-12-03 12:16:14",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": "Raven Stealer",
-      "suggested_tags": [
-        "stealer",
-        "infostealer",
-        "malware"
-      ],
-      "summary": "Raven Stealer sample identified by MD5 hash.",
-      "threat_type": "malware",
-      "tweet_id": "2128463318310412290",
-      "type": "md5",
-      "value": "0aae7b23cde71d5e16726ae96ad136ae"
-    },
     "0aba460335961701dc640709a1e60460d9e258326c96e3377071b40949f71a84": {
       "confidence": 0.55,
       "date": "2026-12-27 08:02:43",
@@ -1435,20 +1405,6 @@
       "tweet_id": "2135351452310929795",
       "type": "md5",
       "value": "0e6f8c8f4bf281f1e1c93c98f2973ba0"
-    },
-    "0e7a70e2e918ddc0d9137b72d4f459c2": {
-      "confidence": 0.3,
-      "date": "2026-12-03 07:21:48",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "IOC set of file hashes and domains mfgcschedule.com and oddtoysstore.com, shared with VT collection; nature unspecified.",
-      "threat_type": "other",
-      "tweet_id": "2128389219122905161",
-      "type": "md5",
-      "value": "0e7a70e2e918ddc0d9137b72d4f459c2"
     },
     "0e86f10e8d8b7a7abf6709ec2135dc86fc1fb353a759b1adee2792aafe305957": {
       "confidence": 0.85,
@@ -8816,22 +8772,6 @@
       "type": "ip",
       "value": "157.245.96.148"
     },
-    "1570dd317fbd6427bbeb3f6bdfbabf5d": {
-      "confidence": 0.8,
-      "date": "2026-12-03 09:00:52",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": "Braodo Stealer",
-      "suggested_tags": [
-        "stealer",
-        "infostealer",
-        "malware"
-      ],
-      "summary": "Braodo Stealer delivered via RAR archives and a BAT script with medical/dental-themed filenames.",
-      "threat_type": "malware",
-      "tweet_id": "2128414151043420665",
-      "type": "md5",
-      "value": "1570dd317fbd6427bbeb3f6bdfbabf5d"
-    },
     "159.194.196.38": {
       "confidence": 0.85,
       "date": "2026-12-07 21:20:05",
@@ -9188,20 +9128,6 @@
       "tweet_id": "2134981688308732294",
       "type": "url",
       "value": "http://160.187.211.165:8787/login"
-    },
-    "1606289ea2ef4c63d318d78fe73fb60ff92ce7c2df87b6667e76a5523c875dcd": {
-      "confidence": 0.4,
-      "date": "2026-12-03 10:37:45",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious LNK disguised as an Indonesian identity document scan PDF, seen from Indonesia.",
-      "threat_type": "malware",
-      "tweet_id": "2128438533928960363",
-      "type": "sha256",
-      "value": "1606289ea2ef4c63d318d78fe73fb60ff92ce7c2df87b6667e76a5523c875dcd"
     },
     "161.153.110.200": {
       "confidence": 0.6,
@@ -10720,20 +10646,6 @@
       "type": "url",
       "value": "http://173.0.62.242"
     },
-    "173.195.100.26": {
-      "confidence": 0.9,
-      "date": "2026-12-03 12:22:06",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Device-code phishing kit using a Dropbox lure to send victims to Microsoft device login; new handoff domain merecorporation.com.",
-      "threat_type": "phishing",
-      "tweet_id": "2128464795737137357",
-      "type": "url",
-      "value": "http://173.195.100.26"
-    },
     "173.231.48.210": {
       "confidence": 0.5,
       "date": "2026-12-29 12:47:57",
@@ -10959,20 +10871,6 @@
       "tweet_id": "2133925936353460550",
       "type": "ip",
       "value": "176.124.207.202"
-    },
-    "176.53.158.13": {
-      "confidence": 0.6,
-      "date": "2026-12-03 09:03:35",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": "KongTuke",
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Lander origin 176.53.158.13 tied to KongTuke's November loader build on compromised WordPress sites.",
-      "threat_type": "malware",
-      "tweet_id": "2128414836035821957",
-      "type": "url",
-      "value": "http://176.53.158.13"
     },
     "176.65.132.187": {
       "confidence": 0.6,
@@ -11626,20 +11524,6 @@
       "tweet_id": "2135888571135361157",
       "type": "ip",
       "value": "185.136.15.59"
-    },
-    "185.178.193.185": {
-      "confidence": 0.75,
-      "date": "2026-12-03 08:02:10",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing URL on mcmlxiv.ch hosted at 185.178.193.185 in Switzerland, reported by PhishStats.",
-      "threat_type": "phishing",
-      "tweet_id": "2128399377890709695",
-      "type": "ip",
-      "value": "185.178.193.185"
     },
     "185.181.182.249": {
       "confidence": 0.65,
@@ -12606,20 +12490,6 @@
       "type": "domain",
       "value": "186802.xyz"
     },
-    "186c18095ab72e7d4b95727a9163428da64ae983b49f34832129dedbc3379dd4": {
-      "confidence": 0.4,
-      "date": "2026-12-03 10:30:18",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious zip sample with a Russian filename about a position appointment, seen from Russia.",
-      "threat_type": "malware",
-      "tweet_id": "2128436657972007172",
-      "type": "sha256",
-      "value": "186c18095ab72e7d4b95727a9163428da64ae983b49f34832129dedbc3379dd4"
-    },
     "187.15.85.245": {
       "confidence": 0.7,
       "date": "2026-12-09 19:52:09",
@@ -13368,23 +13238,6 @@
       "tweet_id": "2130418458969932040",
       "type": "url",
       "value": "https://193.143.1.142"
-    },
-    "193.178.159.128": {
-      "confidence": 0.8,
-      "date": "2026-12-03 10:41:40",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": "Odyssey Stealer",
-      "suggested_tags": [
-        "stealer",
-        "infostealer",
-        "c2",
-        "malware"
-      ],
-      "summary": "Odyssey Stealer macOS DMG installer with C2 at 193.178.159.128 that downloads a bot component.",
-      "threat_type": "malware",
-      "tweet_id": "2128439519116476817",
-      "type": "ip",
-      "value": "193.178.159.128"
     },
     "193.187.132.109": {
       "confidence": 0.6,
@@ -16041,20 +15894,6 @@
       "type": "url",
       "value": "http://209.38.44.23:8787/login"
     },
-    "209.42.24.90": {
-      "confidence": 0.75,
-      "date": "2026-12-03 08:26:15",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Two sites using one kit with gift and job lures harvest camera, screen, geolocation and device data via permission prompts, exfiltrating to /submit.php.",
-      "threat_type": "phishing",
-      "tweet_id": "2128405442032239045",
-      "type": "url",
-      "value": "http://209.42.24.90"
-    },
     "209.50.229.133": {
       "confidence": 0.6,
       "date": "2026-12-21 11:57:55",
@@ -17960,22 +17799,6 @@
       "tweet_id": "2131340015066116224",
       "type": "sha256",
       "value": "288d26e5a01d9e8b0331910531f71321f633c61dd49905b78800ad3115258f6b"
-    },
-    "28b6781830847557e2c8eef7801b7de3": {
-      "confidence": 0.8,
-      "date": "2026-12-03 09:00:52",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": "Braodo Stealer",
-      "suggested_tags": [
-        "stealer",
-        "infostealer",
-        "malware"
-      ],
-      "summary": "Braodo Stealer delivered via RAR archives and a BAT script with medical/dental-themed filenames.",
-      "threat_type": "malware",
-      "tweet_id": "2128414151043420665",
-      "type": "md5",
-      "value": "28b6781830847557e2c8eef7801b7de3"
     },
     "28cc7a702d0775d91473a1f50915313e": {
       "confidence": 0.5,
@@ -20363,6 +20186,20 @@
       "tweet_id": "2136057947230712306",
       "type": "url",
       "value": "http://37.72.140.14:8787/login"
+    },
+    "370845c75bb39c4a23fbad6baceb09eca64ffc3b2ce8a4888fe811bcc36f01aa": {
+      "confidence": 0.7,
+      "date": "2027-01-02 07:00:50",
+      "enriched_at": "2027-01-02T12:40:05Z",
+      "family": "FUDLoader",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Malware sample linked to a fake 'Liquid RMM Panel' site using a loader identified as FUDLoader/2.0 with payload.bin.",
+      "threat_type": "malware",
+      "tweet_id": "2139255582171296029",
+      "type": "sha256",
+      "value": "370845c75bb39c4a23fbad6baceb09eca64ffc3b2ce8a4888fe811bcc36f01aa"
     },
     "375de0e1ce4afb90ba4e98d3c2f394d179e812662fe8cbd81b2c01fb211fb713": {
       "confidence": 0.1,
@@ -23107,20 +22944,6 @@
       "type": "url",
       "value": "http://43.224.224.23"
     },
-    "43.228.157.249": {
-      "confidence": 0.45,
-      "date": "2026-12-03 10:33:03",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious LNK disguised as a Dutch-language PDF report seen from Belgium, associated with IP 43.228.157.249.",
-      "threat_type": "malware",
-      "tweet_id": "2128437350539604115",
-      "type": "url",
-      "value": "http://43.228.157.249"
-    },
     "43.240.222.129": {
       "confidence": 0.7,
       "date": "2026-12-12 07:51:05",
@@ -24375,22 +24198,6 @@
       "tweet_id": "2129910498019963330",
       "type": "ip",
       "value": "45.92.1.24"
-    },
-    "45213acadd52daa622985bc9ac8bdbacf37163a061cec8399dc4ce1f5fda53cc": {
-      "confidence": 0.7,
-      "date": "2026-12-03 07:56:22",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "android",
-        "malware"
-      ],
-      "summary": "Japanese phishing campaign distributing a malicious Android APK; sample uKYKDnynFYWI.apk, download redirects not identified.",
-      "threat_type": "phishing",
-      "tweet_id": "2128397918470324664",
-      "type": "sha256",
-      "value": "45213acadd52daa622985bc9ac8bdbacf37163a061cec8399dc4ce1f5fda53cc"
     },
     "454e8d8aeb7245bbe4b7013b97fa37799bf30cddb813fe768c7f1197ef30447e": {
       "confidence": 0.85,
@@ -27996,19 +27803,21 @@
       "type": "md5",
       "value": "601feb359b69f14505f20bc397f7d376"
     },
-    "602f0368ef360ef7dd2575fb1e66369c": {
-      "confidence": 0.3,
-      "date": "2026-12-03 07:21:48",
-      "enriched_at": "2026-12-03T12:40:05Z",
+    "605543b0f3e92cc619a977f42cf099cdc3e88e5d16ef1594f21d69d9c17ae011": {
+      "confidence": 0.8,
+      "date": "2027-01-02 08:12:22",
+      "enriched_at": "2027-01-02T12:40:05Z",
       "family": null,
       "suggested_tags": [
+        "android",
+        "phishing",
         "malware"
       ],
-      "summary": "IOC set of file hashes and domains mfgcschedule.com and oddtoysstore.com, shared with VT collection; nature unspecified.",
-      "threat_type": "other",
-      "tweet_id": "2128389219122905161",
-      "type": "md5",
-      "value": "602f0368ef360ef7dd2575fb1e66369c"
+      "summary": "Android malware disguised as a Japanese health insurance association (Kyokai Kenpo), distributed via a phishing site.",
+      "threat_type": "malware",
+      "tweet_id": "2139273581939007858",
+      "type": "sha256",
+      "value": "605543b0f3e92cc619a977f42cf099cdc3e88e5d16ef1594f21d69d9c17ae011"
     },
     "6055ef4fe91462602f9ba812586867ae5bfdbdd7814bace2a15bb096836876ef": {
       "confidence": 0.75,
@@ -28503,22 +28312,6 @@
       "tweet_id": "2136202708704960960",
       "type": "sha256",
       "value": "62a9f237541f37cf58abf97650cd26dbe58f0d3c6800847929d1fe76e0001cae"
-    },
-    "62fd766e66c120dde5a468210c581d54498b119bf5edffcc50d477f36c69dd63": {
-      "confidence": 0.5,
-      "date": "2026-12-03 10:52:19",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "dprk",
-        "malware",
-        "apt"
-      ],
-      "summary": "Korean-language LNK sample from South Korea, likely DPRK-related, beaconing to a mypressonline.com URL with host and user parameters.",
-      "threat_type": "malware",
-      "tweet_id": "2128442200845434916",
-      "type": "sha256",
-      "value": "62fd766e66c120dde5a468210c581d54498b119bf5edffcc50d477f36c69dd63"
     },
     "6300b155f256da3da0fb94192682c1277d72a70a8e9453a00ebfa1fff9dc4b3f": {
       "confidence": 0.5,
@@ -29712,20 +29505,6 @@
       "tweet_id": "2132633422812106992",
       "type": "sha256",
       "value": "682fc7554ee24aa375bf3acf358f47dfb81149c291b6c10cdd328153297353ea"
-    },
-    "68a020b7337a2494e1fdf3b52896935d78ea98b7e6a64ac5da9b48149f1d9aba": {
-      "confidence": 0.4,
-      "date": "2026-12-03 10:35:13",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious zip sample themed as 2026 year-end rewards and 2027 compensation and benefits update.",
-      "threat_type": "malware",
-      "tweet_id": "2128437894582788402",
-      "type": "sha256",
-      "value": "68a020b7337a2494e1fdf3b52896935d78ea98b7e6a64ac5da9b48149f1d9aba"
     },
     "68b0e832a2282f32c316fa5f28404396cf519588af8e24f18b53df688eb12f78": {
       "confidence": 0.85,
@@ -32408,20 +32187,6 @@
       "type": "sha256",
       "value": "79ebfe5431810ff1c8dd68e2fcb9b0d4a79da2b3b3425f2ac17847bdf42c0715"
     },
-    "7a738b3478bde58cc9ded12d627b222e": {
-      "confidence": 0.3,
-      "date": "2026-12-03 07:21:48",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "IOC set of file hashes and domains mfgcschedule.com and oddtoysstore.com, shared with VT collection; nature unspecified.",
-      "threat_type": "other",
-      "tweet_id": "2128389219122905161",
-      "type": "md5",
-      "value": "7a738b3478bde58cc9ded12d627b222e"
-    },
     "7aa8383cc292dec0b0cf0df71af8441facd265ec942cca5d871ee26260a9169f": {
       "confidence": 0.85,
       "date": "2026-12-05 09:47:00",
@@ -34984,36 +34749,6 @@
       "type": "ip",
       "value": "89.124.117.240"
     },
-    "89.185.84.129": {
-      "confidence": 0.45,
-      "date": "2026-12-03 11:11:23",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "opendir",
-        "malware"
-      ],
-      "summary": "Open directory exposed on a SciActive QuickDAV server at 89.185.84.129:8888, likely hosting malicious files.",
-      "threat_type": "malware",
-      "tweet_id": "2128446999137558738",
-      "type": "ip",
-      "value": "89.185.84.129"
-    },
-    "89.185.84.129:8888/1": {
-      "confidence": 0.45,
-      "date": "2026-12-03 11:11:23",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "opendir",
-        "malware"
-      ],
-      "summary": "Open directory exposed on a SciActive QuickDAV server at 89.185.84.129:8888, likely hosting malicious files.",
-      "threat_type": "malware",
-      "tweet_id": "2128446999137558738",
-      "type": "url",
-      "value": "http://89.185.84.129:8888/1/"
-    },
     "89.34.90.33": {
       "confidence": 0.7,
       "date": "2026-12-20 14:10:00",
@@ -35293,20 +35028,6 @@
       "type": "md5",
       "value": "8b891259e350683cc26c8c82bd6f690b"
     },
-    "8ba374dbe296ad90b4f834673af57a0bc2618c2501e4c8e0e5f912eaf0bd81f5": {
-      "confidence": 0.35,
-      "date": "2026-12-03 10:06:45",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious zip sample VPR1__409266.zip seen from Argentina.",
-      "threat_type": "malware",
-      "tweet_id": "2128430730891890901",
-      "type": "sha256",
-      "value": "8ba374dbe296ad90b4f834673af57a0bc2618c2501e4c8e0e5f912eaf0bd81f5"
-    },
     "8bdc7c358e559ca13259ebfd184aaf74300dc2c45007a8c9c8d0ba8c3a2bb50e": {
       "confidence": 0.55,
       "date": "2026-12-23 16:25:32",
@@ -35414,20 +35135,6 @@
       "tweet_id": "2130601827175440588",
       "type": "sha256",
       "value": "8cefc2b5bb47d8ead60fc6f8b8ffbc0bf3f9ce8d54d3a30f304435db4d3122b3"
-    },
-    "8d0884146416cfc82b5a110c74a34ea5": {
-      "confidence": 0.4,
-      "date": "2026-12-03 10:16:15",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "WinCache.dll and Baltay.dll samples share an imphash; useful for hunting candidates, with EDR correlation of browser profile reads and zip creation.",
-      "threat_type": "malware",
-      "tweet_id": "2128433124573081634",
-      "type": "md5",
-      "value": "8d0884146416cfc82b5a110c74a34ea5"
     },
     "8d7ffe94386f039eae3b19323f78a978": {
       "confidence": 0.55,
@@ -35579,20 +35286,6 @@
       "tweet_id": "2137268872298234181",
       "type": "domain",
       "value": "8ex2l6o1ikgwx2u1fj2dzi8.cfd"
-    },
-    "8f78b24d52a5bc317698ddc9cf23a2bee33b90c7e9e522a3c33145e634684bea": {
-      "confidence": 0.35,
-      "date": "2026-12-03 11:19:49",
-      "enriched_at": "2027-01-02T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "ELF binary sample uploaded to MalwareBazaar; family and behavior not specified in the tweet.",
-      "threat_type": "malware",
-      "tweet_id": "2128449118922318287",
-      "type": "sha256",
-      "value": "8f78b24d52a5bc317698ddc9cf23a2bee33b90c7e9e522a3c33145e634684bea"
     },
     "8fab7f738b2491d62b882044e2a1746fc8cdcd9b94cc8231c1bd7b77451efe9b": {
       "confidence": 0.85,
@@ -37509,23 +37202,6 @@
       "type": "sha256",
       "value": "9627c8115cc37de5d1020375dd363d77f9a5e60f4cf0dfb2bb6272589b413b4f"
     },
-    "962b18dbcf516f0f6ca7ac761aada0cb": {
-      "confidence": 0.8,
-      "date": "2026-12-03 10:41:40",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": "Odyssey Stealer",
-      "suggested_tags": [
-        "stealer",
-        "infostealer",
-        "c2",
-        "malware"
-      ],
-      "summary": "Odyssey Stealer macOS DMG installer with C2 at 193.178.159.128 that downloads a bot component.",
-      "threat_type": "malware",
-      "tweet_id": "2128439519116476817",
-      "type": "md5",
-      "value": "962b18dbcf516f0f6ca7ac761aada0cb"
-    },
     "9659cca39.vip": {
       "confidence": 0.85,
       "date": "2026-12-24 21:46:32",
@@ -38320,22 +37996,6 @@
       "tweet_id": "2138557834363346992",
       "type": "md5",
       "value": "9edbd4164792e69bedff8042dd005d3f"
-    },
-    "9f0d4d280ae6c70666a5b383712dd50c": {
-      "confidence": 0.8,
-      "date": "2026-12-03 09:00:52",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": "Braodo Stealer",
-      "suggested_tags": [
-        "stealer",
-        "infostealer",
-        "malware"
-      ],
-      "summary": "Braodo Stealer delivered via RAR archives and a BAT script with medical/dental-themed filenames.",
-      "threat_type": "malware",
-      "tweet_id": "2128414151043420665",
-      "type": "md5",
-      "value": "9f0d4d280ae6c70666a5b383712dd50c"
     },
     "9f1f11a708d393e0a4109ae189bc64f1f3e312653dcf317a2bd406f18ffcc507": {
       "confidence": 0.4,
@@ -39562,21 +39222,6 @@
       "type": "url",
       "value": "http://aac1.hao25-39313.sbs/login"
     },
-    "aag.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "aag.mountmykey.com"
-    },
     "aakss.org.uk": {
       "confidence": 0.8,
       "date": "2026-12-28 14:35:43",
@@ -39636,23 +39281,6 @@
       "tweet_id": "2133847493477896334",
       "type": "md5",
       "value": "ab0eb8fca674a61a8f7542b38ee8da97"
-    },
-    "ab229b14ce3638b0470e7ec4fdd39ee3": {
-      "confidence": 0.8,
-      "date": "2026-12-03 10:41:40",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": "Odyssey Stealer",
-      "suggested_tags": [
-        "stealer",
-        "infostealer",
-        "c2",
-        "malware"
-      ],
-      "summary": "Odyssey Stealer macOS DMG installer with C2 at 193.178.159.128 that downloads a bot component.",
-      "threat_type": "malware",
-      "tweet_id": "2128439519116476817",
-      "type": "md5",
-      "value": "ab229b14ce3638b0470e7ec4fdd39ee3"
     },
     "ab82314758c26b54895f3749b90b676c568e5d816846c7f02cec19c74b7e4992": {
       "confidence": 0.55,
@@ -39824,36 +39452,6 @@
       "type": "sha256",
       "value": "ac0fae83caf6ed0125afca8fb2ce5984cf2e5c289e6a1e4042cd04a844b0e645"
     },
-    "accenture.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "accenture.mountmykey.com"
-    },
-    "accordion.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "accordion.mountmykey.com"
-    },
     "accoun.gxqxjvi.cn": {
       "confidence": 0.9,
       "date": "2026-12-10 04:59:30",
@@ -39988,51 +39586,6 @@
       "type": "url",
       "value": "https://accucratetruck.com/sp/"
     },
-    "acentria.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "acentria.mountmykey.com"
-    },
-    "acima.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "acima.mountmykey.com"
-    },
-    "activatepasskey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "activatepasskey.com"
-    },
     "actuarylife.com": {
       "confidence": 0.9,
       "date": "2026-12-19 10:11:34",
@@ -40050,21 +39603,6 @@
       "tweet_id": "2134230151843971081",
       "type": "domain",
       "value": "actuarylife.com"
-    },
-    "actylis.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "actylis.mountmykey.com"
     },
     "ada106ec13d0225673257fee6691bf2a0250c154453ea42a31d823bdde07b42b": {
       "confidence": 0.7,
@@ -41009,21 +40547,6 @@
       "type": "domain",
       "value": "airc.cn"
     },
-    "aircastle.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "aircastle.mountmykey.com"
-    },
     "airconalgarve.com": {
       "confidence": 0.85,
       "date": "2026-12-18 04:52:56",
@@ -41108,6 +40631,62 @@
       "tweet_id": "2134924412092899647",
       "type": "domain",
       "value": "aiwuuw.com"
+    },
+    "aj.scriptcachehub.com": {
+      "confidence": 0.8,
+      "date": "2027-01-02 08:32:55",
+      "enriched_at": "2027-01-02T12:40:05Z",
+      "family": "DarkSword",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Nigerian and Philippine government sites injected with malicious JavaScript loading hidden iframes and an RCE loader tied to the DarkSword iOS exploit campaign.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2139278753138135272",
+      "type": "domain",
+      "value": "aj.scriptcachehub.com"
+    },
+    "aj.scriptcachehub.com/next-chain/config.js": {
+      "confidence": 0.8,
+      "date": "2027-01-02 08:32:55",
+      "enriched_at": "2027-01-02T12:40:05Z",
+      "family": "DarkSword",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Nigerian and Philippine government sites injected with malicious JavaScript loading hidden iframes and an RCE loader tied to the DarkSword iOS exploit campaign.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2139278753138135272",
+      "type": "url",
+      "value": "https://aj.scriptcachehub.com/next-chain/config.js"
+    },
+    "aj.scriptcachehub.com/next-chain/frame.html": {
+      "confidence": 0.8,
+      "date": "2027-01-02 08:32:55",
+      "enriched_at": "2027-01-02T12:40:05Z",
+      "family": "DarkSword",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Nigerian and Philippine government sites injected with malicious JavaScript loading hidden iframes and an RCE loader tied to the DarkSword iOS exploit campaign.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2139278753138135272",
+      "type": "url",
+      "value": "https://aj.scriptcachehub.com/next-chain/frame.html"
+    },
+    "aj.scriptcachehub.com/next-chain/rce_loader.js": {
+      "confidence": 0.8,
+      "date": "2027-01-02 08:32:55",
+      "enriched_at": "2027-01-02T12:40:05Z",
+      "family": "DarkSword",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Nigerian and Philippine government sites injected with malicious JavaScript loading hidden iframes and an RCE loader tied to the DarkSword iOS exploit campaign.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2139278753138135272",
+      "type": "url",
+      "value": "https://aj.scriptcachehub.com/next-chain/rce_loader.js"
     },
     "akalabar.com.br": {
       "confidence": 0.88,
@@ -41195,36 +40774,6 @@
       "tweet_id": "2135272225435758861",
       "type": "url",
       "value": "http://alchemysounds.com/\u8acb\u6c42\u66f8.zip"
-    },
-    "alexion.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "alexion.mountmykey.com"
-    },
-    "algolia.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "algolia.mountmykey.com"
     },
     "alibaba.mail-verify-center.com": {
       "confidence": 0.85,
@@ -41589,21 +41138,6 @@
       "type": "domain",
       "value": "alukit.fr"
     },
-    "alvogen.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "alvogen.mountmykey.com"
-    },
     "am168.224498.xyz": {
       "confidence": 0.85,
       "date": "2026-12-24 21:46:32",
@@ -41694,21 +41228,6 @@
       "type": "domain",
       "value": "ambcrypto.com"
     },
-    "ambest.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "ambest.mountmykey.com"
-    },
     "ambiancerealtu.com": {
       "confidence": 0.75,
       "date": "2026-12-27 03:18:02",
@@ -41769,21 +41288,6 @@
       "type": "url",
       "value": "https://amepiequipamentos.com.br/ftx"
     },
-    "ameriben.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "ameriben.mountmykey.com"
-    },
     "america2iceland.com": {
       "confidence": 0.55,
       "date": "2026-12-22 07:52:09",
@@ -41828,21 +41332,6 @@
       "type": "domain",
       "value": "americanvans.com.br"
     },
-    "amerihome.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "amerihome.mountmykey.com"
-    },
     "amex.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -41874,21 +41363,6 @@
       "tweet_id": "2138008190055014822",
       "type": "domain",
       "value": "amezcare.top"
-    },
-    "amherst.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "amherst.mountmykey.com"
     },
     "amhhubweta.com": {
       "confidence": 0.8,
@@ -41935,21 +41409,6 @@
       "tweet_id": "2135859689330008546",
       "type": "domain",
       "value": "ammitrdsqwbiql5ac2gcvgfrliwnt5tvdlorymzhiumdhspdlkm2bgyd.onion"
-    },
-    "amriglobal.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "amriglobal.mountmykey.com"
     },
     "anakpan.tech": {
       "confidence": 0.6,
@@ -42008,21 +41467,6 @@
       "tweet_id": "2128897118563909990",
       "type": "domain",
       "value": "android.12ok.cn"
-    },
-    "angelogordon.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "angelogordon.mountmykey.com"
     },
     "anguard.driveprotect.online": {
       "confidence": 0.7,
@@ -42451,21 +41895,6 @@
       "tweet_id": "2137893385394659599",
       "type": "domain",
       "value": "api.manliaoba.com"
-    },
-    "api.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "api.mountmykey.com"
     },
     "api.n-sentry.com": {
       "confidence": 0.6,
@@ -43196,21 +42625,6 @@
       "tweet_id": "2128878205595701313",
       "type": "url",
       "value": "http://arips.it/media/openurass/web/pay.php"
-    },
-    "arisglobal.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "arisglobal.mountmykey.com"
     },
     "arlenescleaners.com": {
       "confidence": 0.8,
@@ -44429,21 +43843,6 @@
       "type": "domain",
       "value": "asda.mail-verify-center.com"
     },
-    "asembia.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "asembia.mountmykey.com"
-    },
     "asgamehub.com": {
       "confidence": 0.8,
       "date": "2026-12-05 09:42:53",
@@ -44506,21 +43905,6 @@
       "tweet_id": "2137629862194253921",
       "type": "url",
       "value": "http://aspenpoint60.vercel.app/zenith1793.msi"
-    },
-    "aspentech.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "aspentech.mountmykey.com"
     },
     "asrqd.com": {
       "confidence": 0.9,
@@ -44652,6 +44036,20 @@
       "tweet_id": "2135707053608128921",
       "type": "domain",
       "value": "attainhealtha.com"
+    },
+    "attendance.region11.nia.gov.ph": {
+      "confidence": 0.8,
+      "date": "2027-01-02 08:32:55",
+      "enriched_at": "2027-01-02T12:40:05Z",
+      "family": "DarkSword",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Nigerian and Philippine government sites injected with malicious JavaScript loading hidden iframes and an RCE loader tied to the DarkSword iOS exploit campaign.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2139278753138135272",
+      "type": "domain",
+      "value": "attendance.region11.nia.gov.ph"
     },
     "atx.ailoot.ai.id": {
       "confidence": 0.5,
@@ -45120,36 +44518,6 @@
       "type": "url",
       "value": "https://avciemlak.net/dhl/login.htm"
     },
-    "awholdings.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "awholdings.mountmykey.com"
-    },
-    "awl.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "awl.mountmykey.com"
-    },
     "axinn.secureappsettings.com": {
       "confidence": 0.75,
       "date": "2026-12-16 12:10:13",
@@ -45177,21 +44545,6 @@
       "tweet_id": "2128849423929061412",
       "type": "domain",
       "value": "axisbankcreditcards.com"
-    },
-    "axway.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "axway.mountmykey.com"
     },
     "ayacqz3l5rzfcouwtsl7aixgba0ujtkn.lambda-url.ap-northeast-1.on.aws": {
       "confidence": 0.8,
@@ -46131,21 +45484,6 @@
       "type": "domain",
       "value": "backup.hamon-security.nl"
     },
-    "bain.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "bain.mountmykey.com"
-    },
     "baincapital.legal-setup.com": {
       "confidence": 0.75,
       "date": "2026-12-16 12:10:13",
@@ -46564,21 +45902,6 @@
       "type": "url",
       "value": "https://bcznp.com/fukuoku"
     },
-    "bd.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "bd.mountmykey.com"
-    },
     "bd3b8df11aa6e6d2c787a99cfbc8be3b": {
       "confidence": 0.5,
       "date": "2026-12-04 07:06:27",
@@ -46700,21 +46023,6 @@
       "type": "sha256",
       "value": "be2c54b6533ed0c31a31bf94ce62ade30ab1378bd7d8a7c7014ce10e475c0f45"
     },
-    "beeline.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "beeline.mountmykey.com"
-    },
     "belastingdienst.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -46779,21 +46087,6 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "bendigo.mail-verify-center.com"
-    },
-    "bentley.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "bentley.mountmykey.com"
     },
     "bernamu.my": {
       "confidence": 0.55,
@@ -47108,21 +46401,6 @@
       "type": "url",
       "value": "http://billingopenai.com/index.html"
     },
-    "billtrust.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "billtrust.mountmykey.com"
-    },
     "binance.click": {
       "confidence": 0.85,
       "date": "2026-12-20 09:56:50",
@@ -47205,66 +46483,6 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "bingx.mail-verify-center.com"
-    },
-    "bio-techne.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "bio-techne.mountmykey.com"
-    },
-    "bioagilytix.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "bioagilytix.mountmykey.com"
-    },
-    "biodesix.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "biodesix.mountmykey.com"
-    },
-    "bioduro.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "bioduro.mountmykey.com"
     },
     "birchhillsresort.com": {
       "confidence": 0.65,
@@ -48025,21 +47243,6 @@
       "type": "domain",
       "value": "bluebeam.us.com"
     },
-    "blueprism.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "blueprism.mountmykey.com"
-    },
     "bluewallet.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -48592,21 +47795,6 @@
       "type": "domain",
       "value": "brightandswift.com"
     },
-    "broadridge.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "broadridge.mountmykey.com"
-    },
     "brunchwithviv.com": {
       "confidence": 0.85,
       "date": "2026-12-31 08:12:07",
@@ -48653,6 +47841,20 @@
       "tweet_id": "2136226286456684769",
       "type": "url",
       "value": "https://bteyvwhukqa.a.pinggy.link/msi"
+    },
+    "budgetoffice.gov.ng": {
+      "confidence": 0.8,
+      "date": "2027-01-02 08:32:55",
+      "enriched_at": "2027-01-02T12:40:05Z",
+      "family": "DarkSword",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Nigerian and Philippine government sites injected with malicious JavaScript loading hidden iframes and an RCE loader tied to the DarkSword iOS exploit campaign.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2139278753138135272",
+      "type": "domain",
+      "value": "budgetoffice.gov.ng"
     },
     "buggergame.onl": {
       "confidence": 0.8,
@@ -49419,20 +48621,6 @@
       "type": "sha256",
       "value": "c6d16e40085969f57a95106320016474babf932c8abc227db20ed9f177c4cc27"
     },
-    "c6fc144bd337e8047ee492722a5a2d637d5632e7f5790eeb4b3f7dd57a3743c4": {
-      "confidence": 0.4,
-      "date": "2026-12-03 10:04:23",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Libya/Russia themed PDF-named LNK sample, possibly related to a Ukraine/Libya name list RAR.",
-      "threat_type": "malware",
-      "tweet_id": "2128430138459103235",
-      "type": "sha256",
-      "value": "c6fc144bd337e8047ee492722a5a2d637d5632e7f5790eeb4b3f7dd57a3743c4"
-    },
     "c6fdc9a8563742d02bb3e822c0c8869f58ebf70c82076273f4efce84615b2c0c": {
       "confidence": 0.6,
       "date": "2026-12-24 20:22:25",
@@ -49991,21 +49179,6 @@
       "type": "domain",
       "value": "cancel-renew-sub.com"
     },
-    "cantor.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "cantor.mountmykey.com"
-    },
     "canvases.ink": {
       "confidence": 0.75,
       "date": "2026-12-30 18:20:04",
@@ -50111,36 +49284,6 @@
       "tweet_id": "2135676660124913939",
       "type": "domain",
       "value": "careers-surveillance-jacob-grown.trycloudflare.com"
-    },
-    "carelon.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "carelon.mountmykey.com"
-    },
-    "carislifesciences.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "carislifesciences.mountmykey.com"
     },
     "carltonfields.secureappsettings.com": {
       "confidence": 0.75,
@@ -50360,21 +49503,6 @@
       "tweet_id": "2136945808050114776",
       "type": "domain",
       "value": "cassol.com.br"
-    },
-    "catalystcr.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "catalystcr.mountmykey.com"
     },
     "cayenne.to": {
       "confidence": 0.7,
@@ -51009,21 +50137,6 @@
       "type": "domain",
       "value": "cdnjsver.com"
     },
-    "cdphp.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "cdphp.mountmykey.com"
-    },
     "cduserly.com": {
       "confidence": 0.85,
       "date": "2026-12-09 18:35:16",
@@ -51146,21 +50259,6 @@
       "type": "domain",
       "value": "centrallms.com"
     },
-    "cepheid.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "cepheid.mountmykey.com"
-    },
     "ceshiadmin.dogb.shop": {
       "confidence": 0.5,
       "date": "2026-12-29 12:47:57",
@@ -51174,21 +50272,6 @@
       "tweet_id": "2137893385394659599",
       "type": "domain",
       "value": "ceshiadmin.dogb.shop"
-    },
-    "cf.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "cf.mountmykey.com"
     },
     "cf193c4d4726cc51ad2fb73f76c46e782e6c3272d7546dd85ba29b5e44ce23f6": {
       "confidence": 0.7,
@@ -51756,21 +50839,6 @@
       "type": "domain",
       "value": "cimb.mail-verify-center.com"
     },
-    "cinchhomeservices.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "cinchhomeservices.mountmykey.com"
-    },
     "citifiedsports.com": {
       "confidence": 0.9,
       "date": "2026-12-19 10:11:34",
@@ -52324,36 +51392,6 @@
       "type": "domain",
       "value": "cnpj-sistema-sim.mywire.org"
     },
-    "coibongda.com": {
-      "confidence": 0.8,
-      "date": "2026-12-03 08:44:40",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "scam"
-      ],
-      "summary": "coibongda.com is an illegal gambling and deposit scam site using rotating m-subdomains and fake Man City/licence ties (8xbet-related).",
-      "threat_type": "scam",
-      "tweet_id": "2128410074163134965",
-      "type": "domain",
-      "value": "coibongda.com"
-    },
-    "coinbaselock.com": {
-      "confidence": 0.9,
-      "date": "2026-12-03 07:39:52",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "cryptoscam",
-        "scam"
-      ],
-      "summary": "Coinbase phishing site coinbaselock.com harvests 12/24-word wallet seed phrases and exfiltrates them to a Telegram bot.",
-      "threat_type": "cryptoscam",
-      "tweet_id": "2128393767761973355",
-      "type": "domain",
-      "value": "coinbaselock.com"
-    },
     "coinbasewallet.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -52525,21 +51563,6 @@
       "type": "domain",
       "value": "company-sendgrld.com"
     },
-    "concentra.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "concentra.mountmykey.com"
-    },
     "connecthelpdesksupport.com": {
       "confidence": 0.85,
       "date": "2026-12-15 08:39:08",
@@ -52599,21 +51622,6 @@
       "type": "url",
       "value": "https://connectw.com.au/Adobe/MyChart/"
     },
-    "connerstrong.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "connerstrong.mountmykey.com"
-    },
     "console.suisei.de": {
       "confidence": 0.6,
       "date": "2026-12-21 11:57:55",
@@ -52637,77 +51645,6 @@
       "tweet_id": "2134981688308732294",
       "type": "url",
       "value": "http://console.suisei.de/login"
-    },
-    "consoleaccount-apple.click": {
-      "confidence": 0.75,
-      "date": "2026-12-03 08:26:15",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Two sites using one kit with gift and job lures harvest camera, screen, geolocation and device data via permission prompts, exfiltrating to /submit.php.",
-      "threat_type": "phishing",
-      "tweet_id": "2128405442032239045",
-      "type": "domain",
-      "value": "consoleaccount-apple.click"
-    },
-    "consoleaccount-apple.click/submit.php": {
-      "confidence": 0.75,
-      "date": "2026-12-03 08:26:15",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Two sites using one kit with gift and job lures harvest camera, screen, geolocation and device data via permission prompts, exfiltrating to /submit.php.",
-      "threat_type": "phishing",
-      "tweet_id": "2128405442032239045",
-      "type": "url",
-      "value": "https://consoleaccount-apple.click/submit.php"
-    },
-    "consoleaccount-apple.click/uploads/bokani.png": {
-      "confidence": 0.75,
-      "date": "2026-12-03 08:26:15",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Two sites using one kit with gift and job lures harvest camera, screen, geolocation and device data via permission prompts, exfiltrating to /submit.php.",
-      "threat_type": "phishing",
-      "tweet_id": "2128405442032239045",
-      "type": "url",
-      "value": "https://consoleaccount-apple.click/uploads/bokani.png"
-    },
-    "consoleaccount-apple.click/uploads/logo.png": {
-      "confidence": 0.75,
-      "date": "2026-12-03 08:26:15",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Two sites using one kit with gift and job lures harvest camera, screen, geolocation and device data via permission prompts, exfiltrating to /submit.php.",
-      "threat_type": "phishing",
-      "tweet_id": "2128405442032239045",
-      "type": "url",
-      "value": "https://consoleaccount-apple.click/uploads/logo.png"
-    },
-    "constellis.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "constellis.mountmykey.com"
     },
     "contholink.web.app": {
       "confidence": 0.6,
@@ -52734,21 +51671,6 @@
       "tweet_id": "2134939208389185978",
       "type": "domain",
       "value": "controlarmas.mil.co"
-    },
-    "cookmedical.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "cookmedical.mountmykey.com"
     },
     "coolinfo.online": {
       "confidence": 0.8,
@@ -52782,21 +51704,6 @@
       "type": "domain",
       "value": "corp-sendgrld.com"
     },
-    "corteva.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "corteva.mountmykey.com"
-    },
     "coruna.fuqianpay.top": {
       "confidence": 0.7,
       "date": "2026-12-21 13:22:46",
@@ -52811,36 +51718,6 @@
       "tweet_id": "2135003040927056043",
       "type": "domain",
       "value": "coruna.fuqianpay.top"
-    },
-    "corvel.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "corvel.mountmykey.com"
-    },
-    "corza.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "corza.mountmykey.com"
     },
     "costco.mail-verify-center.com": {
       "confidence": 0.85,
@@ -52962,36 +51839,6 @@
       "tweet_id": "2133172844700090385",
       "type": "domain",
       "value": "cravath.secureappsettings.com"
-    },
-    "creatio.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "creatio.mountmykey.com"
-    },
-    "creativeplanning.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "creativeplanning.mountmykey.com"
     },
     "creditagricole.mail-verify-center.com": {
       "confidence": 0.85,
@@ -53301,21 +52148,6 @@
       "tweet_id": "2137528329091928286",
       "type": "domain",
       "value": "crystal.talk4fun.net"
-    },
-    "cslbehring.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "cslbehring.mountmykey.com"
     },
     "culpablecommuting.info": {
       "confidence": 0.85,
@@ -54211,20 +53043,6 @@
       "tweet_id": "2135483989049872749",
       "type": "sha256",
       "value": "d9ab68eb8629b7bad9f57aa35a802ae28529d3a7e69a352df65f10776a02e5e6"
-    },
-    "d9f870fd8fe673cb9828d53a9c72ff6784d2d89a36ae910e69865b6de76eb6be": {
-      "confidence": 0.4,
-      "date": "2026-12-03 09:48:56",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Malicious RAR 'List names Ukraine Libya' seen from Libya.",
-      "threat_type": "malware",
-      "tweet_id": "2128426247885640058",
-      "type": "sha256",
-      "value": "d9f870fd8fe673cb9828d53a9c72ff6784d2d89a36ae910e69865b6de76eb6be"
     },
     "d9o4hx5jfb5leynsqt63g.cfd": {
       "confidence": 0.7,
@@ -55218,21 +54036,6 @@
       "type": "domain",
       "value": "delta.mail-verify-center.com"
     },
-    "deltautilities.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "deltautilities.mountmykey.com"
-    },
     "demizzy.com": {
       "confidence": 0.8,
       "date": "2026-12-20 18:48:23",
@@ -55868,36 +54671,6 @@
       "type": "domain",
       "value": "diablonet.xyz"
     },
-    "diamondpharmacy.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "diamondpharmacy.mountmykey.com"
-    },
-    "diamondv.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "diamondv.mountmykey.com"
-    },
     "diaochaxxxx.top": {
       "confidence": 0.7,
       "date": "2026-12-22 11:56:25",
@@ -55912,21 +54685,6 @@
       "tweet_id": "2135343700909735995",
       "type": "domain",
       "value": "diaochaxxxx.top"
-    },
-    "diasorin.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "diasorin.mountmykey.com"
     },
     "dico-tech.com": {
       "confidence": 0.6,
@@ -56048,21 +54806,6 @@
       "tweet_id": "2137845813929976288",
       "type": "domain",
       "value": "directormanage.site"
-    },
-    "discmedicine.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "discmedicine.mountmykey.com"
     },
     "discord.com/api/webhooks/1577497283006570606/6-f5syvyp4kywry2rxbtkfzwmwj4xzdeb4b9hfftk0b_xugruvysxladcd1gh5-1djwe": {
       "confidence": 0.55,
@@ -56256,21 +54999,6 @@
       "tweet_id": "2134966566366380220",
       "type": "domain",
       "value": "dl.pdnx.fr"
-    },
-    "dmatter.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "dmatter.mountmykey.com"
     },
     "dnb.mail-verify-center.com": {
       "confidence": 0.85,
@@ -56868,21 +55596,6 @@
       "type": "url",
       "value": "https://dpd.fyqho.click/cz/cs/cekam-balik"
     },
-    "dpr.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "dpr.mountmykey.com"
-    },
     "dragoonxx.top": {
       "confidence": 0.8,
       "date": "2026-12-27 18:29:54",
@@ -57259,21 +55972,6 @@
       "tweet_id": "2134722597686530431",
       "type": "domain",
       "value": "dynander.com"
-    },
-    "dynavax.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "dynavax.mountmykey.com"
     },
     "dytp.com": {
       "confidence": 0.85,
@@ -58619,22 +57317,6 @@
       "type": "md5",
       "value": "ee836e9088797f7a137d5359b393a580"
     },
-    "eea0a24893e4ca90d7fab4443aab49aa4ec02de780c4c8da2b3de9855bf3d42e": {
-      "confidence": 0.5,
-      "date": "2026-12-03 11:15:36",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "opendir",
-        "wsgidav"
-      ],
-      "summary": "Malicious IKEA-themed xlsx.zip sample hosted on imagekit; related to a SciActive QuickDAV open directory at 89.185.84.129:8888.",
-      "threat_type": "malware",
-      "tweet_id": "2128448060581707952",
-      "type": "sha256",
-      "value": "eea0a24893e4ca90d7fab4443aab49aa4ec02de780c4c8da2b3de9855bf3d42e"
-    },
     "eee559fc995045e2bd18de72d45dd9fa": {
       "confidence": 0.3,
       "date": "2026-12-08 10:16:22",
@@ -59137,21 +57819,6 @@
       "type": "domain",
       "value": "empresasbifpe.sbs"
     },
-    "emvenio.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "emvenio.mountmykey.com"
-    },
     "engagerockets.com": {
       "confidence": 0.7,
       "date": "2026-12-08 23:50:59",
@@ -59200,21 +57867,6 @@
       "type": "domain",
       "value": "engines.tools"
     },
-    "enhancetherapies.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "enhancetherapies.mountmykey.com"
-    },
     "enrolmall.com": {
       "confidence": 0.85,
       "date": "2026-12-05 12:02:23",
@@ -59262,21 +57914,6 @@
       "tweet_id": "2135795316091736283",
       "type": "domain",
       "value": "ensuvfcglbzdbrhzvzyj.supabase.co"
-    },
-    "enverus.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "enverus.mountmykey.com"
     },
     "envio19-11.duckdns.org": {
       "confidence": 0.85,
@@ -59384,21 +58021,6 @@
       "tweet_id": "2130166219462635805",
       "type": "domain",
       "value": "erfgvse.eu.cc"
-    },
-    "ergomedplc.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "ergomedplc.mountmykey.com"
     },
     "erotiksatv.eu.cc": {
       "confidence": 0.8,
@@ -59653,21 +58275,6 @@
       "tweet_id": "2136338236259860777",
       "type": "domain",
       "value": "ex0tqccmfg2qwv8.icu"
-    },
-    "exalta.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "exalta.mountmykey.com"
     },
     "exauxtv.eu.cc": {
       "confidence": 0.8,
@@ -60778,21 +59385,6 @@
       "tweet_id": "2134391693365633109",
       "type": "sha256",
       "value": "facc5d37f7c4184e3e55af7a2aea4000ebffcbfeacfb19b00dab4db324a09fe8"
-    },
-    "factset.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "factset.mountmykey.com"
     },
     "failproxy.space": {
       "confidence": 0.7,
@@ -62497,21 +61089,6 @@
       "type": "url",
       "value": "https://forms.gle/VCUpAEfyCg6yhE78A"
     },
-    "fortegra.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "fortegra.mountmykey.com"
-    },
     "forticlient-vpn.org": {
       "confidence": 0.5,
       "date": "2026-12-06 16:20:51",
@@ -62527,21 +61104,6 @@
       "tweet_id": "2129612039010009117",
       "type": "domain",
       "value": "forticlient-vpn.org"
-    },
-    "fortna.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "fortna.mountmykey.com"
     },
     "forum.exploit.in": {
       "confidence": 0.6,
@@ -62632,21 +61194,6 @@
       "tweet_id": "2136216983649780106",
       "type": "domain",
       "value": "freebiebingo.com"
-    },
-    "freenome.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "freenome.mountmykey.com"
     },
     "freescanonline.com": {
       "confidence": 0.6,
@@ -63455,21 +62002,6 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "gemini.mail-verify-center.com"
-    },
-    "generalatlantic.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "generalatlantic.mountmykey.com"
     },
     "gentle-dew-e922.avsecurity.workers.dev": {
       "confidence": 0.9,
@@ -67567,21 +66099,6 @@
       "type": "url",
       "value": "https://gqxz42l5sfskbyvs3wag3hsqgu0gtwgt.lambda-url.ap-northeast-3.on.aws/denshishakensho"
     },
-    "gray.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "gray.mountmykey.com"
-    },
     "green-hill-f815.litle1750.workers.dev": {
       "confidence": 0.9,
       "date": "2026-12-19 10:11:34",
@@ -67617,21 +66134,6 @@
       "tweet_id": "2134230151843971081",
       "type": "domain",
       "value": "green-hill-f815.rinacampbell96-sippotrans-com-5f1628e8.workers.dev"
-    },
-    "greenhill.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "greenhill.mountmykey.com"
     },
     "greyfeatherfarm.com": {
       "confidence": 0.8,
@@ -67818,21 +66320,6 @@
       "tweet_id": "2136508439383654880",
       "type": "domain",
       "value": "gufitu.com"
-    },
-    "guidehouse.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "guidehouse.mountmykey.com"
     },
     "guygufytjgyudtrd564646ghfdfrtsdr.cfolks.pl": {
       "confidence": 0.8,
@@ -68179,21 +66666,6 @@
       "tweet_id": "2130090176802144462",
       "type": "domain",
       "value": "haritrade.rs"
-    },
-    "harmonycares.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "harmonycares.mountmykey.com"
     },
     "hasanjamali.ir": {
       "confidence": 0.8,
@@ -68692,36 +67164,6 @@
       "type": "domain",
       "value": "hesenexinvest.com"
     },
-    "hgnklghtu.top": {
-      "confidence": 0.85,
-      "date": "2026-12-03 11:02:02",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": "Magecart",
-      "suggested_tags": [
-        "magecart",
-        "malware"
-      ],
-      "summary": "Magecart skimmer on a US fast-food ordering site used WebRTC and TURN config to deliver and exfiltrate payment data, evading checkout security tools.",
-      "threat_type": "malware",
-      "tweet_id": "2128444642525855838",
-      "type": "domain",
-      "value": "hgnklghtu.top"
-    },
-    "hgs.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "hgs.mountmykey.com"
-    },
     "hhedn.top": {
       "confidence": 0.85,
       "date": "2026-12-03 14:54:44",
@@ -69081,21 +67523,6 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "hm.mail-verify-center.com"
-    },
-    "hms.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "hms.mountmykey.com"
     },
     "hngl3vnwwudlyyvo46ixyjwqii0eyhla.lambda-url.ap-northeast-1.on.aws": {
       "confidence": 0.85,
@@ -69534,21 +67961,6 @@
       "type": "domain",
       "value": "hss-scripts.com"
     },
-    "htlf.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "htlf.mountmykey.com"
-    },
     "htx.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -69692,21 +68104,6 @@
       "tweet_id": "2135049040626667610",
       "type": "url",
       "value": "http://hx.winkbos.top/hx"
-    },
-    "hyland.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "hyland.mountmykey.com"
     },
     "hyrqorvelanth.org": {
       "confidence": 0.85,
@@ -69982,21 +68379,6 @@
       "type": "domain",
       "value": "idpassgoogle.com"
     },
-    "idtdna.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "idtdna.mountmykey.com"
-    },
     "iescamp.com.br": {
       "confidence": 0.8,
       "date": "2026-12-21 08:10:19",
@@ -70131,22 +68513,6 @@
       "type": "url",
       "value": "https://ik.imagekit.io/im04utkw7/IKEA_Server/amazon/Order_470216.zip?ik-attachment=true"
     },
-    "ik.imagekit.io/r6ufojjbo/ikea_wishlist_sku_259387.xlsx.zip": {
-      "confidence": 0.5,
-      "date": "2026-12-03 11:15:36",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "opendir",
-        "wsgidav"
-      ],
-      "summary": "Malicious IKEA-themed xlsx.zip sample hosted on imagekit; related to a SciActive QuickDAV open directory at 89.185.84.129:8888.",
-      "threat_type": "malware",
-      "tweet_id": "2128448060581707952",
-      "type": "url",
-      "value": "https://ik.imagekit.io/r6ufojjbo/IKEA_Wishlist_SKU_259387.xlsx.zip"
-    },
     "ikea.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -70206,21 +68572,6 @@
       "type": "domain",
       "value": "im.manliaoba.com"
     },
-    "imanage.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "imanage.mountmykey.com"
-    },
     "img.019230.xyz": {
       "confidence": 0.5,
       "date": "2026-12-29 12:47:57",
@@ -70234,21 +68585,6 @@
       "tweet_id": "2137893385394659599",
       "type": "domain",
       "value": "img.019230.xyz"
-    },
-    "impetus.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "impetus.mountmykey.com"
     },
     "impulsoorganizacional.shop": {
       "confidence": 0.8,
@@ -70337,21 +68673,6 @@
       "tweet_id": "2136196222432207099",
       "type": "domain",
       "value": "indianplayzone.com"
-    },
-    "indivior.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "indivior.mountmykey.com"
     },
     "inference.cyberdefforge.com": {
       "confidence": 0.6,
@@ -70621,21 +68942,6 @@
       "type": "url",
       "value": "https://institutoinfantil.com.br/wp-admin/acrbtinstall.html"
     },
-    "integer.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "integer.mountmykey.com"
-    },
     "intentba.com": {
       "confidence": 0.8,
       "date": "2026-12-23 04:19:31",
@@ -70697,21 +69003,6 @@
       "tweet_id": "2137641409247117560",
       "type": "domain",
       "value": "internalservices.icu"
-    },
-    "intersystems.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "intersystems.mountmykey.com"
     },
     "intesasanpaolo.mail-verify-center.com": {
       "confidence": 0.85,
@@ -70874,21 +69165,6 @@
       "tweet_id": "2134722597686530431",
       "type": "domain",
       "value": "iplaybundle.com"
-    },
-    "ipsen.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "ipsen.mountmykey.com"
     },
     "irctc.mail-verify-center.com": {
       "confidence": 0.85,
@@ -71104,21 +69380,6 @@
       "tweet_id": "2136508439383654880",
       "type": "domain",
       "value": "jakeve.com"
-    },
-    "janssen.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "janssen.mountmykey.com"
     },
     "japan-ja.gwingspassaic.com": {
       "confidence": 0.65,
@@ -71344,21 +69605,6 @@
       "tweet_id": "2135947848625819814",
       "type": "domain",
       "value": "javediqbal788.nayatel.net"
-    },
-    "jazzpharma.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "jazzpharma.mountmykey.com"
     },
     "jcpenney.mail-verify-center.com": {
       "confidence": 0.85,
@@ -72262,21 +70508,6 @@
       "type": "domain",
       "value": "kbc.mail-verify-center.com"
     },
-    "kbra.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "kbra.mountmykey.com"
-    },
     "kcfntc.com": {
       "confidence": 0.7,
       "date": "2026-12-21 16:25:33",
@@ -72398,20 +70629,6 @@
       "tweet_id": "2134952928616333756",
       "type": "url",
       "value": "https://keissgroup.com/files?C=M;O=D"
-    },
-    "kendaaeurope.com": {
-      "confidence": 0.8,
-      "date": "2026-12-03 12:22:07",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "IOC list for a Dropbox/RFP device-code phishing kit with logistics-themed sibling builds delivered via Workers.",
-      "threat_type": "phishing",
-      "tweet_id": "2128464798652219398",
-      "type": "domain",
-      "value": "kendaaeurope.com"
     },
     "keplr.mail-verify-center.com": {
       "confidence": 0.85,
@@ -72667,20 +70884,6 @@
       "tweet_id": "2131427695372501251",
       "type": "domain",
       "value": "kit.zip"
-    },
-    "kitaslogistics.com": {
-      "confidence": 0.8,
-      "date": "2026-12-03 12:22:07",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "IOC list for a Dropbox/RFP device-code phishing kit with logistics-themed sibling builds delivered via Workers.",
-      "threat_type": "phishing",
-      "tweet_id": "2128464798652219398",
-      "type": "domain",
-      "value": "kitaslogistics.com"
     },
     "kjhgdfsr4342zz.eu.cc": {
       "confidence": 0.75,
@@ -72962,20 +71165,6 @@
       "type": "domain",
       "value": "knottqkzn5zrqwpwhw6ebolftmwupbzidtjjpx3femppas4hscx76cad.onion"
     },
-    "kocturlogs.com": {
-      "confidence": 0.8,
-      "date": "2026-12-03 12:22:07",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "IOC list for a Dropbox/RFP device-code phishing kit with logistics-themed sibling builds delivered via Workers.",
-      "threat_type": "phishing",
-      "tweet_id": "2128464798652219398",
-      "type": "domain",
-      "value": "kocturlogs.com"
-    },
     "kodaimatsuda.com": {
       "confidence": 0.8,
       "date": "2026-12-13 22:01:42",
@@ -73215,21 +71404,6 @@
       "type": "domain",
       "value": "kraken.mail-verify-center.com"
     },
-    "kroll.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "kroll.mountmykey.com"
-    },
     "ksaco.com.br": {
       "confidence": 0.8,
       "date": "2026-12-21 08:10:19",
@@ -73345,6 +71519,38 @@
       "type": "url",
       "value": "https://kyokai.ccwu.cc/P1.html"
     },
+    "kyokaikenpo.ccwu.cc": {
+      "confidence": 0.8,
+      "date": "2027-01-02 08:12:22",
+      "enriched_at": "2027-01-02T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Android malware disguised as a Japanese health insurance association (Kyokai Kenpo), distributed via a phishing site.",
+      "threat_type": "malware",
+      "tweet_id": "2139273581939007858",
+      "type": "domain",
+      "value": "kyokaikenpo.ccwu.cc"
+    },
+    "kyokaikenpo.ccwu.cc/p1.html": {
+      "confidence": 0.8,
+      "date": "2027-01-02 08:12:22",
+      "enriched_at": "2027-01-02T12:40:05Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "phishing",
+        "malware"
+      ],
+      "summary": "Android malware disguised as a Japanese health insurance association (Kyokai Kenpo), distributed via a phishing site.",
+      "threat_type": "malware",
+      "tweet_id": "2139273581939007858",
+      "type": "url",
+      "value": "https://kyokaikenpo.ccwu.cc/P1.html"
+    },
     "l2gqvzowsmqrs9oq.online": {
       "confidence": 0.75,
       "date": "2026-12-27 19:26:22",
@@ -73386,21 +71592,6 @@
       "tweet_id": "2137893385394659599",
       "type": "domain",
       "value": "lab.aetherkey.pro"
-    },
-    "labconnect.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "labconnect.mountmykey.com"
     },
     "lacasarossa.net": {
       "confidence": 0.8,
@@ -75191,21 +73382,6 @@
       "type": "domain",
       "value": "lunexx.live"
     },
-    "lupin.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "lupin.mountmykey.com"
-    },
     "luxurygoodweb.com": {
       "confidence": 0.8,
       "date": "2026-12-14 00:20:05",
@@ -75529,21 +73705,6 @@
       "type": "domain",
       "value": "maddyseaproom.com"
     },
-    "madrigalpharma.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "madrigalpharma.mountmykey.com"
-    },
     "mafee.top": {
       "confidence": 0.9,
       "date": "2026-12-29 20:24:09",
@@ -75851,21 +74012,6 @@
       "type": "domain",
       "value": "manlivep.org"
     },
-    "manpower.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "manpower.mountmykey.com"
-    },
     "maps-gstatic.com": {
       "confidence": 0.8,
       "date": "2026-12-28 14:35:43",
@@ -75972,21 +74118,6 @@
       "type": "domain",
       "value": "marksandspencer.mail-verify-center.com"
     },
-    "marten.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "marten.mountmykey.com"
-    },
     "martinsdelivery.com.br": {
       "confidence": 0.8,
       "date": "2026-12-21 08:10:19",
@@ -76062,34 +74193,6 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "maybank.mail-verify-center.com"
-    },
-    "mcmlxiv.ch": {
-      "confidence": 0.75,
-      "date": "2026-12-03 08:02:10",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing URL on mcmlxiv.ch hosted at 185.178.193.185 in Switzerland, reported by PhishStats.",
-      "threat_type": "phishing",
-      "tweet_id": "2128399377890709695",
-      "type": "domain",
-      "value": "mcmlxiv.ch"
-    },
-    "mcmlxiv.ch/doeielllamasiaoe923831/index.php": {
-      "confidence": 0.75,
-      "date": "2026-12-03 08:02:10",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing URL on mcmlxiv.ch hosted at 185.178.193.185 in Switzerland, reported by PhishStats.",
-      "threat_type": "phishing",
-      "tweet_id": "2128399377890709695",
-      "type": "url",
-      "value": "https://mcmlxiv.ch/Doeielllamasiaoe923831/index.php"
     },
     "mdd9.cc": {
       "confidence": 0.85,
@@ -76265,21 +74368,6 @@
       "type": "domain",
       "value": "memefx.top"
     },
-    "mendix.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "mendix.mountmykey.com"
-    },
     "meraksoul.com": {
       "confidence": 0.85,
       "date": "2026-12-10 08:02:49",
@@ -76293,20 +74381,6 @@
       "tweet_id": "2130936256305811642",
       "type": "domain",
       "value": "meraksoul.com"
-    },
-    "merascorporation.com": {
-      "confidence": 0.8,
-      "date": "2026-12-03 12:22:07",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "IOC list for a Dropbox/RFP device-code phishing kit with logistics-themed sibling builds delivered via Workers.",
-      "threat_type": "phishing",
-      "tweet_id": "2128464798652219398",
-      "type": "domain",
-      "value": "merascorporation.com"
     },
     "mercadolibre.mail-verify-center.com": {
       "confidence": 0.85,
@@ -76354,20 +74428,6 @@
       "tweet_id": "2133772937169908025",
       "type": "url",
       "value": "https://mercadopago.cclDELETED.com/web/"
-    },
-    "merecorporation.com": {
-      "confidence": 0.9,
-      "date": "2026-12-03 12:22:06",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Device-code phishing kit using a Dropbox lure to send victims to Microsoft device login; new handoff domain merecorporation.com.",
-      "threat_type": "phishing",
-      "tweet_id": "2128464795737137357",
-      "type": "domain",
-      "value": "merecorporation.com"
     },
     "mesaccesstreaming.com": {
       "confidence": 0.8,
@@ -76539,20 +74599,6 @@
       "type": "domain",
       "value": "mfaregistration.com"
     },
-    "mfgcschedule.com": {
-      "confidence": 0.3,
-      "date": "2026-12-03 07:21:48",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "IOC set of file hashes and domains mfgcschedule.com and oddtoysstore.com, shared with VT collection; nature unspecified.",
-      "threat_type": "other",
-      "tweet_id": "2128389219122905161",
-      "type": "domain",
-      "value": "mfgcschedule.com"
-    },
     "mgajajw7zqj-14f.11dortooll22-a30.workers.dev": {
       "confidence": 0.9,
       "date": "2026-12-19 10:11:34",
@@ -76570,21 +74616,6 @@
       "tweet_id": "2134230151843971081",
       "type": "domain",
       "value": "mgajajw7zqj-14f.11dortooll22-a30.workers.dev"
-    },
-    "mgic.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "mgic.mountmykey.com"
     },
     "mgmagaji.com": {
       "confidence": 0.85,
@@ -77179,21 +75210,6 @@
       "type": "url",
       "value": "http://mistgate27613.vercel.app/deltanova6336.msi"
     },
-    "mitchell.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "mitchell.mountmykey.com"
-    },
     "mitwjnxqvkf.net": {
       "confidence": 0.8,
       "date": "2026-12-04 14:32:27",
@@ -77498,21 +75514,6 @@
       "tweet_id": "2135049040626667610",
       "type": "domain",
       "value": "mobilecare.me"
-    },
-    "modahealth.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "modahealth.mountmykey.com"
     },
     "modanisa.com": {
       "confidence": 0.65,
@@ -78977,21 +76978,6 @@
       "type": "url",
       "value": "http://nbnb.fadada.me:49178"
     },
-    "ncci.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "ncci.mountmykey.com"
-    },
     "ndqyglzx.b2b.trueland.net": {
       "confidence": 0.85,
       "date": "2026-12-24 21:46:32",
@@ -79064,21 +77050,6 @@
       "tweet_id": "2136450226710097934",
       "type": "url",
       "value": "https://needle.483rm5yr.cyou/zpcFfKue/"
-    },
-    "nelsonworldwide.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "nelsonworldwide.mountmykey.com"
     },
     "nemesis-relay.coral-86-2.workers.dev": {
       "confidence": 0.65,
@@ -79272,21 +77243,6 @@
       "type": "domain",
       "value": "netbank.mail-verify-center.com"
     },
-    "netradyne.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "netradyne.mountmykey.com"
-    },
     "nevzerbaked.com": {
       "confidence": 0.75,
       "date": "2026-12-17 23:38:46",
@@ -79443,21 +77399,6 @@
       "tweet_id": "2133411470180581611",
       "type": "domain",
       "value": "newimaceformen.com"
-    },
-    "newmarket.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "newmarket.mountmykey.com"
     },
     "newocean.sfo3.digitaloceanspaces.com": {
       "confidence": 0.9,
@@ -79702,36 +77643,6 @@
       "tweet_id": "2137893385394659599",
       "type": "domain",
       "value": "ngentoud.biz.id"
-    },
-    "ni.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "ni.mountmykey.com"
-    },
-    "nice.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "nice.mountmykey.com"
     },
     "nigeriacryptonews.art": {
       "confidence": 0.6,
@@ -80259,22 +78170,6 @@
       "type": "domain",
       "value": "nortcare.top"
     },
-    "nougatannex.live/p/wy2qilcu": {
-      "confidence": 0.8,
-      "date": "2026-12-03 06:42:18",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "android",
-        "malware"
-      ],
-      "summary": "Phishing emails impersonating the Japan Council of Anti-Phishing lure users to download a malicious APK from nougatannex.live.",
-      "threat_type": "phishing",
-      "tweet_id": "2128379280472289760",
-      "type": "url",
-      "value": "https://nougatannex.live/p/WY2qiLcU"
-    },
     "nourishbeyondlife.info": {
       "confidence": 0.7,
       "date": "2026-12-03 23:06:19",
@@ -80303,21 +78198,6 @@
       "tweet_id": "2130897118751776994",
       "type": "domain",
       "value": "novalinkra.xyz"
-    },
-    "novavax.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "novavax.mountmykey.com"
     },
     "ns.parktons.com": {
       "confidence": 0.6,
@@ -80552,35 +78432,6 @@
       "tweet_id": "2137893385394659599",
       "type": "domain",
       "value": "obs.vc1.ltd"
-    },
-    "oddtoysstore.com": {
-      "confidence": 0.3,
-      "date": "2026-12-03 07:21:48",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "IOC set of file hashes and domains mfgcschedule.com and oddtoysstore.com, shared with VT collection; nature unspecified.",
-      "threat_type": "other",
-      "tweet_id": "2128389219122905161",
-      "type": "domain",
-      "value": "oddtoysstore.com"
-    },
-    "odysseyre.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "odysseyre.mountmykey.com"
     },
     "office365-secure.com": {
       "confidence": 0.85,
@@ -80920,21 +78771,6 @@
       "tweet_id": "2131016433526071645",
       "type": "domain",
       "value": "ollama-ko.com"
-    },
-    "omnicell.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "omnicell.mountmykey.com"
     },
     "omnirbx.cc": {
       "confidence": 0.85,
@@ -81677,21 +79513,6 @@
       "type": "domain",
       "value": "paofu.one"
     },
-    "papayaglobal.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "papayaglobal.mountmykey.com"
-    },
     "paperelay.shares.zrok.io": {
       "confidence": 0.6,
       "date": "2026-12-29 10:46:56",
@@ -81778,36 +79599,6 @@
       "tweet_id": "2132757337022607774",
       "type": "domain",
       "value": "passkeycare.com"
-    },
-    "passkeyhelpdesk.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "passkeyhelpdesk.com"
-    },
-    "passkeyportal.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "passkeyportal.com"
     },
     "paste.c-net.org/leatherblending": {
       "confidence": 0.6,
@@ -81896,21 +79687,6 @@
       "tweet_id": "2132989738218844298",
       "type": "url",
       "value": "https://pay.hub.la/rf7auoQ3VdMcKMNSaGnx"
-    },
-    "payoneer.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "payoneer.mountmykey.com"
     },
     "paypal.mail-verify-center.com": {
       "confidence": 0.85,
@@ -82475,21 +80251,6 @@
       "type": "url",
       "value": "https://pkdpa5q6gqpzcy2rm7resfizci0wyqsl.lambda-url.ap-northeast-1.on.aws/Myna"
     },
-    "planethomelending.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "planethomelending.mountmykey.com"
-    },
     "plex.aibora.org": {
       "confidence": 0.85,
       "date": "2026-12-04 10:46:34",
@@ -82842,21 +80603,6 @@
       "type": "domain",
       "value": "portalbillingonline.com"
     },
-    "portalpasskey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "portalpasskey.com"
-    },
     "poslaivtw.com": {
       "confidence": 0.6,
       "date": "2026-12-22 08:25:59",
@@ -83179,21 +80925,6 @@
       "type": "url",
       "value": "https://prime-restitution.com/blog/"
     },
-    "primelending.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "primelending.mountmykey.com"
-    },
     "primestreamingtv.com": {
       "confidence": 0.7,
       "date": "2026-12-04 18:01:52",
@@ -83393,48 +81124,6 @@
       "type": "domain",
       "value": "promosfa.it"
     },
-    "proof.apm-atalia.com": {
-      "confidence": 0.75,
-      "date": "2026-12-03 08:26:15",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Two sites using one kit with gift and job lures harvest camera, screen, geolocation and device data via permission prompts, exfiltrating to /submit.php.",
-      "threat_type": "phishing",
-      "tweet_id": "2128405442032239045",
-      "type": "domain",
-      "value": "proof.apm-atalia.com"
-    },
-    "proof.apm-atalia.com/submit.php": {
-      "confidence": 0.75,
-      "date": "2026-12-03 08:26:15",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Two sites using one kit with gift and job lures harvest camera, screen, geolocation and device data via permission prompts, exfiltrating to /submit.php.",
-      "threat_type": "phishing",
-      "tweet_id": "2128405442032239045",
-      "type": "url",
-      "value": "https://proof.apm-atalia.com/submit.php"
-    },
-    "proof.apm-atalia.com/uploads/bokani.png": {
-      "confidence": 0.75,
-      "date": "2026-12-03 08:26:15",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Two sites using one kit with gift and job lures harvest camera, screen, geolocation and device data via permission prompts, exfiltrating to /submit.php.",
-      "threat_type": "phishing",
-      "tweet_id": "2128405442032239045",
-      "type": "url",
-      "value": "https://proof.apm-atalia.com/uploads/bokani.png"
-    },
     "propdoculincoolbid.icu": {
       "confidence": 0.3,
       "date": "2026-12-03 21:45:51",
@@ -83488,21 +81177,6 @@
       "tweet_id": "2015143464388678002",
       "type": "domain",
       "value": "protect47.org"
-    },
-    "protiviti.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "protiviti.mountmykey.com"
     },
     "protrack.neeco.com": {
       "confidence": 0.4,
@@ -83796,21 +81470,6 @@
       "type": "domain",
       "value": "public.bscdnweb.com"
     },
-    "publicconsultinggroup.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "publicconsultinggroup.mountmykey.com"
-    },
     "puhomu.com": {
       "confidence": 0.85,
       "date": "2026-12-15 15:02:40",
@@ -84052,6 +81711,20 @@
       "type": "domain",
       "value": "qd.scriptcachehub.com"
     },
+    "qd.scriptcachehub.com/channel/z.m.li/weifile/index.js": {
+      "confidence": 0.8,
+      "date": "2027-01-02 08:32:55",
+      "enriched_at": "2027-01-02T12:40:05Z",
+      "family": "DarkSword",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Nigerian and Philippine government sites injected with malicious JavaScript loading hidden iframes and an RCE loader tied to the DarkSword iOS exploit campaign.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2139278753138135272",
+      "type": "url",
+      "value": "https://qd.scriptcachehub.com/channel/Z.M.LI/weifile/index.js"
+    },
     "qd.scriptcachehub.com/channel/z.m.li/weifile/weifile.html": {
       "confidence": 0.7,
       "date": "2026-12-14 15:21:20",
@@ -84065,6 +81738,34 @@
       "tweet_id": "2132496166487290235",
       "type": "url",
       "value": "http://qd.scriptcachehub.com/channel/Z.M.LI/weifile/weifile.html"
+    },
+    "qd.typescripthub.com": {
+      "confidence": 0.8,
+      "date": "2027-01-02 08:32:55",
+      "enriched_at": "2027-01-02T12:40:05Z",
+      "family": "DarkSword",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Nigerian and Philippine government sites injected with malicious JavaScript loading hidden iframes and an RCE loader tied to the DarkSword iOS exploit campaign.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2139278753138135272",
+      "type": "domain",
+      "value": "qd.typescripthub.com"
+    },
+    "qd.typescripthub.com/channel/g.w.ir/weifile/weifile.html": {
+      "confidence": 0.8,
+      "date": "2027-01-02 08:32:55",
+      "enriched_at": "2027-01-02T12:40:05Z",
+      "family": "DarkSword",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Nigerian and Philippine government sites injected with malicious JavaScript loading hidden iframes and an RCE loader tied to the DarkSword iOS exploit campaign.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2139278753138135272",
+      "type": "url",
+      "value": "https://qd.typescripthub.com/channel/G.W.IR/weifile/weifile.html"
     },
     "qdfzmy.com": {
       "confidence": 0.85,
@@ -84267,21 +81968,6 @@
       "tweet_id": "2129854333202387163",
       "type": "url",
       "value": "https://quanbiwang.com/5oGgK00Ea3.expert"
-    },
-    "quidelortho.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "quidelortho.mountmykey.com"
     },
     "quvanel.sbs": {
       "confidence": 0.85,
@@ -85754,21 +83440,6 @@
       "type": "domain",
       "value": "rest.caihongwai.com"
     },
-    "returnpro.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "returnpro.mountmykey.com"
-    },
     "revenueie.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -85785,21 +83456,6 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "revenueie.mail-verify-center.com"
-    },
-    "revvity.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "revvity.mountmykey.com"
     },
     "rewardsrebtelpoint.com": {
       "confidence": 0.2,
@@ -87049,21 +84705,6 @@
       "type": "domain",
       "value": "sagawa-expyzngz.club"
     },
-    "sagefoundry.live": {
-      "confidence": 0.6,
-      "date": "2026-12-03 07:55:53",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "malware"
-      ],
-      "summary": "Phishing site sagefoundry.live in a Japanese phishing campaign, also tagged malware.",
-      "threat_type": "phishing",
-      "tweet_id": "2128397798060314735",
-      "type": "domain",
-      "value": "sagefoundry.live"
-    },
     "salarisanatate.com": {
       "confidence": 0.6,
       "date": "2026-12-16 13:29:08",
@@ -87950,21 +85591,6 @@
       "type": "url",
       "value": "http://seed3.xyzandthehomebois.com:7777"
     },
-    "seismic.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "seismic.mountmykey.com"
-    },
     "seizesie.com": {
       "confidence": 0.5,
       "date": "2026-12-28 12:57:05",
@@ -88065,20 +85691,6 @@
       "tweet_id": "2135831168679375315",
       "type": "domain",
       "value": "sertanocakci.com.tr"
-    },
-    "sesadisepectaculos.com": {
-      "confidence": 0.8,
-      "date": "2026-12-03 12:22:07",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "IOC list for a Dropbox/RFP device-code phishing kit with logistics-themed sibling builds delivered via Workers.",
-      "threat_type": "phishing",
-      "tweet_id": "2128464798652219398",
-      "type": "domain",
-      "value": "sesadisepectaculos.com"
     },
     "setappdlw.bdcqqm.cn": {
       "confidence": 0.75,
@@ -88286,21 +85898,6 @@
       "tweet_id": "2131484761080180935",
       "type": "url",
       "value": "https://setrak.com.tr/zoom/"
-    },
-    "setupsso.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "setupsso.com"
     },
     "sevupdates.info": {
       "confidence": 0.6,
@@ -88824,21 +86421,6 @@
       "type": "domain",
       "value": "sidley.secureappsettings.com"
     },
-    "sierrapacificmortgage.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "sierrapacificmortgage.mountmykey.com"
-    },
     "siga.ufpso.edu.co": {
       "confidence": 0.8,
       "date": "2026-12-21 08:10:19",
@@ -88926,21 +86508,6 @@
       "tweet_id": "2134669818062373052",
       "type": "url",
       "value": "https://singin-gogin.duckdns.org/cswmgurw"
-    },
-    "sirva.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "sirva.mountmykey.com"
     },
     "site.freezee.site": {
       "confidence": 0.6,
@@ -89498,36 +87065,6 @@
       "type": "url",
       "value": "https://solidity-foundry-kit.surge.sh/.well-known/skills/tailwind-migration-guide/skill.zip"
     },
-    "sonoraquest.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "sonoraquest.mountmykey.com"
-    },
-    "soterahealth.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "soterahealth.mountmykey.com"
-    },
     "sourcekit.su": {
       "confidence": 0.85,
       "date": "2026-12-23 20:56:06",
@@ -89836,36 +87373,6 @@
       "type": "url",
       "value": "https://sss.didinew6.com/tools/sd-seat-v2.exe"
     },
-    "staar.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "staar.mountmykey.com"
-    },
-    "staples.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "staples.mountmykey.com"
-    },
     "starbucksfans.lol": {
       "confidence": 0.8,
       "date": "2026-12-18 04:31:29",
@@ -89957,21 +87464,6 @@
       "tweet_id": "2138337582480347492",
       "type": "domain",
       "value": "staticpkg-cdn.net"
-    },
-    "station.northbridgeads.com": {
-      "confidence": 0.85,
-      "date": "2026-12-03 11:02:02",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": "Magecart",
-      "suggested_tags": [
-        "magecart",
-        "malware"
-      ],
-      "summary": "Magecart skimmer on a US fast-food ordering site used WebRTC and TURN config to deliver and exfiltrate payment data, evading checkout security tools.",
-      "threat_type": "malware",
-      "tweet_id": "2128444642525855838",
-      "type": "domain",
-      "value": "station.northbridgeads.com"
     },
     "stats.umami.help": {
       "confidence": 0.4,
@@ -90227,21 +87719,6 @@
       "type": "domain",
       "value": "strunges.biz"
     },
-    "stryker.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "stryker.mountmykey.com"
-    },
     "suarhprqy.com": {
       "confidence": 0.9,
       "date": "2026-12-08 13:57:08",
@@ -90346,21 +87823,6 @@
       "type": "domain",
       "value": "sukabasdumihonda.com"
     },
-    "sumitomo-pharma.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "sumitomo-pharma.mountmykey.com"
-    },
     "sumkbags.com": {
       "confidence": 0.85,
       "date": "2026-12-24 21:46:32",
@@ -90404,20 +87866,6 @@
       "tweet_id": "2132412708725362847",
       "type": "url",
       "value": "https://summer.vpzfup.asia/NmSWcgGq/"
-    },
-    "sun.win": {
-      "confidence": 0.85,
-      "date": "2026-12-03 09:16:12",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "sunwinhay.com is a phishing domain targeting Vietnamese users, impersonating SUN.WIN and harvesting login credentials.",
-      "threat_type": "phishing",
-      "tweet_id": "2128418008812937641",
-      "type": "domain",
-      "value": "sun.win"
     },
     "suncorp.mail-verify-center.com": {
       "confidence": 0.85,
@@ -90480,20 +87928,6 @@
       "tweet_id": "2131339019808371079",
       "type": "domain",
       "value": "sunsdesk.com"
-    },
-    "sunwinhay.com": {
-      "confidence": 0.85,
-      "date": "2026-12-03 09:16:12",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "sunwinhay.com is a phishing domain targeting Vietnamese users, impersonating SUN.WIN and harvesting login credentials.",
-      "threat_type": "phishing",
-      "tweet_id": "2128418008812937641",
-      "type": "domain",
-      "value": "sunwinhay.com"
     },
     "sunyreel.com": {
       "confidence": 0.8,
@@ -90730,21 +88164,6 @@
       "type": "domain",
       "value": "sync.windowupdatersync.org"
     },
-    "syncfusion.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "syncfusion.mountmykey.com"
-    },
     "syncjob4080.com": {
       "confidence": 0.85,
       "date": "2026-12-19 20:21:58",
@@ -90793,21 +88212,6 @@
       "tweet_id": "2133493313688985622",
       "type": "url",
       "value": "https://syncm.eu.cc/Microsoft-account-locked-ja.html"
-    },
-    "syndax.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "syndax.mountmykey.com"
     },
     "sys1.deb8.smoki.mk": {
       "confidence": 0.6,
@@ -91003,21 +88407,6 @@
       "type": "domain",
       "value": "t52j093vfcgq3gi4fgi1iu.site"
     },
-    "taconic.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "taconic.mountmykey.com"
-    },
     "takeovermbi5fpbyxgdda2pj2arpk4al6pw3syrmqs52c2pwtydt37ad.onion": {
       "confidence": 0.9,
       "date": "2026-12-18 02:04:40",
@@ -91031,36 +88420,6 @@
       "tweet_id": "2133745230633721948",
       "type": "domain",
       "value": "takeovermbi5fpbyxgdda2pj2arpk4al6pw3syrmqs52c2pwtydt37ad.onion"
-    },
-    "talkspace.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "talkspace.mountmykey.com"
-    },
-    "tandemdiabetes.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "tandemdiabetes.mountmykey.com"
     },
     "tangible-drink.surge.sh": {
       "confidence": 0.8,
@@ -91358,36 +88717,6 @@
       "type": "domain",
       "value": "tejidossenlana.com"
     },
-    "teladochealth.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "teladochealth.mountmykey.com"
-    },
-    "teleflex.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "teleflex.mountmykey.com"
-    },
     "telkomm.id": {
       "confidence": 0.6,
       "date": "2026-12-24 11:14:35",
@@ -91508,21 +88837,6 @@
       "type": "domain",
       "value": "termius.net"
     },
-    "terrascend.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "terrascend.mountmykey.com"
-    },
     "terrastation.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -91539,21 +88853,6 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "terrastation.mail-verify-center.com"
-    },
-    "terumobct.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "terumobct.mountmykey.com"
     },
     "tesco.mail-verify-center.com": {
       "confidence": 0.85,
@@ -91840,22 +89139,6 @@
       "tweet_id": "2134722597686530431",
       "type": "domain",
       "value": "thrillerstream.com"
-    },
-    "thymeslipway.live": {
-      "confidence": 0.8,
-      "date": "2026-12-03 07:53:30",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "android",
-        "malware"
-      ],
-      "summary": "Fake Japan Council of Anti-Phishing notice lures victims to thymeslipway.live to download an Android malware APK.",
-      "threat_type": "phishing",
-      "tweet_id": "2128397197259800956",
-      "type": "domain",
-      "value": "thymeslipway.live"
     },
     "tikok.cfd": {
       "confidence": 0.85,
@@ -92296,21 +89579,6 @@
       "type": "domain",
       "value": "trdenizmobilekayit.vercel.app"
     },
-    "treace.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "treace.mountmykey.com"
-    },
     "trezor.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -92541,21 +89809,6 @@
       "type": "domain",
       "value": "ttr3456shop.tpr-shop.life"
     },
-    "tungstenautomation.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "tungstenautomation.mountmykey.com"
-    },
     "tunnel.theomnipotent.org": {
       "confidence": 0.5,
       "date": "2026-12-29 12:47:57",
@@ -92649,21 +89902,6 @@
       "tweet_id": "2134230151843971081",
       "type": "domain",
       "value": "twomanracewear.com"
-    },
-    "twosigma.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "twosigma.mountmykey.com"
     },
     "tyhdfbvd.eu.cc": {
       "confidence": 0.8,
@@ -93306,21 +90544,6 @@
       "type": "domain",
       "value": "usaa.mail-verify-center.com"
     },
-    "usablelife.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "usablelife.mountmykey.com"
-    },
     "usaidexposed.org": {
       "confidence": 0.4,
       "date": "2026-12-17 15:57:57",
@@ -93364,21 +90587,6 @@
       "tweet_id": "2133571639551934704",
       "type": "url",
       "value": "http://userway-static.s3.amazonaws.com/widget.js"
-    },
-    "usli.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "usli.mountmykey.com"
     },
     "usnbweb.blue": {
       "confidence": 0.85,
@@ -93599,21 +90807,6 @@
       "type": "domain",
       "value": "var1ky.onl"
     },
-    "varianinc.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "varianinc.mountmykey.com"
-    },
     "vbhrensvm.dwydh888.cc": {
       "confidence": 0.5,
       "date": "2026-12-29 12:47:57",
@@ -93671,21 +90864,6 @@
       "tweet_id": "2130163669292237307",
       "type": "url",
       "value": "https://vdfxcgb.cfd/ntcCsAZx/"
-    },
-    "velera.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "velera.mountmykey.com"
     },
     "velmontriq.net": {
       "confidence": 0.7,
@@ -93951,21 +91129,6 @@
       "type": "domain",
       "value": "vero.mail-verify-center.com"
     },
-    "version.ydns.eu": {
-      "confidence": 0.4,
-      "date": "2026-12-03 10:07:23",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "Dynamic DNS domain version.ydns.eu possibly related to a Libya/Russia themed LNK sample.",
-      "threat_type": "c2",
-      "tweet_id": "2128430892473516245",
-      "type": "domain",
-      "value": "version.ydns.eu"
-    },
     "versionupdate.site": {
       "confidence": 0.6,
       "date": "2026-12-14 17:13:24",
@@ -94229,21 +91392,6 @@
       "type": "domain",
       "value": "virtualsheetmusic.com"
     },
-    "vistex.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "vistex.mountmykey.com"
-    },
     "visualcreates3.s3.us-east-1.amazonaws.com": {
       "confidence": 0.2,
       "date": "2026-12-12 22:53:03",
@@ -94445,21 +91593,6 @@
       "tweet_id": "2138580037423206439",
       "type": "url",
       "value": "http://voieiqnv.app/?d=app-67c6b97f"
-    },
-    "volt.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "volt.mountmykey.com"
     },
     "voltolse.com": {
       "confidence": 0.8,
@@ -94738,21 +91871,6 @@
       "type": "url",
       "value": "https://w8xrpmn6teo4.s3.ap-northeast-1.amazonaws.com/MHLW.apk"
     },
-    "wageworks.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "wageworks.mountmykey.com"
-    },
     "waitrose.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -94769,21 +91887,6 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "waitrose.mail-verify-center.com"
-    },
-    "walkerdunlop.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "walkerdunlop.mountmykey.com"
     },
     "walletalert.app": {
       "confidence": 0.6,
@@ -95243,21 +92346,6 @@
       "type": "domain",
       "value": "westpac.mail-verify-center.com"
     },
-    "westpharma.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "westpharma.mountmykey.com"
-    },
     "westwoodonesports.com": {
       "confidence": 0.8,
       "date": "2026-12-28 09:38:30",
@@ -95579,21 +92667,6 @@
       "type": "domain",
       "value": "wmal.com"
     },
-    "wnins.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "wnins.mountmykey.com"
-    },
     "wnnnsaadevopdds.com": {
       "confidence": 0.6,
       "date": "2026-12-11 17:08:19",
@@ -95690,21 +92763,6 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "woori.mail-verify-center.com"
-    },
-    "workday.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "workday.mountmykey.com"
     },
     "workerrail.com": {
       "confidence": 0.8,
@@ -96479,22 +93537,6 @@
       "tweet_id": "2134230151843971081",
       "type": "url",
       "value": "http://www.citifiedsports.com"
-    },
-    "www.coinbaselock.com": {
-      "confidence": 0.9,
-      "date": "2026-12-03 07:39:52",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "cryptoscam",
-        "scam"
-      ],
-      "summary": "Coinbase phishing site coinbaselock.com harvests 12/24-word wallet seed phrases and exfiltrates them to a Telegram bot.",
-      "threat_type": "cryptoscam",
-      "tweet_id": "2128393767761973355",
-      "type": "url",
-      "value": "http://www.coinbaselock.com"
     },
     "www.crypcare.top": {
       "confidence": 0.9,
@@ -98365,21 +95407,6 @@
       "type": "domain",
       "value": "xcorp6y4jbk7jc6gfsczja7m5zts6p5or65davaiqq2rctmxdolzvhqd.onion"
     },
-    "xerispharma.mountmykey.com": {
-      "confidence": 0.7,
-      "date": "2026-12-03 08:16:46",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "aitm"
-      ],
-      "summary": "About 150 company-named subdomains on mountmykey.com possibly linked (medium confidence) to UNC6671 vishing, AiTM phishing and data extortion.",
-      "threat_type": "phishing",
-      "tweet_id": "2128403055179956707",
-      "type": "domain",
-      "value": "xerispharma.mountmykey.com"
-    },
     "xfofzq.url89.com": {
       "confidence": 0.85,
       "date": "2026-12-24 21:46:32",
@@ -99894,38 +96921,6 @@
       "type": "url",
       "value": "http://zsder56y0okdv98.atwebpages.com/setting.php?aaaaaa=DESKTOP-ET51AJO&bbbbbb=Bruno&cccccc=alpha"
     },
-    "zsdrt67ki834567.mypressonline.com": {
-      "confidence": 0.6,
-      "date": "2026-12-03 10:52:19",
-      "enriched_at": "2026-12-26T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "dprk",
-        "malware",
-        "apt"
-      ],
-      "summary": "Korean-named LNK sample, likely DPRK-related, beaconing host details to a mypressonline.com PHP endpoint; seen from South Korea.",
-      "threat_type": "malware",
-      "tweet_id": "2128442200845434916",
-      "type": "domain",
-      "value": "zsdrt67ki834567.mypressonline.com"
-    },
-    "zsdrt67ki834567.mypressonline.com/setting.php?aaaaaa=desktop-et51ajo&bbbbbb=bruno&cccccc=alpha": {
-      "confidence": 0.5,
-      "date": "2026-12-03 10:52:19",
-      "enriched_at": "2026-12-03T12:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "dprk",
-        "malware",
-        "apt"
-      ],
-      "summary": "Korean-language LNK sample from South Korea, likely DPRK-related, beaconing to a mypressonline.com URL with host and user parameters.",
-      "threat_type": "malware",
-      "tweet_id": "2128442200845434916",
-      "type": "url",
-      "value": "http://zsdrt67ki834567.mypressonline.com/setting.php?aaaaaa=DESKTOP-ET51AJO&bbbbbb=Bruno&cccccc=alpha"
-    },
     "zsjr1022.com": {
       "confidence": 0.75,
       "date": "2026-12-21 10:24:11",
@@ -100264,6 +97259,6 @@
       "value": "\u8acb\u6c42\u66f8\u660e\u7d30\u66f8.pdf.zip"
     }
   },
-  "generated_at": "2027-01-02T06:40:04Z",
+  "generated_at": "2027-01-02T12:40:05Z",
   "window_days": 30
 }
