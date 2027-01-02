@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2993
-; Updated: 2027-01-02T16:15:16Z
+; Entries: 2995
+; Updated: 2027-01-02T17:30:17Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1798906516 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1798911017 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -306,6 +306,8 @@ abloadies.com CNAME .
 *.abloadies.com CNAME .
 abod.freeboxos.fr CNAME .
 *.abod.freeboxos.fr CNAME .
+accedi-netflix-it.an-it-id-app-ser-foncs-id-it-am.com CNAME .
+*.accedi-netflix-it.an-it-id-app-ser-foncs-id-it-am.com CNAME .
 accenture.mountmykey.com CNAME .
 *.accenture.mountmykey.com CNAME .
 accordion.mountmykey.com CNAME .
@@ -2100,6 +2102,8 @@ florabrocuisine.com CNAME .
 *.florabrocuisine.com CNAME .
 florida-yes.com CNAME .
 *.florida-yes.com CNAME .
+flow-restore.de CNAME .
+*.flow-restore.de CNAME .
 flowwpipe.com CNAME .
 *.flowwpipe.com CNAME .
 flybuys.mail-verify-center.com CNAME .
