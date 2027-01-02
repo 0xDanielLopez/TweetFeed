@@ -1,9 +1,9 @@
 # TweetFeed blocklist - full URL list, corroborated subset (proxy / IDS / enrichment)
 # Window: 30 days
-# Entries: 598
-# Updated: 2027-01-02T01:30:20Z
+# Entries: 605
+# Updated: 2027-01-02T13:30:15Z
 # Subset of urls.txt: entries also listed by at least one of URLhaus, ThreatFox, MalwareBazaar, USOM, IPsum
-# Cross-check refreshed: 2027-01-02T01:25:43Z
+# Cross-check refreshed: 2027-01-02T13:27:10Z
 # Set membership only - not a quality score and not a verdict
 # Regenerated every 15 min - poll at most every 15 min
 # Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
@@ -17,9 +17,13 @@ http://1.15.98.53:8787
 http://1.53.23.167
 http://1.53.23.176
 http://1.53.31.190
+http://1.54.14.179
+http://1.54.14.238
 http://1.54.14.25
+http://1.54.14.35
 http://1.55.187.102
 http://1.55.187.179
+http://1.55.232.242
 http://101.32.218.114:8787
 http://101.35.131.60
 http://101.35.137.250
@@ -241,6 +245,7 @@ http://43.207.126.102:8787
 http://43.224.224.23
 http://45.145.12.163
 http://45.145.12.163.sslip.io
+http://45.154.98.148:8080
 http://45.196.97.119
 http://45.39.198.18
 http://45.76.180.147
@@ -313,6 +318,7 @@ http://8h7k482tcsooqc8o9hvoy2ye.icu
 http://8skw.com
 http://91.244.71.30
 http://92.38.178.53
+http://93.113.25.132:8080
 http://93.113.25.132:961
 http://93.127.160.86:9559
 http://93.190.247.190
@@ -375,6 +381,7 @@ http://drivewindows.com
 http://dxsw.cc
 http://elwqelwqele.duckdns.org
 http://employeecapture.com
+http://ex0tqccmfg2qwv8.icu
 http://failproxy.space
 http://fcdnbovres.cc
 http://feedbuzzly.com
