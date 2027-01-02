@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2970
-; Updated: 2027-01-02T14:15:15Z
+; Entries: 2993
+; Updated: 2027-01-02T16:15:16Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1798899315 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1798906516 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -168,6 +168,8 @@ $TTL 300
 *.5aijn2ej4g67rhb3kiu6m5iiihmyqhq3b6s72q6or6fiunul2c3oyvad.onion CNAME .
 5okx.cn CNAME .
 *.5okx.cn CNAME .
+6.ceshipan55.com CNAME .
+*.6.ceshipan55.com CNAME .
 60.identitygym.com.au CNAME .
 *.60.identitygym.com.au CNAME .
 62522.3553sf.com CNAME .
@@ -262,6 +264,8 @@ $TTL 300
 *.98828.co CNAME .
 995657.cc CNAME .
 *.995657.cc CNAME .
+9bbsi9atoi5d9u7.icu CNAME .
+*.9bbsi9atoi5d9u7.icu CNAME .
 9d0be5e43042be826d3e5e2a880a311d.r2.cloudflarestorage.com CNAME .
 *.9d0be5e43042be826d3e5e2a880a311d.r2.cloudflarestorage.com CNAME .
 9hnf-auhe6up6gzj5-fnli3.net CNAME .
@@ -270,6 +274,8 @@ $TTL 300
 *.9okx.cn CNAME .
 a-zpoliticsurvey.com CNAME .
 *.a-zpoliticsurvey.com CNAME .
+a.107.148.231.34.sslip.io CNAME .
+*.a.107.148.231.34.sslip.io CNAME .
 a.52dsgame.xyz CNAME .
 *.a.52dsgame.xyz CNAME .
 a.openbi.us CNAME .
@@ -332,16 +338,38 @@ adfsgv.eu.cc CNAME .
 *.adfsgv.eu.cc CNAME .
 adidas.mail-verify-center.com CNAME .
 *.adidas.mail-verify-center.com CNAME .
+adm.154.12.51.77.sslip.io CNAME .
+*.adm.154.12.51.77.sslip.io CNAME .
+adm.ie5bwui1jklm403.icu CNAME .
+*.adm.ie5bwui1jklm403.icu CNAME .
+admin.143188.top CNAME .
+*.admin.143188.top CNAME .
+admin.9c-5zwwwqrhlhnhhsp.site CNAME .
+*.admin.9c-5zwwwqrhlhnhhsp.site CNAME .
+admin.attckios.xyz CNAME .
+*.admin.attckios.xyz CNAME .
 admin.ayxpg.com CNAME .
 *.admin.ayxpg.com CNAME .
 admin.baijia.party CNAME .
 *.admin.baijia.party CNAME .
 admin.dragoonxx.top CNAME .
 *.admin.dragoonxx.top CNAME .
+admin.helloxinshijie.top CNAME .
+*.admin.helloxinshijie.top CNAME .
 admin.mcbo.live CNAME .
 *.admin.mcbo.live CNAME .
+admin.ngxoih.asia CNAME .
+*.admin.ngxoih.asia CNAME .
+admin.omuyzv.asia CNAME .
+*.admin.omuyzv.asia CNAME .
+admin.pfepyu.asia CNAME .
+*.admin.pfepyu.asia CNAME .
 admin.secportal.cyou CNAME .
 *.admin.secportal.cyou CNAME .
+admin.tstcsy.com CNAME .
+*.admin.tstcsy.com CNAME .
+admin.watsonss.xyz CNAME .
+*.admin.watsonss.xyz CNAME .
 admins-booking.vercel.app CNAME .
 *.admins-booking.vercel.app CNAME .
 adobefileshare.cc.cd CNAME .
@@ -872,6 +900,8 @@ b52vn.fun CNAME .
 *.b52vn.fun CNAME .
 b5ido-8qg3j96fsd1.lol CNAME .
 *.b5ido-8qg3j96fsd1.lol CNAME .
+b5n4v7c2x9m1k.icu CNAME .
+*.b5n4v7c2x9m1k.icu CNAME .
 backend-asdjfasdfhadshf.com CNAME .
 *.backend-asdjfasdfhadshf.com CNAME .
 backgrounddownload.com CNAME .
@@ -1158,6 +1188,8 @@ c21.xhwlkj.icu CNAME .
 *.c21.xhwlkj.icu CNAME .
 c2c.mcbo.live CNAME .
 *.c2c.mcbo.live CNAME .
+c3back.cc CNAME .
+*.c3back.cc CNAME .
 cabinet-comptable-egin.fr CNAME .
 *.cabinet-comptable-egin.fr CNAME .
 cache.nikkelauncher.com CNAME .
@@ -2024,6 +2056,8 @@ ferrofazestruturas.com.br CNAME .
 *.ferrofazestruturas.com.br CNAME .
 feylog.com CNAME .
 *.feylog.com CNAME .
+fff777.top CNAME .
+*.fff777.top CNAME .
 fforket.shop CNAME .
 *.fforket.shop CNAME .
 fgbvtrewsd09879809.eu.cc CNAME .
@@ -2910,6 +2944,8 @@ hsngnfkgn.pw CNAME .
 *.hsngnfkgn.pw CNAME .
 hss-scripts.com CNAME .
 *.hss-scripts.com CNAME .
+ht.jcnwyshzi0brtsw0.icu CNAME .
+*.ht.jcnwyshzi0brtsw0.icu CNAME .
 htlf.mountmykey.com CNAME .
 *.htlf.mountmykey.com CNAME .
 htx.mail-verify-center.com CNAME .
@@ -4218,6 +4254,8 @@ paintop.live CNAME .
 *.paintop.live CNAME .
 pakmofa.com CNAME .
 *.pakmofa.com CNAME .
+panel.154.12.51.77.sslip.io CNAME .
+*.panel.154.12.51.77.sslip.io CNAME .
 panel.185-163-204-98.sslip.io CNAME .
 *.panel.185-163-204-98.sslip.io CNAME .
 panel.251875.cc CNAME .
@@ -5364,6 +5402,8 @@ trx9527.eu.cc CNAME .
 *.trx9527.eu.cc CNAME .
 tspjt.com CNAME .
 *.tspjt.com CNAME .
+tstcsy.com CNAME .
+*.tstcsy.com CNAME .
 ttpl.fenrow.xyz CNAME .
 *.ttpl.fenrow.xyz CNAME .
 ttr3456shop.tpr-shop.life CNAME .
@@ -5482,6 +5522,8 @@ v2rabhrpc.oss-ap-southeast-1.aliyuncs.com CNAME .
 *.v2rabhrpc.oss-ap-southeast-1.aliyuncs.com CNAME .
 v342.cc CNAME .
 *.v342.cc CNAME .
+v9x30x4kzzdrhl3.icu CNAME .
+*.v9x30x4kzzdrhl3.icu CNAME .
 vamosplas.skin CNAME .
 *.vamosplas.skin CNAME .
 vanguard-lite-cdn.vg-a121530d.workers.dev CNAME .
@@ -5842,10 +5884,14 @@ ybssha2bsu5xbiizu2j1pz6.live CNAME .
 *.ybssha2bsu5xbiizu2j1pz6.live CNAME .
 ydaxk6xkj2nugewtzg3hrrvjr4pjbzmpo3jnqmi5ybfblxyragthrwid.onion CNAME .
 *.ydaxk6xkj2nugewtzg3hrrvjr4pjbzmpo3jnqmi5ybfblxyragthrwid.onion CNAME .
+ydfczsyghtym.com CNAME .
+*.ydfczsyghtym.com CNAME .
 ydsysm.com CNAME .
 *.ydsysm.com CNAME .
 yfcnamcdu.com CNAME .
 *.yfcnamcdu.com CNAME .
+yhmdkbm3bav1z22.icu CNAME .
+*.yhmdkbm3bav1z22.icu CNAME .
 yintak.cam CNAME .
 *.yintak.cam CNAME .
 yjyjt.net CNAME .
