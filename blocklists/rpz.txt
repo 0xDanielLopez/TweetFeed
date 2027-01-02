@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2967
-; Updated: 2027-01-02T13:15:14Z
+; Entries: 2970
+; Updated: 2027-01-02T14:15:15Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1798895714 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1798899315 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -478,6 +478,8 @@ allegrolokalnie.potrdilo-o-placilu-narocila-order3456.shop CNAME .
 *.allegrolokalnie.potrdilo-o-placilu-narocila-order3456.shop CNAME .
 allegrolokalnie.prod24.top CNAME .
 *.allegrolokalnie.prod24.top CNAME .
+allegrolokalnie.rok-73294-2027.sbs CNAME .
+*.allegrolokalnie.rok-73294-2027.sbs CNAME .
 altadevelopment.de CNAME .
 *.altadevelopment.de CNAME .
 alukit.fr CNAME .
@@ -3426,6 +3428,8 @@ line-oa.duckdns.org CNAME .
 *.line-oa.duckdns.org CNAME .
 linkedin-verificatio-oknf.bolt.host CNAME .
 *.linkedin-verificatio-oknf.bolt.host CNAME .
+linkk.ing CNAME .
+*.linkk.ing CNAME .
 links.githubsecure.com CNAME .
 *.links.githubsecure.com CNAME .
 linkt.mail-verify-center.com CNAME .
@@ -3688,6 +3692,8 @@ mgic.mountmykey.com CNAME .
 *.mgic.mountmykey.com CNAME .
 mgmagaji.com CNAME .
 *.mgmagaji.com CNAME .
+micb.md CNAME .
+*.micb.md CNAME .
 micniwth.com CNAME .
 *.micniwth.com CNAME .
 microsoft-cloudinfra.com CNAME .

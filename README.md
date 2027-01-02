@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2027-01-02 14:00:20 (UTC)</th>
+        <th colspan=4>2027-01-02 14:15:16 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,11 +187,11 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 16 | 841 | 4422 | 43896 |
-| **:globe_with_meridians: Domains** | 13 | 572 | 3196 | 36692 |
-| **:triangular_flag_on_post: IPs** | 4 | 248 | 1249 | 9582 |
+| **:link: URLs** | 20 | 845 | 4426 | 43900 |
+| **:globe_with_meridians: Domains** | 16 | 575 | 3199 | 36695 |
+| **:triangular_flag_on_post: IPs** | 7 | 251 | 1252 | 9585 |
 | **:1234: SHA256** | 6 | 177 | 1108 | 4890 |
-| **:1234: MD5** | 0 | 72 | 303 | 2234 |
+| **:1234: MD5** | 2 | 74 | 305 | 2236 |
 
 </div>
 
@@ -204,7 +204,7 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 <!-- TAG_TABLE_START -->
 | Tag | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **#phishing** | 20 | 302 | 2005 | 31102 |
+| **#phishing** | 22 | 304 | 2007 | 31104 |
 | **#Kimsuky** | 0 | 0 | 54 | 13458 |
 | **#DPRK** | 0 | 0 | 9 | 11696 |
 | **#malware** | 9 | 240 | 1351 | 6543 |
@@ -232,13 +232,13 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#1** | [Malwarehunterr](https://x.com/Malwarehunterr) | 13 |
 | **#2** | [masaomi346](https://x.com/masaomi346) | 9 |
 | **#3** | [patialavii](https://x.com/patialavii) | 9 |
-| **#4** | [PhishStats](https://x.com/PhishStats) | 4 |
-| **#5** | [skocherhan](https://x.com/skocherhan) | 1 |
-| **#6** | [ShelbyfoxIAHub](https://x.com/ShelbyfoxIAHub) | 1 |
-| **#7** | [smica83](https://x.com/smica83) | 1 |
-| **#8** | [ElementalX2](https://x.com/ElementalX2) | 1 |
-| **#9** | [-](https://x.com/-) | 0 |
-| **#10** | [-](https://x.com/-) | 0 |
+| **#4** | [PhishStats](https://x.com/PhishStats) | 6 |
+| **#5** | [JAMESWT_WT](https://x.com/JAMESWT_WT) | 6 |
+| **#6** | [ShanHolo](https://x.com/ShanHolo) | 4 |
+| **#7** | [skocherhan](https://x.com/skocherhan) | 1 |
+| **#8** | [ShelbyfoxIAHub](https://x.com/ShelbyfoxIAHub) | 1 |
+| **#9** | [smica83](https://x.com/smica83) | 1 |
+| **#10** | [ElementalX2](https://x.com/ElementalX2) | 1 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
