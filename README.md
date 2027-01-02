@@ -54,7 +54,7 @@ If you like the project, please consider:
     </thead>
     <tbody>
     <tr>
-        <th colspan=4>2027-01-02 17:30:18 (UTC)</th>
+        <th colspan=4>2027-01-02 17:45:18 (UTC)</th>
     </tr>
     <tr>
             <th>Today</th>
@@ -187,10 +187,10 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 
 | Type | Today | Week | Month | Year |
 | :--- | :---: | :---: | :---: | :---: |
-| **:link: URLs** | 50 | 875 | 4456 | 43930 |
-| **:globe_with_meridians: Domains** | 41 | 600 | 3224 | 36720 |
-| **:triangular_flag_on_post: IPs** | 18 | 262 | 1263 | 9596 |
-| **:1234: SHA256** | 12 | 183 | 1114 | 4896 |
+| **:link: URLs** | 52 | 877 | 4458 | 43932 |
+| **:globe_with_meridians: Domains** | 42 | 601 | 3225 | 36721 |
+| **:triangular_flag_on_post: IPs** | 19 | 263 | 1264 | 9597 |
+| **:1234: SHA256** | 13 | 184 | 1115 | 4897 |
 | **:1234: MD5** | 5 | 77 | 308 | 2239 |
 
 </div>
@@ -207,9 +207,9 @@ Full request/response shapes live in the <a href="https://tweetfeed.live/openapi
 | **#phishing** | 26 | 308 | 2011 | 31108 |
 | **#Kimsuky** | 0 | 0 | 54 | 13458 |
 | **#DPRK** | 0 | 0 | 9 | 11696 |
-| **#malware** | 63 | 294 | 1405 | 6597 |
+| **#malware** | 66 | 297 | 1408 | 6600 |
 | **#C2** | 0 | 12 | 207 | 2241 |
-| **#ClickFix** | 0 | 61 | 284 | 1901 |
+| **#ClickFix** | 3 | 64 | 287 | 1904 |
 | **#scam** | 0 | 1 | 9 | 1799 |
 | **#APT** | 0 | 41 | 143 | 1607 |
 | **#opendir** | 0 | 0 | 19 | 682 |
@@ -237,8 +237,8 @@ These are the busiest 10 of <!-- TAG_COUNT_START -->95<!-- TAG_COUNT_END --> tag
 | **#6** | [JAMESWT_WT](https://x.com/JAMESWT_WT) | 6 |
 | **#7** | [ShanHolo](https://x.com/ShanHolo) | 4 |
 | **#8** | [Slvlombardo](https://x.com/Slvlombardo) | 4 |
-| **#9** | [skocherhan](https://x.com/skocherhan) | 1 |
-| **#10** | [ShelbyfoxIAHub](https://x.com/ShelbyfoxIAHub) | 1 |
+| **#9** | [Tuxxin](https://x.com/Tuxxin) | 3 |
+| **#10** | [urlyzeio](https://x.com/urlyzeio) | 2 |
 <!-- TOP_REPORTERS_END -->
 
 </div>
