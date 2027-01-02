@@ -1,7 +1,7 @@
 ; TweetFeed blocklist - Response Policy Zone (BIND/Unbound/PowerDNS Recursor)
 ; Window: 30 days
-; Entries: 2996
-; Updated: 2027-01-02T17:45:17Z
+; Entries: 2997
+; Updated: 2027-01-02T18:45:16Z
 ; Regenerated every 15 min - poll at most every 15 min
 ; Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 ; License: CC0
@@ -10,7 +10,7 @@
 ; Community-reported IOCs. Use at your own risk.
 
 $TTL 300
-@ IN SOA localhost. root.localhost. (1798911917 43200 3600 259200 300)
+@ IN SOA localhost. root.localhost. (1798915516 43200 3600 259200 300)
 @ IN NS localhost.
 
 ; == entries ==
@@ -5928,6 +5928,8 @@ yuyytbexr3d3pq.s3.ap-northeast-1.amazonaws.com CNAME .
 *.yuyytbexr3d3pq.s3.ap-northeast-1.amazonaws.com CNAME .
 yvkmrdz.cfd CNAME .
 *.yvkmrdz.cfd CNAME .
+yw7yyrwh22fy9if.icu CNAME .
+*.yw7yyrwh22fy9if.icu CNAME .
 ywdgnifpexpd6s3mt37ym4zohg33msociqz7mcgy5quaacgee3o2mfyd.onion CNAME .
 *.ywdgnifpexpd6s3mt37ym4zohg33msociqz7mcgy5quaacgee3o2mfyd.onion CNAME .
 yyvba849btj77xe.top CNAME .

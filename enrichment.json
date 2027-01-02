@@ -1,5 +1,5 @@
 {
-  "count": 6534,
+  "count": 6525,
   "dead_tweets": {
     "2126618225509380306": {
       "attempts": 1,
@@ -40,6 +40,10 @@
     "2138405775446098002": {
       "attempts": 2,
       "last_attempt": "2026-12-31T06:40:04Z"
+    },
+    "2139404402012127391": {
+      "attempts": 1,
+      "last_attempt": "2027-01-02T18:40:04Z"
     }
   },
   "entries": {
@@ -199,6 +203,22 @@
       "type": "sha256",
       "value": "0165e0fc13a6f9f2cbd181c1ec676ec7b0a1900980db214c4f5650aaf6e3a559"
     },
+    "01910102413ff61d7ce3673159d1e0d7dfcb88aa72f37ecfcaaefb3dbe664b53": {
+      "confidence": 0.8,
+      "date": "2027-01-02 16:09:45",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "Coruna",
+      "suggested_tags": [
+        "c2",
+        "malware",
+        "cryptoscam"
+      ],
+      "summary": "Suspected C2 admin panels tied to the Coruna/DarkSword iOS exploit ecosystem, with crypto wallet theft, remote command execution and shared adm.js variants.",
+      "threat_type": "c2",
+      "tweet_id": "2139393720202256722",
+      "type": "sha256",
+      "value": "01910102413ff61d7ce3673159d1e0d7dfcb88aa72f37ecfcaaefb3dbe664b53"
+    },
     "01fe33e418f822690f47b1708162f84a52c9ca3b5c2b1c8dc11dce9daed5f95d": {
       "confidence": 0.85,
       "date": "2026-12-05 09:47:00",
@@ -215,22 +235,6 @@
       "tweet_id": "2129150538088337415",
       "type": "sha256",
       "value": "01fe33e418f822690f47b1708162f84a52c9ca3b5c2b1c8dc11dce9daed5f95d"
-    },
-    "01hdkasiihfn.vu": {
-      "confidence": 0.7,
-      "date": "2026-12-03 17:24:51",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "clickfix",
-        "malware"
-      ],
-      "summary": "Fake DocuSign landing page with OS-based gate redirecting to a DocuSign_Setup.msi on DigitalOcean Spaces or to domain 01hdkasiihfn.vu.",
-      "threat_type": "malware",
-      "tweet_id": "2128540981670932542",
-      "type": "domain",
-      "value": "01hdkasiihfn.vu"
     },
     "0206fbbecf98e725ecc56ce6d49dbad1ace86a1bff2406422cf26384777e86be": {
       "confidence": 0.85,
@@ -1406,6 +1410,20 @@
       "type": "md5",
       "value": "0e6f8c8f4bf281f1e1c93c98f2973ba0"
     },
+    "0e7a70e2e918ddc0d9137b72d4f459c2": {
+      "confidence": 0.3,
+      "date": "2026-12-04 07:06:28",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "Bare file hashes listing Label.Exe and at.exe with no context; likely malware samples but the family is unknown.",
+      "threat_type": "malware",
+      "tweet_id": "2128747748317073464",
+      "type": "md5",
+      "value": "0e7a70e2e918ddc0d9137b72d4f459c2"
+    },
     "0e86f10e8d8b7a7abf6709ec2135dc86fc1fb353a759b1adee2792aafe305957": {
       "confidence": 0.85,
       "date": "2026-12-05 09:47:00",
@@ -1454,6 +1472,22 @@
       "tweet_id": "2134063801242964182",
       "type": "sha256",
       "value": "0eb1e1a3dceced5083ce62933128085a64b6de36966d90861672c7596e0cc191"
+    },
+    "0ee8b77f00e1d1acd1f1578079b5c51c1f6af04dadbe301a3c8558fb68b54e7e": {
+      "confidence": 0.85,
+      "date": "2027-01-02 17:41:13",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "nxworm",
+      "suggested_tags": [
+        "malware",
+        "clickfix",
+        "opendir"
+      ],
+      "summary": "Outlook worm 'nxworm' in an open directory uses an LLM to write emails in victims' threads; a fake doc page delivers an msiexec install command via ClickFix.",
+      "threat_type": "malware",
+      "tweet_id": "2139370735080554814",
+      "type": "sha256",
+      "value": "0ee8b77f00e1d1acd1f1578079b5c51c1f6af04dadbe301a3c8558fb68b54e7e"
     },
     "0eec1ddc39ebe899412e7925c5414cee5667ac9baf0801db7ae8f87b2ab5036b": {
       "confidence": 0.5,
@@ -2460,20 +2494,6 @@
       "type": "ip",
       "value": "103.162.8.2"
     },
-    "103.168.67.72": {
-      "confidence": 0.85,
-      "date": "2026-12-03 14:02:00",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site at doucuments.sbs hosted on a DigiVPS IP in the US.",
-      "threat_type": "phishing",
-      "tweet_id": "2128489934432681991",
-      "type": "ip",
-      "value": "103.168.67.72"
-    },
     "103.183.115.177": {
       "confidence": 0.9,
       "date": "2026-12-12 23:40:53",
@@ -3191,34 +3211,6 @@
       "tweet_id": "2129898978040807808",
       "type": "url",
       "value": "http://104.238.135.108"
-    },
-    "104.239.66.104": {
-      "confidence": 0.5,
-      "date": "2026-12-03 15:41:45",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Wishlist_Details PDF-themed ZIP sample seen from the UK, fetching a payload from 104.239.66.104:8888.",
-      "threat_type": "malware",
-      "tweet_id": "2065908765627396270",
-      "type": "ip",
-      "value": "104.239.66.104"
-    },
-    "104.239.66.104:8888/1/reosmesf967rgeaveon.jug": {
-      "confidence": 0.5,
-      "date": "2026-12-03 15:41:45",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Wishlist_Details PDF-themed ZIP sample seen from the UK, fetching a payload from 104.239.66.104:8888.",
-      "threat_type": "malware",
-      "tweet_id": "2065908765627396270",
-      "type": "url",
-      "value": "http://104.239.66.104:8888/1/reosmesf967rgeaveon.jug"
     },
     "104.249.10.123": {
       "confidence": 0.7,
@@ -6632,6 +6624,34 @@
       "type": "ip",
       "value": "143.198.192.178"
     },
+    "143.20.185.225": {
+      "confidence": 0.7,
+      "date": "2027-01-02 16:51:11",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "RCE attempt against D-Link routers (CVE-2018-15877) via /cgi-bin/ViewLog.asp, dropping an ARM7 payload (MOTH.arm7) from a remote server.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2139404145853370671",
+      "type": "ip",
+      "value": "143.20.185.225"
+    },
+    "143.20.185.225/moth/moth.arm7": {
+      "confidence": 0.7,
+      "date": "2027-01-02 16:51:11",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "RCE attempt against D-Link routers (CVE-2018-15877) via /cgi-bin/ViewLog.asp, dropping an ARM7 payload (MOTH.arm7) from a remote server.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2139404145853370671",
+      "type": "url",
+      "value": "http://143.20.185.225/Moth/MOTH.arm7"
+    },
     "143.203.219.62": {
       "confidence": 0.5,
       "date": "2027-01-01 10:30:54",
@@ -6896,6 +6916,38 @@
       "tweet_id": "2135200345324507209",
       "type": "md5",
       "value": "145407c97d8442629aa0a94b3dea0299"
+    },
+    "146.0.36.50": {
+      "confidence": 0.85,
+      "date": "2027-01-02 17:41:13",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "nxworm",
+      "suggested_tags": [
+        "malware",
+        "clickfix",
+        "opendir"
+      ],
+      "summary": "Outlook worm 'nxworm' in an open directory uses an LLM to write emails in victims' threads; a fake doc page delivers an msiexec install command via ClickFix.",
+      "threat_type": "malware",
+      "tweet_id": "2139370735080554814",
+      "type": "ip",
+      "value": "146.0.36.50"
+    },
+    "146.0.36.50:8191/v1/messages": {
+      "confidence": 0.85,
+      "date": "2027-01-02 17:41:13",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "nxworm",
+      "suggested_tags": [
+        "malware",
+        "clickfix",
+        "opendir"
+      ],
+      "summary": "Outlook worm 'nxworm' in an open directory uses an LLM to write emails in victims' threads; a fake doc page delivers an msiexec install command via ClickFix.",
+      "threat_type": "malware",
+      "tweet_id": "2139370735080554814",
+      "type": "url",
+      "value": "http://146.0.36.50:8191/v1/messages"
     },
     "146.103.126.75": {
       "confidence": 0.7,
@@ -7703,6 +7755,22 @@
       "type": "ip",
       "value": "151.243.236.126"
     },
+    "151.247.112.131": {
+      "confidence": 0.8,
+      "date": "2027-01-02 11:46:00",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "OverLord",
+      "suggested_tags": [
+        "rat",
+        "malware",
+        "c2"
+      ],
+      "summary": "OverLord RAT delivered via a Google Sites lure and short link, using an Invoice VHDX and a sideloaded DLL, with C2 on port 5173.",
+      "threat_type": "malware",
+      "tweet_id": "2139327343516889289",
+      "type": "ip",
+      "value": "151.247.112.131"
+    },
     "151.247.210.210": {
       "confidence": 0.8,
       "date": "2026-12-23 20:03:13",
@@ -8069,6 +8137,21 @@
       "tweet_id": "2135828596975341885",
       "type": "url",
       "value": "http://154.217.234.2"
+    },
+    "154.222.22.67": {
+      "confidence": 0.9,
+      "date": "2027-01-02 12:50:00",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "cryptoscam"
+      ],
+      "summary": "Phishing site impersonating Trust Wallet via a lookalike domain (trustwallet.com-wallet.cc).",
+      "threat_type": "phishing",
+      "tweet_id": "2139343451707559947",
+      "type": "ip",
+      "value": "154.222.22.67"
     },
     "154.26.137.225": {
       "confidence": 0.2,
@@ -8859,18 +8942,6 @@
       "tweet_id": "2130678211067760974",
       "type": "url",
       "value": "http://159.198.40.209"
-    },
-    "159.198.75.197": {
-      "confidence": 0.3,
-      "date": "2026-12-03 18:05:44",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Infrastructure hunting list: domain deck-luck.com (Hostinger IPv6) and retroactive domain manlivep.org with IP 159.198.75.197 (Namecheap); details to follow.",
-      "threat_type": "other",
-      "tweet_id": "2128551271338742238",
-      "type": "url",
-      "value": "http://159.198.75.197"
     },
     "159.200.216.40": {
       "confidence": 0.85,
@@ -10425,34 +10496,6 @@
       "type": "url",
       "value": "http://170.75.167.18:28999"
     },
-    "171.22.133.62/9ac3b99c0b42da8832cd76ca90cd09f4f8dd6ecbc1168d36d247df5902396c6e/doc/invoice_mc3_976878e2cc.pdf.hta": {
-      "confidence": 0.6,
-      "date": "2026-12-03 13:10:18",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Russian-language refund-request LNK lure seen from Russia, fetching HTA and text payloads from 171.22.133.62.",
-      "threat_type": "malware",
-      "tweet_id": "2128476923386806767",
-      "type": "url",
-      "value": "http://171.22.133.62/9ac3b99c0b42da8832cd76ca90cd09f4f8dd6ecbc1168d36d247df5902396c6e/doc/invoice_mc3_976878e2cc.pdf.hta"
-    },
-    "171.22.133.62/9ac3b99c0b42da8832cd76ca90cd09f4f8dd6ecbc1168d36d247df5902396c6e/doc/invoice_mc3_976878e2cc.txt": {
-      "confidence": 0.6,
-      "date": "2026-12-03 13:10:18",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Russian-language refund-request LNK lure seen from Russia, fetching HTA and text payloads from 171.22.133.62.",
-      "threat_type": "malware",
-      "tweet_id": "2128476923386806767",
-      "type": "url",
-      "value": "http://171.22.133.62/9ac3b99c0b42da8832cd76ca90cd09f4f8dd6ecbc1168d36d247df5902396c6e/doc/invoice_mc3_976878e2cc.txt"
-    },
     "1710288e724fb86719aad4cb9ff17c844151e20bc5acc3c73ad24aa42e530478": {
       "confidence": 0.7,
       "date": "2026-12-15 00:26:45",
@@ -10467,6 +10510,18 @@
       "tweet_id": "2132633422812106992",
       "type": "sha256",
       "value": "1710288e724fb86719aad4cb9ff17c844151e20bc5acc3c73ad24aa42e530478"
+    },
+    "172.198.63.31": {
+      "confidence": 0.85,
+      "date": "2027-01-02 16:52:10",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "RCE exploitation attempt against Next.js (CVE-2025-55182) from a single source IP.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2139404392889552984",
+      "type": "ip",
+      "value": "172.198.63.31"
     },
     "172.236.135.238": {
       "confidence": 0.75,
@@ -13238,6 +13293,22 @@
       "tweet_id": "2130418458969932040",
       "type": "url",
       "value": "https://193.143.1.142"
+    },
+    "193.178.159.128": {
+      "confidence": 0.85,
+      "date": "2026-12-08 04:57:57",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "Odyssey Stealer",
+      "suggested_tags": [
+        "stealer",
+        "infostealer",
+        "c2"
+      ],
+      "summary": "Odyssey Stealer delivered as a macOS DMG (TradingView.dmg) communicating with a C2 IP.",
+      "threat_type": "malware",
+      "tweet_id": "2130164959669628992",
+      "type": "ip",
+      "value": "193.178.159.128"
     },
     "193.187.132.109": {
       "confidence": 0.6,
@@ -18408,6 +18479,20 @@
       "type": "ip",
       "value": "3.110.20.129"
     },
+    "3.16.161.193": {
+      "confidence": 0.85,
+      "date": "2027-01-02 16:49:23",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "Mirai",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "RCE attempt against TP-Link Archer AX21 (CVE-2023-1389) to distribute Mirai via a remote install.sh script.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2139403693745402183",
+      "type": "ip",
+      "value": "3.16.161.193"
+    },
     "3.25.140.32": {
       "confidence": 0.6,
       "date": "2026-12-30 13:49:42",
@@ -20823,6 +20908,20 @@
       "type": "url",
       "value": "http://39.107.221.6:2550"
     },
+    "39.165.147.78": {
+      "confidence": 0.6,
+      "date": "2027-01-02 18:03:47",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "RCE attempt against /cgi-bin/webapi from a CN source IP, attempting to fetch an x86_64 payload (spider.x86_64) from a US-hosted server.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2139422417806037157",
+      "type": "ip",
+      "value": "39.165.147.78"
+    },
     "3987d2ddbdb15b8294dfc0bc10e89210": {
       "confidence": 0.2,
       "date": "2026-12-08 11:06:13",
@@ -20868,21 +20967,6 @@
       "tweet_id": "2134230151843971081",
       "type": "sha256",
       "value": "39a06b696266fa745d52ccf4de153e32a6fededdc0ee75d47a604386d646f39a"
-    },
-    "39a9a0f2a5f0963b0847e80104b1ccf9bef5cc9b8fce3b57896fba47224ef260": {
-      "confidence": 0.85,
-      "date": "2026-12-03 14:54:44",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "malvertising"
-      ],
-      "summary": "Fake Google Chrome download campaign: lure domains serving ChromeSetup ZIP payloads from gglchrome.com.cn and Aliyun OSS buckets.",
-      "threat_type": "malware",
-      "tweet_id": "2128503204401082665",
-      "type": "sha256",
-      "value": "39a9a0f2a5f0963b0847e80104b1ccf9bef5cc9b8fce3b57896fba47224ef260"
     },
     "3a643d52b68ce7430e46d38a838bc56052d46d602c1764138bca7e52f19e826e": {
       "confidence": 0.9,
@@ -21288,21 +21372,6 @@
       "tweet_id": "2138576319923601436",
       "type": "sha256",
       "value": "3dc5d096bff0f4a09894113a439e92cb16845a96a25d5be35831e1fbeb9ccb7c"
-    },
-    "3dd799189b1017910cb6842e57339c7fa8838c14655a7aeef779829066959988": {
-      "confidence": 0.65,
-      "date": "2026-12-03 16:41:49",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "malvertising"
-      ],
-      "summary": "Fake Google Chrome installer ZIPs re-uploaded as unsigned Inno Setup builds; same server hosts fake Teams and LetsVPN download pages.",
-      "threat_type": "malware",
-      "tweet_id": "2128530154485952960",
-      "type": "sha256",
-      "value": "3dd799189b1017910cb6842e57339c7fa8838c14655a7aeef779829066959988"
     },
     "3df6da7be521f5c9a7c296cdda640f26c471c7d2cb2c19200eb22f7c5245f3a2": {
       "confidence": 0.55,
@@ -23076,20 +23145,6 @@
       "type": "sha256",
       "value": "440b78c2cfaebd8be9308a605b4cf775d28bf8d76e12a9a535a8a8cac7eded20"
     },
-    "443ab10fb712eaef54eda4d773ac4eafa12f68aab411899075592b1e8676ded9": {
-      "confidence": 0.5,
-      "date": "2026-12-03 15:41:45",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Wishlist_Details PDF-themed ZIP sample seen from the UK, fetching a payload from 104.239.66.104:8888.",
-      "threat_type": "malware",
-      "tweet_id": "2065908765627396270",
-      "type": "sha256",
-      "value": "443ab10fb712eaef54eda4d773ac4eafa12f68aab411899075592b1e8676ded9"
-    },
     "44724fd9f71f21ce237611f6a0545938": {
       "confidence": 0.85,
       "date": "2026-12-29 06:41:32",
@@ -23679,6 +23734,34 @@
       "tweet_id": "2138384340660965562",
       "type": "ip",
       "value": "45.194.92.178"
+    },
+    "45.194.92.59": {
+      "confidence": 0.6,
+      "date": "2027-01-02 18:03:47",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "RCE attempt against /cgi-bin/webapi from a CN source IP, attempting to fetch an x86_64 payload (spider.x86_64) from a US-hosted server.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2139422417806037157",
+      "type": "ip",
+      "value": "45.194.92.59"
+    },
+    "45.194.92.59:48180/spider.x86_64": {
+      "confidence": 0.6,
+      "date": "2027-01-02 18:03:47",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "RCE attempt against /cgi-bin/webapi from a CN source IP, attempting to fetch an x86_64 payload (spider.x86_64) from a US-hosted server.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2139422417806037157",
+      "type": "url",
+      "value": "http://45.194.92.59:48180/spider.x86_64"
     },
     "45.195.105.20": {
       "confidence": 0.2,
@@ -24384,6 +24467,20 @@
       "type": "url",
       "value": "http://46.19.143.118/login"
     },
+    "46.210.107.105": {
+      "confidence": 0.7,
+      "date": "2027-01-02 16:51:11",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "RCE attempt against D-Link routers (CVE-2018-15877) via /cgi-bin/ViewLog.asp, dropping an ARM7 payload (MOTH.arm7) from a remote server.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2139404145853370671",
+      "type": "ip",
+      "value": "46.210.107.105"
+    },
     "46.45.185.76": {
       "confidence": 0.85,
       "date": "2026-12-25 09:03:06",
@@ -24564,6 +24661,22 @@
       "type": "ip",
       "value": "47.111.107.38"
     },
+    "47.237.140.15": {
+      "confidence": 0.8,
+      "date": "2027-01-02 16:09:45",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "Coruna",
+      "suggested_tags": [
+        "c2",
+        "malware",
+        "cryptoscam"
+      ],
+      "summary": "Suspected C2 admin panels tied to the Coruna/DarkSword iOS exploit ecosystem, with crypto wallet theft, remote command execution and shared adm.js variants.",
+      "threat_type": "c2",
+      "tweet_id": "2139393720202256722",
+      "type": "url",
+      "value": "http://47.237.140.15"
+    },
     "47.238.186.158": {
       "confidence": 0.6,
       "date": "2026-12-21 11:57:55",
@@ -24726,20 +24839,6 @@
       "tweet_id": "2134491562327658780",
       "type": "sha256",
       "value": "472f92967d0976aad5985a42588b03f9bf2c69a095e33cac92220064023c9ef7"
-    },
-    "4732eb4f8a43ed64b3ab2bcc57159e880d89053d8b7c93eb653f480ac7583a8a": {
-      "confidence": 0.3,
-      "date": "2026-12-03 17:38:18",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Java archive sample 'Ikov.jar' reported on MalwareBazaar with no further context.",
-      "threat_type": "malware",
-      "tweet_id": "2128544367291875664",
-      "type": "sha256",
-      "value": "4732eb4f8a43ed64b3ab2bcc57159e880d89053d8b7c93eb653f480ac7583a8a"
     },
     "473f29b9b9355aadcccc128d5e00a78b2bf62f7d769a0fdb536f7077b7a2984d": {
       "confidence": 0.7,
@@ -25069,6 +25168,20 @@
       "type": "sha256",
       "value": "4b229390ee42fc487f4f9b431081acbed0007c5d8d1575960ffa134268ddd8cf"
     },
+    "4b4afed44cc4dd80c4644395034a5b99": {
+      "confidence": 0.7,
+      "date": "2027-01-02 16:51:11",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "RCE attempt against D-Link routers (CVE-2018-15877) via /cgi-bin/ViewLog.asp, dropping an ARM7 payload (MOTH.arm7) from a remote server.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2139404145853370671",
+      "type": "md5",
+      "value": "4b4afed44cc4dd80c4644395034a5b99"
+    },
     "4bec42911b1844c8271c605ab6375ce54514b2d56012b98a6ca3423d6b7a5fc9": {
       "confidence": 0.7,
       "date": "2026-12-18 09:09:10",
@@ -25144,6 +25257,20 @@
       "tweet_id": "2135155502317531192",
       "type": "sha256",
       "value": "4d03080c29d1782dd753f9ce81264545253caa346f699716d0533762b651d837"
+    },
+    "4d0e1f249b256210d6e7b06d9e6cabd5": {
+      "confidence": 0.85,
+      "date": "2027-01-02 16:49:23",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "Mirai",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "RCE attempt against TP-Link Archer AX21 (CVE-2023-1389) to distribute Mirai via a remote install.sh script.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2139403693745402183",
+      "type": "md5",
+      "value": "4d0e1f249b256210d6e7b06d9e6cabd5"
     },
     "4d1853268dda099a6bdff6184dd347587851f7eb4709a5423a3d2c4623938deb": {
       "confidence": 0.45,
@@ -27017,22 +27144,6 @@
       "type": "domain",
       "value": "58ec.cc"
     },
-    "58fefc1d7bc659855178577fd89d52b430c523587f31e147f39dd2be0bce7fbf": {
-      "confidence": 0.55,
-      "date": "2026-12-03 14:58:37",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "dprk",
-        "apt",
-        "malware"
-      ],
-      "summary": "Korean bank-document-themed ZIP sample seen from South Korea, described as DPRK-related.",
-      "threat_type": "malware",
-      "tweet_id": "2128504181921063156",
-      "type": "sha256",
-      "value": "58fefc1d7bc659855178577fd89d52b430c523587f31e147f39dd2be0bce7fbf"
-    },
     "590ab01503759a6e23f924d0812bb5e16e927561ba628f2761b6d55f72eee7c5": {
       "confidence": 0.9,
       "date": "2026-12-09 21:59:40",
@@ -27443,6 +27554,22 @@
       "type": "sha256",
       "value": "5c51f0eb71665f4bb297f44b9f4c9351400a954340b7824c3689773bb96f44c2"
     },
+    "5c7d822200b181bbb06465438717eec215c56c094f25df0c9770b7fffe3a3e05": {
+      "confidence": 0.8,
+      "date": "2027-01-02 16:09:45",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "Coruna",
+      "suggested_tags": [
+        "c2",
+        "malware",
+        "cryptoscam"
+      ],
+      "summary": "Suspected C2 admin panels tied to the Coruna/DarkSword iOS exploit ecosystem, with crypto wallet theft, remote command execution and shared adm.js variants.",
+      "threat_type": "c2",
+      "tweet_id": "2139393720202256722",
+      "type": "sha256",
+      "value": "5c7d822200b181bbb06465438717eec215c56c094f25df0c9770b7fffe3a3e05"
+    },
     "5ce43d2bf65b224ffb576aed30a92be7": {
       "confidence": 0.9,
       "date": "2026-12-16 02:55:29",
@@ -27735,6 +27862,22 @@
       "tweet_id": "2128897118563909990",
       "type": "domain",
       "value": "5okx.cn"
+    },
+    "6.ceshipan55.com": {
+      "confidence": 0.8,
+      "date": "2027-01-02 16:09:45",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "Coruna",
+      "suggested_tags": [
+        "c2",
+        "malware",
+        "cryptoscam"
+      ],
+      "summary": "Suspected C2 admin panels tied to the Coruna/DarkSword iOS exploit ecosystem, with crypto wallet theft, remote command execution and shared adm.js variants.",
+      "threat_type": "c2",
+      "tweet_id": "2139393720202256722",
+      "type": "domain",
+      "value": "6.ceshipan55.com"
     },
     "60.205.58.9": {
       "confidence": 0.6,
@@ -28813,6 +28956,34 @@
       "tweet_id": "2134508427812491521",
       "type": "ip",
       "value": "65.0.68.234"
+    },
+    "65.0.77.52": {
+      "confidence": 0.85,
+      "date": "2027-01-02 16:49:23",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "Mirai",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "RCE attempt against TP-Link Archer AX21 (CVE-2023-1389) to distribute Mirai via a remote install.sh script.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2139403693745402183",
+      "type": "ip",
+      "value": "65.0.77.52"
+    },
+    "65.0.77.52/p-6a7d59bc/install.sh": {
+      "confidence": 0.85,
+      "date": "2027-01-02 16:49:23",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "Mirai",
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "RCE attempt against TP-Link Archer AX21 (CVE-2023-1389) to distribute Mirai via a remote install.sh script.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2139403693745402183",
+      "type": "url",
+      "value": "http://65.0.77.52/p-6a7d59bc/install.sh"
     },
     "6502bf0b73202c633b82513e13fa9654f8c5ac14a3b20aced73aaa437175b653": {
       "confidence": 0.8,
@@ -30389,20 +30560,6 @@
       "type": "sha256",
       "value": "6f958a5c5b12360ed5bca6ec91ea104bc32de147bf56736211f86ccef4d3a776"
     },
-    "6f9be2622281650f9e071831843d7c11dcc6f5cb9de383437c1db878d0614f85": {
-      "confidence": 0.5,
-      "date": "2026-12-03 15:03:50",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Zip lure 'FunnelBox API Integration' hosting multi-stage payloads (.a3x, .exe, .dat) on Dropbox; AutoIt-based loader chain suspected.",
-      "threat_type": "malware",
-      "tweet_id": "2128505494826332570",
-      "type": "sha256",
-      "value": "6f9be2622281650f9e071831843d7c11dcc6f5cb9de383437c1db878d0614f85"
-    },
     "6fa899753c5b0970ad9cf3022d0bbb0e31b43bbf39ef0264146e82622881e8ee": {
       "confidence": 0.5,
       "date": "2026-12-16 11:57:37",
@@ -31257,6 +31414,22 @@
       "tweet_id": "2130166219462635805",
       "type": "sha256",
       "value": "748c350a5346245f8f905843fc16c2284a42e7ad24d45ae96018e2266a238227"
+    },
+    "748f25630f1169a198a022a21308b46f662006c8065adaec4d46c3b26ebaf972": {
+      "confidence": 0.8,
+      "date": "2027-01-02 16:09:45",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "Coruna",
+      "suggested_tags": [
+        "c2",
+        "malware",
+        "cryptoscam"
+      ],
+      "summary": "Suspected C2 admin panels tied to the Coruna/DarkSword iOS exploit ecosystem, with crypto wallet theft, remote command execution and shared adm.js variants.",
+      "threat_type": "c2",
+      "tweet_id": "2139393720202256722",
+      "type": "sha256",
+      "value": "748f25630f1169a198a022a21308b46f662006c8065adaec4d46c3b26ebaf972"
     },
     "7497b131c43660cf798ac04e6ba396e2fbf0fecddd542323d6bcf029b6a3590d": {
       "confidence": 0.5,
@@ -32325,6 +32498,22 @@
       "type": "sha256",
       "value": "7caeb47ccc77efbfab3ee796e52ebd7157394c61be08a85e4a87373c1f369a7a"
     },
+    "7cb49a76ff2772cb3bcf22b6c928519c": {
+      "confidence": 0.8,
+      "date": "2027-01-02 11:46:00",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "OverLord",
+      "suggested_tags": [
+        "rat",
+        "malware",
+        "c2"
+      ],
+      "summary": "OverLord RAT delivered via a Google Sites lure and short link, using an Invoice VHDX and a sideloaded DLL, with C2 on port 5173.",
+      "threat_type": "malware",
+      "tweet_id": "2139327343516889289",
+      "type": "md5",
+      "value": "7cb49a76ff2772cb3bcf22b6c928519c"
+    },
     "7ce5a50e4cfe053d494758cc2cb72911": {
       "confidence": 0.5,
       "date": "2026-12-22 10:59:54",
@@ -32766,21 +32955,6 @@
       "type": "ip",
       "value": "8.216.43.137"
     },
-    "8.217.39.181": {
-      "confidence": 0.6,
-      "date": "2026-12-03 17:59:59",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "Malicious LetsVPN-themed ZIP sample reported on MalwareBazaar, using C2 domain er.zgzj.eu.cc and IP 8.217.39.181.",
-      "threat_type": "c2",
-      "tweet_id": "2128549823955570734",
-      "type": "url",
-      "value": "http://8.217.39.181"
-    },
     "8.220.214.128": {
       "confidence": 0.6,
       "date": "2026-12-19 20:22:47",
@@ -33221,6 +33395,21 @@
       "tweet_id": "2134316959919726748",
       "type": "url",
       "value": "http://82.153.205.76:8081"
+    },
+    "82.158.202.8": {
+      "confidence": 0.6,
+      "date": "2027-01-02 12:18:46",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "ARTEX",
+      "suggested_tags": [
+        "c2",
+        "malware"
+      ],
+      "summary": "Investigation of an ARTEX operator's chat directing an 'update' run from the C2 of a malicious LNK, observed in a Hunt.io capture.",
+      "threat_type": "c2",
+      "tweet_id": "2139335589656690790",
+      "type": "ip",
+      "value": "82.158.202.8"
     },
     "82.197.70.35": {
       "confidence": 0.2,
@@ -34749,6 +34938,20 @@
       "type": "ip",
       "value": "89.124.117.240"
     },
+    "89.222.149.143": {
+      "confidence": 0.7,
+      "date": "2027-01-02 16:43:10",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "RCE attempt against D-Link DSL-2750B routers (CVE-2016-20017) from a RU source IP, attempting to download a shell script payload from a remote server.",
+      "threat_type": "vulnerability",
+      "tweet_id": "2139402128133087437",
+      "type": "ip",
+      "value": "89.222.149.143"
+    },
     "89.34.90.33": {
       "confidence": 0.7,
       "date": "2026-12-20 14:10:00",
@@ -34762,6 +34965,20 @@
       "tweet_id": "2134652541187023293",
       "type": "url",
       "value": "http://89.34.90.33"
+    },
+    "89.39.66.231": {
+      "confidence": 0.9,
+      "date": "2027-01-02 11:53:39",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "Rhysida",
+      "suggested_tags": [
+        "ransomware"
+      ],
+      "summary": "Lupovis report on a car dealership intrusion from domain admin to Rhysida ransomware, with data exfiltration to Azure Blob and Defender tampering.",
+      "threat_type": "ransomware",
+      "tweet_id": "2139329270560297340",
+      "type": "ip",
+      "value": "89.39.66.231"
     },
     "89.46.109.23": {
       "confidence": 0.85,
@@ -35304,20 +35521,6 @@
       "type": "sha256",
       "value": "8fab7f738b2491d62b882044e2a1746fc8cdcd9b94cc8231c1bd7b77451efe9b"
     },
-    "8fc7dfa6090c65a2f8af84b0c35669428ae700230ab82bd4a889eddbe6dcc6d7": {
-      "confidence": 0.6,
-      "date": "2026-12-03 13:10:18",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Russian-language refund-request LNK lure seen from Russia, fetching HTA and text payloads from 171.22.133.62.",
-      "threat_type": "malware",
-      "tweet_id": "2128476923386806767",
-      "type": "sha256",
-      "value": "8fc7dfa6090c65a2f8af84b0c35669428ae700230ab82bd4a889eddbe6dcc6d7"
-    },
     "8h7k482tcsooqc8o9hvoy2ye.icu": {
       "confidence": 0.7,
       "date": "2026-12-22 11:56:25",
@@ -35505,6 +35708,22 @@
       "tweet_id": "2134054514030465461",
       "type": "sha256",
       "value": "9049b072fc64b638cdf612352fdb966ac01f6ba6c7c9dd9a918dfdff79fff946"
+    },
+    "90bcd6d340dde02b67f4152a2a1f7eafd5f9b94f33d26b648733da150e147268": {
+      "confidence": 0.8,
+      "date": "2027-01-02 16:09:45",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "Coruna",
+      "suggested_tags": [
+        "c2",
+        "malware",
+        "cryptoscam"
+      ],
+      "summary": "Suspected C2 admin panels tied to the Coruna/DarkSword iOS exploit ecosystem, with crypto wallet theft, remote command execution and shared adm.js variants.",
+      "threat_type": "c2",
+      "tweet_id": "2139393720202256722",
+      "type": "sha256",
+      "value": "90bcd6d340dde02b67f4152a2a1f7eafd5f9b94f33d26b648733da150e147268"
     },
     "90d55cd8ce94b0a8c4760f0c9a79121d54dcf23611d71aeb8ec34170e5f62c6c": {
       "confidence": 0.5,
@@ -35820,21 +36039,6 @@
       "tweet_id": "2134771941085257875",
       "type": "sha256",
       "value": "913f27e6fab087ae77768b6ce797ea374228fd8a5c8c00a678982969aa1afaa1"
-    },
-    "9181586.shop": {
-      "confidence": 0.8,
-      "date": "2026-12-03 14:52:09",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "magecart",
-        "malware"
-      ],
-      "summary": "Magecart skimmer on a US fast-food ordering site delivered via WebRTC; domains linked to loader and TURN infrastructure.",
-      "threat_type": "malware",
-      "tweet_id": "2128502556158542035",
-      "type": "domain",
-      "value": "9181586.shop"
     },
     "918cc534e949bdebd38b81463ca14b23d07958e245097d5bb0a73556b0222685": {
       "confidence": 0.5,
@@ -37751,6 +37955,22 @@
       "type": "sha256",
       "value": "9b69202a11a5268eab904e057952e6e14076906db648386d73b9276334644070"
     },
+    "9bbsi9atoi5d9u7.icu": {
+      "confidence": 0.8,
+      "date": "2027-01-02 16:09:45",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "Coruna",
+      "suggested_tags": [
+        "c2",
+        "malware",
+        "cryptoscam"
+      ],
+      "summary": "Suspected C2 admin panels tied to the Coruna/DarkSword iOS exploit ecosystem, with crypto wallet theft, remote command execution and shared adm.js variants.",
+      "threat_type": "c2",
+      "tweet_id": "2139393720202256722",
+      "type": "domain",
+      "value": "9bbsi9atoi5d9u7.icu"
+    },
     "9bff9124848050190df5f800234ff8a5d5e24296e90f08c9d643265657876da4": {
       "confidence": 0.75,
       "date": "2026-12-27 19:26:22",
@@ -38119,6 +38339,22 @@
       "tweet_id": "2133575287292010908",
       "type": "url",
       "value": "https://a-zpoliticsurvey.com/edr/pathG/"
+    },
+    "a.107.148.231.34.sslip.io": {
+      "confidence": 0.8,
+      "date": "2027-01-02 16:09:45",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "Coruna",
+      "suggested_tags": [
+        "c2",
+        "malware",
+        "cryptoscam"
+      ],
+      "summary": "Suspected C2 admin panels tied to the Coruna/DarkSword iOS exploit ecosystem, with crypto wallet theft, remote command execution and shared adm.js variants.",
+      "threat_type": "c2",
+      "tweet_id": "2139393720202256722",
+      "type": "domain",
+      "value": "a.107.148.231.34.sslip.io"
     },
     "a.52dsgame.xyz": {
       "confidence": 0.7,
@@ -39016,21 +39252,6 @@
       "type": "sha256",
       "value": "a8ddf48177fcef488b036c922e6d11f0416f67832fbe5bbb63ec03abca0194b9"
     },
-    "a90552a0e35129392aa0f2d50b8b79619c37eebeb7d2153617a5731699b2396c": {
-      "confidence": 0.65,
-      "date": "2026-12-03 16:41:49",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "malvertising"
-      ],
-      "summary": "Fake Google Chrome installer ZIPs re-uploaded as unsigned Inno Setup builds; same server hosts fake Teams and LetsVPN download pages.",
-      "threat_type": "malware",
-      "tweet_id": "2128530154485952960",
-      "type": "sha256",
-      "value": "a90552a0e35129392aa0f2d50b8b79619c37eebeb7d2153617a5731699b2396c"
-    },
     "a9523ef0e1093286f1216d651f0e01ec61954ab91430facfe50222a2eaf8b231": {
       "confidence": 0.5,
       "date": "2026-12-08 12:35:18",
@@ -39282,21 +39503,6 @@
       "type": "md5",
       "value": "ab0eb8fca674a61a8f7542b38ee8da97"
     },
-    "ab82314758c26b54895f3749b90b676c568e5d816846c7f02cec19c74b7e4992": {
-      "confidence": 0.55,
-      "date": "2026-12-03 17:48:01",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "Spanish-language court-summons lure delivering a JS sample that beacons over TCP to a dynamic-DNS C2 (supewormgpt84a.mysynology.net:3585).",
-      "threat_type": "c2",
-      "tweet_id": "2128546813326037408",
-      "type": "sha256",
-      "value": "ab82314758c26b54895f3749b90b676c568e5d816846c7f02cec19c74b7e4992"
-    },
     "ab8638fa94275c34bc4314afdc375415be67a2c169fed8f98f7c7f82ee3e52b7": {
       "confidence": 0.85,
       "date": "2026-12-05 09:47:00",
@@ -39451,6 +39657,34 @@
       "tweet_id": "2133170356269568279",
       "type": "sha256",
       "value": "ac0fae83caf6ed0125afca8fb2ce5984cf2e5c289e6a1e4042cd04a844b0e645"
+    },
+    "accedi-netflix-it.an-it-id-app-ser-foncs-id-it-am.com": {
+      "confidence": 0.93,
+      "date": "2027-01-02 17:17:37",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Netflix-themed phishing in Italian using a redirect chain from flow-restore.de to a fake Netflix login domain behind Cloudflare.",
+      "threat_type": "phishing",
+      "tweet_id": "2139410797721702786",
+      "type": "domain",
+      "value": "accedi-netflix-it.an-it-id-app-ser-foncs-id-it-am.com"
+    },
+    "accedi-netflix-it.an-it-id-app-ser-foncs-id-it-am.com//index.html": {
+      "confidence": 0.93,
+      "date": "2027-01-02 17:17:37",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Netflix-themed phishing in Italian using a redirect chain from flow-restore.de to a fake Netflix login domain behind Cloudflare.",
+      "threat_type": "phishing",
+      "tweet_id": "2139410797721702786",
+      "type": "url",
+      "value": "https://accedi-netflix-it.an-it-id-app-ser-foncs-id-it-am.com//index.html"
     },
     "accoun.gxqxjvi.cn": {
       "confidence": 0.9,
@@ -39717,6 +39951,86 @@
       "type": "domain",
       "value": "adidas.mail-verify-center.com"
     },
+    "adm.154.12.51.77.sslip.io": {
+      "confidence": 0.8,
+      "date": "2027-01-02 16:09:45",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "Coruna",
+      "suggested_tags": [
+        "c2",
+        "malware",
+        "cryptoscam"
+      ],
+      "summary": "Suspected C2 admin panels tied to the Coruna/DarkSword iOS exploit ecosystem, with crypto wallet theft, remote command execution and shared adm.js variants.",
+      "threat_type": "c2",
+      "tweet_id": "2139393720202256722",
+      "type": "domain",
+      "value": "adm.154.12.51.77.sslip.io"
+    },
+    "adm.ie5bwui1jklm403.icu": {
+      "confidence": 0.8,
+      "date": "2027-01-02 16:09:45",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "Coruna",
+      "suggested_tags": [
+        "c2",
+        "malware",
+        "cryptoscam"
+      ],
+      "summary": "Suspected C2 admin panels tied to the Coruna/DarkSword iOS exploit ecosystem, with crypto wallet theft, remote command execution and shared adm.js variants.",
+      "threat_type": "c2",
+      "tweet_id": "2139393720202256722",
+      "type": "domain",
+      "value": "adm.ie5bwui1jklm403.icu"
+    },
+    "admin.143188.top": {
+      "confidence": 0.8,
+      "date": "2027-01-02 16:09:45",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "Coruna",
+      "suggested_tags": [
+        "c2",
+        "malware",
+        "cryptoscam"
+      ],
+      "summary": "Suspected C2 admin panels tied to the Coruna/DarkSword iOS exploit ecosystem, with crypto wallet theft, remote command execution and shared adm.js variants.",
+      "threat_type": "c2",
+      "tweet_id": "2139393720202256722",
+      "type": "domain",
+      "value": "admin.143188.top"
+    },
+    "admin.9c-5zwwwqrhlhnhhsp.site": {
+      "confidence": 0.8,
+      "date": "2027-01-02 16:09:45",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "Coruna",
+      "suggested_tags": [
+        "c2",
+        "malware",
+        "cryptoscam"
+      ],
+      "summary": "Suspected C2 admin panels tied to the Coruna/DarkSword iOS exploit ecosystem, with crypto wallet theft, remote command execution and shared adm.js variants.",
+      "threat_type": "c2",
+      "tweet_id": "2139393720202256722",
+      "type": "domain",
+      "value": "admin.9c-5zwwwqrhlhnhhsp.site"
+    },
+    "admin.attckios.xyz": {
+      "confidence": 0.8,
+      "date": "2027-01-02 16:09:45",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "Coruna",
+      "suggested_tags": [
+        "c2",
+        "malware",
+        "cryptoscam"
+      ],
+      "summary": "Suspected C2 admin panels tied to the Coruna/DarkSword iOS exploit ecosystem, with crypto wallet theft, remote command execution and shared adm.js variants.",
+      "threat_type": "c2",
+      "tweet_id": "2139393720202256722",
+      "type": "domain",
+      "value": "admin.attckios.xyz"
+    },
     "admin.ayxpg.com": {
       "confidence": 0.85,
       "date": "2026-12-22 15:54:27",
@@ -39837,6 +40151,22 @@
       "type": "url",
       "value": "https://admin.dragoonxx.top/static/js/index-DB9LhgQL.js"
     },
+    "admin.helloxinshijie.top": {
+      "confidence": 0.8,
+      "date": "2027-01-02 16:09:45",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "Coruna",
+      "suggested_tags": [
+        "c2",
+        "malware",
+        "cryptoscam"
+      ],
+      "summary": "Suspected C2 admin panels tied to the Coruna/DarkSword iOS exploit ecosystem, with crypto wallet theft, remote command execution and shared adm.js variants.",
+      "threat_type": "c2",
+      "tweet_id": "2139393720202256722",
+      "type": "domain",
+      "value": "admin.helloxinshijie.top"
+    },
     "admin.mcbo.live": {
       "confidence": 0.6,
       "date": "2026-12-29 10:19:38",
@@ -39851,6 +40181,54 @@
       "tweet_id": "2137856059683606911",
       "type": "domain",
       "value": "admin.mcbo.live"
+    },
+    "admin.ngxoih.asia": {
+      "confidence": 0.8,
+      "date": "2027-01-02 16:09:45",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "Coruna",
+      "suggested_tags": [
+        "c2",
+        "malware",
+        "cryptoscam"
+      ],
+      "summary": "Suspected C2 admin panels tied to the Coruna/DarkSword iOS exploit ecosystem, with crypto wallet theft, remote command execution and shared adm.js variants.",
+      "threat_type": "c2",
+      "tweet_id": "2139393720202256722",
+      "type": "domain",
+      "value": "admin.ngxoih.asia"
+    },
+    "admin.omuyzv.asia": {
+      "confidence": 0.8,
+      "date": "2027-01-02 16:09:45",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "Coruna",
+      "suggested_tags": [
+        "c2",
+        "malware",
+        "cryptoscam"
+      ],
+      "summary": "Suspected C2 admin panels tied to the Coruna/DarkSword iOS exploit ecosystem, with crypto wallet theft, remote command execution and shared adm.js variants.",
+      "threat_type": "c2",
+      "tweet_id": "2139393720202256722",
+      "type": "domain",
+      "value": "admin.omuyzv.asia"
+    },
+    "admin.pfepyu.asia": {
+      "confidence": 0.8,
+      "date": "2027-01-02 16:09:45",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "Coruna",
+      "suggested_tags": [
+        "c2",
+        "malware",
+        "cryptoscam"
+      ],
+      "summary": "Suspected C2 admin panels tied to the Coruna/DarkSword iOS exploit ecosystem, with crypto wallet theft, remote command execution and shared adm.js variants.",
+      "threat_type": "c2",
+      "tweet_id": "2139393720202256722",
+      "type": "domain",
+      "value": "admin.pfepyu.asia"
     },
     "admin.secportal.cyou": {
       "confidence": 0.85,
@@ -39867,6 +40245,38 @@
       "tweet_id": "2135841901630898208",
       "type": "domain",
       "value": "admin.secportal.cyou"
+    },
+    "admin.tstcsy.com": {
+      "confidence": 0.8,
+      "date": "2027-01-02 16:09:45",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "Coruna",
+      "suggested_tags": [
+        "c2",
+        "malware",
+        "cryptoscam"
+      ],
+      "summary": "Suspected C2 admin panels tied to the Coruna/DarkSword iOS exploit ecosystem, with crypto wallet theft, remote command execution and shared adm.js variants.",
+      "threat_type": "c2",
+      "tweet_id": "2139393720202256722",
+      "type": "domain",
+      "value": "admin.tstcsy.com"
+    },
+    "admin.watsonss.xyz": {
+      "confidence": 0.8,
+      "date": "2027-01-02 16:09:45",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "Coruna",
+      "suggested_tags": [
+        "c2",
+        "malware",
+        "cryptoscam"
+      ],
+      "summary": "Suspected C2 admin panels tied to the Coruna/DarkSword iOS exploit ecosystem, with crypto wallet theft, remote command execution and shared adm.js variants.",
+      "threat_type": "c2",
+      "tweet_id": "2139393720202256722",
+      "type": "domain",
+      "value": "admin.watsonss.xyz"
     },
     "admins-booking.vercel.app": {
       "confidence": 0.45,
@@ -39976,21 +40386,6 @@
       "tweet_id": "2129720733748085002",
       "type": "domain",
       "value": "adorefashionaccessories.com"
-    },
-    "adsaosjai.cfd": {
-      "confidence": 0.8,
-      "date": "2026-12-03 14:52:09",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "magecart",
-        "malware"
-      ],
-      "summary": "Magecart skimmer on a US fast-food ordering site delivered via WebRTC; domains linked to loader and TURN infrastructure.",
-      "threat_type": "malware",
-      "tweet_id": "2128502556158542035",
-      "type": "domain",
-      "value": "adsaosjai.cfd"
     },
     "adtargett.com": {
       "confidence": 0.7,
@@ -41077,19 +41472,19 @@
       "type": "domain",
       "value": "allegrolokalnie.potrdilo-o-placilu-narocila-order3456.shop"
     },
-    "allegrolokalnie.prod24.top": {
+    "allegrolokalnie.rok-73294-2027.sbs": {
       "confidence": 0.9,
-      "date": "2026-12-03 16:01:46",
-      "enriched_at": "2026-12-03T18:40:04Z",
+      "date": "2027-01-02 14:01:03",
+      "enriched_at": "2027-01-02T18:40:04Z",
       "family": null,
       "suggested_tags": [
         "phishing"
       ],
-      "summary": "Phishing site impersonating Allegro Lokalnie at allegrolokalnie.prod24.top, hosted behind Cloudflare.",
+      "summary": "Phishing site impersonating Allegro Lokalnie (Polish marketplace) hosted behind Cloudflare.",
       "threat_type": "phishing",
-      "tweet_id": "2128520075980288120",
+      "tweet_id": "2139361331107291163",
       "type": "domain",
-      "value": "allegrolokalnie.prod24.top"
+      "value": "allegrolokalnie.rok-73294-2027.sbs"
     },
     "altadevelopment.de": {
       "confidence": 0.85,
@@ -41688,21 +42083,6 @@
       "type": "domain",
       "value": "anz.mail-verify-center.com"
     },
-    "aouhewo.cfd": {
-      "confidence": 0.8,
-      "date": "2026-12-03 14:52:09",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "magecart",
-        "malware"
-      ],
-      "summary": "Magecart skimmer on a US fast-food ordering site delivered via WebRTC; domains linked to loader and TURN infrastructure.",
-      "threat_type": "malware",
-      "tweet_id": "2128502556158542035",
-      "type": "domain",
-      "value": "aouhewo.cfd"
-    },
     "apexrpzz.com": {
       "confidence": 0.55,
       "date": "2026-12-05 21:14:53",
@@ -42191,48 +42571,6 @@
       "tweet_id": "2128976999095963772",
       "type": "domain",
       "value": "app-okx.net.cn"
-    },
-    "app.paydayloansharlingentx.com": {
-      "confidence": 0.85,
-      "date": "2026-12-03 15:12:40",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Credential-harvesting domains spoofing 1Password and Zendesk support, fed by payday-loan-named redirector domains.",
-      "threat_type": "phishing",
-      "tweet_id": "2128507717761589472",
-      "type": "domain",
-      "value": "app.paydayloansharlingentx.com"
-    },
-    "app.paydayloanshesperiaca.com": {
-      "confidence": 0.85,
-      "date": "2026-12-03 15:12:40",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Credential-harvesting domains spoofing 1Password and Zendesk support, fed by payday-loan-named redirector domains.",
-      "threat_type": "phishing",
-      "tweet_id": "2128507717761589472",
-      "type": "domain",
-      "value": "app.paydayloanshesperiaca.com"
-    },
-    "app.paydayloanslynchburgva.com": {
-      "confidence": 0.85,
-      "date": "2026-12-03 15:12:40",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Credential-harvesting domains spoofing 1Password and Zendesk support, fed by payday-loan-named redirector domains.",
-      "threat_type": "phishing",
-      "tweet_id": "2128507717761589472",
-      "type": "domain",
-      "value": "app.paydayloanslynchburgva.com"
     },
     "app.qoamxa.cam": {
       "confidence": 0.7,
@@ -44988,21 +45326,6 @@
       "type": "sha256",
       "value": "b49f417247ec5d92ab8e21e66a958f76c3707c351e5b7b5081ae9a7f5b7ef36e"
     },
-    "b4af6914c049a7186f4911a01d22cf60baa99a9b43e6cf8fdb777317f62033db": {
-      "confidence": 0.5,
-      "date": "2026-12-03 17:41:58",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "trojan"
-      ],
-      "summary": "Trojanized LetsVPN.exe sample reported on MalwareBazaar, associated with domain www.rbsg9jsad.com.",
-      "threat_type": "malware",
-      "tweet_id": "2128545291724886403",
-      "type": "sha256",
-      "value": "b4af6914c049a7186f4911a01d22cf60baa99a9b43e6cf8fdb777317f62033db"
-    },
     "b4b8e678e9006be52836a6b615c3985f": {
       "confidence": 0.5,
       "date": "2026-12-22 11:53:23",
@@ -45104,6 +45427,22 @@
       "tweet_id": "2135416809092247629",
       "type": "domain",
       "value": "b5ido-8qg3j96fsd1.lol"
+    },
+    "b5n4v7c2x9m1k.icu": {
+      "confidence": 0.8,
+      "date": "2027-01-02 16:09:45",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "Coruna",
+      "suggested_tags": [
+        "c2",
+        "malware",
+        "cryptoscam"
+      ],
+      "summary": "Suspected C2 admin panels tied to the Coruna/DarkSword iOS exploit ecosystem, with crypto wallet theft, remote command execution and shared adm.js variants.",
+      "threat_type": "c2",
+      "tweet_id": "2139393720202256722",
+      "type": "domain",
+      "value": "b5n4v7c2x9m1k.icu"
     },
     "b627b5bbae3ea6e10ad2917721444e230fc719192209c34545fcf41e78b7b62a": {
       "confidence": 0.7,
@@ -45304,6 +45643,22 @@
       "tweet_id": "2131688726661403003",
       "type": "sha256",
       "value": "b891211bc6d894ef9b71b63fa4ddfa2b3f0ad95eab27fe7d6c5e840b55e65f7c"
+    },
+    "b8991702b550d79ae5a374a936f2913f685663ce518fd14780750d47cb87fe65": {
+      "confidence": 0.8,
+      "date": "2027-01-02 16:09:45",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "Coruna",
+      "suggested_tags": [
+        "c2",
+        "malware",
+        "cryptoscam"
+      ],
+      "summary": "Suspected C2 admin panels tied to the Coruna/DarkSword iOS exploit ecosystem, with crypto wallet theft, remote command execution and shared adm.js variants.",
+      "threat_type": "c2",
+      "tweet_id": "2139393720202256722",
+      "type": "sha256",
+      "value": "b8991702b550d79ae5a374a936f2913f685663ce518fd14780750d47cb87fe65"
     },
     "b8a8d5da2a20e6d3395f5a160483d5e4e780acdcd9f6cef91c8de9c6738cdcfa": {
       "confidence": 0.75,
@@ -48451,6 +48806,22 @@
       "type": "sha256",
       "value": "c3accedce42ecff73c91c00eb15ba10b18c16ec56499b8493397a64e5a50ad22"
     },
+    "c3back.cc": {
+      "confidence": 0.8,
+      "date": "2027-01-02 16:09:45",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "Coruna",
+      "suggested_tags": [
+        "c2",
+        "malware",
+        "cryptoscam"
+      ],
+      "summary": "Suspected C2 admin panels tied to the Coruna/DarkSword iOS exploit ecosystem, with crypto wallet theft, remote command execution and shared adm.js variants.",
+      "threat_type": "c2",
+      "tweet_id": "2139393720202256722",
+      "type": "domain",
+      "value": "c3back.cc"
+    },
     "c3c5f1aee144dea4faded129dbba6a882516a329d0f1d2e038b84aa170b9944e": {
       "confidence": 0.65,
       "date": "2026-12-17 22:23:50",
@@ -50289,21 +50660,6 @@
       "type": "sha256",
       "value": "cf193c4d4726cc51ad2fb73f76c46e782e6c3272d7546dd85ba29b5e44ce23f6"
     },
-    "cf6e06631cba0e605866af05381626dcbc8aa4335bfae1aea695da58017a28de": {
-      "confidence": 0.6,
-      "date": "2026-12-03 17:59:59",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "Malicious LetsVPN-themed ZIP sample reported on MalwareBazaar, using C2 domain er.zgzj.eu.cc and IP 8.217.39.181.",
-      "threat_type": "c2",
-      "tweet_id": "2128549823955570734",
-      "type": "sha256",
-      "value": "cf6e06631cba0e605866af05381626dcbc8aa4335bfae1aea695da58017a28de"
-    },
     "cfca4bc12c6a24c98da72fb565ba0fc4": {
       "confidence": 0.5,
       "date": "2026-12-17 07:17:47",
@@ -50611,36 +50967,6 @@
       "tweet_id": "2130897118751776994",
       "type": "domain",
       "value": "christmas-gift-card-6683c0.netlify.app"
-    },
-    "chromesex64.oss-cn-hongkong.aliyuncs.com": {
-      "confidence": 0.85,
-      "date": "2026-12-03 14:54:44",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "malvertising"
-      ],
-      "summary": "Fake Google Chrome download campaign: lure domains serving ChromeSetup ZIP payloads from gglchrome.com.cn and Aliyun OSS buckets.",
-      "threat_type": "malware",
-      "tweet_id": "2128503204401082665",
-      "type": "domain",
-      "value": "chromesex64.oss-cn-hongkong.aliyuncs.com"
-    },
-    "chromesex64.oss-cn-hongkong.aliyuncs.com/chromesetup-cn64.32.zip": {
-      "confidence": 0.85,
-      "date": "2026-12-03 14:54:44",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "malvertising"
-      ],
-      "summary": "Fake Google Chrome download campaign: lure domains serving ChromeSetup ZIP payloads from gglchrome.com.cn and Aliyun OSS buckets.",
-      "threat_type": "malware",
-      "tweet_id": "2128503204401082665",
-      "type": "url",
-      "value": "https://chromesex64.oss-cn-hongkong.aliyuncs.com/ChromeSetup-cn64.32.zip"
     },
     "chuzhou.me": {
       "confidence": 0.6,
@@ -52651,6 +52977,22 @@
       "type": "sha256",
       "value": "d475a37862443b74a1d61abb6634c185b6ed67b561b30ba4930c51d6958f63aa"
     },
+    "d49978cc404bead4b73748703ee25933": {
+      "confidence": 0.8,
+      "date": "2027-01-02 11:46:00",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "OverLord",
+      "suggested_tags": [
+        "rat",
+        "malware",
+        "c2"
+      ],
+      "summary": "OverLord RAT delivered via a Google Sites lure and short link, using an Invoice VHDX and a sideloaded DLL, with C2 on port 5173.",
+      "threat_type": "malware",
+      "tweet_id": "2139327343516889289",
+      "type": "md5",
+      "value": "d49978cc404bead4b73748703ee25933"
+    },
     "d4a24d8b1148b722c3d09344b1a1753a": {
       "confidence": 0.55,
       "date": "2026-12-22 12:19:55",
@@ -52862,20 +53204,6 @@
       "tweet_id": "2128897118563909990",
       "type": "sha256",
       "value": "d72bfb85251e91338f508d0958df4a54929b248d2c6387cfc03efdf56b545aa8"
-    },
-    "d77eb6becb3966856d0d84dad8e199532cfe6844385a665540bef3b7fa68abf8": {
-      "confidence": 0.5,
-      "date": "2026-12-03 17:29:22",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "URL delivers an MSI installer containing a Nizlo RMM agent, likely abused remote-management tooling.",
-      "threat_type": "malware",
-      "tweet_id": "2128542120218939531",
-      "type": "sha256",
-      "value": "d77eb6becb3966856d0d84dad8e199532cfe6844385a665540bef3b7fa68abf8"
     },
     "d7af89db9032772c7638d2154705191731e6e1ecf575c6f02e099105924f275b": {
       "confidence": 0.85,
@@ -53131,21 +53459,6 @@
       "tweet_id": "2134722597686530431",
       "type": "domain",
       "value": "dabpulse.com"
-    },
-    "daf83bd39bcd269d4a1664c59981c3a7f074d7862c55317bc8f52f4abf672030": {
-      "confidence": 0.85,
-      "date": "2026-12-03 14:54:44",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "malvertising"
-      ],
-      "summary": "Fake Google Chrome download campaign: lure domains serving ChromeSetup ZIP payloads from gglchrome.com.cn and Aliyun OSS buckets.",
-      "threat_type": "malware",
-      "tweet_id": "2128503204401082665",
-      "type": "sha256",
-      "value": "daf83bd39bcd269d4a1664c59981c3a7f074d7862c55317bc8f52f4abf672030"
     },
     "dafavin.com": {
       "confidence": 0.92,
@@ -53875,18 +54188,6 @@
       "tweet_id": "2139023853397676139",
       "type": "sha256",
       "value": "dec61a6ccb883a326351dbbd1bf98aff27bab684aac36f824777ee463777ec9f"
-    },
-    "deck-luck.com": {
-      "confidence": 0.3,
-      "date": "2026-12-03 18:05:44",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Infrastructure hunting list: domain deck-luck.com (Hostinger IPv6) and retroactive domain manlivep.org with IP 159.198.75.197 (Namecheap); details to follow.",
-      "threat_type": "other",
-      "tweet_id": "2128551271338742238",
-      "type": "domain",
-      "value": "deck-luck.com"
     },
     "deep-seek-welcome.kozow.com": {
       "confidence": 0.8,
@@ -55405,52 +55706,6 @@
       "type": "domain",
       "value": "dontcry.lat"
     },
-    "doocsf.nyc3.digitaloceanspaces.com": {
-      "confidence": 0.9,
-      "date": "2026-12-03 17:23:11",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "clickfix"
-      ],
-      "summary": "ClickFix fake DocuSign phish abusing an Intuit open redirector and share.google to reach a DigitalOcean Spaces-hosted page.",
-      "threat_type": "phishing",
-      "tweet_id": "2128540565793034552",
-      "type": "domain",
-      "value": "doocsf.nyc3.digitaloceanspaces.com"
-    },
-    "doocsf.nyc3.digitaloceanspaces.com/docu/docusign_setup.msi": {
-      "confidence": 0.7,
-      "date": "2026-12-03 17:24:51",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "clickfix",
-        "malware"
-      ],
-      "summary": "Fake DocuSign landing page with OS-based gate redirecting to a DocuSign_Setup.msi on DigitalOcean Spaces or to domain 01hdkasiihfn.vu.",
-      "threat_type": "malware",
-      "tweet_id": "2128540981670932542",
-      "type": "url",
-      "value": "https://doocsf.nyc3.digitaloceanspaces.com/docu/DocuSign_Setup.msi"
-    },
-    "doocsf.nyc3.digitaloceanspaces.com/docu/index.html": {
-      "confidence": 0.9,
-      "date": "2026-12-03 17:23:11",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "clickfix"
-      ],
-      "summary": "ClickFix fake DocuSign phish abusing an Intuit open redirector and share.google to reach a DigitalOcean Spaces-hosted page.",
-      "threat_type": "phishing",
-      "tweet_id": "2128540565793034552",
-      "type": "url",
-      "value": "https://doocsf.nyc3.digitaloceanspaces.com/docu/index.html"
-    },
     "doordash.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -55481,20 +55736,6 @@
       "tweet_id": "2129149500031705431",
       "type": "domain",
       "value": "dordola.com"
-    },
-    "doucuments.sbs": {
-      "confidence": 0.85,
-      "date": "2026-12-03 14:02:00",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site at doucuments.sbs hosted on a DigiVPS IP in the US.",
-      "threat_type": "phishing",
-      "tweet_id": "2128489934432681991",
-      "type": "domain",
-      "value": "doucuments.sbs"
     },
     "download-docs.net": {
       "confidence": 0.6,
@@ -55908,23 +56149,6 @@
       "type": "domain",
       "value": "dv188.services"
     },
-    "dxsw.cc": {
-      "confidence": 0.9,
-      "date": "2026-12-03 17:01:05",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": "WC2RAT",
-      "suggested_tags": [
-        "rat",
-        "infostealer",
-        "c2",
-        "malware"
-      ],
-      "summary": "WC2RAT, a Windows RAT stealing LINE session data, browser logins and wallet secrets; uses DLL sideloading and C2/staging at nexs.my and dxsw.cc.",
-      "threat_type": "malware",
-      "tweet_id": "2128535001226789089",
-      "type": "domain",
-      "value": "dxsw.cc"
-    },
     "dychhm.com": {
       "confidence": 0.85,
       "date": "2026-12-05 09:37:37",
@@ -56163,6 +56387,22 @@
       "tweet_id": "2133089186441724165",
       "type": "md5",
       "value": "e1d593c3d3249778ed122469366f0c4b"
+    },
+    "e2366a91369a9e97547bf70cacad48a97cbbcc6cf7d390063bab253c3d20c494": {
+      "confidence": 0.85,
+      "date": "2027-01-02 13:16:50",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "CrimsonRAT",
+      "suggested_tags": [
+        "apt",
+        "rat",
+        "malware"
+      ],
+      "summary": "SideCopy APT (Pakistan-linked) targeting India with CrimsonRAT delivered in an ISO file using a decoy image and LNK shortcut.",
+      "threat_type": "malware",
+      "tweet_id": "2139350204184981628",
+      "type": "sha256",
+      "value": "e2366a91369a9e97547bf70cacad48a97cbbcc6cf7d390063bab253c3d20c494"
     },
     "e278a82521a2940798233470b910a7a8": {
       "confidence": 0.55,
@@ -56692,6 +56932,22 @@
       "tweet_id": "2134936069036494900",
       "type": "md5",
       "value": "e8f4a33e75dcc15a005e57132907eb4b"
+    },
+    "e92dfec8246b5ec1998f1ad3df5d59cbfbd787e033773283bce3d2d54e059b0b": {
+      "confidence": 0.8,
+      "date": "2027-01-02 16:09:45",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "Coruna",
+      "suggested_tags": [
+        "c2",
+        "malware",
+        "cryptoscam"
+      ],
+      "summary": "Suspected C2 admin panels tied to the Coruna/DarkSword iOS exploit ecosystem, with crypto wallet theft, remote command execution and shared adm.js variants.",
+      "threat_type": "c2",
+      "tweet_id": "2139393720202256722",
+      "type": "sha256",
+      "value": "e92dfec8246b5ec1998f1ad3df5d59cbfbd787e033773283bce3d2d54e059b0b"
     },
     "e937038e-796d-4949-9093-4bff9e4264ac.apbszxdkpum76ac.1886cc.com": {
       "confidence": 0.85,
@@ -57915,40 +58171,6 @@
       "type": "domain",
       "value": "ensuvfcglbzdbrhzvzyj.supabase.co"
     },
-    "envio19-11.duckdns.org": {
-      "confidence": 0.85,
-      "date": "2026-12-03 13:52:57",
-      "enriched_at": "2026-12-04T00:40:04Z",
-      "family": "Evolution RAT",
-      "suggested_tags": [
-        "rat",
-        "c2",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Colombian campaign with fake prosecutor notice from a real government mailbox: HTML smuggling, password ZIP and Evolution RAT targeting 27 banks; C2 on DuckDNS.",
-      "threat_type": "malware",
-      "tweet_id": "2128487658137551215",
-      "type": "domain",
-      "value": "envio19-11.duckdns.org"
-    },
-    "envio19-11.duckdns.org:4782": {
-      "confidence": 0.85,
-      "date": "2026-12-03 13:52:57",
-      "enriched_at": "2026-12-04T00:40:04Z",
-      "family": "Evolution RAT",
-      "suggested_tags": [
-        "rat",
-        "c2",
-        "malware",
-        "phishing"
-      ],
-      "summary": "Colombian campaign with fake prosecutor notice from a real government mailbox: HTML smuggling, password ZIP and Evolution RAT targeting 27 banks; C2 on DuckDNS.",
-      "threat_type": "malware",
-      "tweet_id": "2128487658137551215",
-      "type": "url",
-      "value": "http://envio19-11.duckdns.org:4782"
-    },
     "eprime-clients-privileges.com": {
       "confidence": 0.85,
       "date": "2026-12-05 20:02:45",
@@ -57976,21 +58198,6 @@
       "tweet_id": "2129305496226259453",
       "type": "url",
       "value": "https://eprime-clients-privileges.com/white.php"
-    },
-    "er.zgzj.eu.cc": {
-      "confidence": 0.6,
-      "date": "2026-12-03 17:59:59",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "Malicious LetsVPN-themed ZIP sample reported on MalwareBazaar, using C2 domain er.zgzj.eu.cc and IP 8.217.39.181.",
-      "threat_type": "c2",
-      "tweet_id": "2128549823955570734",
-      "type": "domain",
-      "value": "er.zgzj.eu.cc"
     },
     "erasieh.live": {
       "confidence": 0.6,
@@ -60492,21 +60699,6 @@
       "type": "sha256",
       "value": "ff4509546592485dfb97d3eccc938ffa7676413082e7c371196ba23f311f655a"
     },
-    "ff82f2b95208e8c200df8099a9b8a7ed5aa076f32bc7fbc55447ee6c2b06893e": {
-      "confidence": 0.65,
-      "date": "2026-12-03 16:41:49",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "malvertising"
-      ],
-      "summary": "Fake Google Chrome installer ZIPs re-uploaded as unsigned Inno Setup builds; same server hosts fake Teams and LetsVPN download pages.",
-      "threat_type": "malware",
-      "tweet_id": "2128530154485952960",
-      "type": "sha256",
-      "value": "ff82f2b95208e8c200df8099a9b8a7ed5aa076f32bc7fbc55447ee6c2b06893e"
-    },
     "ffeaef9bc1ce54c3fac9b9517804ca1b73b905c6c0b10ab6fd1dd5615c15bc47": {
       "confidence": 0.5,
       "date": "2026-12-11 07:48:33",
@@ -60520,6 +60712,22 @@
       "tweet_id": "2131295055470375330",
       "type": "sha256",
       "value": "ffeaef9bc1ce54c3fac9b9517804ca1b73b905c6c0b10ab6fd1dd5615c15bc47"
+    },
+    "fff777.top": {
+      "confidence": 0.8,
+      "date": "2027-01-02 16:09:45",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "Coruna",
+      "suggested_tags": [
+        "c2",
+        "malware",
+        "cryptoscam"
+      ],
+      "summary": "Suspected C2 admin panels tied to the Coruna/DarkSword iOS exploit ecosystem, with crypto wallet theft, remote command execution and shared adm.js variants.",
+      "threat_type": "c2",
+      "tweet_id": "2139393720202256722",
+      "type": "domain",
+      "value": "fff777.top"
     },
     "fforket.shop": {
       "confidence": 0.8,
@@ -60967,6 +61175,34 @@
       "tweet_id": "2104463269994082336",
       "type": "url",
       "value": "https://florida-yes.com/download.php?id=ab5e94b3c160f1c1b646b34e7c85d79f"
+    },
+    "flow-restore.de": {
+      "confidence": 0.93,
+      "date": "2027-01-02 17:17:37",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Netflix-themed phishing in Italian using a redirect chain from flow-restore.de to a fake Netflix login domain behind Cloudflare.",
+      "threat_type": "phishing",
+      "tweet_id": "2139410797721702786",
+      "type": "domain",
+      "value": "flow-restore.de"
+    },
+    "flow-restore.de/ljsunia/hsybruni/anbtrpa/fytjule": {
+      "confidence": 0.93,
+      "date": "2027-01-02 17:17:37",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Netflix-themed phishing in Italian using a redirect chain from flow-restore.de to a fake Netflix login domain behind Cloudflare.",
+      "threat_type": "phishing",
+      "tweet_id": "2139410797721702786",
+      "type": "url",
+      "value": "https://flow-restore.de/ljsunia/hsybruni/anbtrpa/fytjule/"
     },
     "flowwpipe.com": {
       "confidence": 0.45,
@@ -62152,51 +62388,6 @@
       "tweet_id": "2139080303151071406",
       "type": "domain",
       "value": "gglads.top"
-    },
-    "gglchrome.com.cn": {
-      "confidence": 0.85,
-      "date": "2026-12-03 14:54:44",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "malvertising"
-      ],
-      "summary": "Fake Google Chrome download campaign: lure domains serving ChromeSetup ZIP payloads from gglchrome.com.cn and Aliyun OSS buckets.",
-      "threat_type": "malware",
-      "tweet_id": "2128503204401082665",
-      "type": "domain",
-      "value": "gglchrome.com.cn"
-    },
-    "ggv.ernalin.cn": {
-      "confidence": 0.85,
-      "date": "2026-12-03 14:54:44",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "malvertising"
-      ],
-      "summary": "Fake Google Chrome download campaign: lure domains serving ChromeSetup ZIP payloads from gglchrome.com.cn and Aliyun OSS buckets.",
-      "threat_type": "malware",
-      "tweet_id": "2128503204401082665",
-      "type": "domain",
-      "value": "ggv.ernalin.cn"
-    },
-    "ggv.gzxuanjuyi.pw": {
-      "confidence": 0.85,
-      "date": "2026-12-03 14:54:44",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "malvertising"
-      ],
-      "summary": "Fake Google Chrome download campaign: lure domains serving ChromeSetup ZIP payloads from gglchrome.com.cn and Aliyun OSS buckets.",
-      "threat_type": "malware",
-      "tweet_id": "2128503204401082665",
-      "type": "domain",
-      "value": "ggv.gzxuanjuyi.pw"
     },
     "gigarush.com": {
       "confidence": 0.85,
@@ -65302,21 +65493,6 @@
       "type": "domain",
       "value": "gjgj520.xyz"
     },
-    "glgooglechrome.top": {
-      "confidence": 0.85,
-      "date": "2026-12-03 14:54:44",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "malvertising"
-      ],
-      "summary": "Fake Google Chrome download campaign: lure domains serving ChromeSetup ZIP payloads from gglchrome.com.cn and Aliyun OSS buckets.",
-      "threat_type": "malware",
-      "tweet_id": "2128503204401082665",
-      "type": "domain",
-      "value": "glgooglechrome.top"
-    },
     "glyphsrc.net": {
       "confidence": 0.85,
       "date": "2026-12-23 13:12:53",
@@ -66291,21 +66467,6 @@
       "type": "domain",
       "value": "gthost.com"
     },
-    "guemsy2.top": {
-      "confidence": 0.85,
-      "date": "2026-12-03 14:54:44",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "malvertising"
-      ],
-      "summary": "Fake Google Chrome download campaign: lure domains serving ChromeSetup ZIP payloads from gglchrome.com.cn and Aliyun OSS buckets.",
-      "threat_type": "malware",
-      "tweet_id": "2128503204401082665",
-      "type": "domain",
-      "value": "guemsy2.top"
-    },
     "gufitu.com": {
       "confidence": 0.7,
       "date": "2026-12-25 17:04:41",
@@ -66874,36 +67035,6 @@
       "type": "domain",
       "value": "hdplay247.com"
     },
-    "he1d58ol.onlinewebshop.net": {
-      "confidence": 0.5,
-      "date": "2026-12-03 13:23:23",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "apt",
-        "malware"
-      ],
-      "summary": "Korean-language contract-themed LNK fetching a script from he1d58ol.onlinewebshop.net/setting.php; tagged APT and suspicious.",
-      "threat_type": "malware",
-      "tweet_id": "2128480217484407240",
-      "type": "domain",
-      "value": "he1d58ol.onlinewebshop.net"
-    },
-    "he1d58ol.onlinewebshop.net/setting.php": {
-      "confidence": 0.5,
-      "date": "2026-12-03 13:23:23",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "apt",
-        "malware"
-      ],
-      "summary": "Korean-language contract-themed LNK fetching a script from he1d58ol.onlinewebshop.net/setting.php; tagged APT and suspicious.",
-      "threat_type": "malware",
-      "tweet_id": "2128480217484407240",
-      "type": "url",
-      "value": "http://he1d58ol.onlinewebshop.net/setting.php"
-    },
     "healthtechfestival.com": {
       "confidence": 0.5,
       "date": "2026-12-20 22:00:06",
@@ -67021,34 +67152,6 @@
       "type": "domain",
       "value": "help.12ok.cn"
     },
-    "help.paydayloansconroetx.com": {
-      "confidence": 0.85,
-      "date": "2026-12-03 15:12:40",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Credential-harvesting domains spoofing 1Password and Zendesk support, fed by payday-loan-named redirector domains.",
-      "threat_type": "phishing",
-      "tweet_id": "2128507717761589472",
-      "type": "domain",
-      "value": "help.paydayloansconroetx.com"
-    },
-    "help.paydayloanshooveral.com": {
-      "confidence": 0.85,
-      "date": "2026-12-03 15:12:40",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Credential-harvesting domains spoofing 1Password and Zendesk support, fed by payday-loan-named redirector domains.",
-      "threat_type": "phishing",
-      "tweet_id": "2128507717761589472",
-      "type": "domain",
-      "value": "help.paydayloanshooveral.com"
-    },
     "helpdesk-coinbase.com": {
       "confidence": 0.85,
       "date": "2026-12-15 08:39:08",
@@ -67164,20 +67267,19 @@
       "type": "domain",
       "value": "hesenexinvest.com"
     },
-    "hhedn.top": {
-      "confidence": 0.85,
-      "date": "2026-12-03 14:54:44",
-      "enriched_at": "2026-12-03T18:40:04Z",
+    "hgnklghtu.top": {
+      "confidence": 0.75,
+      "date": "2026-12-25 17:04:41",
+      "enriched_at": "2027-01-02T18:40:04Z",
       "family": null,
       "suggested_tags": [
-        "malware",
-        "malvertising"
+        "magecart"
       ],
-      "summary": "Fake Google Chrome download campaign: lure domains serving ChromeSetup ZIP payloads from gglchrome.com.cn and Aliyun OSS buckets.",
+      "summary": "UserWay accessibility widget compromised to deliver a card skimmer; the tweet lists associated skimmer domains.",
       "threat_type": "malware",
-      "tweet_id": "2128503204401082665",
+      "tweet_id": "2136508439383654880",
       "type": "domain",
-      "value": "hhedn.top"
+      "value": "hgnklghtu.top"
     },
     "hiddencryptogem.cc": {
       "confidence": 0.6,
@@ -67686,34 +67788,6 @@
       "type": "url",
       "value": "https://hogantyading.com/sp/"
     },
-    "home.paydayloansplantationfl.com": {
-      "confidence": 0.85,
-      "date": "2026-12-03 15:12:40",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Credential-harvesting domains spoofing 1Password and Zendesk support, fed by payday-loan-named redirector domains.",
-      "threat_type": "phishing",
-      "tweet_id": "2128507717761589472",
-      "type": "domain",
-      "value": "home.paydayloansplantationfl.com"
-    },
-    "home.paydayloanssaginawmi.com": {
-      "confidence": 0.85,
-      "date": "2026-12-03 15:12:40",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Credential-harvesting domains spoofing 1Password and Zendesk support, fed by payday-loan-named redirector domains.",
-      "threat_type": "phishing",
-      "tweet_id": "2128507717761589472",
-      "type": "domain",
-      "value": "home.paydayloanssaginawmi.com"
-    },
     "home.syyxin.eu.org": {
       "confidence": 0.85,
       "date": "2026-12-24 21:46:32",
@@ -67930,21 +68004,6 @@
       "type": "domain",
       "value": "hsehgsd53sdsh.eu.cc"
     },
-    "hsngnfkgn.pw": {
-      "confidence": 0.8,
-      "date": "2026-12-03 14:52:09",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "magecart",
-        "malware"
-      ],
-      "summary": "Magecart skimmer on a US fast-food ordering site delivered via WebRTC; domains linked to loader and TURN infrastructure.",
-      "threat_type": "malware",
-      "tweet_id": "2128502556158542035",
-      "type": "domain",
-      "value": "hsngnfkgn.pw"
-    },
     "hss-scripts.com": {
       "confidence": 0.6,
       "date": "2026-12-10 09:02:40",
@@ -67960,6 +68019,22 @@
       "tweet_id": "2130951319905095801",
       "type": "domain",
       "value": "hss-scripts.com"
+    },
+    "ht.jcnwyshzi0brtsw0.icu": {
+      "confidence": 0.8,
+      "date": "2027-01-02 16:09:45",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "Coruna",
+      "suggested_tags": [
+        "c2",
+        "malware",
+        "cryptoscam"
+      ],
+      "summary": "Suspected C2 admin panels tied to the Coruna/DarkSword iOS exploit ecosystem, with crypto wallet theft, remote command execution and shared adm.js variants.",
+      "threat_type": "c2",
+      "tweet_id": "2139393720202256722",
+      "type": "domain",
+      "value": "ht.jcnwyshzi0brtsw0.icu"
     },
     "htx.mail-verify-center.com": {
       "confidence": 0.85,
@@ -68121,21 +68196,6 @@
       "tweet_id": "2128803140711452966",
       "type": "domain",
       "value": "hyrqorvelanth.org"
-    },
-    "hyygu2.top": {
-      "confidence": 0.85,
-      "date": "2026-12-03 14:54:44",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "malvertising"
-      ],
-      "summary": "Fake Google Chrome download campaign: lure domains serving ChromeSetup ZIP payloads from gglchrome.com.cn and Aliyun OSS buckets.",
-      "threat_type": "malware",
-      "tweet_id": "2128503204401082665",
-      "type": "domain",
-      "value": "hyygu2.top"
     },
     "hzzdqc.com": {
       "confidence": 0.8,
@@ -69292,34 +69352,6 @@
       "tweet_id": "2129199645318423024",
       "type": "url",
       "value": "http://itm.ebay.co.uk.6e960cfc01e049.de/aw/eBayISAPIdll/01KGJ6AGTEYS8VNABTAH1DE3YS/7d2a13a39cbe24380978f354290c0/1"
-    },
-    "iudfhjiortjhiurjtshjiortsjh0ipoerwjf.com": {
-      "confidence": 0.6,
-      "date": "2026-12-03 14:13:56",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "Websocket C2 domain with a long random-string name; analysis ongoing.",
-      "threat_type": "c2",
-      "tweet_id": "2128492939391418516",
-      "type": "domain",
-      "value": "iudfhjiortjhiurjtshjiortsjh0ipoerwjf.com"
-    },
-    "iudfhjiortjhiurjtshjiortsjh0ipoerwjf.com:8443": {
-      "confidence": 0.6,
-      "date": "2026-12-03 14:23:01",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2"
-      ],
-      "summary": "C2 endpoint on port 8443 at a long random-string domain, shared by researchers.",
-      "threat_type": "c2",
-      "tweet_id": "2128495222497673413",
-      "type": "url",
-      "value": "https://iudfhjiortjhiurjtshjiortsjh0ipoerwjf.com:8443"
     },
     "ivd3xb.com": {
       "confidence": 0.85,
@@ -70744,21 +70776,6 @@
       "tweet_id": "2129928831490551932",
       "type": "url",
       "value": "https://kfqtmr.com/secure/access/jwuy"
-    },
-    "kghbghjg.xyz": {
-      "confidence": 0.8,
-      "date": "2026-12-03 14:52:09",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "magecart",
-        "malware"
-      ],
-      "summary": "Magecart skimmer on a US fast-food ordering site delivered via WebRTC; domains linked to loader and TURN infrastructure.",
-      "threat_type": "malware",
-      "tweet_id": "2128502556158542035",
-      "type": "domain",
-      "value": "kghbghjg.xyz"
     },
     "kidscollage128.live": {
       "confidence": 0.75,
@@ -72250,21 +72267,6 @@
       "type": "domain",
       "value": "libertyshoppe.com"
     },
-    "libgyjka.top": {
-      "confidence": 0.8,
-      "date": "2026-12-03 14:52:09",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "magecart",
-        "malware"
-      ],
-      "summary": "Magecart skimmer on a US fast-food ordering site delivered via WebRTC; domains linked to loader and TURN infrastructure.",
-      "threat_type": "malware",
-      "tweet_id": "2128502556158542035",
-      "type": "domain",
-      "value": "libgyjka.top"
-    },
     "lichamhomnay.edu.vn": {
       "confidence": 0.8,
       "date": "2026-12-21 08:10:19",
@@ -72427,6 +72429,38 @@
       "tweet_id": "2131449282246881355",
       "type": "domain",
       "value": "linkedin-verificatio-oknf.bolt.host"
+    },
+    "linkk.ing": {
+      "confidence": 0.8,
+      "date": "2027-01-02 11:46:00",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "OverLord",
+      "suggested_tags": [
+        "rat",
+        "malware",
+        "c2"
+      ],
+      "summary": "OverLord RAT delivered via a Google Sites lure and short link, using an Invoice VHDX and a sideloaded DLL, with C2 on port 5173.",
+      "threat_type": "malware",
+      "tweet_id": "2139327343516889289",
+      "type": "domain",
+      "value": "linkk.ing"
+    },
+    "linkk.ing/jyxek": {
+      "confidence": 0.8,
+      "date": "2027-01-02 11:46:00",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "OverLord",
+      "suggested_tags": [
+        "rat",
+        "malware",
+        "c2"
+      ],
+      "summary": "OverLord RAT delivered via a Google Sites lure and short link, using an Invoice VHDX and a sideloaded DLL, with C2 on port 5173.",
+      "threat_type": "malware",
+      "tweet_id": "2139327343516889289",
+      "type": "url",
+      "value": "http://linkk.ing/JyXeK"
     },
     "links.githubsecure.com": {
       "confidence": 0.7,
@@ -72655,21 +72689,6 @@
       "tweet_id": "2138311606928859229",
       "type": "url",
       "value": "http://live-for-life.co/save-my-life"
-    },
-    "liveghotbfg.top": {
-      "confidence": 0.8,
-      "date": "2026-12-03 14:52:09",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "magecart",
-        "malware"
-      ],
-      "summary": "Magecart skimmer on a US fast-food ordering site delivered via WebRTC; domains linked to loader and TURN infrastructure.",
-      "threat_type": "malware",
-      "tweet_id": "2128502556158542035",
-      "type": "domain",
-      "value": "liveghotbfg.top"
     },
     "livemeet-pro.cfd": {
       "confidence": 0.6,
@@ -74000,18 +74019,6 @@
       "type": "domain",
       "value": "mainnet.base.org"
     },
-    "manlivep.org": {
-      "confidence": 0.3,
-      "date": "2026-12-03 18:05:44",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Infrastructure hunting list: domain deck-luck.com (Hostinger IPv6) and retroactive domain manlivep.org with IP 159.198.75.197 (Namecheap); details to follow.",
-      "threat_type": "other",
-      "tweet_id": "2128551271338742238",
-      "type": "domain",
-      "value": "manlivep.org"
-    },
     "maps-gstatic.com": {
       "confidence": 0.8,
       "date": "2026-12-28 14:35:43",
@@ -74630,6 +74637,21 @@
       "tweet_id": "2130029952716124446",
       "type": "domain",
       "value": "mgmagaji.com"
+    },
+    "micb.md": {
+      "confidence": 0.5,
+      "date": "2027-01-02 11:58:44",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "ARTEX",
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Thread on a .pdf.lnk that called back to a C2 over TCP 25603, found in ARTEX logs; the LNK filename references the target bank micb.md.",
+      "threat_type": "malware",
+      "tweet_id": "2139330549520998401",
+      "type": "domain",
+      "value": "micb.md"
     },
     "micniwth.com": {
       "confidence": 0.85,
@@ -76450,20 +76472,6 @@
       "type": "domain",
       "value": "my-uz-soliq.com"
     },
-    "my.1-password.us.com": {
-      "confidence": 0.88,
-      "date": "2026-12-03 15:12:40",
-      "enriched_at": "2026-12-17T18:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Credential harvesting domains impersonating 1Password and Zendesk support, with payday-loan-themed redirector domains.",
-      "threat_type": "phishing",
-      "tweet_id": "2128507717761589472",
-      "type": "domain",
-      "value": "my.1-password.us.com"
-    },
     "my.1password-support.at": {
       "confidence": 0.8,
       "date": "2026-12-23 13:10:32",
@@ -76477,48 +76485,6 @@
       "tweet_id": "2135724740597686582",
       "type": "domain",
       "value": "my.1password-support.at"
-    },
-    "my.password-support.co": {
-      "confidence": 0.88,
-      "date": "2026-12-03 15:12:40",
-      "enriched_at": "2026-12-17T18:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Credential harvesting domains impersonating 1Password and Zendesk support, with payday-loan-themed redirector domains.",
-      "threat_type": "phishing",
-      "tweet_id": "2128507717761589472",
-      "type": "domain",
-      "value": "my.password-support.co"
-    },
-    "my.support-zendesk.cc": {
-      "confidence": 0.88,
-      "date": "2026-12-03 15:12:40",
-      "enriched_at": "2026-12-17T18:40:05Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Credential harvesting domains impersonating 1Password and Zendesk support, with payday-loan-themed redirector domains.",
-      "threat_type": "phishing",
-      "tweet_id": "2128507717761589472",
-      "type": "domain",
-      "value": "my.support-zendesk.cc"
-    },
-    "my5.1password-support.com.co": {
-      "confidence": 0.85,
-      "date": "2026-12-03 15:12:40",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Credential-harvesting domains spoofing 1Password and Zendesk support, fed by payday-loan-named redirector domains.",
-      "threat_type": "phishing",
-      "tweet_id": "2128507717761589472",
-      "type": "domain",
-      "value": "my5.1password-support.com.co"
     },
     "myaccntfxremb.com": {
       "confidence": 0.85,
@@ -77413,24 +77379,6 @@
       "tweet_id": "2133543394463146310",
       "type": "domain",
       "value": "newocean.sfo3.digitaloceanspaces.com"
-    },
-    "nexs.my": {
-      "confidence": 0.9,
-      "date": "2026-12-03 17:01:05",
-      "enriched_at": "2026-12-25T00:40:04Z",
-      "family": "WC2RAT",
-      "suggested_tags": [
-        "rat",
-        "stealer",
-        "infostealer",
-        "c2",
-        "trojan"
-      ],
-      "summary": "WC2RAT Windows RAT stealing LINE session data, browser logins and wallet secrets; delivered via disk images with sideloaded DLL; C2 at nexs.my.",
-      "threat_type": "malware",
-      "tweet_id": "2128535001226789089",
-      "type": "domain",
-      "value": "nexs.my"
     },
     "nexs.my/api": {
       "confidence": 0.7,
@@ -79414,6 +79362,22 @@
       "type": "domain",
       "value": "pakmofa.com"
     },
+    "panel.154.12.51.77.sslip.io": {
+      "confidence": 0.8,
+      "date": "2027-01-02 16:09:45",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "Coruna",
+      "suggested_tags": [
+        "c2",
+        "malware",
+        "cryptoscam"
+      ],
+      "summary": "Suspected C2 admin panels tied to the Coruna/DarkSword iOS exploit ecosystem, with crypto wallet theft, remote command execution and shared adm.js variants.",
+      "threat_type": "c2",
+      "tweet_id": "2139393720202256722",
+      "type": "domain",
+      "value": "panel.154.12.51.77.sslip.io"
+    },
     "panel.185-163-204-98.sslip.io": {
       "confidence": 0.85,
       "date": "2026-12-28 06:46:47",
@@ -80555,20 +80519,6 @@
       "tweet_id": "2134316959919726748",
       "type": "url",
       "value": "https://portal-apps1.mywire.org/1.exe"
-    },
-    "portal.paydayloans-lawtonok.com": {
-      "confidence": 0.85,
-      "date": "2026-12-03 15:12:40",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Credential-harvesting domains spoofing 1Password and Zendesk support, fed by payday-loan-named redirector domains.",
-      "threat_type": "phishing",
-      "tweet_id": "2128507717761589472",
-      "type": "domain",
-      "value": "portal.paydayloans-lawtonok.com"
     },
     "portal.xhtd816a.cc": {
       "confidence": 0.85,
@@ -82481,21 +82431,6 @@
       "tweet_id": "2135676933165756561",
       "type": "url",
       "value": "https://raw.githubusercontent.com/mrxps4/scen/main/WorkspaceClientSetup.msi"
-    },
-    "rbsg9jsad.com": {
-      "confidence": 0.5,
-      "date": "2026-12-03 17:41:58",
-      "enriched_at": "2026-12-27T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "trojan"
-      ],
-      "summary": "Malware sample named 'LetsVPN.exe' reported on MalwareBazaar, associated with the domain www.rbsg9jsad.com.",
-      "threat_type": "malware",
-      "tweet_id": "2128545291724886403",
-      "type": "domain",
-      "value": "rbsg9jsad.com"
     },
     "rbx.ac": {
       "confidence": 0.85,
@@ -86017,21 +85952,6 @@
       "type": "url",
       "value": "https://shankerinternational.in/cgsi/index.html"
     },
-    "share.google/pyqa9ahrtpuadi0ep": {
-      "confidence": 0.9,
-      "date": "2026-12-03 17:23:11",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "clickfix"
-      ],
-      "summary": "ClickFix fake DocuSign phish abusing an Intuit open redirector and share.google to reach a DigitalOcean Spaces-hosted page.",
-      "threat_type": "phishing",
-      "tweet_id": "2128540565793034552",
-      "type": "url",
-      "value": "https://share.google/PYQa9AHRtPuADi0Ep"
-    },
     "shareddocs405.pages.dev": {
       "confidence": 0.7,
       "date": "2026-12-29 20:32:43",
@@ -86547,6 +86467,22 @@
       "tweet_id": "2132668765598793849",
       "type": "domain",
       "value": "site.jiancai008.com"
+    },
+    "sites.google.com/view/adria-custodia-753": {
+      "confidence": 0.8,
+      "date": "2027-01-02 11:46:00",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "OverLord",
+      "suggested_tags": [
+        "rat",
+        "malware",
+        "c2"
+      ],
+      "summary": "OverLord RAT delivered via a Google Sites lure and short link, using an Invoice VHDX and a sideloaded DLL, with C2 on port 5173.",
+      "threat_type": "malware",
+      "tweet_id": "2139327343516889289",
+      "type": "url",
+      "value": "http://sites.google.com/view/adria-custodia-753"
     },
     "sitioniemeyer.com.br": {
       "confidence": 0.8,
@@ -87958,36 +87894,6 @@
       "tweet_id": "2134178837126934690",
       "type": "domain",
       "value": "superaredu.com"
-    },
-    "supewormgpt84a.mysynology.net": {
-      "confidence": 0.55,
-      "date": "2026-12-03 17:48:01",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "Spanish-language court-summons lure delivering a JS sample that beacons over TCP to a dynamic-DNS C2 (supewormgpt84a.mysynology.net:3585).",
-      "threat_type": "c2",
-      "tweet_id": "2128546813326037408",
-      "type": "domain",
-      "value": "supewormgpt84a.mysynology.net"
-    },
-    "supewormgpt84a.mysynology.net:3585": {
-      "confidence": 0.55,
-      "date": "2026-12-03 17:48:01",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "Spanish-language court-summons lure delivering a JS sample that beacons over TCP to a dynamic-DNS C2 (supewormgpt84a.mysynology.net:3585).",
-      "threat_type": "c2",
-      "tweet_id": "2128546813326037408",
-      "type": "url",
-      "value": "http://supewormgpt84a.mysynology.net:3585"
     },
     "support-konto-netflix.com": {
       "confidence": 0.85,
@@ -89706,6 +89612,21 @@
       "type": "domain",
       "value": "truist.mail-verify-center.com"
     },
+    "trustwallet.com-wallet.cc": {
+      "confidence": 0.9,
+      "date": "2027-01-02 12:50:00",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing",
+        "cryptoscam"
+      ],
+      "summary": "Phishing site impersonating Trust Wallet via a lookalike domain (trustwallet.com-wallet.cc).",
+      "threat_type": "phishing",
+      "tweet_id": "2139343451707559947",
+      "type": "domain",
+      "value": "trustwallet.com-wallet.cc"
+    },
     "trustwallet.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -89770,6 +89691,22 @@
       "tweet_id": "2134588831047536951",
       "type": "domain",
       "value": "tspjt.com"
+    },
+    "tstcsy.com": {
+      "confidence": 0.8,
+      "date": "2027-01-02 16:09:45",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "Coruna",
+      "suggested_tags": [
+        "c2",
+        "malware",
+        "cryptoscam"
+      ],
+      "summary": "Suspected C2 admin panels tied to the Coruna/DarkSword iOS exploit ecosystem, with crypto wallet theft, remote command execution and shared adm.js variants.",
+      "threat_type": "c2",
+      "tweet_id": "2139393720202256722",
+      "type": "domain",
+      "value": "tstcsy.com"
     },
     "ttpl.fenrow.xyz": {
       "confidence": 0.6,
@@ -90498,21 +90435,6 @@
       "type": "domain",
       "value": "upgrade-passkey.com"
     },
-    "ur.aouhewo.cfd": {
-      "confidence": 0.8,
-      "date": "2026-12-03 14:52:09",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "magecart",
-        "malware"
-      ],
-      "summary": "Magecart skimmer on a US fast-food ordering site delivered via WebRTC; domains linked to loader and TURN infrastructure.",
-      "threat_type": "malware",
-      "tweet_id": "2128502556158542035",
-      "type": "domain",
-      "value": "ur.aouhewo.cfd"
-    },
     "us.yunrui0928.xyz": {
       "confidence": 0.5,
       "date": "2026-12-29 12:47:57",
@@ -90669,36 +90591,6 @@
       "type": "domain",
       "value": "v.nginx.at"
     },
-    "v2rabhrpc.oss-ap-southeast-1.aliyuncs.com": {
-      "confidence": 0.85,
-      "date": "2026-12-03 14:54:44",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "malvertising"
-      ],
-      "summary": "Fake Google Chrome download campaign: lure domains serving ChromeSetup ZIP payloads from gglchrome.com.cn and Aliyun OSS buckets.",
-      "threat_type": "malware",
-      "tweet_id": "2128503204401082665",
-      "type": "domain",
-      "value": "v2rabhrpc.oss-ap-southeast-1.aliyuncs.com"
-    },
-    "v2rabhrpc.oss-ap-southeast-1.aliyuncs.com/chromesetup-zz64.32.zip": {
-      "confidence": 0.85,
-      "date": "2026-12-03 14:54:44",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "malvertising"
-      ],
-      "summary": "Fake Google Chrome download campaign: lure domains serving ChromeSetup ZIP payloads from gglchrome.com.cn and Aliyun OSS buckets.",
-      "threat_type": "malware",
-      "tweet_id": "2128503204401082665",
-      "type": "url",
-      "value": "https://v2rabhrpc.oss-ap-southeast-1.aliyuncs.com/ChromeSetup-zz64.32.zip"
-    },
     "v342.cc": {
       "confidence": 0.85,
       "date": "2026-12-24 21:46:32",
@@ -90714,6 +90606,22 @@
       "tweet_id": "2136216983649780106",
       "type": "domain",
       "value": "v342.cc"
+    },
+    "v9x30x4kzzdrhl3.icu": {
+      "confidence": 0.8,
+      "date": "2027-01-02 16:09:45",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "Coruna",
+      "suggested_tags": [
+        "c2",
+        "malware",
+        "cryptoscam"
+      ],
+      "summary": "Suspected C2 admin panels tied to the Coruna/DarkSword iOS exploit ecosystem, with crypto wallet theft, remote command execution and shared adm.js variants.",
+      "threat_type": "c2",
+      "tweet_id": "2139393720202256722",
+      "type": "domain",
+      "value": "v9x30x4kzzdrhl3.icu"
     },
     "vamosplas.skin": {
       "confidence": 0.6,
@@ -92451,6 +92359,21 @@
       "type": "domain",
       "value": "whoowc.com"
     },
+    "whstapp-my.com": {
+      "confidence": 0.8,
+      "date": "2027-01-02 17:26:06",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "DarkSword",
+      "suggested_tags": [
+        "phishing",
+        "malware"
+      ],
+      "summary": "Typosquatted WhatsApp domain hosting a fake real-estate site; the /ws page loads an iOS exploit kit loader (DarkSword) via a full-screen frame.",
+      "threat_type": "malware",
+      "tweet_id": "2139412935764267329",
+      "type": "domain",
+      "value": "whstapp-my.com"
+    },
     "whydoesnteverybodyliketechno.com": {
       "confidence": 0.8,
       "date": "2026-12-14 08:03:08",
@@ -93676,20 +93599,6 @@
       "type": "url",
       "value": "http://www.driftcrowd.com/k30y"
     },
-    "www.dropbox.com/scl/fi/1rbfzumgbzhv3ffnxiesh/a_1796053256_7870.exe?rlkey=u3r2y7d93f6clxvtun3u4bn50&dl=1": {
-      "confidence": 0.5,
-      "date": "2026-12-03 15:03:50",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Zip lure 'FunnelBox API Integration' hosting multi-stage payloads (.a3x, .exe, .dat) on Dropbox; AutoIt-based loader chain suspected.",
-      "threat_type": "malware",
-      "tweet_id": "2128505494826332570",
-      "type": "url",
-      "value": "https://www.dropbox.com/scl/fi/1rbfzumgbzhv3ffnxiesh/a_1796053256_7870.exe?rlkey=u3r2y7d93f6clxvtun3u4bn50&dl=1"
-    },
     "www.dropbox.com/scl/fi/66du88dnnpyfngzmvd07q/s8hsjnd.zip?rlkey=bk5c86boysmn6vxqw7zx7yfxz&st=e4qj9pxx&dl=0": {
       "confidence": 0.8,
       "date": "2026-12-07 15:49:02",
@@ -93741,20 +93650,6 @@
       "type": "url",
       "value": "https://www.dropbox.com/scl/fi/7jhxc4mlmyypvp0i62pmn/gewgeg.zip?rlkey=pzuaagpgpvlgpxdot1rit4vcr&st=3th9gqxx&dl=1"
     },
-    "www.dropbox.com/scl/fi/gkoab831v9012n46ye5tp/funnelbox-api-integration-wtraffic.pdf?rlkey=gi87aeb3qwohhie9hca2h7kfq&dl=1": {
-      "confidence": 0.5,
-      "date": "2026-12-03 15:03:50",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Zip lure 'FunnelBox API Integration' hosting multi-stage payloads (.a3x, .exe, .dat) on Dropbox; AutoIt-based loader chain suspected.",
-      "threat_type": "malware",
-      "tweet_id": "2128505494826332570",
-      "type": "url",
-      "value": "https://www.dropbox.com/scl/fi/gkoab831v9012n46ye5tp/FunnelBox-API-Integration-WTraffic.pdf?rlkey=gi87aeb3qwohhie9hca2h7kfq&dl=1"
-    },
     "www.dropbox.com/scl/fi/hc9dy85xljopg5k0cqcjt/thong-tin-sai-sot-ke-khai-thong-tin.iso?rlkey=6n8vlnmp2nxkgl0btvdlla9af&st=olohzjcf&dl=1": {
       "confidence": 0.55,
       "date": "2026-12-23 17:48:01",
@@ -93768,20 +93663,6 @@
       "tweet_id": "2135794571908948477",
       "type": "url",
       "value": "https://www.dropbox.com/scl/fi/hc9dy85xljopg5k0cqcjt/Thong-tin-sai-sot-ke-khai-thong-tin.iso?rlkey=6n8vlnmp2nxkgl0btvdlla9af&st=olohzjcf&dl=1"
-    },
-    "www.dropbox.com/scl/fi/lty79d714qjm942f9v6u7/p_1796053256_7870.a3x?rlkey=ewzujcdkilu28w93ntriol0gv&dl=1": {
-      "confidence": 0.5,
-      "date": "2026-12-03 15:03:50",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Zip lure 'FunnelBox API Integration' hosting multi-stage payloads (.a3x, .exe, .dat) on Dropbox; AutoIt-based loader chain suspected.",
-      "threat_type": "malware",
-      "tweet_id": "2128505494826332570",
-      "type": "url",
-      "value": "https://www.dropbox.com/scl/fi/lty79d714qjm942f9v6u7/P_1796053256_7870.a3x?rlkey=ewzujcdkilu28w93ntriol0gv&dl=1"
     },
     "www.dropbox.com/scl/fi/p41bus8quxq2xm8jo7e0h/updatepng.rar?rlkey=sq8x91zh9tte4n77am0nf1bis&st=l04nd506&dl=1": {
       "confidence": 0.8,
@@ -93799,20 +93680,6 @@
       "tweet_id": "2129966419848622499",
       "type": "url",
       "value": "https://www.dropbox.com/scl/fi/p41bus8quxq2xm8jo7e0h/UpdatePNG.rar?rlkey=sq8x91zh9tte4n77am0nf1bis&st=l04nd506&dl=1"
-    },
-    "www.dropbox.com/scl/fi/rbnf0iu72waw34gt4thfj/gw256arw7v.dat?rlkey=xyp8bwmm9h8l2pkzzl2vld1bb&dl=1": {
-      "confidence": 0.5,
-      "date": "2026-12-03 15:03:50",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "Zip lure 'FunnelBox API Integration' hosting multi-stage payloads (.a3x, .exe, .dat) on Dropbox; AutoIt-based loader chain suspected.",
-      "threat_type": "malware",
-      "tweet_id": "2128505494826332570",
-      "type": "url",
-      "value": "https://www.dropbox.com/scl/fi/rbnf0iu72waw34gt4thfj/GW256arW7V.dat?rlkey=xyp8bwmm9h8l2pkzzl2vld1bb&dl=1"
     },
     "www.dytp.com": {
       "confidence": 0.85,
@@ -93902,6 +93769,22 @@
       "tweet_id": "2131262929991573955",
       "type": "url",
       "value": "http://www.feylog.com/5dsb"
+    },
+    "www.fff777.top": {
+      "confidence": 0.8,
+      "date": "2027-01-02 16:09:45",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "Coruna",
+      "suggested_tags": [
+        "c2",
+        "malware",
+        "cryptoscam"
+      ],
+      "summary": "Suspected C2 admin panels tied to the Coruna/DarkSword iOS exploit ecosystem, with crypto wallet theft, remote command execution and shared adm.js variants.",
+      "threat_type": "c2",
+      "tweet_id": "2139393720202256722",
+      "type": "url",
+      "value": "http://www.fff777.top"
     },
     "www.findvauwry.xyz": {
       "confidence": 0.85,
@@ -94010,21 +93893,6 @@
       "tweet_id": "2138008190055014822",
       "type": "url",
       "value": "https://www.geekcare.top"
-    },
-    "www.gglchrome.com.cn/chromesetup-bz64.32.zip": {
-      "confidence": 0.85,
-      "date": "2026-12-03 14:54:44",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "malvertising"
-      ],
-      "summary": "Fake Google Chrome download campaign: lure domains serving ChromeSetup ZIP payloads from gglchrome.com.cn and Aliyun OSS buckets.",
-      "threat_type": "malware",
-      "tweet_id": "2128503204401082665",
-      "type": "url",
-      "value": "https://www.gglchrome.com.cn/ChromeSetup-bz64.32.zip"
     },
     "www.gjgj520.xyz": {
       "confidence": 0.85,
@@ -94583,21 +94451,6 @@
       "type": "url",
       "value": "http://www.rared.cn"
     },
-    "www.rbsg9jsad.com": {
-      "confidence": 0.5,
-      "date": "2026-12-03 17:41:58",
-      "enriched_at": "2026-12-27T06:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "trojan"
-      ],
-      "summary": "Malware sample named 'LetsVPN.exe' reported on MalwareBazaar, associated with the domain www.rbsg9jsad.com.",
-      "threat_type": "malware",
-      "tweet_id": "2128545291724886403",
-      "type": "url",
-      "value": "http://www.rbsg9jsad.com"
-    },
     "www.renditorwenki.net": {
       "confidence": 0.85,
       "date": "2026-12-14 18:49:32",
@@ -94852,6 +94705,22 @@
       "type": "url",
       "value": "http://www.tnx8qf57o1ktr3wnocku.online"
     },
+    "www.tstcsy.com": {
+      "confidence": 0.8,
+      "date": "2027-01-02 16:09:45",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "Coruna",
+      "suggested_tags": [
+        "c2",
+        "malware",
+        "cryptoscam"
+      ],
+      "summary": "Suspected C2 admin panels tied to the Coruna/DarkSword iOS exploit ecosystem, with crypto wallet theft, remote command execution and shared adm.js variants.",
+      "threat_type": "c2",
+      "tweet_id": "2139393720202256722",
+      "type": "url",
+      "value": "http://www.tstcsy.com"
+    },
     "www.tuticketmundo.com": {
       "confidence": 0.7,
       "date": "2026-12-21 13:22:35",
@@ -94978,6 +94847,22 @@
       "tweet_id": "2136216983649780106",
       "type": "url",
       "value": "http://www.v342.cc"
+    },
+    "www.v9x30x4kzzdrhl3.icu": {
+      "confidence": 0.8,
+      "date": "2027-01-02 16:09:45",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "Coruna",
+      "suggested_tags": [
+        "c2",
+        "malware",
+        "cryptoscam"
+      ],
+      "summary": "Suspected C2 admin panels tied to the Coruna/DarkSword iOS exploit ecosystem, with crypto wallet theft, remote command execution and shared adm.js variants.",
+      "threat_type": "c2",
+      "tweet_id": "2139393720202256722",
+      "type": "url",
+      "value": "http://www.v9x30x4kzzdrhl3.icu"
     },
     "www.vaptc.com": {
       "confidence": 0.5,
@@ -95144,6 +95029,22 @@
       "tweet_id": "2135343700909735995",
       "type": "url",
       "value": "http://www.ydsysm.com"
+    },
+    "www.yhmdkbm3bav1z22.icu": {
+      "confidence": 0.8,
+      "date": "2027-01-02 16:09:45",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "Coruna",
+      "suggested_tags": [
+        "c2",
+        "malware",
+        "cryptoscam"
+      ],
+      "summary": "Suspected C2 admin panels tied to the Coruna/DarkSword iOS exploit ecosystem, with crypto wallet theft, remote command execution and shared adm.js variants.",
+      "threat_type": "c2",
+      "tweet_id": "2139393720202256722",
+      "type": "url",
+      "value": "http://www.yhmdkbm3bav1z22.icu"
     },
     "www.yjyjt.net": {
       "confidence": 0.85,
@@ -95998,6 +95899,22 @@
       "type": "domain",
       "value": "ydaxk6xkj2nugewtzg3hrrvjr4pjbzmpo3jnqmi5ybfblxyragthrwid.onion"
     },
+    "ydfczsyghtym.com": {
+      "confidence": 0.8,
+      "date": "2027-01-02 16:09:45",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "Coruna",
+      "suggested_tags": [
+        "c2",
+        "malware",
+        "cryptoscam"
+      ],
+      "summary": "Suspected C2 admin panels tied to the Coruna/DarkSword iOS exploit ecosystem, with crypto wallet theft, remote command execution and shared adm.js variants.",
+      "threat_type": "c2",
+      "tweet_id": "2139393720202256722",
+      "type": "domain",
+      "value": "ydfczsyghtym.com"
+    },
     "ydsysm.com": {
       "confidence": 0.7,
       "date": "2026-12-22 11:56:25",
@@ -96028,6 +95945,22 @@
       "tweet_id": "2130300648956539322",
       "type": "domain",
       "value": "yfcnamcdu.com"
+    },
+    "yhmdkbm3bav1z22.icu": {
+      "confidence": 0.8,
+      "date": "2027-01-02 16:09:45",
+      "enriched_at": "2027-01-02T18:40:04Z",
+      "family": "Coruna",
+      "suggested_tags": [
+        "c2",
+        "malware",
+        "cryptoscam"
+      ],
+      "summary": "Suspected C2 admin panels tied to the Coruna/DarkSword iOS exploit ecosystem, with crypto wallet theft, remote command execution and shared adm.js variants.",
+      "threat_type": "c2",
+      "tweet_id": "2139393720202256722",
+      "type": "domain",
+      "value": "yhmdkbm3bav1z22.icu"
     },
     "yintak.cam": {
       "confidence": 0.6,
@@ -97012,21 +96945,6 @@
       "type": "url",
       "value": "http://zsvvvverty.work:4782"
     },
-    "zu.adsaosjai.cfd": {
-      "confidence": 0.8,
-      "date": "2026-12-03 14:52:09",
-      "enriched_at": "2026-12-03T18:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "magecart",
-        "malware"
-      ],
-      "summary": "Magecart skimmer on a US fast-food ordering site delivered via WebRTC; domains linked to loader and TURN infrastructure.",
-      "threat_type": "malware",
-      "tweet_id": "2128502556158542035",
-      "type": "domain",
-      "value": "zu.adsaosjai.cfd"
-    },
     "zx174xk75q3fd.style-shop.shop": {
       "confidence": 0.85,
       "date": "2026-12-15 16:06:44",
@@ -97259,6 +97177,6 @@
       "value": "\u8acb\u6c42\u66f8\u660e\u7d30\u66f8.pdf.zip"
     }
   },
-  "generated_at": "2027-01-02T12:40:05Z",
+  "generated_at": "2027-01-02T18:40:04Z",
   "window_days": 30
 }
