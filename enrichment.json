@@ -18,8 +18,12 @@
       "last_attempt": "2026-12-30T06:40:05Z"
     },
     "2133557361860391180": {
+      "attempts": 2,
+      "last_attempt": "2027-01-02T00:40:04Z"
+    },
+    "2133683186605437095": {
       "attempts": 1,
-      "last_attempt": "2027-01-01T18:40:05Z"
+      "last_attempt": "2027-01-02T00:40:04Z"
     },
     "2135297116461473840": {
       "attempts": 2,
@@ -4556,18 +4560,6 @@
       "tweet_id": "2134981688308732294",
       "type": "url",
       "value": "http://123.207.218.60/login"
-    },
-    "123.58.205.217": {
-      "confidence": 0.2,
-      "date": "2026-12-02 19:58:39",
-      "enriched_at": "2026-12-03T00:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "IP address 123.58.205.217 shared without context; likely malicious infrastructure but no details provided.",
-      "threat_type": "other",
-      "tweet_id": "2128217298867568900",
-      "type": "url",
-      "value": "http://123.58.205.217"
     },
     "123.58.219.171": {
       "confidence": 0.3,
@@ -9535,6 +9527,20 @@
       "tweet_id": "2134981688308732294",
       "type": "url",
       "value": "http://162.35.60.100:8787/login"
+    },
+    "162.4.84.247": {
+      "confidence": 0.85,
+      "date": "2026-12-12 22:01:44",
+      "enriched_at": "2027-01-02T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site impersonating Allegro Lokalnie hosted on 162.4.84.247, detected by PhishStats.",
+      "threat_type": "phishing",
+      "tweet_id": "2131872155835253066",
+      "type": "ip",
+      "value": "162.4.84.247"
     },
     "162.43.43.133": {
       "confidence": 0.6,
@@ -14938,6 +14944,18 @@
       "tweet_id": "2132661805701034296",
       "type": "ip",
       "value": "20.112.82.93"
+    },
+    "20.119.97.237": {
+      "confidence": 0.25,
+      "date": "2027-01-01 22:07:12",
+      "enriched_at": "2027-01-02T00:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "IP address 20.119.97.237 flagged as an IOC; it is hosted in Microsoft's network. No further context provided.",
+      "threat_type": "other",
+      "tweet_id": "2139121286240469386",
+      "type": "url",
+      "value": "http://20.119.97.237"
     },
     "20.120.19.222": {
       "confidence": 0.7,
@@ -23717,6 +23735,42 @@
       "type": "url",
       "value": "http://45.153.34.121"
     },
+    "45.154.98.148": {
+      "confidence": 0.85,
+      "date": "2027-01-01 18:15:30",
+      "enriched_at": "2027-01-02T00:40:04Z",
+      "family": "Pikachu",
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "cryptoscam",
+        "c2",
+        "phishing"
+      ],
+      "summary": "Pikachu crypto-wallet stealer with AI chat assistant replaces Ledger/Trezor apps with fake recovery-phrase windows; linked Pikachi router/camera botnet and fake Ledger sites.",
+      "threat_type": "malware",
+      "tweet_id": "2139062977420558637",
+      "type": "ip",
+      "value": "45.154.98.148"
+    },
+    "45.154.98.148:8080": {
+      "confidence": 0.85,
+      "date": "2027-01-01 18:15:30",
+      "enriched_at": "2027-01-02T00:40:04Z",
+      "family": "Pikachu",
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "cryptoscam",
+        "c2",
+        "phishing"
+      ],
+      "summary": "Pikachu crypto-wallet stealer with AI chat assistant replaces Ledger/Trezor apps with fake recovery-phrase windows; linked Pikachi router/camera botnet and fake Ledger sites.",
+      "threat_type": "malware",
+      "tweet_id": "2139062977420558637",
+      "type": "url",
+      "value": "http://45.154.98.148:8080"
+    },
     "45.158.8.80": {
       "confidence": 0.85,
       "date": "2026-12-20 19:21:59",
@@ -24762,22 +24816,6 @@
       "tweet_id": "2137893385394659599",
       "type": "url",
       "value": "http://47.242.225.118:8787"
-    },
-    "47.76.174.189": {
-      "confidence": 0.6,
-      "date": "2026-12-02 21:22:52",
-      "enriched_at": "2026-12-03T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2",
-        "apt"
-      ],
-      "summary": "Likely Chinese-nexus malware using a DLL tied to Sangfor EDR (libepsbase.dll), contacting apiupdate.com C2 hosted on Hong Kong IP 47.76.174.189.",
-      "threat_type": "c2",
-      "tweet_id": "2070561112349905138",
-      "type": "url",
-      "value": "http://47.76.174.189"
     },
     "47.79.122.127": {
       "confidence": 0.8,
@@ -26746,6 +26784,20 @@
       "type": "sha256",
       "value": "54d767e329ebad041ba307c1c16c7a82852fd6ce62bef4fd44d15bbb828fe8f9"
     },
+    "552957e0aa8cb1d606123e5d160a60d2eb300fd19c2175b2c3b76cb11dffe067": {
+      "confidence": 0.4,
+      "date": "2027-01-01 22:50:58",
+      "enriched_at": "2027-01-02T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "MSI file 'v2-msi-2.msi' submitted to MalwareBazaar from Poland; no family identified.",
+      "threat_type": "malware",
+      "tweet_id": "2139132299488723278",
+      "type": "sha256",
+      "value": "552957e0aa8cb1d606123e5d160a60d2eb300fd19c2175b2c3b76cb11dffe067"
+    },
     "557f3d9dcea0207bc334935a3d81e5d8": {
       "confidence": 0.85,
       "date": "2026-12-22 11:51:18",
@@ -27345,6 +27397,24 @@
       "tweet_id": "2128628240571084981",
       "type": "sha256",
       "value": "5a4e4103a53dfb1642f1807e787e8a11ec47356eaefd1a30b0e65c7eccfa21f3"
+    },
+    "5a6291b8e7878b26534d263a000d827444c075f48de6b948c1af5d5d8c7b0fbc": {
+      "confidence": 0.85,
+      "date": "2027-01-01 18:15:30",
+      "enriched_at": "2027-01-02T00:40:04Z",
+      "family": "Pikachu",
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "cryptoscam",
+        "c2",
+        "phishing"
+      ],
+      "summary": "Pikachu crypto-wallet stealer with AI chat assistant replaces Ledger/Trezor apps with fake recovery-phrase windows; linked Pikachi router/camera botnet and fake Ledger sites.",
+      "threat_type": "malware",
+      "tweet_id": "2139062977420558637",
+      "type": "sha256",
+      "value": "5a6291b8e7878b26534d263a000d827444c075f48de6b948c1af5d5d8c7b0fbc"
     },
     "5a8c91568598cca5cf72edb590e5d0abef3e86bebea19c43be7dd93220c02d3f": {
       "confidence": 0.6,
@@ -28033,23 +28103,6 @@
       "tweet_id": "2137982816482898224",
       "type": "sha256",
       "value": "60bf733a6097775ce328dfc8a873b74389b6166868c29207df4ebad5b35d2d0a"
-    },
-    "60c2a0af9e6ba1dc817a2fa3e6b4c74319bdc309582dad4709945cf47ac68601": {
-      "confidence": 0.7,
-      "date": "2026-12-02 23:56:59",
-      "enriched_at": "2026-12-03T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing",
-        "trojan"
-      ],
-      "summary": "Android malware disguised as TikTok for adults, distributed via a Japanese-targeted phishing site japan-wind-1.com.",
-      "threat_type": "malware",
-      "tweet_id": "2128277280531300599",
-      "type": "sha256",
-      "value": "60c2a0af9e6ba1dc817a2fa3e6b4c74319bdc309582dad4709945cf47ac68601"
     },
     "61.18.208.171": {
       "confidence": 0.75,
@@ -30256,6 +30309,22 @@
       "tweet_id": "2133033243243126955",
       "type": "md5",
       "value": "6bb70a559cbef6edfca05efe6c5c8576"
+    },
+    "6bd5aa6cff41f9cd5233cea181e9f0c5be7d91b5294e6340fcd4c293e22a505d": {
+      "confidence": 0.6,
+      "date": "2027-01-01 22:43:48",
+      "enriched_at": "2027-01-02T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer"
+      ],
+      "summary": "Executable 'Codex ininity tokens.exe' seen in Slovakia that exfiltrates data via a Telegram bot API sendDocument endpoint, consistent with a stealer.",
+      "threat_type": "malware",
+      "tweet_id": "2139130498765234204",
+      "type": "sha256",
+      "value": "6bd5aa6cff41f9cd5233cea181e9f0c5be7d91b5294e6340fcd4c293e22a505d"
     },
     "6c0373137b82808f44e70c44fcd47384ca51f4c5066289eac535485add7b1db9": {
       "confidence": 0.75,
@@ -33637,6 +33706,22 @@
       "type": "ip",
       "value": "82.77.59.42"
     },
+    "82182ca91ecadd7fa18a3536176f21345d3705fb3fa57d43339fcdfbded68ddb": {
+      "confidence": 0.7,
+      "date": "2027-01-01 23:35:47",
+      "enriched_at": "2027-01-02T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "malware",
+        "phishing"
+      ],
+      "summary": "Android malware disguised as a ticket app, distributed via a phishing site on an eu.cc domain; sample hash reported on VirusTotal.",
+      "threat_type": "malware",
+      "tweet_id": "2139143579570417859",
+      "type": "sha256",
+      "value": "82182ca91ecadd7fa18a3536176f21345d3705fb3fa57d43339fcdfbded68ddb"
+    },
     "825d7889287b74d44ae7c0c2b600636a5e4ebc16fbe8738be6497e9a9c1a6e40": {
       "confidence": 0.6,
       "date": "2026-12-10 19:39:43",
@@ -35500,20 +35585,6 @@
       "type": "domain",
       "value": "8ex2l6o1ikgwx2u1fj2dzi8.cfd"
     },
-    "8f78b24d52a5bc317698ddc9cf23a2bee33b90c7e9e522a3c33145e634684bea": {
-      "confidence": 0.4,
-      "date": "2026-12-02 20:02:58",
-      "enriched_at": "2026-12-03T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware"
-      ],
-      "summary": "ELF binary sample uploaded to MalwareBazaar; no family or behavior details given.",
-      "threat_type": "malware",
-      "tweet_id": "2128218385548796186",
-      "type": "sha256",
-      "value": "8f78b24d52a5bc317698ddc9cf23a2bee33b90c7e9e522a3c33145e634684bea"
-    },
     "8fab7f738b2491d62b882044e2a1746fc8cdcd9b94cc8231c1bd7b77451efe9b": {
       "confidence": 0.85,
       "date": "2026-12-05 09:47:00",
@@ -36313,6 +36384,60 @@
       "tweet_id": "2138204217856737477",
       "type": "md5",
       "value": "92f9f01be485243051ba7e608077623d"
+    },
+    "93.113.25.132": {
+      "confidence": 0.85,
+      "date": "2027-01-01 18:15:30",
+      "enriched_at": "2027-01-02T00:40:04Z",
+      "family": "Pikachu",
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "cryptoscam",
+        "c2",
+        "phishing"
+      ],
+      "summary": "Pikachu crypto-wallet stealer with AI chat assistant replaces Ledger/Trezor apps with fake recovery-phrase windows; linked Pikachi router/camera botnet and fake Ledger sites.",
+      "threat_type": "malware",
+      "tweet_id": "2139062977420558637",
+      "type": "ip",
+      "value": "93.113.25.132"
+    },
+    "93.113.25.132:8080": {
+      "confidence": 0.85,
+      "date": "2027-01-01 18:15:30",
+      "enriched_at": "2027-01-02T00:40:04Z",
+      "family": "Pikachu",
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "cryptoscam",
+        "c2",
+        "phishing"
+      ],
+      "summary": "Pikachu crypto-wallet stealer with AI chat assistant replaces Ledger/Trezor apps with fake recovery-phrase windows; linked Pikachi router/camera botnet and fake Ledger sites.",
+      "threat_type": "malware",
+      "tweet_id": "2139062977420558637",
+      "type": "url",
+      "value": "http://93.113.25.132:8080"
+    },
+    "93.113.25.132:961": {
+      "confidence": 0.85,
+      "date": "2027-01-01 18:15:30",
+      "enriched_at": "2027-01-02T00:40:04Z",
+      "family": "Pikachu",
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "cryptoscam",
+        "c2",
+        "phishing"
+      ],
+      "summary": "Pikachu crypto-wallet stealer with AI chat assistant replaces Ledger/Trezor apps with fake recovery-phrase windows; linked Pikachi router/camera botnet and fake Ledger sites.",
+      "threat_type": "malware",
+      "tweet_id": "2139062977420558637",
+      "type": "url",
+      "value": "http://93.113.25.132:961"
     },
     "93.113.25.72": {
       "confidence": 0.5,
@@ -41111,51 +41236,6 @@
       "type": "domain",
       "value": "algolia.mountmykey.com"
     },
-    "ali-express.buzz": {
-      "confidence": 0.85,
-      "date": "2026-12-02 18:43:56",
-      "enriched_at": "2026-12-03T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "AliExpress impersonation campaign across multiple domains with fake e-commerce platform, login, identity/banking forms, and wallet deposits; fraud unconfirmed.",
-      "threat_type": "scam",
-      "tweet_id": "2128198498780897788",
-      "type": "domain",
-      "value": "ali-express.buzz"
-    },
-    "ali-express.click": {
-      "confidence": 0.85,
-      "date": "2026-12-02 18:43:56",
-      "enriched_at": "2026-12-03T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "AliExpress impersonation campaign across multiple domains with fake e-commerce platform, login, identity/banking forms, and wallet deposits; fraud unconfirmed.",
-      "threat_type": "scam",
-      "tweet_id": "2128198498780897788",
-      "type": "domain",
-      "value": "ali-express.click"
-    },
-    "ali-express.my": {
-      "confidence": 0.85,
-      "date": "2026-12-02 18:43:56",
-      "enriched_at": "2026-12-03T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "AliExpress impersonation campaign across multiple domains with fake e-commerce platform, login, identity/banking forms, and wallet deposits; fraud unconfirmed.",
-      "threat_type": "scam",
-      "tweet_id": "2128198498780897788",
-      "type": "domain",
-      "value": "ali-express.my"
-    },
     "alibaba.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -41172,66 +41252,6 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "alibaba.mail-verify-center.com"
-    },
-    "alie-xpress.bond": {
-      "confidence": 0.85,
-      "date": "2026-12-02 18:43:56",
-      "enriched_at": "2026-12-03T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "AliExpress impersonation campaign across multiple domains with fake e-commerce platform, login, identity/banking forms, and wallet deposits; fraud unconfirmed.",
-      "threat_type": "scam",
-      "tweet_id": "2128198498780897788",
-      "type": "domain",
-      "value": "alie-xpress.bond"
-    },
-    "alie-xpress.one": {
-      "confidence": 0.85,
-      "date": "2026-12-02 18:43:56",
-      "enriched_at": "2026-12-03T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "AliExpress impersonation campaign across multiple domains with fake e-commerce platform, login, identity/banking forms, and wallet deposits; fraud unconfirmed.",
-      "threat_type": "scam",
-      "tweet_id": "2128198498780897788",
-      "type": "domain",
-      "value": "alie-xpress.one"
-    },
-    "alie-xpress.shop": {
-      "confidence": 0.85,
-      "date": "2026-12-02 18:43:56",
-      "enriched_at": "2026-12-03T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "AliExpress impersonation campaign across multiple domains with fake e-commerce platform, login, identity/banking forms, and wallet deposits; fraud unconfirmed.",
-      "threat_type": "scam",
-      "tweet_id": "2128198498780897788",
-      "type": "domain",
-      "value": "alie-xpress.shop"
-    },
-    "alie-xpress.shop/api/user/auth/login": {
-      "confidence": 0.85,
-      "date": "2026-12-02 18:43:56",
-      "enriched_at": "2026-12-03T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "phishing"
-      ],
-      "summary": "AliExpress impersonation campaign across multiple domains with fake e-commerce platform, login, identity/banking forms, and wallet deposits; fraud unconfirmed.",
-      "threat_type": "scam",
-      "tweet_id": "2128198498780897788",
-      "type": "url",
-      "value": "https://alie-xpress.shop/api/user/auth/login"
     },
     "aliexpress.mail-verify-center.com": {
       "confidence": 0.85,
@@ -41403,20 +41423,6 @@
       "tweet_id": "2128610641371971819",
       "type": "domain",
       "value": "allegrolokalnie.dk-oferta8047.sbs"
-    },
-    "allegrolokalnie.id-vjfh8fh2f.rest": {
-      "confidence": 0.85,
-      "date": "2026-12-02 22:03:40",
-      "enriched_at": "2026-12-03T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing site impersonating Allegro Lokalnie (Polish marketplace), hosted behind Cloudflare.",
-      "threat_type": "phishing",
-      "tweet_id": "2128248763223556230",
-      "type": "domain",
-      "value": "allegrolokalnie.id-vjfh8fh2f.rest"
     },
     "allegrolokalnie.jesienne-okazj385389.cfd": {
       "confidence": 0.9,
@@ -42641,6 +42647,22 @@
       "type": "url",
       "value": "https://api.telegram.org/bot9017977822:AAFTBxTZSyjHRYoIpdYWk5ZD4HWIYOXHFE4/sendMessage"
     },
+    "api.telegram.org/bot9045487386:aagjgkuy9aq1rwayww2pi3kv2j8i85vtmom/senddocument": {
+      "confidence": 0.6,
+      "date": "2027-01-01 22:43:48",
+      "enriched_at": "2027-01-02T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "infostealer"
+      ],
+      "summary": "Executable 'Codex ininity tokens.exe' seen in Slovakia that exfiltrates data via a Telegram bot API sendDocument endpoint, consistent with a stealer.",
+      "threat_type": "malware",
+      "tweet_id": "2139130498765234204",
+      "type": "url",
+      "value": "https://api.telegram.org/bot9045487386:AAGJGkuy9Aq1RWaYWw2pi3KV2J8I85vTMoM/sendDocument"
+    },
     "api.telegram.org:443/bot9153299845:aahjlwb_mzs2logiqq-lbosrengrtqdxty0/senddocument": {
       "confidence": 0.6,
       "date": "2026-12-07 13:53:37",
@@ -42688,38 +42710,6 @@
       "tweet_id": "2131014118530498789",
       "type": "domain",
       "value": "apidatalive.com"
-    },
-    "apiupdate.com": {
-      "confidence": 0.6,
-      "date": "2026-12-02 21:22:52",
-      "enriched_at": "2026-12-03T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2",
-        "apt"
-      ],
-      "summary": "Likely Chinese-nexus malware using a DLL tied to Sangfor EDR (libepsbase.dll), contacting apiupdate.com C2 hosted on Hong Kong IP 47.76.174.189.",
-      "threat_type": "c2",
-      "tweet_id": "2070561112349905138",
-      "type": "domain",
-      "value": "apiupdate.com"
-    },
-    "apiupdate.com/microsoft.graph.v1.policy/push": {
-      "confidence": 0.6,
-      "date": "2026-12-02 21:22:52",
-      "enriched_at": "2026-12-03T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2",
-        "apt"
-      ],
-      "summary": "Likely Chinese-nexus malware using a DLL tied to Sangfor EDR (libepsbase.dll), contacting apiupdate.com C2 hosted on Hong Kong IP 47.76.174.189.",
-      "threat_type": "c2",
-      "tweet_id": "2070561112349905138",
-      "type": "url",
-      "value": "http://apiupdate.com/microsoft.graph.v1.Policy/Push"
     },
     "apk-virtualt.com": {
       "confidence": 0.85,
@@ -42824,21 +42814,6 @@
       "tweet_id": "2128507717761589472",
       "type": "domain",
       "value": "app.paydayloanslynchburgva.com"
-    },
-    "app.probref.com": {
-      "confidence": 0.8,
-      "date": "2026-12-02 23:15:05",
-      "enriched_at": "2026-12-03T00:40:04Z",
-      "family": "GoldenGh0st",
-      "suggested_tags": [
-        "c2",
-        "malware"
-      ],
-      "summary": "GoldenGh0st infection via support-ticket link using DLL sideloading with renamed msedge.exe; C2 server at app.probref.com.",
-      "threat_type": "c2",
-      "tweet_id": "2128266735216218615",
-      "type": "domain",
-      "value": "app.probref.com"
     },
     "app.qoamxa.cam": {
       "confidence": 0.7,
@@ -45620,6 +45595,24 @@
       "type": "sha256",
       "value": "b3b8593b493d0b11d7fd721ad2fc69dfd247aa40e2d0788d69e22422c1815893"
     },
+    "b43e72f7a445cfbfcb0b8b7c591905f6f017fb1e713ec22e458fff4d4a30102d": {
+      "confidence": 0.85,
+      "date": "2027-01-01 18:15:30",
+      "enriched_at": "2027-01-02T00:40:04Z",
+      "family": "Pikachu",
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "cryptoscam",
+        "c2",
+        "phishing"
+      ],
+      "summary": "Pikachu crypto-wallet stealer with AI chat assistant replaces Ledger/Trezor apps with fake recovery-phrase windows; linked Pikachi router/camera botnet and fake Ledger sites.",
+      "threat_type": "malware",
+      "tweet_id": "2139062977420558637",
+      "type": "sha256",
+      "value": "b43e72f7a445cfbfcb0b8b7c591905f6f017fb1e713ec22e458fff4d4a30102d"
+    },
     "b469e519ae1091242aaeb9786190fd1b749852e1b1a2e22379d0feccd081d016": {
       "confidence": 0.85,
       "date": "2026-12-04 11:44:36",
@@ -46284,54 +46277,6 @@
       "type": "domain",
       "value": "barclayshelpdeskchat.com"
     },
-    "barcylays.com": {
-      "confidence": 0.8,
-      "date": "2026-12-02 19:12:29",
-      "enriched_at": "2026-12-03T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "cryptoscam",
-        "phishing"
-      ],
-      "summary": "Suspected fraudulent investment platform mimicking Barclays, targeting Turkish investors with stock, forex, crypto and AI trading offers.",
-      "threat_type": "scam",
-      "tweet_id": "2128205681211969654",
-      "type": "domain",
-      "value": "barcylays.com"
-    },
-    "barcylays.com/giris": {
-      "confidence": 0.8,
-      "date": "2026-12-02 19:12:29",
-      "enriched_at": "2026-12-03T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "cryptoscam",
-        "phishing"
-      ],
-      "summary": "Suspected fraudulent investment platform mimicking Barclays, targeting Turkish investors with stock, forex, crypto and AI trading offers.",
-      "threat_type": "scam",
-      "tweet_id": "2128205681211969654",
-      "type": "url",
-      "value": "https://barcylays.com/giris"
-    },
-    "barcylays.com/kayit": {
-      "confidence": 0.8,
-      "date": "2026-12-02 19:12:29",
-      "enriched_at": "2026-12-03T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "scam",
-        "cryptoscam",
-        "phishing"
-      ],
-      "summary": "Suspected fraudulent investment platform mimicking Barclays, targeting Turkish investors with stock, forex, crypto and AI trading offers.",
-      "threat_type": "scam",
-      "tweet_id": "2128205681211969654",
-      "type": "url",
-      "value": "https://barcylays.com/kayit"
-    },
     "base-filter.com": {
       "confidence": 0.85,
       "date": "2026-12-31 09:42:59",
@@ -46939,6 +46884,18 @@
       "tweet_id": "2136216983649780106",
       "type": "domain",
       "value": "bestronggong.com"
+    },
+    "bf.st": {
+      "confidence": 0.5,
+      "date": "2026-12-24 09:35:25",
+      "enriched_at": "2027-01-02T00:40:04Z",
+      "family": null,
+      "suggested_tags": [],
+      "summary": "Threat actor claims to sell a 198 GB alleged Indian Aadhaar database on an underground forum; claim unverified.",
+      "threat_type": "other",
+      "tweet_id": "2135906505698292126",
+      "type": "domain",
+      "value": "bf.st"
     },
     "bf31cc174881a28dfdefadcdd5e62309db0fe157839460d5db7d11f59fed3022": {
       "confidence": 0.5,
@@ -50866,18 +50823,6 @@
       "type": "sha256",
       "value": "cdb4dfa3ea16401643475964749d8f114b8b1d0ce8563dda1787e3b4dca762e5"
     },
-    "cdeccc6e7a6018a0d57420a3b52a40b2c74f583fb4cd38453e93b7421aed90cb": {
-      "confidence": 0.1,
-      "date": "2026-12-02 18:47:12",
-      "enriched_at": "2026-12-03T00:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Bare SHA256 hash with no context; cannot determine threat type or family.",
-      "threat_type": "other",
-      "tweet_id": "2128199321296241112",
-      "type": "sha256",
-      "value": "cdeccc6e7a6018a0d57420a3b52a40b2c74f583fb4cd38453e93b7421aed90cb"
-    },
     "cdn-gitserver.cc": {
       "confidence": 0.8,
       "date": "2026-12-25 13:07:40",
@@ -51840,51 +51785,6 @@
       "type": "domain",
       "value": "citifiedsports.com"
     },
-    "citigroupbk.co": {
-      "confidence": 0.85,
-      "date": "2026-12-02 21:03:20",
-      "enriched_at": "2026-12-03T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "scam"
-      ],
-      "summary": "Citigroup impersonation site offering fake online banking with login/registration and live chat; reused banking template.",
-      "threat_type": "phishing",
-      "tweet_id": "2128233578597380586",
-      "type": "domain",
-      "value": "citigroupbk.co"
-    },
-    "citigroupbk.co/login": {
-      "confidence": 0.85,
-      "date": "2026-12-02 21:03:20",
-      "enriched_at": "2026-12-03T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "scam"
-      ],
-      "summary": "Citigroup impersonation site offering fake online banking with login/registration and live chat; reused banking template.",
-      "threat_type": "phishing",
-      "tweet_id": "2128233578597380586",
-      "type": "url",
-      "value": "https://citigroupbk.co/login"
-    },
-    "citigroupbk.co/register": {
-      "confidence": 0.85,
-      "date": "2026-12-02 21:03:20",
-      "enriched_at": "2026-12-03T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing",
-        "scam"
-      ],
-      "summary": "Citigroup impersonation site offering fake online banking with login/registration and live chat; reused banking template.",
-      "threat_type": "phishing",
-      "tweet_id": "2128233578597380586",
-      "type": "url",
-      "value": "https://citigroupbk.co/register"
-    },
     "citizens.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -52096,23 +51996,6 @@
       "tweet_id": "2130663865084268784",
       "type": "domain",
       "value": "cloflare-codes.beer"
-    },
-    "cloludflare.com": {
-      "confidence": 0.85,
-      "date": "2026-12-02 21:49:15",
-      "enriched_at": "2026-12-03T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "clickfix",
-        "fakecaptcha",
-        "malware",
-        "infostealer"
-      ],
-      "summary": "Fake Cloudflare verification site using ClickFix: fingerprinting, obfuscated payloads, clipboard injection, credential/token theft, WordPress plugin routine.",
-      "threat_type": "malware",
-      "tweet_id": "2128245135658139971",
-      "type": "domain",
-      "value": "cloludflare.com"
     },
     "cloud-nsa.centralus.cloudapp.azure.com": {
       "confidence": 0.7,
@@ -58170,22 +58053,6 @@
       "type": "md5",
       "value": "e958ee5e0b64f96e84097814cd346040"
     },
-    "e9daa34a227fda5da11c250796465bb8081f2913fb6ff4c28cfc49992e762da5": {
-      "confidence": 0.6,
-      "date": "2026-12-02 21:22:52",
-      "enriched_at": "2026-12-03T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "malware",
-        "c2",
-        "apt"
-      ],
-      "summary": "Likely Chinese-nexus malware using a DLL tied to Sangfor EDR (libepsbase.dll), contacting apiupdate.com C2 hosted on Hong Kong IP 47.76.174.189.",
-      "threat_type": "c2",
-      "tweet_id": "2070561112349905138",
-      "type": "sha256",
-      "value": "e9daa34a227fda5da11c250796465bb8081f2913fb6ff4c28cfc49992e762da5"
-    },
     "e9f7fadce1f2763c5ff5258cd39d263c4ff3399e92abac96c2fbc9c305061e79": {
       "confidence": 0.7,
       "date": "2026-12-18 08:53:40",
@@ -60324,23 +60191,6 @@
       "type": "md5",
       "value": "f464c04e2593518d77f3fd5e4821e6bc"
     },
-    "f465fe934f8d918e0ac9146f0d5da104dac16b7bfbdbdbb72a9f4bf11be9f06b": {
-      "confidence": 0.7,
-      "date": "2026-12-02 23:42:49",
-      "enriched_at": "2026-12-03T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing",
-        "trojan"
-      ],
-      "summary": "Android malware disguised as Japan's National Health Insurance app, distributed via a phishing site rainbowlodges.com.",
-      "threat_type": "malware",
-      "tweet_id": "2128273714458546668",
-      "type": "sha256",
-      "value": "f465fe934f8d918e0ac9146f0d5da104dac16b7bfbdbdbb72a9f4bf11be9f06b"
-    },
     "f4b1f888f29faa7fbec180f42bdc78596e8a8b908c0a6e6c419933703c81df85": {
       "confidence": 0.4,
       "date": "2026-12-04 11:38:33",
@@ -62159,6 +62009,24 @@
       "type": "domain",
       "value": "fightwa.biz"
     },
+    "file-ledger.com": {
+      "confidence": 0.85,
+      "date": "2027-01-01 18:15:30",
+      "enriched_at": "2027-01-02T00:40:04Z",
+      "family": "Pikachu",
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "cryptoscam",
+        "c2",
+        "phishing"
+      ],
+      "summary": "Pikachu crypto-wallet stealer with AI chat assistant replaces Ledger/Trezor apps with fake recovery-phrase windows; linked Pikachi router/camera botnet and fake Ledger sites.",
+      "threat_type": "malware",
+      "tweet_id": "2139062977420558637",
+      "type": "domain",
+      "value": "file-ledger.com"
+    },
     "file.bjylzh.com.cn": {
       "confidence": 0.5,
       "date": "2026-12-29 12:47:57",
@@ -63734,6 +63602,20 @@
       "tweet_id": "2135343700909735995",
       "type": "domain",
       "value": "gfojh7pxbv33e3egmjzq.info"
+    },
+    "gglads.top": {
+      "confidence": 0.45,
+      "date": "2027-01-01 19:24:21",
+      "enriched_at": "2027-01-02T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "List of malicious domains (jsforme, jsbuilder, gglads, jellyshrimp, jsstaging, jstagreal, etc.) apparently tied to a malicious JavaScript tag/injection infrastructure.",
+      "threat_type": "malware",
+      "tweet_id": "2139080303151071406",
+      "type": "domain",
+      "value": "gglads.top"
     },
     "gglchrome.com.cn": {
       "confidence": 0.85,
@@ -69589,6 +69471,22 @@
       "type": "domain",
       "value": "hsbcus.mail-verify-center.com"
     },
+    "hsehgsd53sdsh.eu.cc": {
+      "confidence": 0.7,
+      "date": "2027-01-01 23:35:47",
+      "enriched_at": "2027-01-02T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "android",
+        "malware",
+        "phishing"
+      ],
+      "summary": "Android malware disguised as a ticket app, distributed via a phishing site on an eu.cc domain; sample hash reported on VirusTotal.",
+      "threat_type": "malware",
+      "tweet_id": "2139143579570417859",
+      "type": "domain",
+      "value": "hsehgsd53sdsh.eu.cc"
+    },
     "hsngnfkgn.pw": {
       "confidence": 0.8,
       "date": "2026-12-03 14:52:09",
@@ -71252,23 +71150,6 @@
       "type": "url",
       "value": "https://japan-ja.gwingspassaic.com/landing_1.html"
     },
-    "japan-wind-1.com": {
-      "confidence": 0.7,
-      "date": "2026-12-02 23:56:59",
-      "enriched_at": "2026-12-03T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing",
-        "trojan"
-      ],
-      "summary": "Android malware disguised as TikTok for adults, distributed via a Japanese-targeted phishing site japan-wind-1.com.",
-      "threat_type": "malware",
-      "tweet_id": "2128277280531300599",
-      "type": "domain",
-      "value": "japan-wind-1.com"
-    },
     "japan.camwhoreslut.com": {
       "confidence": 0.65,
       "date": "2026-12-18 08:53:40",
@@ -71526,6 +71407,20 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "jdsports.mail-verify-center.com"
+    },
+    "jellyshrimp.top": {
+      "confidence": 0.45,
+      "date": "2027-01-01 19:24:21",
+      "enriched_at": "2027-01-02T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "List of malicious domains (jsforme, jsbuilder, gglads, jellyshrimp, jsstaging, jstagreal, etc.) apparently tied to a malicious JavaScript tag/injection infrastructure.",
+      "threat_type": "malware",
+      "tweet_id": "2139080303151071406",
+      "type": "domain",
+      "value": "jellyshrimp.top"
     },
     "jersyasonji.com": {
       "confidence": 0.6,
@@ -71993,6 +71888,34 @@
       "type": "domain",
       "value": "js.apiforxwork.com"
     },
+    "jsbuilder.top": {
+      "confidence": 0.45,
+      "date": "2027-01-01 19:24:21",
+      "enriched_at": "2027-01-02T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "List of malicious domains (jsforme, jsbuilder, gglads, jellyshrimp, jsstaging, jstagreal, etc.) apparently tied to a malicious JavaScript tag/injection infrastructure.",
+      "threat_type": "malware",
+      "tweet_id": "2139080303151071406",
+      "type": "domain",
+      "value": "jsbuilder.top"
+    },
+    "jsforme.top": {
+      "confidence": 0.45,
+      "date": "2027-01-01 19:24:21",
+      "enriched_at": "2027-01-02T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "List of malicious domains (jsforme, jsbuilder, gglads, jellyshrimp, jsstaging, jstagreal, etc.) apparently tied to a malicious JavaScript tag/injection infrastructure.",
+      "threat_type": "malware",
+      "tweet_id": "2139080303151071406",
+      "type": "domain",
+      "value": "jsforme.top"
+    },
     "jssdny.com": {
       "confidence": 0.35,
       "date": "2026-12-13 08:40:20",
@@ -72016,6 +71939,34 @@
       "tweet_id": "2132032863822569850",
       "type": "url",
       "value": "https://jssdny.com/PyDLD9RA99.ws"
+    },
+    "jsstaging.top": {
+      "confidence": 0.45,
+      "date": "2027-01-01 19:24:21",
+      "enriched_at": "2027-01-02T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "List of malicious domains (jsforme, jsbuilder, gglads, jellyshrimp, jsstaging, jstagreal, etc.) apparently tied to a malicious JavaScript tag/injection infrastructure.",
+      "threat_type": "malware",
+      "tweet_id": "2139080303151071406",
+      "type": "domain",
+      "value": "jsstaging.top"
+    },
+    "jstagreal.com": {
+      "confidence": 0.45,
+      "date": "2027-01-01 19:24:21",
+      "enriched_at": "2027-01-02T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "List of malicious domains (jsforme, jsbuilder, gglads, jellyshrimp, jsstaging, jstagreal, etc.) apparently tied to a malicious JavaScript tag/injection infrastructure.",
+      "threat_type": "malware",
+      "tweet_id": "2139080303151071406",
+      "type": "domain",
+      "value": "jstagreal.com"
     },
     "jsyqjj.cc": {
       "confidence": 0.7,
@@ -73867,6 +73818,24 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "ledger.mail-verify-center.com"
+    },
+    "ledgeridrecover.com": {
+      "confidence": 0.85,
+      "date": "2027-01-01 18:15:30",
+      "enriched_at": "2027-01-02T00:40:04Z",
+      "family": "Pikachu",
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "cryptoscam",
+        "c2",
+        "phishing"
+      ],
+      "summary": "Pikachu crypto-wallet stealer with AI chat assistant replaces Ledger/Trezor apps with fake recovery-phrase windows; linked Pikachi router/camera botnet and fake Ledger sites.",
+      "threat_type": "malware",
+      "tweet_id": "2139062977420558637",
+      "type": "domain",
+      "value": "ledgeridrecover.com"
     },
     "ledgerlivehelpdesk.com": {
       "confidence": 0.85,
@@ -75855,6 +75824,21 @@
       "type": "domain",
       "value": "main-sendgrld.com"
     },
+    "mainnet.base.org": {
+      "confidence": 0.5,
+      "date": "2027-01-01 19:23:59",
+      "enriched_at": "2027-01-02T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "c2"
+      ],
+      "summary": "Malware resolving payload or C2 data from a smart contract on Base chain via the public RPC mainnet.base.org, with AES-256-GCM encryption (EtherHiding-style).",
+      "threat_type": "malware",
+      "tweet_id": "2139080212994478343",
+      "type": "domain",
+      "value": "mainnet.base.org"
+    },
     "manlivep.org": {
       "confidence": 0.3,
       "date": "2026-12-03 18:05:44",
@@ -76442,18 +76426,6 @@
       "tweet_id": "2128792424843501921",
       "type": "url",
       "value": "https://mesfilmstreamings.com/captcha"
-    },
-    "metal.airdns.org": {
-      "confidence": 0.2,
-      "date": "2026-12-02 22:17:30",
-      "enriched_at": "2026-12-03T00:40:04Z",
-      "family": null,
-      "suggested_tags": [],
-      "summary": "Domain metal.airdns.org shared without context; likely malicious infrastructure but the tweet gives no detail.",
-      "threat_type": "other",
-      "tweet_id": "2128252242415546582",
-      "type": "domain",
-      "value": "metal.airdns.org"
     },
     "metamask.mail-verify-center.com": {
       "confidence": 0.85,
@@ -77816,6 +77788,21 @@
       "tweet_id": "2128895451864944835",
       "type": "domain",
       "value": "mopsteam.app"
+    },
+    "moreheadpools.app": {
+      "confidence": 0.6,
+      "date": "2027-01-01 22:59:13",
+      "enriched_at": "2027-01-02T00:40:04Z",
+      "family": "FUDLoader",
+      "suggested_tags": [
+        "c2",
+        "malware"
+      ],
+      "summary": "Fake 'Liquid RMM Panel' at moreheadpools.app exposing payload.bin and 'FUDLoader/2.0' strings, indicating a malware loader/C2 panel disguised as an RMM.",
+      "threat_type": "c2",
+      "tweet_id": "2139134376005042237",
+      "type": "domain",
+      "value": "moreheadpools.app"
     },
     "morganlewis.legal-setup.com": {
       "confidence": 0.75,
@@ -80488,6 +80475,22 @@
       "tweet_id": "2132661805701034296",
       "type": "url",
       "value": "https://numiszmaticom.com/P1.html"
+    },
+    "nvidbroadcast.com": {
+      "confidence": 0.7,
+      "date": "2027-01-01 16:29:19",
+      "enriched_at": "2027-01-02T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware",
+        "trojan",
+        "c2"
+      ],
+      "summary": "Fake NVIDIA Broadcast site nvidbroadcast.com distributes a malware-laden ~100MB zip whose installer persists and contacts C2 domains, per SANS ISC diary.",
+      "threat_type": "malware",
+      "tweet_id": "2139036254637592889",
+      "type": "domain",
+      "value": "nvidbroadcast.com"
     },
     "nxlydz.com": {
       "confidence": 0.85,
@@ -84448,23 +84451,6 @@
       "type": "domain",
       "value": "raiffeisen.mail-verify-center.com"
     },
-    "rainbowlodges.com": {
-      "confidence": 0.7,
-      "date": "2026-12-02 23:42:49",
-      "enriched_at": "2026-12-03T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "android",
-        "malware",
-        "phishing",
-        "trojan"
-      ],
-      "summary": "Android malware disguised as Japan's National Health Insurance app, distributed via a phishing site rainbowlodges.com.",
-      "threat_type": "malware",
-      "tweet_id": "2128273714458546668",
-      "type": "domain",
-      "value": "rainbowlodges.com"
-    },
     "rainbowlodges.com/main.html": {
       "confidence": 0.7,
       "date": "2026-12-10 07:10:19",
@@ -85425,6 +85411,24 @@
       "tweet_id": "2131265826867351663",
       "type": "domain",
       "value": "receitafederal.mail-verify-center.com"
+    },
+    "recovermyledger.com": {
+      "confidence": 0.85,
+      "date": "2027-01-01 18:15:30",
+      "enriched_at": "2027-01-02T00:40:04Z",
+      "family": "Pikachu",
+      "suggested_tags": [
+        "malware",
+        "stealer",
+        "cryptoscam",
+        "c2",
+        "phishing"
+      ],
+      "summary": "Pikachu crypto-wallet stealer with AI chat assistant replaces Ledger/Trezor apps with fake recovery-phrase windows; linked Pikachi router/camera botnet and fake Ledger sites.",
+      "threat_type": "malware",
+      "tweet_id": "2139062977420558637",
+      "type": "domain",
+      "value": "recovermyledger.com"
     },
     "red.iwfdtu.cn": {
       "confidence": 0.9,
@@ -89309,34 +89313,6 @@
       "type": "url",
       "value": "https://smbc-nuizq.ccwu.cc/notice"
     },
-    "smdc.app": {
-      "confidence": 0.9,
-      "date": "2026-12-02 20:27:00",
-      "enriched_at": "2026-12-03T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing page impersonating SMBC / Sumitomo Mitsui Card (Japan), hosted behind Cloudflare.",
-      "threat_type": "phishing",
-      "tweet_id": "2128224435610235139",
-      "type": "domain",
-      "value": "smdc.app"
-    },
-    "smdc.app/smbc.co.jp/?_t=": {
-      "confidence": 0.9,
-      "date": "2026-12-02 20:27:00",
-      "enriched_at": "2026-12-03T00:40:04Z",
-      "family": null,
-      "suggested_tags": [
-        "phishing"
-      ],
-      "summary": "Phishing page impersonating SMBC / Sumitomo Mitsui Card (Japan), hosted behind Cloudflare.",
-      "threat_type": "phishing",
-      "tweet_id": "2128224435610235139",
-      "type": "url",
-      "value": "https://smdc.app/smbc.co.jp/?_t="
-    },
     "smrj.mail-verify-center.com": {
       "confidence": 0.85,
       "date": "2026-12-11 05:52:24",
@@ -91643,6 +91619,20 @@
       "type": "domain",
       "value": "test.lbcdelivery.com"
     },
+    "testiftest.com": {
+      "confidence": 0.45,
+      "date": "2027-01-01 19:24:21",
+      "enriched_at": "2027-01-02T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "malware"
+      ],
+      "summary": "List of malicious domains (jsforme, jsbuilder, gglads, jellyshrimp, jsstaging, jstagreal, etc.) apparently tied to a malicious JavaScript tag/injection infrastructure.",
+      "threat_type": "malware",
+      "tweet_id": "2139080303151071406",
+      "type": "domain",
+      "value": "testiftest.com"
+    },
     "testmacher.de": {
       "confidence": 0.9,
       "date": "2026-12-19 10:11:34",
@@ -93438,6 +93428,20 @@
       "tweet_id": "2134588831047536951",
       "type": "domain",
       "value": "usnbweb.blue"
+    },
+    "ustaxhistorymuseum.com": {
+      "confidence": 0.8,
+      "date": "2027-01-01 22:00:48",
+      "enriched_at": "2027-01-02T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site at ustaxhistorymuseum.com behind Cloudflare, detected by PhishStats.",
+      "threat_type": "phishing",
+      "tweet_id": "2139119675178930194",
+      "type": "domain",
+      "value": "ustaxhistorymuseum.com"
     },
     "utopiaaa.top": {
       "confidence": 0.8,
@@ -97952,6 +97956,20 @@
       "type": "url",
       "value": "http://www.usnbweb.blue"
     },
+    "www.ustaxhistorymuseum.com": {
+      "confidence": 0.8,
+      "date": "2027-01-01 22:00:48",
+      "enriched_at": "2027-01-02T00:40:04Z",
+      "family": null,
+      "suggested_tags": [
+        "phishing"
+      ],
+      "summary": "Phishing site at ustaxhistorymuseum.com behind Cloudflare, detected by PhishStats.",
+      "threat_type": "phishing",
+      "tweet_id": "2139119675178930194",
+      "type": "url",
+      "value": "https://www.ustaxhistorymuseum.com"
+    },
     "www.v342.cc": {
       "confidence": 0.85,
       "date": "2026-12-24 21:46:32",
@@ -100295,6 +100313,6 @@
       "value": "\u8acb\u6c42\u66f8\u660e\u7d30\u66f8.pdf.zip"
     }
   },
-  "generated_at": "2027-01-01T18:40:05Z",
+  "generated_at": "2027-01-02T00:40:04Z",
   "window_days": 30
 }
